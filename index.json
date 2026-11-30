@@ -1,12 +1,12 @@
 {
   "lang": "hu",
-  "generated": "2026-11-30T02:19:26.251Z",
-  "total_datasets": 582,
-  "total_records": 278605,
+  "generated": "2026-11-30T02:19:34.198Z",
+  "total_datasets": 583,
+  "total_records": 278685,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "culture",
@@ -307,6 +307,40 @@
         "xlsx": {
           "name": "hu-piaci-termeloi-atlagarak-2021-2025_HU.xlsx",
           "size": 8208
+        }
+      }
+    },
+    {
+      "id": "hu-szantofoldi-novenyek-termelese-regionkent",
+      "name": "Szántóföldi növények vetésterülete és termése régiónként (2015–2024)",
+      "category": "agriculture",
+      "record_count": 80,
+      "columns": [
+        "regio",
+        "nuts_kod",
+        "ev",
+        "buza_terulet_ezer_ha",
+        "buza_termeles_ezer_t",
+        "kukorica_terulet_ezer_ha",
+        "kukorica_termeles_ezer_t",
+        "napraforgo_terulet_ezer_ha",
+        "napraforgo_termeles_ezer_t",
+        "repce_terulet_ezer_ha",
+        "repce_termeles_ezer_t",
+        "arpa_terulet_ezer_ha",
+        "arpa_termeles_ezer_t"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_cpshr/default/table",
+      "updated": "2026-11",
+      "size": 41834,
+      "files": {
+        "csv": {
+          "name": "hu-szantofoldi-novenyek-termelese-regionkent_HU.csv",
+          "size": 9440
+        },
+        "xlsx": {
+          "name": "hu-szantofoldi-novenyek-termelese-regionkent_HU.xlsx",
+          "size": 12908
         }
       }
     },
