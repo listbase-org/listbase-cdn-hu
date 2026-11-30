@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-11-27T02:15:29.114Z",
-  "total_datasets": 580,
-  "total_records": 278501,
+  "generated": "2026-11-30T02:19:18.120Z",
+  "total_datasets": 581,
+  "total_records": 278535,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "finance",
@@ -1259,6 +1259,39 @@
         "xlsx": {
           "name": "hu-eromuvek_HU.xlsx",
           "size": 59931
+        }
+      }
+    },
+    {
+      "id": "hu-felszinboritottsag-regionkent",
+      "name": "Felszínborítottság régiónként (2009–2022)",
+      "category": "environment",
+      "record_count": 34,
+      "columns": [
+        "regio",
+        "nuts_kod",
+        "ev",
+        "teljes_terulet_km2",
+        "mesterseges_felszin_szazalek",
+        "szantofold_szazalek",
+        "erdo_szazalek",
+        "cserjes_szazalek",
+        "gyep_szazalek",
+        "csupasz_felszin_szazalek",
+        "viz_szazalek",
+        "vizes_elohely_szazalek"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/lan_lcv_ovw/default/table",
+      "updated": "2026-11",
+      "size": 16243,
+      "files": {
+        "csv": {
+          "name": "hu-felszinboritottsag-regionkent_HU.csv",
+          "size": 3235
+        },
+        "xlsx": {
+          "name": "hu-felszinboritottsag-regionkent_HU.xlsx",
+          "size": 8868
         }
       }
     },
