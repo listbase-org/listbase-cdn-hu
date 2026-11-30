@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-11-30T02:19:18.120Z",
-  "total_datasets": 581,
-  "total_records": 278535,
+  "generated": "2026-11-30T02:19:26.251Z",
+  "total_datasets": 582,
+  "total_records": 278605,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "tourism",
@@ -16592,6 +16592,32 @@
         "xlsx": {
           "name": "hu-nevnapok-datum-szerint_HU.xlsx",
           "size": 19335
+        }
+      }
+    },
+    {
+      "id": "hu-nyari-idoszamitas-kezdete-es-vege",
+      "name": "A nyári időszámítás kezdete és vége Magyarországon (1916–2032)",
+      "category": "time",
+      "record_count": 70,
+      "columns": [
+        "ev",
+        "kezdete",
+        "kezdete_ora",
+        "vege",
+        "vege_ora"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Nyári_időszámítás",
+      "updated": "2026-11",
+      "size": 11888,
+      "files": {
+        "csv": {
+          "name": "hu-nyari-idoszamitas-kezdete-es-vege_HU.csv",
+          "size": 3176
+        },
+        "xlsx": {
+          "name": "hu-nyari-idoszamitas-kezdete-es-vege_HU.xlsx",
+          "size": 8989
         }
       }
     },

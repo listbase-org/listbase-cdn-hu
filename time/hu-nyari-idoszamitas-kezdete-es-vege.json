@@ -1,0 +1,541 @@
+{
+  "id": "hu-nyari-idoszamitas-kezdete-es-vege",
+  "name": "A nyári időszámítás kezdete és vége Magyarországon (1916–2032)",
+  "title": "A nyári időszámítás kezdete és vége Magyarországon (1916–2032)",
+  "description": "A nyári időszámítás kezdő és záró napja, valamint az átállítás órája Magyarországon évenként 1916-tól 2032-ig, beleértve a korai, háborús és 1980 utáni időszakokat.",
+  "category": "time",
+  "source": "https://hu.wikipedia.org/wiki/Nyári_időszámítás",
+  "source_url": "https://hu.wikipedia.org/wiki/Nyári_időszámítás",
+  "updated": "2026-11",
+  "record_count": 70,
+  "columns": [
+    {
+      "key": "ev",
+      "label": "Ev",
+      "type": "number"
+    },
+    {
+      "key": "kezdete",
+      "label": "Kezdete",
+      "type": "date"
+    },
+    {
+      "key": "kezdete_ora",
+      "label": "Kezdete Ora",
+      "type": "string"
+    },
+    {
+      "key": "vege",
+      "label": "Vege",
+      "type": "date"
+    },
+    {
+      "key": "vege_ora",
+      "label": "Vege Ora",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "ev": 1916,
+      "kezdete": "1916-04-30",
+      "kezdete_ora": "23 h",
+      "vege": "1916-10-01",
+      "vege_ora": "1 h"
+    },
+    {
+      "ev": 1917,
+      "kezdete": "1917-04-16",
+      "kezdete_ora": "3 h",
+      "vege": "1917-06-17",
+      "vege_ora": "2 h"
+    },
+    {
+      "ev": 1918,
+      "kezdete": "1918-04-15",
+      "kezdete_ora": "3 h",
+      "vege": "1918-09-16",
+      "vege_ora": "2 h"
+    },
+    {
+      "ev": 1919,
+      "kezdete": "1919-04-15",
+      "kezdete_ora": "3 h",
+      "vege": "1919-11-24",
+      "vege_ora": "2 h"
+    },
+    {
+      "ev": 1941,
+      "kezdete": "1941-04-07",
+      "kezdete_ora": "23 h",
+      "vege": "",
+      "vege_ora": ""
+    },
+    {
+      "ev": 1942,
+      "kezdete": "",
+      "kezdete_ora": "",
+      "vege": "1942-11-02",
+      "vege_ora": "2 h"
+    },
+    {
+      "ev": 1943,
+      "kezdete": "1943-03-29",
+      "kezdete_ora": "2 h",
+      "vege": "1943-10-04",
+      "vege_ora": "2 h"
+    },
+    {
+      "ev": 1944,
+      "kezdete": "1944-04-03",
+      "kezdete_ora": "2 h",
+      "vege": "1944-10-02",
+      "vege_ora": "2 h"
+    },
+    {
+      "ev": 1945,
+      "kezdete": "1945-05-01",
+      "kezdete_ora": "23 h",
+      "vege": "1945-11-01",
+      "vege_ora": "0 h"
+    },
+    {
+      "ev": 1946,
+      "kezdete": "1946-03-31",
+      "kezdete_ora": "2 h",
+      "vege": "1946-10-06",
+      "vege_ora": "0 h"
+    },
+    {
+      "ev": 1947,
+      "kezdete": "1947-04-06",
+      "kezdete_ora": "2 h",
+      "vege": "1947-10-05",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 1948,
+      "kezdete": "1948-04-04",
+      "kezdete_ora": "2 h",
+      "vege": "1948-10-03",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 1949,
+      "kezdete": "1949-04-10",
+      "kezdete_ora": "2 h",
+      "vege": "1949-10-02",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 1954,
+      "kezdete": "1954-05-23",
+      "kezdete_ora": "0 h",
+      "vege": "1954-10-02",
+      "vege_ora": "2 h"
+    },
+    {
+      "ev": 1955,
+      "kezdete": "1955-05-22",
+      "kezdete_ora": "2 h",
+      "vege": "1955-10-02",
+      "vege_ora": "2 h"
+    },
+    {
+      "ev": 1956,
+      "kezdete": "1956-06-03",
+      "kezdete_ora": "2 h",
+      "vege": "1956-09-30",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 1957,
+      "kezdete": "1957-06-02",
+      "kezdete_ora": "2 h",
+      "vege": "1957-09-29",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 1980,
+      "kezdete": "1980-04-06",
+      "kezdete_ora": "0 h",
+      "vege": "1980-09-28",
+      "vege_ora": "0 h"
+    },
+    {
+      "ev": 1981,
+      "kezdete": "1981-03-29",
+      "kezdete_ora": "0 h",
+      "vege": "1981-09-27",
+      "vege_ora": "1 h"
+    },
+    {
+      "ev": 1982,
+      "kezdete": "1982-03-28",
+      "kezdete_ora": "0 h",
+      "vege": "1982-09-26",
+      "vege_ora": "1 h"
+    },
+    {
+      "ev": 1983,
+      "kezdete": "1983-03-27",
+      "kezdete_ora": "0 h",
+      "vege": "1983-09-25",
+      "vege_ora": "1 h"
+    },
+    {
+      "ev": 1984,
+      "kezdete": "1984-03-25",
+      "kezdete_ora": "2 h",
+      "vege": "1984-09-30",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 1985,
+      "kezdete": "1985-03-31",
+      "kezdete_ora": "2 h",
+      "vege": "1985-09-29",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 1986,
+      "kezdete": "1986-03-30",
+      "kezdete_ora": "2 h",
+      "vege": "1986-09-28",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 1987,
+      "kezdete": "1987-03-29",
+      "kezdete_ora": "2 h",
+      "vege": "1987-09-27",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 1988,
+      "kezdete": "1988-03-27",
+      "kezdete_ora": "2 h",
+      "vege": "1988-09-25",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 1989,
+      "kezdete": "1989-03-26",
+      "kezdete_ora": "2 h",
+      "vege": "1989-09-24",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 1990,
+      "kezdete": "1990-03-25",
+      "kezdete_ora": "2 h",
+      "vege": "1990-09-30",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 1991,
+      "kezdete": "1991-03-31",
+      "kezdete_ora": "2 h",
+      "vege": "1991-09-29",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 1992,
+      "kezdete": "1992-03-29",
+      "kezdete_ora": "2 h",
+      "vege": "1992-09-27",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 1993,
+      "kezdete": "1993-03-28",
+      "kezdete_ora": "2 h",
+      "vege": "1993-09-26",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 1994,
+      "kezdete": "1994-03-27",
+      "kezdete_ora": "2 h",
+      "vege": "1994-09-25",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 1995,
+      "kezdete": "1995-03-26",
+      "kezdete_ora": "2 h",
+      "vege": "1995-09-24",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 1996,
+      "kezdete": "1996-03-31",
+      "kezdete_ora": "2 h",
+      "vege": "1996-10-27",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 1997,
+      "kezdete": "1997-03-30",
+      "kezdete_ora": "2 h",
+      "vege": "1997-10-26",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 1998,
+      "kezdete": "1998-03-29",
+      "kezdete_ora": "2 h",
+      "vege": "1998-10-25",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 1999,
+      "kezdete": "1999-03-28",
+      "kezdete_ora": "2 h",
+      "vege": "1999-10-31",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 2000,
+      "kezdete": "2000-03-26",
+      "kezdete_ora": "2 h",
+      "vege": "2000-10-29",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 2001,
+      "kezdete": "2001-03-25",
+      "kezdete_ora": "2 h",
+      "vege": "2001-10-28",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 2002,
+      "kezdete": "2002-03-31",
+      "kezdete_ora": "2 h",
+      "vege": "2002-10-27",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 2003,
+      "kezdete": "2003-03-30",
+      "kezdete_ora": "2 h",
+      "vege": "2003-10-26",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 2004,
+      "kezdete": "2004-03-28",
+      "kezdete_ora": "2 h",
+      "vege": "2004-10-31",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 2005,
+      "kezdete": "2005-03-27",
+      "kezdete_ora": "2 h",
+      "vege": "2005-10-30",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 2006,
+      "kezdete": "2006-03-26",
+      "kezdete_ora": "2 h",
+      "vege": "2006-10-29",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 2007,
+      "kezdete": "2007-03-25",
+      "kezdete_ora": "2 h",
+      "vege": "2007-10-28",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 2008,
+      "kezdete": "2008-03-30",
+      "kezdete_ora": "2 h",
+      "vege": "2008-10-26",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 2009,
+      "kezdete": "2009-03-29",
+      "kezdete_ora": "2 h",
+      "vege": "2009-10-25",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 2010,
+      "kezdete": "2010-03-28",
+      "kezdete_ora": "2 h",
+      "vege": "2010-10-31",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 2011,
+      "kezdete": "2011-03-27",
+      "kezdete_ora": "2 h",
+      "vege": "2011-10-30",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 2012,
+      "kezdete": "2012-03-25",
+      "kezdete_ora": "2 h",
+      "vege": "2012-10-28",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 2013,
+      "kezdete": "2013-03-31",
+      "kezdete_ora": "2 h",
+      "vege": "2013-10-27",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 2014,
+      "kezdete": "2014-03-30",
+      "kezdete_ora": "2 h",
+      "vege": "2014-10-26",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 2015,
+      "kezdete": "2015-03-29",
+      "kezdete_ora": "2 h",
+      "vege": "2015-10-25",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 2016,
+      "kezdete": "2016-03-27",
+      "kezdete_ora": "2 h",
+      "vege": "2016-10-30",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 2017,
+      "kezdete": "2017-03-26",
+      "kezdete_ora": "2 h",
+      "vege": "2017-10-29",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 2018,
+      "kezdete": "2018-03-25",
+      "kezdete_ora": "2 h",
+      "vege": "2018-10-28",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 2019,
+      "kezdete": "2019-03-31",
+      "kezdete_ora": "2 h",
+      "vege": "2019-10-27",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 2020,
+      "kezdete": "2020-03-29",
+      "kezdete_ora": "2 h",
+      "vege": "2020-10-25",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 2021,
+      "kezdete": "2021-03-28",
+      "kezdete_ora": "2 h",
+      "vege": "2021-10-31",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 2022,
+      "kezdete": "2022-03-27",
+      "kezdete_ora": "2 h",
+      "vege": "2022-10-30",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 2023,
+      "kezdete": "2023-03-26",
+      "kezdete_ora": "2 h",
+      "vege": "2023-10-29",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 2024,
+      "kezdete": "2024-03-31",
+      "kezdete_ora": "2 h",
+      "vege": "2024-10-27",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 2025,
+      "kezdete": "2025-03-30",
+      "kezdete_ora": "2 h",
+      "vege": "2025-10-26",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 2026,
+      "kezdete": "2026-03-29",
+      "kezdete_ora": "2 h",
+      "vege": "2026-10-25",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 2027,
+      "kezdete": "2027-03-28",
+      "kezdete_ora": "2 h",
+      "vege": "2027-10-31",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 2028,
+      "kezdete": "2028-03-26",
+      "kezdete_ora": "2 h",
+      "vege": "2028-10-29",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 2029,
+      "kezdete": "2029-03-25",
+      "kezdete_ora": "2 h",
+      "vege": "2029-10-28",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 2030,
+      "kezdete": "2030-03-31",
+      "kezdete_ora": "2 h",
+      "vege": "2030-10-27",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 2031,
+      "kezdete": "2031-03-30",
+      "kezdete_ora": "2 h",
+      "vege": "2031-10-26",
+      "vege_ora": "3 h"
+    },
+    {
+      "ev": 2032,
+      "kezdete": "2032-03-28",
+      "kezdete_ora": "2 h",
+      "vege": "2032-10-31",
+      "vege_ora": "3 h"
+    }
+  ],
+  "meta": {
+    "title": "A nyári időszámítás kezdete és vége Magyarországon (1916–2032) - Free Download",
+    "description": "A nyári időszámítás kezdő és záró napja, valamint az átállítás órája Magyarországon évenként 1916-tól 2032-ig, beleértve a korai, háborús és 1980 utáni időszakokat. Contains 70 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "A nyári időszámítás kezdete és vége Magyarországon (1916–2032) | ListBase",
+    "seo_description": "Download A nyári időszámítás kezdete és vége Magyarországon (1916–2032) — 70 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 70 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Nyári_időszámítás"
+    ]
+  }
+}
