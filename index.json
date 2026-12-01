@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-01T02:14:13.148Z",
-  "total_datasets": 585,
-  "total_records": 279344,
+  "generated": "2026-12-01T02:14:21.459Z",
+  "total_datasets": 586,
+  "total_records": 280217,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "law",
@@ -10247,6 +10247,33 @@
         "xlsx": {
           "name": "hu-magyar-kodexek_HU.xlsx",
           "size": 8519
+        }
+      }
+    },
+    {
+      "id": "hu-magyar-lexikonok",
+      "name": "Magyar lexikonok listája",
+      "category": "language",
+      "record_count": 873,
+      "columns": [
+        "temakor",
+        "cim",
+        "szerzo_szerkeszto",
+        "megjelenesi_hely_kiado",
+        "megjelenesi_ido",
+        "elektronikus_elerhetoseg"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Magyar_lexikonok_listája",
+      "updated": "2026-12",
+      "size": 269737,
+      "files": {
+        "csv": {
+          "name": "hu-magyar-lexikonok_HU.csv",
+          "size": 122943
+        },
+        "xlsx": {
+          "name": "hu-magyar-lexikonok_HU.xlsx",
+          "size": 60862
         }
       }
     },
