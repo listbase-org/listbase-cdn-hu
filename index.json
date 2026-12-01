@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-01T02:14:04.592Z",
-  "total_datasets": 584,
-  "total_records": 278969,
+  "generated": "2026-12-01T02:14:13.148Z",
+  "total_datasets": 585,
+  "total_records": 279344,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "environment",
@@ -1143,6 +1143,31 @@
         "xlsx": {
           "name": "hu-magyar-filmek-2000-2009_HU.xlsx",
           "size": 26922
+        }
+      }
+    },
+    {
+      "id": "hu-magyar-hangosfilmek-1945-elott",
+      "name": "1945 előtt készült magyar hangosfilmek",
+      "category": "entertainment",
+      "record_count": 375,
+      "columns": [
+        "ev",
+        "cim",
+        "rendezo",
+        "szereplok"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/1945_előtt_készült_magyar_hangosfilmek_listája",
+      "updated": "2026-12",
+      "size": 86200,
+      "files": {
+        "csv": {
+          "name": "hu-magyar-hangosfilmek-1945-elott_HU.csv",
+          "size": 56454
+        },
+        "xlsx": {
+          "name": "hu-magyar-hangosfilmek-1945-elott_HU.xlsx",
+          "size": 27202
         }
       }
     },
