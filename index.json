@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-02T02:26:20.069Z",
-  "total_datasets": 587,
-  "total_records": 280352,
+  "generated": "2026-12-02T02:26:28.487Z",
+  "total_datasets": 588,
+  "total_records": 280390,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "economy",
@@ -341,6 +341,33 @@
         "xlsx": {
           "name": "hu-szantofoldi-novenyek-termelese-regionkent_HU.xlsx",
           "size": 12908
+        }
+      }
+    },
+    {
+      "id": "hu-budapesti-zsinagogak",
+      "name": "Budapesti zsinagógák",
+      "category": "culture",
+      "record_count": 38,
+      "columns": [
+        "nev",
+        "iranyzat",
+        "tervezo",
+        "epitesi_ido",
+        "allapot",
+        "cim_megjegyzes"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Budapesti_zsinagógák_listája",
+      "updated": "2026-12",
+      "size": 13673,
+      "files": {
+        "csv": {
+          "name": "hu-budapesti-zsinagogak_HU.csv",
+          "size": 7117
+        },
+        "xlsx": {
+          "name": "hu-budapesti-zsinagogak_HU.xlsx",
+          "size": 10395
         }
       }
     },

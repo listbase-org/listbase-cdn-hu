@@ -1,0 +1,360 @@
+{
+  "id": "hu-budapesti-zsinagogak",
+  "name": "Budapesti zsinagógák",
+  "title": "Budapesti zsinagógák",
+  "description": "Budapest működő, megszűnt és tervezett zsinagógái és imaházai irányzattal, tervezővel, építési idővel, címmel és megjegyzéssel.",
+  "category": "culture",
+  "source": "https://hu.wikipedia.org/wiki/Budapesti_zsinagógák_listája",
+  "source_url": "https://hu.wikipedia.org/wiki/Budapesti_zsinagógák_listája",
+  "updated": "2026-12",
+  "record_count": 38,
+  "columns": [
+    {
+      "key": "nev",
+      "label": "Nev",
+      "type": "string"
+    },
+    {
+      "key": "iranyzat",
+      "label": "Iranyzat",
+      "type": "string"
+    },
+    {
+      "key": "tervezo",
+      "label": "Tervezo",
+      "type": "string"
+    },
+    {
+      "key": "epitesi_ido",
+      "label": "Epitesi Ido",
+      "type": "string"
+    },
+    {
+      "key": "allapot",
+      "label": "Allapot",
+      "type": "string"
+    },
+    {
+      "key": "cim_megjegyzes",
+      "label": "Cim Megjegyzes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nev": "Budavári zsidó imaház",
+      "iranyzat": "Chabad Lubavics",
+      "tervezo": "n. a.",
+      "epitesi_ido": "14. század vége",
+      "allapot": "működő",
+      "cim_megjegyzes": "1014 Budapest, Táncsics Mihály utca 26. Egy zsinagóga Budapest I. kerületében a történelmi várnegyedben, a Táncsics Mihály utca 26. szám földszintjén, amelyet eredetileg a XIV. század végén alakítottak ki, majd mintegy 700 év után, 2018-ban avatott újra az Egységes Magyarországi Izraelita Hitközség."
+    },
+    {
+      "nev": "Óbudai zsinagóga",
+      "iranyzat": "Chabad Lubavics",
+      "tervezo": "Landherr András",
+      "epitesi_ido": "1820 – 1821",
+      "allapot": "működő",
+      "cim_megjegyzes": "1036 Budapest, Lajos u. 163."
+    },
+    {
+      "nev": "Dohány utcai zsinagóga („Nagy zsinagóga”)",
+      "iranyzat": "neológ",
+      "tervezo": "Ludwig Förster",
+      "epitesi_ido": "1854 – 1859",
+      "allapot": "működő",
+      "cim_megjegyzes": "1074 Budapest, Dohány u. 2. Európa (és Magyarország) legnagyobb zsinagógája."
+    },
+    {
+      "nev": "Dessewffy utcai zsinagóga",
+      "iranyzat": "ortodox",
+      "tervezo": "n. a.",
+      "epitesi_ido": "1870",
+      "allapot": "működő",
+      "cim_megjegyzes": "1066 Budapest, Dessewffy u. 23. Egy bérház udvarában található különálló épület."
+    },
+    {
+      "nev": "Az Országos Rabbiképző Bét Jehuda zsinagógája",
+      "iranyzat": "neológ",
+      "tervezo": "Kolbenheyer Ferenc, Freund Vilmos",
+      "epitesi_ido": "1876 – 1877",
+      "allapot": "működő",
+      "cim_megjegyzes": "1084 Budapest, Scheiber Sándor utca 2. Az Országos Rabbiképző épületében került kialakításra."
+    },
+    {
+      "nev": "Újpesti zsinagóga",
+      "iranyzat": "neológ",
+      "tervezo": "talán Jakob Gartner",
+      "epitesi_ido": "1885 – 1886",
+      "allapot": "működő",
+      "cim_megjegyzes": "1042 Budapest, Berzeviczy Gergely utca 8."
+    },
+    {
+      "nev": "Vasvári Pál utcai zsinagóga",
+      "iranyzat": "Chabad Lubavics",
+      "tervezo": "Fellner Sándor",
+      "epitesi_ido": "1886",
+      "allapot": "működő",
+      "cim_megjegyzes": "1061 Budapest, Vasvári Pál u. 5. Egy bérház udvarában található különálló épület."
+    },
+    {
+      "nev": "Frankel Leó úti zsinagóga",
+      "iranyzat": "neológ",
+      "tervezo": "Fellner Sándor",
+      "epitesi_ido": "1887 – 1888",
+      "allapot": "működő",
+      "cim_megjegyzes": "1023 Budapest, Frankel Leó út 49. Egy bérház udvarában található."
+    },
+    {
+      "nev": "Hunyadi téri zsinagóga",
+      "iranyzat": "neológ",
+      "tervezo": "n. a.",
+      "epitesi_ido": "1896",
+      "allapot": "működő",
+      "cim_megjegyzes": "Egy 1890-ben épült bérházban található."
+    },
+    {
+      "nev": "Hegedűs Gyula utcai zsinagóga",
+      "iranyzat": "status quo",
+      "tervezo": "Vajda Béla",
+      "epitesi_ido": "1911",
+      "allapot": "működő",
+      "cim_megjegyzes": "1136 Budapest, Hegedűs Gyula u. 3. Egy bérházban található."
+    },
+    {
+      "nev": "Kazinczy utcai zsinagóga",
+      "iranyzat": "ortodox",
+      "tervezo": "Löffler Samu Sándor, Löffler Béla",
+      "epitesi_ido": "1912 – 1913",
+      "allapot": "működő",
+      "cim_megjegyzes": "1075 Budapest, Kazinczy u. 29-31."
+    },
+    {
+      "nev": "Nagy Fuvaros utcai zsinagóga",
+      "iranyzat": "status quo",
+      "tervezo": "n. a.",
+      "epitesi_ido": "1922",
+      "allapot": "működő",
+      "cim_megjegyzes": "1084 Budapest, Nagy Fuvaros u. 4. Egy bérházban található."
+    },
+    {
+      "nev": "Páva utcai zsinagóga",
+      "iranyzat": "neológ",
+      "tervezo": "Baumhorn Lipót",
+      "epitesi_ido": "1923",
+      "allapot": "működő",
+      "cim_megjegyzes": "1094 Budapest, Páva u. 39. Mellette a Holokauszt Dokumentációs Központ és Emlékhely működik."
+    },
+    {
+      "nev": "Teleki téri zsinagóga (Teleki téri csortkovi imaház)",
+      "iranyzat": "szefárd",
+      "tervezo": "n. a.",
+      "epitesi_ido": "1920-as évek",
+      "allapot": "működő",
+      "cim_megjegyzes": "1086 Budapest, Teleki László tér 22. Egy bérházban található."
+    },
+    {
+      "nev": "Zuglói zsinagóga (Thököly úti zsinagóga)",
+      "iranyzat": "neológ",
+      "tervezo": "n. a.",
+      "epitesi_ido": "1930 előtt",
+      "allapot": "működő",
+      "cim_megjegyzes": "1146 Budapest, Thököly út 83. 2016-ban leégett, felújították."
+    },
+    {
+      "nev": "Hősök Temploma",
+      "iranyzat": "neológ",
+      "tervezo": "Vágó László",
+      "epitesi_ido": "1931",
+      "allapot": "működő",
+      "cim_megjegyzes": "1075 Dohány utca 2-4. A Dohány utcai zsinagóga udvarában található."
+    },
+    {
+      "nev": "Bethlen téri zsinagóga",
+      "iranyzat": "status quo",
+      "tervezo": "Baumhorn Lipót és Somogyi György",
+      "epitesi_ido": "1932",
+      "allapot": "működő",
+      "cim_megjegyzes": "1071 Budapest, Bethlen Gábor tér 2. A volt Izraelita Siketnémák Budapesti Országos Intézete (ma: McDaniel College Budapest) épületében került kialakításra."
+    },
+    {
+      "nev": "Visegrádi utcai zsinagóga",
+      "iranyzat": "ortodox",
+      "tervezo": "n. a.",
+      "epitesi_ido": "1945 után",
+      "allapot": "működő",
+      "cim_megjegyzes": "1132 Budapest, Visegrádi u. 3."
+    },
+    {
+      "nev": "Lágymányosi zsinagóga vagy Újbudai zsinagóga",
+      "iranyzat": "neológ",
+      "tervezo": "Novák Ede és Hámor István",
+      "epitesi_ido": "1936",
+      "allapot": "működő",
+      "cim_megjegyzes": "1113 Budapest, Bocskai út 37."
+    },
+    {
+      "nev": "Dél-pesti zsinagóga",
+      "iranyzat": "neológ",
+      "tervezo": "n. a.",
+      "epitesi_ido": "2002",
+      "allapot": "működő",
+      "cim_megjegyzes": "1201 Budapest, Vörösmarty utca 8."
+    },
+    {
+      "nev": "Alma utcai imaterem",
+      "iranyzat": "ortodox",
+      "tervezo": "n. a.",
+      "epitesi_ido": "2019 – 2020",
+      "allapot": "működő",
+      "cim_megjegyzes": "1122 Budapest, Városmajor utca 60. A Magyarországi Autonóm Orthodox Izraelita Hitközség Alma utcai Szeretetotthonában került kialakításra."
+    },
+    {
+      "nev": "Keren Or imaterem",
+      "iranyzat": "Chabad Lubavics",
+      "tervezo": "n. a.",
+      "epitesi_ido": "n. a.",
+      "allapot": "működő",
+      "cim_megjegyzes": "1052 Budapest, Károly körút 20."
+    },
+    {
+      "nev": "Bét Hámidrás és Talmud Tóra",
+      "iranyzat": "neológ",
+      "tervezo": "n. a.",
+      "epitesi_ido": "n. a.",
+      "allapot": "működő",
+      "cim_megjegyzes": "1074 Budapest, Wesselényi utca 7."
+    },
+    {
+      "nev": "A Szeretetkórház imaterme",
+      "iranyzat": "neológ",
+      "tervezo": "n. a.",
+      "epitesi_ido": "n. a.",
+      "allapot": "működő",
+      "cim_megjegyzes": "1145 Budapest, Amerikai út 53-55. A MAZSIHISZ Szeretetkórházában került kialakításra."
+    },
+    {
+      "nev": "ZSILIP – Roth Lenke & Simon Kulturális Központ és Zsinagóga",
+      "iranyzat": "ortodox és Chabad Lubavics",
+      "tervezo": "n. a.",
+      "epitesi_ido": "2021",
+      "allapot": "működő",
+      "cim_megjegyzes": "1137 Budapest, Újpesti rakpart 1. A Palatinus-házak volt pártétkezdéjéből került kialakításra."
+    },
+    {
+      "nev": "Rumbach utcai zsinagóga („Kis zsinagóga”)",
+      "iranyzat": "status quo",
+      "tervezo": "Otto Wagner",
+      "epitesi_ido": "1869 – 1872",
+      "allapot": "működő",
+      "cim_megjegyzes": "1075 Budapest, Rumbach Sebestyén utca 11–13. 2021-ben nyílt újra egy felújítást követően. Jelenleg koncerthelység és emellett két közösségnek is ad otthont. Továbbá több rendszeres zsidó közösségi program rendszeres helye is."
+    },
+    {
+      "nev": "Budai (régi) zsinagóga",
+      "iranyzat": "n. a.",
+      "tervezo": "Knabe Ignác",
+      "epitesi_ido": "1865",
+      "allapot": "megszűnt vagy más funkciójú",
+      "cim_megjegyzes": "1013 Budapest, Öntőház utca 5-7. A második világháborúban elpusztult."
+    },
+    {
+      "nev": "Pesterzsébeti zsinagóga",
+      "iranyzat": "neológ",
+      "tervezo": "n. a.",
+      "epitesi_ido": "1901",
+      "allapot": "megszűnt vagy más funkciójú",
+      "cim_megjegyzes": "1203 Budapest, Bíró Mihály utca 3. Átépítve edzőteremként funkcionál. A homlokzatán 2003-ban emléktáblát avattak és az egyik helységében imatermet rendeztek be."
+    },
+    {
+      "nev": "Dózsa György úti zsinagóga",
+      "iranyzat": "neológ",
+      "tervezo": "Baumhorn Lipót",
+      "epitesi_ido": "1907 – 1909",
+      "allapot": "megszűnt vagy más funkciójú",
+      "cim_megjegyzes": "1134 Budapest, Dózsa György út 55. Jelenleg vívóterem, mellette imateremben neológ közösség működik."
+    },
+    {
+      "nev": "Kőbányai zsinagóga",
+      "iranyzat": "neológ",
+      "tervezo": "Schöntheil Richárd",
+      "epitesi_ido": "1909 – 1912",
+      "allapot": "megszűnt vagy más funkciójú",
+      "cim_megjegyzes": "1105 Budapest, Cserkesz u. 7-9. Ma az Evangéliumi Pünkösdi Közösségé Mindenki Temploma néven."
+    },
+    {
+      "nev": "Rákosligeti zsinagóga",
+      "iranyzat": "n. a.",
+      "tervezo": "n. a.",
+      "epitesi_ido": "1912 – 1914",
+      "allapot": "megszűnt vagy más funkciójú",
+      "cim_megjegyzes": "1172 Budapest, XVII. u. 3. Az 1950-es évektől bíróságként működött. 2009-ben elbontották."
+    },
+    {
+      "nev": "Jávorka Ádám utcai zsinagóga",
+      "iranyzat": "neológ",
+      "tervezo": "n. a.",
+      "epitesi_ido": "1910-es évek előtt",
+      "allapot": "megszűnt vagy más funkciójú",
+      "cim_megjegyzes": "1147 Budapest, Jávorka Ádám u. 15. Egy lakóházból alakították ki. Romos állapotban van."
+    },
+    {
+      "nev": "Rákoshegyi zsinagóga",
+      "iranyzat": "n. a.",
+      "tervezo": "Klein Géza",
+      "epitesi_ido": "1935",
+      "allapot": "megszűnt vagy más funkciójú",
+      "cim_megjegyzes": "1174 Budapest, Podmaniczky Zsuzsanna u. 6. Eredetileg zsinagógának épült, 1989-ben alakították át baptista templommá."
+    },
+    {
+      "nev": "Rákospalotai zsinagóga",
+      "iranyzat": "ortodox",
+      "tervezo": "Feith Mihály",
+      "epitesi_ido": "1926 – 1927",
+      "allapot": "megszűnt vagy más funkciójú",
+      "cim_megjegyzes": "1152 Budapest, Régi Fóti út 77. Jelenleg az Országos Széchényi Könyvtár raktára."
+    },
+    {
+      "nev": "Bét Sálom zsinagóga",
+      "iranyzat": "hagyományőrző",
+      "tervezo": "n. a.",
+      "epitesi_ido": "1962",
+      "allapot": "megszűnt vagy más funkciójú",
+      "cim_megjegyzes": "1114 Budapest, Károli Gáspár tér 5. Ideiglenes helyszínen egy lakóházban működött."
+    },
+    {
+      "nev": "Nagytétényi zsinagóga",
+      "iranyzat": "ortodox",
+      "tervezo": "n. a.",
+      "epitesi_ido": "n. a.",
+      "allapot": "megszűnt vagy más funkciójú",
+      "cim_megjegyzes": "1225 Budapest, Nagytétényi út 283. Ma a Fővárosi Szabó Ervin Könyvtár Nagytétényi Könyvtára."
+    },
+    {
+      "nev": "Lipótvárosi zsinagóga",
+      "iranyzat": "neológ",
+      "tervezo": "több pályázat",
+      "epitesi_ido": "tervek: 1899",
+      "allapot": "tervezett, de meg nem épült",
+      "cim_megjegyzes": "Nem készült el. Helyszíne a Szalay utca–Szemere utca–Markó utca–Koháry utca tömb lett volna."
+    },
+    {
+      "nev": "Budai zsinagóga",
+      "iranyzat": "neológ",
+      "tervezo": "több pályázat",
+      "epitesi_ido": "tervek: 1912",
+      "allapot": "tervezett, de meg nem épült",
+      "cim_megjegyzes": "Nem készült el. Helyszíne a Krisztina körút – Széll Kálmán tér lett volna."
+    }
+  ],
+  "meta": {
+    "title": "Budapesti zsinagógák - Free Download",
+    "description": "Budapest működő, megszűnt és tervezett zsinagógái és imaházai irányzattal, tervezővel, építési idővel, címmel és megjegyzéssel. Contains 38 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Budapesti zsinagógák | ListBase",
+    "seo_description": "Download Budapesti zsinagógák — 38 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 38 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Budapesti_zsinagógák_listája"
+    ]
+  }
+}
