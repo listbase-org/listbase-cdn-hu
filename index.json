@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-01T02:14:21.459Z",
-  "total_datasets": 586,
-  "total_records": 280217,
+  "generated": "2026-12-02T02:26:20.069Z",
+  "total_datasets": 587,
+  "total_records": 280352,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 26
+      "dataset_count": 27
     },
     {
       "id": "units",
@@ -17350,6 +17350,34 @@
         "xlsx": {
           "name": "hu-hajdu-bihar-repuloterek_HU.xlsx",
           "size": 7053
+        }
+      }
+    },
+    {
+      "id": "hu-hataratkelohelyek",
+      "name": "Magyarországi határátkelőhelyek",
+      "category": "transport",
+      "record_count": 135,
+      "columns": [
+        "szomszedos_orszag",
+        "hataratkelo",
+        "szomszedos_telepules",
+        "atkelo_tipusa",
+        "nyitas",
+        "nyitva_tartas",
+        "megjegyzes"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Magyarországi_határátkelőhelyek_listája",
+      "updated": "2026-12",
+      "size": 40765,
+      "files": {
+        "csv": {
+          "name": "hu-hataratkelohelyek_HU.csv",
+          "size": 14558
+        },
+        "xlsx": {
+          "name": "hu-hataratkelohelyek_HU.xlsx",
+          "size": 14580
         }
       }
     },

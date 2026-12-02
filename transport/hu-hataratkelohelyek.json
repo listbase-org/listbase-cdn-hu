@@ -1,0 +1,1276 @@
+{
+  "id": "hu-hataratkelohelyek",
+  "name": "Magyarországi határátkelőhelyek",
+  "title": "Magyarországi határátkelőhelyek",
+  "description": "Magyarország közúti és egyéb határátkelőhelyei szomszédos országonként: a szomszédos település, az átkelő típusa (autópálya, főút, közút), a nyitás éve, a nyitvatartás és megjegyzések.",
+  "category": "transport",
+  "source": "https://hu.wikipedia.org/wiki/Magyarországi_határátkelőhelyek_listája",
+  "source_url": "https://hu.wikipedia.org/wiki/Magyarországi_határátkelőhelyek_listája",
+  "updated": "2026-12",
+  "record_count": 135,
+  "columns": [
+    {
+      "key": "szomszedos_orszag",
+      "label": "Szomszedos Orszag",
+      "type": "string"
+    },
+    {
+      "key": "hataratkelo",
+      "label": "Hataratkelo",
+      "type": "string"
+    },
+    {
+      "key": "szomszedos_telepules",
+      "label": "Szomszedos Telepules",
+      "type": "string"
+    },
+    {
+      "key": "atkelo_tipusa",
+      "label": "Atkelo Tipusa",
+      "type": "string"
+    },
+    {
+      "key": "nyitas",
+      "label": "Nyitas",
+      "type": "number"
+    },
+    {
+      "key": "nyitva_tartas",
+      "label": "Nyitva Tartas",
+      "type": "string"
+    },
+    {
+      "key": "megjegyzes",
+      "label": "Megjegyzes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Rajka",
+      "szomszedos_telepules": "Dunacsún, Pozsonyi kerület",
+      "atkelo_tipusa": "M15 – D2 autópálya, E65, E75",
+      "nyitas": "1998",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Rajka",
+      "szomszedos_telepules": "Oroszvár",
+      "atkelo_tipusa": "150-es főút",
+      "nyitas": "",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak 3,5 t-ig"
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Lipót",
+      "szomszedos_telepules": "Bős, (Nagyszombati kerület)",
+      "atkelo_tipusa": "komp",
+      "nyitas": "2013. július 26.",
+      "nyitva_tartas": "-",
+      "megjegyzes": "menetrend szerint"
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Vámosszabadi",
+      "szomszedos_telepules": "Medve, (Nagyszombati kerület)",
+      "atkelo_tipusa": "14-es főút, E575",
+      "nyitas": "",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Komárom",
+      "szomszedos_telepules": "Révkomárom, (Nyitra kerület)",
+      "atkelo_tipusa": "Monostori híd",
+      "nyitas": "2020. szeptember 17.",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Komárom",
+      "szomszedos_telepules": "Révkomárom, (Nyitrai kerület)",
+      "atkelo_tipusa": "13-as főút",
+      "nyitas": "",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak 20 t-ig"
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Neszmély",
+      "szomszedos_telepules": "Dunaradvány, (Nyitrai kerület)",
+      "atkelo_tipusa": "komp",
+      "nyitas": "2023",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "menetrend szerint"
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Lábatlan",
+      "szomszedos_telepules": "Karva, (Nyitrai kerület)",
+      "atkelo_tipusa": "komp",
+      "nyitas": "2013",
+      "nyitva_tartas": "-",
+      "megjegyzes": "menetrend szerint"
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Esztergom",
+      "szomszedos_telepules": "Párkány, (Nyitrai kerület)",
+      "atkelo_tipusa": "teherkomp",
+      "nyitas": "2016",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Esztergom",
+      "szomszedos_telepules": "Párkány, (Nyitrai kerület)",
+      "atkelo_tipusa": "Mária Valéria híd",
+      "nyitas": "1944-ig, majd komp, 2001-től közút",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak 3,5 t-ig"
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Ipolydamásd",
+      "szomszedos_telepules": "Helemba, (Nyitrai kerület)",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2023. július 28.",
+      "nyitva_tartas": "",
+      "megjegyzes": "Ipoly-híd"
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Letkés",
+      "szomszedos_telepules": "Ipolyszalka, (Nyitrai kerület)",
+      "atkelo_tipusa": "közút",
+      "nyitas": "1994",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak 3,5 t-ig"
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Vámosmikola",
+      "szomszedos_telepules": "Ipolypásztó, (Nyitrai kerület)",
+      "atkelo_tipusa": "közút",
+      "nyitas": "",
+      "nyitva_tartas": "tervezett",
+      "megjegyzes": "Ipoly-híd újjáépítés alatt"
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Tésa",
+      "szomszedos_telepules": "Ipolyvisk, (Nyitrai kerület)",
+      "atkelo_tipusa": "helyi közút",
+      "nyitas": "",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak 3,5 t-ig"
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Parassapuszta",
+      "szomszedos_telepules": "Ipolyság, (Nyitrai kerület)",
+      "atkelo_tipusa": "2-es főút E77",
+      "nyitas": "",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Drégelypalánk",
+      "szomszedos_telepules": "Ipolyhídvég",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2024. január 12.",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "Ipoly-híd"
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Balassagyarmat",
+      "szomszedos_telepules": "Tótgyarmat, (Besztercebányai kerület)",
+      "atkelo_tipusa": "222-es főút",
+      "nyitas": "",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Őrhalom",
+      "szomszedos_telepules": "Ipolyvarbó",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2023. december 1.",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "Ipoly-híd"
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Pőstyénypuszta",
+      "szomszedos_telepules": "Petőpuszta",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2012. február 24.",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "Katalin híd"
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Rárós",
+      "szomszedos_telepules": "Ráróspuszta",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2011. december 7.",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "Madách híd, magyar oldalon 2011. október 11-én elkészült"
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Ipolytarnóc",
+      "szomszedos_telepules": "Kalonda",
+      "atkelo_tipusa": "közút",
+      "nyitas": "",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak 3,5 t-ig"
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Somoskőújfalu",
+      "szomszedos_telepules": "Sátorosbánya",
+      "atkelo_tipusa": "21-es főút",
+      "nyitas": "",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Cered",
+      "szomszedos_telepules": "Tajti, (Besztercebányai kerület)",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2007",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak 3,5 t-ig"
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Bánréve",
+      "szomszedos_telepules": "Sajólénártfalva",
+      "atkelo_tipusa": "helyi közút",
+      "nyitas": "2007",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak 3,5 t-ig"
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Bánréve",
+      "szomszedos_telepules": "Sajószentkirály",
+      "atkelo_tipusa": "26-os főút",
+      "nyitas": "",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak 3,5 t-ig"
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Aggtelek",
+      "szomszedos_telepules": "Domica, Kassai kerület",
+      "atkelo_tipusa": "közút",
+      "nyitas": "",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak 3,5 t-ig"
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Tornanádaska",
+      "szomszedos_telepules": "Bódvavendégi",
+      "atkelo_tipusa": "közút",
+      "nyitas": "",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak 3,5 t-ig"
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Hidvégardó",
+      "szomszedos_telepules": "Bódvavendégi",
+      "atkelo_tipusa": "helyi közút",
+      "nyitas": "2007",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak 3,5 t-ig"
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Szemere",
+      "szomszedos_telepules": "Buzita",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2007",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak 3,5 t-ig"
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Tornyosnémeti",
+      "szomszedos_telepules": "Migléc",
+      "atkelo_tipusa": "3-as főút",
+      "nyitas": "",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Tornyosnémeti",
+      "szomszedos_telepules": "Migléc",
+      "atkelo_tipusa": "M30 – R4 (E71)",
+      "nyitas": "2018",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Kéked",
+      "szomszedos_telepules": "Abaújnádasd",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2011",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "2013. október 21-én az újjáépített közút átadva"
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Abaújvár",
+      "szomszedos_telepules": "Kenyhec",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2015",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Hollóháza",
+      "szomszedos_telepules": "Eszkáros",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2011",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "Archiválva 2014. november 11-i dátummal a Wayback Machine -ben"
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Sátoraljaújhely",
+      "szomszedos_telepules": "Újhely",
+      "atkelo_tipusa": "37-es főút",
+      "nyitas": "",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Sátoraljaújhely Rákóczi utca",
+      "szomszedos_telepules": "Újhely",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2011",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak 3,5 t-ig"
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Karos",
+      "szomszedos_telepules": "Bodrogszerdahely",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2007",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Pácin",
+      "szomszedos_telepules": "Nagykövesd",
+      "atkelo_tipusa": "közút",
+      "nyitas": "1995",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak 3,5 t-ig"
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Nagyrozvágy",
+      "szomszedos_telepules": "Nagygéres",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2023. szeptember 26.",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Lácacséke",
+      "szomszedos_telepules": "Perbenyik",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2011",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak 3,5 t-ig"
+    },
+    {
+      "szomszedos_orszag": "Szlovákia",
+      "hataratkelo": "Zemplénagárd",
+      "szomszedos_telepules": "Nagytárkány",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2013",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak 3,5 t-ig 2013. aug. 27-én felavatva"
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Hegyeshalom",
+      "szomszedos_telepules": "Miklóshalma",
+      "atkelo_tipusa": "M1 – A4 autópálya (E60)",
+      "nyitas": "",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Hegyeshalom",
+      "szomszedos_telepules": "Miklóshalma",
+      "atkelo_tipusa": "1-es főút",
+      "nyitas": "",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Jánossomorja",
+      "szomszedos_telepules": "Mosontarcsa",
+      "atkelo_tipusa": "közút",
+      "nyitas": "",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Fertőd",
+      "szomszedos_telepules": "Pomogy",
+      "atkelo_tipusa": "közút",
+      "nyitas": "",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Sarród",
+      "szomszedos_telepules": "Pomogy",
+      "atkelo_tipusa": "kerékpárút",
+      "nyitas": "2013",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "Mosonbánfalva - Pomogy kerékpárútra csatlakozik"
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Fertőrákos",
+      "szomszedos_telepules": "Fertőmeggyes",
+      "atkelo_tipusa": "közút",
+      "nyitas": "",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak gyalogos és kerékpáros, lovas"
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Fertőrákos",
+      "szomszedos_telepules": "Szentmargitbánya",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2007",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "kerékpáros és személygépkocsi, ismét felújítva 2013-ban"
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Sopron",
+      "szomszedos_telepules": "Kelénpatak",
+      "atkelo_tipusa": "84-es főút",
+      "nyitas": "",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "2019-ig csak 20 t-ig, 2019-től csak 7,5 t-ig"
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Ágfalva",
+      "szomszedos_telepules": "Somfalva",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2007",
+      "nyitva_tartas": "–",
+      "megjegyzes": "2007-től gyalogos és kerékpáros, 2011. szeptember 25-től közúti 3,5 t-ig 2015. március 31-től a megnövekedett ingázó forgalom kizárása érdekében a somfalvai temetőnél hétköznap 5–8 óra és 16–19 óra között zárva tart."
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Ágfalva",
+      "szomszedos_telepules": "Szikra",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2007",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak gyalogos és kerékpáros, lovas"
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Ágfalva",
+      "szomszedos_telepules": "Fraknónádasd",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2007",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak gyalogos és kerékpáros, lovas"
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Brennbergbánya",
+      "szomszedos_telepules": "Récény",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2007",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak gyalogos és kerékpáros, lovas"
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Harka",
+      "szomszedos_telepules": "Sopronnyék",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2007",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "2009-től burkolt, közúti 3,5 t-ig"
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Harka",
+      "szomszedos_telepules": "Sopronkeresztúr",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2007",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "földút"
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Kópháza",
+      "szomszedos_telepules": "Sopronkeresztúr",
+      "atkelo_tipusa": "861-es főút",
+      "nyitas": "1985",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "2019-től csak 7,5 t-ig"
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Sopronkövesd",
+      "szomszedos_telepules": "Füles",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2007",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Und",
+      "szomszedos_telepules": "Füles",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2007",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "a közút felújítva 2011 decemberében"
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Zsira",
+      "szomszedos_telepules": "Locsmánd",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2018. június 8.",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "magyar oldalon 2012 októberében elkészült a 2x1 sávos út, osztrák oldalon 2018. június 8-án avatták fel a csatlakozó új utat"
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Zsira, Locsmándi utca",
+      "szomszedos_telepules": "Locsmánd, Thermenplatz",
+      "atkelo_tipusa": "gyalog, kerékpár",
+      "nyitas": "2004",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "2004 és 2018. június 8. között gépjármű forgalom, jelenleg gyalogos és kerékpáros"
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Kőszeg",
+      "szomszedos_telepules": "Rőtfalva",
+      "atkelo_tipusa": "M87-es autóút – S31-es autóút",
+      "nyitas": "2020. november 26.",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "első ütemben 87-es főútként épült ki"
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Kőszeg",
+      "szomszedos_telepules": "Rőtfalva",
+      "atkelo_tipusa": "87-es főút",
+      "nyitas": "",
+      "nyitva_tartas": "ideiglenesen lezárva 2020. november 26-tól 2021. június 30-ig",
+      "megjegyzes": "Az új átkelő átadásával egyidőben további útépítési munkák miatt lezárásra került"
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Bozsok",
+      "szomszedos_telepules": "Rohonc",
+      "atkelo_tipusa": "közút",
+      "nyitas": "1991",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "a teherforgalom csak 2 t-ig"
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Bucsu",
+      "szomszedos_telepules": "Rohonc",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2007",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "egynyomú földút, újjáépítése tervezés alatt"
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Bucsu",
+      "szomszedos_telepules": "Csajta",
+      "atkelo_tipusa": "89-es főút",
+      "nyitas": "1949-ig, majd 1976-tól",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Narda",
+      "szomszedos_telepules": "Csém",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2007",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "2013. október 19-től csak 3,5 t-ig"
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Vaskeresztes - Vas-hegy",
+      "szomszedos_telepules": "Csejke",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2007",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak 3,5 t-ig"
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Horvátlövő",
+      "szomszedos_telepules": "Németlövő",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2007",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak 3,5 t-ig"
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Pornóapáti",
+      "szomszedos_telepules": "Németlövő",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2007",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "a teherforgalom csak 3,5 t-ig"
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Pornóapáti",
+      "szomszedos_telepules": "Beled",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2007",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "a teherforgalom csak 3,5 t-ig"
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Szentpéterfa",
+      "szomszedos_telepules": "Monyorókerék",
+      "atkelo_tipusa": "közút",
+      "nyitas": "1991",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Szentpéterfa",
+      "szomszedos_telepules": "Nagysároslak",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2007",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Pinkamindszent",
+      "szomszedos_telepules": "Szentkút",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2004",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Nemesmedves",
+      "szomszedos_telepules": "Zsámánd",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2007",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak gyalogos és kerékpáros, lovas"
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Rönök",
+      "szomszedos_telepules": "Borosgödör",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2007",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak gyalogos és kerékpáros, lovas"
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Szentgotthárd - Rábafüzes",
+      "szomszedos_telepules": "Rábakeresztúr",
+      "atkelo_tipusa": "8-as főút – B65-ös főút (E66)",
+      "nyitas": "",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Szentgotthárd Ipari Park",
+      "szomszedos_telepules": "Rábakeresztúr Ipari Park",
+      "atkelo_tipusa": "közút",
+      "nyitas": "1997",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Szentgotthárd – Hunyadi utca",
+      "szomszedos_telepules": "Nagyfalva",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2007",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak 5 t-ig, külön kerékpárút épült"
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Szentgotthárd - Rábafüzes",
+      "szomszedos_telepules": "Rábakeresztúr",
+      "atkelo_tipusa": "M80-as autóút – S7-es autóút",
+      "nyitas": "2022",
+      "nyitva_tartas": "",
+      "megjegyzes": "a magyar M80-as autóút és az osztrák S7-es autóút kiépítését követően"
+    },
+    {
+      "szomszedos_orszag": "Ausztria",
+      "hataratkelo": "Alsószölnök",
+      "szomszedos_telepules": "Farkasdifalva",
+      "atkelo_tipusa": "közút",
+      "nyitas": "",
+      "nyitva_tartas": "",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Szlovénia",
+      "hataratkelo": "Felsőszölnök",
+      "szomszedos_telepules": "Magasfok, Muraszombati járás",
+      "atkelo_tipusa": "közút",
+      "nyitas": "1992",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Szlovénia",
+      "hataratkelo": "Kétvölgy",
+      "szomszedos_telepules": "Kerkafő, Muraszombati járás",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2001",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Szlovénia",
+      "hataratkelo": "Bajánsenye",
+      "szomszedos_telepules": "Őrihodos",
+      "atkelo_tipusa": "közút",
+      "nyitas": "1947-ig, majd 1975-től",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak 7,5 t-ig"
+    },
+    {
+      "szomszedos_orszag": "Szlovénia",
+      "hataratkelo": "Magyarszombatfa",
+      "szomszedos_telepules": "Pártosfalva",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2004",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak 7,5 t-ig"
+    },
+    {
+      "szomszedos_orszag": "Szlovénia",
+      "hataratkelo": "Nemesnép",
+      "szomszedos_telepules": "Kebeleszentmárton",
+      "atkelo_tipusa": "közút",
+      "nyitas": "1997",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Szlovénia",
+      "hataratkelo": "Rédics",
+      "szomszedos_telepules": "Hosszúfalu",
+      "atkelo_tipusa": "86-os főút",
+      "nyitas": "",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Szlovénia",
+      "hataratkelo": "Rédics",
+      "szomszedos_telepules": "Göntérháza",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2014",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "2014. október 14-én megnyitva a 74192. jelű Rédics-Göntérháza összekötő út visszaépítésével"
+    },
+    {
+      "szomszedos_orszag": "Szlovénia",
+      "hataratkelo": "Tornyiszentmiklós",
+      "szomszedos_telepules": "Pince",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2004",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak 3,5 t-ig"
+    },
+    {
+      "szomszedos_orszag": "Szlovénia",
+      "hataratkelo": "Tornyiszentmiklós",
+      "szomszedos_telepules": "Pince",
+      "atkelo_tipusa": "M70 autópálya – A5-ös autópálya (E653)",
+      "nyitas": "2005",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Horvátország",
+      "hataratkelo": "Letenye",
+      "szomszedos_telepules": "Muracsány, Muraköz megye",
+      "atkelo_tipusa": "M7 autópálya – A4 autópálya, E65, E71",
+      "nyitas": "2008. október 22.",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "autópálya határátkelőhely a Zrínyi Miklós híddal"
+    },
+    {
+      "szomszedos_orszag": "Horvátország",
+      "hataratkelo": "Berzence",
+      "szomszedos_telepules": "Góla",
+      "atkelo_tipusa": "közút",
+      "nyitas": "",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Horvátország",
+      "hataratkelo": "Barcs",
+      "szomszedos_telepules": "Trézenföld",
+      "atkelo_tipusa": "6-os főút",
+      "nyitas": "",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Horvátország",
+      "hataratkelo": "Drávaszabolcs",
+      "szomszedos_telepules": "Alsómiholjác",
+      "atkelo_tipusa": "58-as főút",
+      "nyitas": "",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Horvátország",
+      "hataratkelo": "Beremend",
+      "szomszedos_telepules": "Petárda, Baranya,",
+      "atkelo_tipusa": "közút",
+      "nyitas": "1965-ben ideiglenesen, majd 1999. december 15-én",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "1999-2004 között 7-19 óra között nyitva, azóta 0-24 óráig, csak személygépjármű és autóbusz. Teherjármű áruforgalom ellenőrzése az illetékes határforgalom-ellenőrző szervek által kiadott egyedi engedély alapján."
+    },
+    {
+      "szomszedos_orszag": "Horvátország",
+      "hataratkelo": "Ivándárda",
+      "szomszedos_telepules": "Baranyavár (Branjin Vrh)",
+      "atkelo_tipusa": "M6-os autópálya – A5-ös autópálya, E73",
+      "nyitas": "2025. oktober 07-én",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Horvátország",
+      "hataratkelo": "Sárok",
+      "szomszedos_telepules": "Főherceglak (Kneževo)",
+      "atkelo_tipusa": "közút",
+      "nyitas": "épülő",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Horvátország",
+      "hataratkelo": "Udvar",
+      "szomszedos_telepules": "Dályok (Duboševica)",
+      "atkelo_tipusa": "56-os főút, E73",
+      "nyitas": "",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Románia",
+      "hataratkelo": "Garbolc",
+      "szomszedos_telepules": "Szárazberek, Szatmár megye (Sz)",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2025",
+      "nyitva_tartas": "Megnyílt a Schengeni egyezmény életbalépésével 2025.01.01-től",
+      "megjegyzes": "2013 októberében adták át"
+    },
+    {
+      "szomszedos_orszag": "Románia",
+      "hataratkelo": "Zajta",
+      "szomszedos_telepules": "Nagypeleske",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2025",
+      "nyitva_tartas": "Megnyílt a Schengeni egyezmény életbalépésével 2025.01.01-től",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Románia",
+      "hataratkelo": "Csengersima",
+      "szomszedos_telepules": "Pete, Szatmár megye (Sz)",
+      "atkelo_tipusa": "49-es főút",
+      "nyitas": "1979",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Románia",
+      "hataratkelo": "Vállaj",
+      "szomszedos_telepules": "Csanálos (Sz)",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2003",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Románia",
+      "hataratkelo": "Ömböly",
+      "szomszedos_telepules": "Horea (Sz)",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2025",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "Elkészült 2014. szeptember 21., megnyílt a Schengeni egyezmény életbalépésével 2025.01.01-től"
+    },
+    {
+      "szomszedos_orszag": "Románia",
+      "hataratkelo": "Nyírábrány",
+      "szomszedos_telepules": "Érmihályfalva, Bihar megye",
+      "atkelo_tipusa": "48-as főút",
+      "nyitas": "2000",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak személygépjármű és autóbusz"
+    },
+    {
+      "szomszedos_orszag": "Románia",
+      "hataratkelo": "Bagamér",
+      "szomszedos_telepules": "Érkenéz",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2025",
+      "nyitva_tartas": "Megnyílt a Schengeni egyezmény életbalépésével 2025.01.01-től",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Románia",
+      "hataratkelo": "Létavértes",
+      "szomszedos_telepules": "Székelyhíd",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2004",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak személygépjármű és legfeljebb 7,5 össztömegű tehergépkocsi"
+    },
+    {
+      "szomszedos_orszag": "Románia",
+      "hataratkelo": "Pocsaj",
+      "szomszedos_telepules": "Biharfélegyháza",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2025",
+      "nyitva_tartas": "Megnyílt a Schengeni egyezmény életbalépésével 2025.01.01-től",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Románia",
+      "hataratkelo": "Nagykereki",
+      "szomszedos_telepules": "Bors II",
+      "atkelo_tipusa": "M4-es autópálya – A3-as autópálya (E60)",
+      "nyitas": "2020",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Románia",
+      "hataratkelo": "Ártánd",
+      "szomszedos_telepules": "Bors",
+      "atkelo_tipusa": "42-es főút, (E60)",
+      "nyitas": "",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Románia",
+      "hataratkelo": "Körösnagyharsány",
+      "szomszedos_telepules": "Körösszeg",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2025",
+      "nyitva_tartas": "megnyílt a Schengeni egyezmény életbalépésével 2025.01.01-től",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Románia",
+      "hataratkelo": "Méhkerék",
+      "szomszedos_telepules": "Nagyszalonta",
+      "atkelo_tipusa": "közút",
+      "nyitas": "",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak 3,5 t-ig"
+    },
+    {
+      "szomszedos_orszag": "Románia",
+      "hataratkelo": "Gyula (Dénesmajor)",
+      "szomszedos_telepules": "Feketegyarmat",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2025",
+      "nyitva_tartas": "megnyílt a Schengeni egyezmény életbalépésével 2025.01.01-től",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Románia",
+      "hataratkelo": "Gyula",
+      "szomszedos_telepules": "Gyulavarsánd",
+      "atkelo_tipusa": "44-es főút",
+      "nyitas": "",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Románia",
+      "hataratkelo": "Elek",
+      "szomszedos_telepules": "Ottlaka",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2025",
+      "nyitva_tartas": "megnyílt a Schengeni egyezmény életbalépésével 2025.01.01-től",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Románia",
+      "hataratkelo": "Dombegyház",
+      "szomszedos_telepules": "Kisvarjaspuszta, Arad megye",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2025",
+      "nyitva_tartas": "megnyílt a Schengeni egyezmény életbalépésével 2025.01.01-től",
+      "megjegyzes": "Ideiglenes rendü megnyitás: 2013. december 11."
+    },
+    {
+      "szomszedos_orszag": "Románia",
+      "hataratkelo": "Battonya",
+      "szomszedos_telepules": "Tornya",
+      "atkelo_tipusa": "közút",
+      "nyitas": "1995",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak 7,5 t-ig"
+    },
+    {
+      "szomszedos_orszag": "Románia",
+      "hataratkelo": "Csanádpalota",
+      "szomszedos_telepules": "Nagylak",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2025",
+      "nyitva_tartas": "megnyílt a Schengeni egyezmény életbalépésével 2025.01.01-től",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Románia",
+      "hataratkelo": "Csanádpalota",
+      "szomszedos_telepules": "Nagylak II",
+      "atkelo_tipusa": "M43-as autópálya – A1 autópálya (E68)",
+      "nyitas": "2015",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "autópálya határátkelőhely, 2015 júliusban adták át"
+    },
+    {
+      "szomszedos_orszag": "Románia",
+      "hataratkelo": "Nagylak",
+      "szomszedos_telepules": "Nagylak",
+      "atkelo_tipusa": "43-as főút",
+      "nyitas": "1968",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Románia",
+      "hataratkelo": "Kiszombor",
+      "szomszedos_telepules": "Nagycsanád, (Temes megye)",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2000",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak 7,5 t-ig"
+    },
+    {
+      "szomszedos_orszag": "Románia",
+      "hataratkelo": "Kübekháza",
+      "szomszedos_telepules": "Óbéba, (Temes megye)",
+      "atkelo_tipusa": "közút",
+      "nyitas": "",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "Tervezett közút"
+    },
+    {
+      "szomszedos_orszag": "Szerbia",
+      "hataratkelo": "Hercegszántó",
+      "szomszedos_telepules": "Béreg, Vajdaság",
+      "atkelo_tipusa": "51-es főút",
+      "nyitas": "",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak személyforgalom, autóbuszt beleértve"
+    },
+    {
+      "szomszedos_orszag": "Szerbia",
+      "hataratkelo": "Bácsszentgyörgy",
+      "szomszedos_telepules": "Hadikfalva",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2018. április 3.",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "szerb, EU-s, svájci, EGT-s közúti személyforgalom (kivéve autóbusz))"
+    },
+    {
+      "szomszedos_orszag": "Szerbia",
+      "hataratkelo": "Bácsalmás",
+      "szomszedos_telepules": "Bajmok",
+      "atkelo_tipusa": "közút",
+      "nyitas": "",
+      "nyitva_tartas": "07-19",
+      "megjegyzes": "szerb, EU-s, svájci, EGT-s közúti személyforgalom (kivéve autóbusz)"
+    },
+    {
+      "szomszedos_orszag": "Szerbia",
+      "hataratkelo": "Tompa",
+      "szomszedos_telepules": "Alsókelebia",
+      "atkelo_tipusa": "53-as főút",
+      "nyitas": "",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Szerbia",
+      "hataratkelo": "Ásotthalom",
+      "szomszedos_telepules": "Királyhalom",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2013. május 16.",
+      "nyitva_tartas": "07-19",
+      "megjegyzes": "szerb, EU-s, svájci, EGT-s közúti személyforgalom (kivéve autóbusz)"
+    },
+    {
+      "szomszedos_orszag": "Szerbia",
+      "hataratkelo": "Röszke",
+      "szomszedos_telepules": "Horgos",
+      "atkelo_tipusa": "M5-ös autópálya - A1-es autópálya",
+      "nyitas": "",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Szerbia",
+      "hataratkelo": "Röszke",
+      "szomszedos_telepules": "Horgos",
+      "atkelo_tipusa": "5-ös főút - 100-as főút",
+      "nyitas": "05-23",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Szerbia",
+      "hataratkelo": "Tiszasziget",
+      "szomszedos_telepules": "Gyála",
+      "atkelo_tipusa": "közút",
+      "nyitas": "",
+      "nyitva_tartas": "07-19",
+      "megjegyzes": "szerb, EU-s, svájci, EGT-s közúti személyforgalom (kivéve autóbusz))"
+    },
+    {
+      "szomszedos_orszag": "Szerbia",
+      "hataratkelo": "Kübekháza",
+      "szomszedos_telepules": "Rábé",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2019. október 11.",
+      "nyitva_tartas": "07-19",
+      "megjegyzes": "szerb, EU-s, svájci, EGT-s közúti személyforgalom (kivéve autóbusz))"
+    },
+    {
+      "szomszedos_orszag": "Ukrajna",
+      "hataratkelo": "Záhony",
+      "szomszedos_telepules": "Csap, Kárpátalja",
+      "atkelo_tipusa": "4-es főút E573 (európai út)",
+      "nyitas": "",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": ""
+    },
+    {
+      "szomszedos_orszag": "Ukrajna",
+      "hataratkelo": "Lónya",
+      "szomszedos_telepules": "Kisharangláb",
+      "atkelo_tipusa": "közút",
+      "nyitas": "",
+      "nyitva_tartas": "7-18",
+      "megjegyzes": "csak személygépjármű"
+    },
+    {
+      "szomszedos_orszag": "Ukrajna",
+      "hataratkelo": "Barabás",
+      "szomszedos_telepules": "Mezőkaszony",
+      "atkelo_tipusa": "közút",
+      "nyitas": "",
+      "nyitva_tartas": "7-19",
+      "megjegyzes": "csak személygépjármű"
+    },
+    {
+      "szomszedos_orszag": "Ukrajna",
+      "hataratkelo": "Beregsurány",
+      "szomszedos_telepules": "Asztély",
+      "atkelo_tipusa": "41-es főút",
+      "nyitas": "",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak személygépjármű"
+    },
+    {
+      "szomszedos_orszag": "Ukrajna",
+      "hataratkelo": "Tiszabecs",
+      "szomszedos_telepules": "Tiszaújlak",
+      "atkelo_tipusa": "491-es főút",
+      "nyitas": "1989",
+      "nyitva_tartas": "0–24",
+      "megjegyzes": "csak személygépjármű"
+    },
+    {
+      "szomszedos_orszag": "Ukrajna",
+      "hataratkelo": "Nagyhódos",
+      "szomszedos_telepules": "Nagypalád",
+      "atkelo_tipusa": "közút",
+      "nyitas": "2025. április 8.",
+      "nyitva_tartas": "7-18",
+      "megjegyzes": "csak személygépjármű"
+    }
+  ],
+  "meta": {
+    "title": "Magyarországi határátkelőhelyek - Free Download",
+    "description": "Magyarország közúti és egyéb határátkelőhelyei szomszédos országonként: a szomszédos település, az átkelő típusa (autópálya, főút, közút), a nyitás éve, a nyitvatartás és megjegyzések. Contains 135 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Magyarországi határátkelőhelyek | ListBase",
+    "seo_description": "Download Magyarországi határátkelőhelyek — 135 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 135 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Magyarországi_határátkelőhelyek_listája"
+    ]
+  }
+}
