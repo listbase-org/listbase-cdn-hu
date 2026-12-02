@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-02T02:26:28.487Z",
-  "total_datasets": 588,
-  "total_records": 280390,
+  "generated": "2026-12-02T02:26:37.282Z",
+  "total_datasets": 589,
+  "total_records": 280443,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 27
+      "dataset_count": 28
     },
     {
       "id": "units",
@@ -17245,6 +17245,33 @@
         "xlsx": {
           "name": "hu-budapest-repuloterek_HU.xlsx",
           "size": 7022
+        }
+      }
+    },
+    {
+      "id": "hu-budapesti-metroallomasok",
+      "name": "Budapest metróállomásai",
+      "category": "transport",
+      "record_count": 53,
+      "columns": [
+        "vonal",
+        "allomas",
+        "korabbi_nev",
+        "akadalymentes",
+        "megnyitas",
+        "kialakitas"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Budapest_metróállomásainak_listája",
+      "updated": "2026-12",
+      "size": 15160,
+      "files": {
+        "csv": {
+          "name": "hu-budapesti-metroallomasok_HU.csv",
+          "size": 6335
+        },
+        "xlsx": {
+          "name": "hu-budapesti-metroallomasok_HU.xlsx",
+          "size": 8938
         }
       }
     },

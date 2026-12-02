@@ -1,0 +1,480 @@
+{
+  "id": "hu-budapesti-metroallomasok",
+  "name": "Budapest metróállomásai",
+  "title": "Budapest metróállomásai",
+  "description": "A budapesti metró M1–M4 vonalainak állomásai sorrendben, korábbi nevekkel, akadálymentességgel, megnyitási dátummal és az állomás kialakításával.",
+  "category": "transport",
+  "source": "https://hu.wikipedia.org/wiki/Budapest_metróállomásainak_listája",
+  "source_url": "https://hu.wikipedia.org/wiki/Budapest_metróállomásainak_listája",
+  "updated": "2026-12",
+  "record_count": 53,
+  "columns": [
+    {
+      "key": "vonal",
+      "label": "Vonal",
+      "type": "string"
+    },
+    {
+      "key": "allomas",
+      "label": "Allomas",
+      "type": "string"
+    },
+    {
+      "key": "korabbi_nev",
+      "label": "Korabbi Nev",
+      "type": "string"
+    },
+    {
+      "key": "akadalymentes",
+      "label": "Akadalymentes",
+      "type": "string"
+    },
+    {
+      "key": "megnyitas",
+      "label": "Megnyitas",
+      "type": "string"
+    },
+    {
+      "key": "kialakitas",
+      "label": "Kialakitas",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "vonal": "M1",
+      "allomas": "Vörösmarty tér",
+      "korabbi_nev": "Gizella tér",
+      "akadalymentes": "nem",
+      "megnyitas": "1896. május 3.",
+      "kialakitas": "cut-and-cover földalatti megálló két oldali peronos"
+    },
+    {
+      "vonal": "M1",
+      "allomas": "Deák Ferenc tér",
+      "korabbi_nev": "",
+      "akadalymentes": "nem",
+      "megnyitas": "1896. május 3.",
+      "kialakitas": "cut-and-cover földalatti megálló két oldali peronos"
+    },
+    {
+      "vonal": "M1",
+      "allomas": "Bajcsy-Zsilinszky út",
+      "korabbi_nev": "Váczi körút",
+      "akadalymentes": "nem",
+      "megnyitas": "1896. május 3.",
+      "kialakitas": "cut-and-cover földalatti megálló két oldali peronos"
+    },
+    {
+      "vonal": "M1",
+      "allomas": "Opera",
+      "korabbi_nev": "",
+      "akadalymentes": "nem",
+      "megnyitas": "1896. május 3.",
+      "kialakitas": "cut-and-cover földalatti megálló két oldali peronos"
+    },
+    {
+      "vonal": "M1",
+      "allomas": "Oktogon",
+      "korabbi_nev": "November Hetedike tér",
+      "akadalymentes": "nem",
+      "megnyitas": "1896. május 3.",
+      "kialakitas": "cut-and-cover földalatti megálló két oldali peronos"
+    },
+    {
+      "vonal": "M1",
+      "allomas": "Vörösmarty utca",
+      "korabbi_nev": "",
+      "akadalymentes": "nem",
+      "megnyitas": "1896. május 3.",
+      "kialakitas": "cut-and-cover földalatti megálló két oldali peronos"
+    },
+    {
+      "vonal": "M1",
+      "allomas": "Kodály körönd",
+      "korabbi_nev": "Körönd",
+      "akadalymentes": "nem",
+      "megnyitas": "1896. május 3.",
+      "kialakitas": "cut-and-cover földalatti megálló két oldali peronos"
+    },
+    {
+      "vonal": "M1",
+      "allomas": "Bajza utca",
+      "korabbi_nev": "",
+      "akadalymentes": "nem",
+      "megnyitas": "1896. május 3.",
+      "kialakitas": "cut-and-cover földalatti megálló két oldali peronos"
+    },
+    {
+      "vonal": "M1",
+      "allomas": "Hősök tere",
+      "korabbi_nev": "Aréna út",
+      "akadalymentes": "nem",
+      "megnyitas": "1896. május 3.",
+      "kialakitas": "cut-and-cover földalatti megálló két oldali peronos"
+    },
+    {
+      "vonal": "M1",
+      "allomas": "Állatkert",
+      "korabbi_nev": "",
+      "akadalymentes": "nem",
+      "megnyitas": "1986. május 3.",
+      "kialakitas": "korábbi felszíni megálló két oldali peronos"
+    },
+    {
+      "vonal": "M1",
+      "allomas": "Széchenyi fürdő",
+      "korabbi_nev": "Artézi fürdő",
+      "akadalymentes": "nem",
+      "megnyitas": "1896. május 3.",
+      "kialakitas": "korábban felszíni megálló cut-and-cover földalatti megálló két oldali peronos"
+    },
+    {
+      "vonal": "M1",
+      "allomas": "Mexikói út",
+      "korabbi_nev": "",
+      "akadalymentes": "nem",
+      "megnyitas": "1973. december 30.",
+      "kialakitas": "cut-and-cover földalatti megálló két oldali peronos"
+    },
+    {
+      "vonal": "M2",
+      "allomas": "Örs vezér tere",
+      "korabbi_nev": "Fehér út",
+      "akadalymentes": "igen",
+      "megnyitas": "1970. április 2.",
+      "kialakitas": "felszíni megálló egy szigetes megálló egy oldali peronos"
+    },
+    {
+      "vonal": "M2",
+      "allomas": "Pillangó utca",
+      "korabbi_nev": "",
+      "akadalymentes": "igen",
+      "megnyitas": "1970. április 2.",
+      "kialakitas": "felszíni megálló két oldali peronos"
+    },
+    {
+      "vonal": "M2",
+      "allomas": "Puskás Ferenc Stadion",
+      "korabbi_nev": "Népstadion vagy Stadionok",
+      "akadalymentes": "igen",
+      "megnyitas": "1970. április 2.",
+      "kialakitas": "cut-and-cover földalatti megálló két szigetes peronrendszer"
+    },
+    {
+      "vonal": "M2",
+      "allomas": "Keleti pályaudvar",
+      "korabbi_nev": "",
+      "akadalymentes": "nem",
+      "megnyitas": "1970. április 2.",
+      "kialakitas": "Fúrtalagutas földalatti megálló egy szigetes peronrendszer"
+    },
+    {
+      "vonal": "M2",
+      "allomas": "Blaha Lujza tér",
+      "korabbi_nev": "",
+      "akadalymentes": "nem",
+      "megnyitas": "1970. április 2.",
+      "kialakitas": "Fúrtalagutas földalatti megálló egy szigetes peronrendszer"
+    },
+    {
+      "vonal": "M2",
+      "allomas": "Astoria",
+      "korabbi_nev": "",
+      "akadalymentes": "nem",
+      "megnyitas": "1970. április 2.",
+      "kialakitas": "Fúrtalagutas földalatti megálló egy szigetes peronrendszer"
+    },
+    {
+      "vonal": "M2",
+      "allomas": "Deák Ferenc tér",
+      "korabbi_nev": "",
+      "akadalymentes": "nem",
+      "megnyitas": "1970. április 2.",
+      "kialakitas": "Fúrtalagutas földalatti megálló egy szigetes peronrendszer"
+    },
+    {
+      "vonal": "M2",
+      "allomas": "Kossuth Lajos tér",
+      "korabbi_nev": "Kossuth tér",
+      "akadalymentes": "nem",
+      "megnyitas": "1972. december 12.",
+      "kialakitas": "Fúrtalagutas földalatti megálló egy szigetes peronrendszer"
+    },
+    {
+      "vonal": "M2",
+      "allomas": "Batthyány tér",
+      "korabbi_nev": "",
+      "akadalymentes": "nem",
+      "megnyitas": "1972. december 12.",
+      "kialakitas": "Fúrtalagutas földalatti megálló egy szigetes peronrendszer"
+    },
+    {
+      "vonal": "M2",
+      "allomas": "Széll Kálmán tér",
+      "korabbi_nev": "Moszkva tér",
+      "akadalymentes": "nem",
+      "megnyitas": "1972. december 12.",
+      "kialakitas": "Fúrtalagutas földalatti megálló egy szigetes peronrendszer"
+    },
+    {
+      "vonal": "M2",
+      "allomas": "Déli pályaudvar",
+      "korabbi_nev": "",
+      "akadalymentes": "nem",
+      "megnyitas": "1972. december 12.",
+      "kialakitas": "Fúrtalagutas földalatti megálló egy szigetes peronrendszer"
+    },
+    {
+      "vonal": "M3",
+      "allomas": "Kőbánya-Kispest",
+      "korabbi_nev": "",
+      "akadalymentes": "igen",
+      "megnyitas": "1980. március 29.",
+      "kialakitas": "felszíni megálló két oldali peronos"
+    },
+    {
+      "vonal": "M3",
+      "allomas": "Határ út",
+      "korabbi_nev": "",
+      "akadalymentes": "igen",
+      "megnyitas": "1980. március 29.",
+      "kialakitas": "földalatti megálló egy szigetes peronrendszer"
+    },
+    {
+      "vonal": "M3",
+      "allomas": "Pöttyös utca",
+      "korabbi_nev": "",
+      "akadalymentes": "igen",
+      "megnyitas": "1980. március 29.",
+      "kialakitas": "cut-and-cover földalatti megálló két oldali peronos"
+    },
+    {
+      "vonal": "M3",
+      "allomas": "Ecseri út",
+      "korabbi_nev": "",
+      "akadalymentes": "igen",
+      "megnyitas": "1980. március 29.",
+      "kialakitas": "cut-and-cover földalatti megálló két oldali peronos"
+    },
+    {
+      "vonal": "M3",
+      "allomas": "Népliget",
+      "korabbi_nev": "",
+      "akadalymentes": "igen",
+      "megnyitas": "1980. március 29.",
+      "kialakitas": "cut-and-cover földalatti megálló két oldali peronos"
+    },
+    {
+      "vonal": "M3",
+      "allomas": "Nagyvárad tér",
+      "korabbi_nev": "",
+      "akadalymentes": "igen",
+      "megnyitas": "1976. december 31.",
+      "kialakitas": "cut-and-cover földalatti megálló egy szigetes peronrendszer"
+    },
+    {
+      "vonal": "M3",
+      "allomas": "Semmelweis Klinikák",
+      "korabbi_nev": "Klinikák",
+      "akadalymentes": "igen",
+      "megnyitas": "1976. december 31.",
+      "kialakitas": "Fúrtalagutas földalatti megálló egy szigetes peronrendszer"
+    },
+    {
+      "vonal": "M3",
+      "allomas": "Corvin-negyed",
+      "korabbi_nev": "Ferenc körút",
+      "akadalymentes": "igen",
+      "megnyitas": "1976. december 31.",
+      "kialakitas": "Fúrtalagutas földalatti megálló egy szigetes peronrendszer"
+    },
+    {
+      "vonal": "M3",
+      "allomas": "Kálvin tér",
+      "korabbi_nev": "",
+      "akadalymentes": "igen",
+      "megnyitas": "1976. december 31.",
+      "kialakitas": "Fúrtalagutas földalatti megálló egy szigetes peronrendszer"
+    },
+    {
+      "vonal": "M3",
+      "allomas": "Ferenciek tere",
+      "korabbi_nev": "Felszabadulás tér",
+      "akadalymentes": "igen",
+      "megnyitas": "1976. december 31.",
+      "kialakitas": "Fúrtalagutas földalatti megálló egy szigetes peronrendszer"
+    },
+    {
+      "vonal": "M3",
+      "allomas": "Deák Ferenc tér",
+      "korabbi_nev": "",
+      "akadalymentes": "igen",
+      "megnyitas": "1976. december 31.",
+      "kialakitas": "Fúrtalagutas földalatti megálló egy szigetes peronrendszer"
+    },
+    {
+      "vonal": "M3",
+      "allomas": "Arany János utca",
+      "korabbi_nev": "",
+      "akadalymentes": "igen",
+      "megnyitas": "1981. december 30.",
+      "kialakitas": "Fúrtalagutas földalatti megálló egy szigetes peronrendszer"
+    },
+    {
+      "vonal": "M3",
+      "allomas": "Nyugati pályaudvar",
+      "korabbi_nev": "Marx tér",
+      "akadalymentes": "igen",
+      "megnyitas": "1981. december 30.",
+      "kialakitas": "Fúrtalagutas földalatti megálló egy szigetes peronrendszer"
+    },
+    {
+      "vonal": "M3",
+      "allomas": "Lehel tér",
+      "korabbi_nev": "Élmunkás tér",
+      "akadalymentes": "igen",
+      "megnyitas": "1981. december 30.",
+      "kialakitas": "cut-and-cover földalatti megálló egy szigetes peronrendszer"
+    },
+    {
+      "vonal": "M3",
+      "allomas": "Dózsa György út",
+      "korabbi_nev": "",
+      "akadalymentes": "igen",
+      "megnyitas": "1984. november 5.",
+      "kialakitas": "cut-and-cover földalatti megálló két oldali peronos"
+    },
+    {
+      "vonal": "M3",
+      "allomas": "Göncz Árpád városközpont",
+      "korabbi_nev": "",
+      "akadalymentes": "igen",
+      "megnyitas": "1984. november 5.",
+      "kialakitas": "cut-and-cover földalatti megálló két oldali peronos"
+    },
+    {
+      "vonal": "M3",
+      "allomas": "Forgách utca",
+      "korabbi_nev": "",
+      "akadalymentes": "igen",
+      "megnyitas": "1990. december 14.",
+      "kialakitas": "cut-and-cover földalatti megálló két oldali peronos"
+    },
+    {
+      "vonal": "M3",
+      "allomas": "Gyöngyösi utca",
+      "korabbi_nev": "",
+      "akadalymentes": "igen",
+      "megnyitas": "1990. december 14.",
+      "kialakitas": "cut-and-cover földalatti megálló két oldali peronos"
+    },
+    {
+      "vonal": "M3",
+      "allomas": "Újpest-városkapu",
+      "korabbi_nev": "",
+      "akadalymentes": "igen",
+      "megnyitas": "1990. december 14.",
+      "kialakitas": "cut-and-cover földalatti megálló két oldali peronos"
+    },
+    {
+      "vonal": "M3",
+      "allomas": "Újpest-központ",
+      "korabbi_nev": "",
+      "akadalymentes": "igen",
+      "megnyitas": "1990. december 14.",
+      "kialakitas": "cut-and-cover földalatti megálló két oldali peronos"
+    },
+    {
+      "vonal": "M4",
+      "allomas": "Kelenföld vasútállomás",
+      "korabbi_nev": "",
+      "akadalymentes": "igen",
+      "megnyitas": "2014. március 28.",
+      "kialakitas": "vegyes földalatti megálló egy szigetes peronrendszer"
+    },
+    {
+      "vonal": "M4",
+      "allomas": "Bikás park",
+      "korabbi_nev": "",
+      "akadalymentes": "igen",
+      "megnyitas": "2014. március 28.",
+      "kialakitas": "cut-and-cover földalatti megálló egy szigetes peronrendszer"
+    },
+    {
+      "vonal": "M4",
+      "allomas": "Újbuda-központ",
+      "korabbi_nev": "",
+      "akadalymentes": "igen",
+      "megnyitas": "2014. március 28.",
+      "kialakitas": "cut-and-cover földalatti megálló egy szigetes peronrendszer"
+    },
+    {
+      "vonal": "M4",
+      "allomas": "Móricz Zsigmond körtér",
+      "korabbi_nev": "",
+      "akadalymentes": "igen",
+      "megnyitas": "2014. március 28.",
+      "kialakitas": "vegyes földalatti megálló egy szigetes peronrendszer"
+    },
+    {
+      "vonal": "M4",
+      "allomas": "Szent Gellért tér – Műegyetem",
+      "korabbi_nev": "",
+      "akadalymentes": "igen",
+      "megnyitas": "2014. március 28.",
+      "kialakitas": "vegyes földalatti megálló egy szigetes peronrendszer"
+    },
+    {
+      "vonal": "M4",
+      "allomas": "Fővám tér",
+      "korabbi_nev": "",
+      "akadalymentes": "igen",
+      "megnyitas": "2014. március 28.",
+      "kialakitas": "vegyes földalatti megálló egy szigetes peronrendszer"
+    },
+    {
+      "vonal": "M4",
+      "allomas": "Kálvin tér",
+      "korabbi_nev": "",
+      "akadalymentes": "igen",
+      "megnyitas": "2014. március 28.",
+      "kialakitas": "vegyes földalatti megálló egy szigetes peronrendszer"
+    },
+    {
+      "vonal": "M4",
+      "allomas": "Rákóczi tér",
+      "korabbi_nev": "",
+      "akadalymentes": "igen",
+      "megnyitas": "2014. március 28.",
+      "kialakitas": "vegyes földalatti megálló egy szigetes peronrendszer"
+    },
+    {
+      "vonal": "M4",
+      "allomas": "II. János Pál pápa tér",
+      "korabbi_nev": "",
+      "akadalymentes": "igen",
+      "megnyitas": "2014. március 28.",
+      "kialakitas": "vegyes földalatti megálló egy szigetes peronrendszer"
+    },
+    {
+      "vonal": "M4",
+      "allomas": "Keleti pályaudvar",
+      "korabbi_nev": "",
+      "akadalymentes": "igen",
+      "megnyitas": "2014. március 28.",
+      "kialakitas": "vegyes földalatti megálló egy szigetes peronrendszer"
+    }
+  ],
+  "meta": {
+    "title": "Budapest metróállomásai - Free Download",
+    "description": "A budapesti metró M1–M4 vonalainak állomásai sorrendben, korábbi nevekkel, akadálymentességgel, megnyitási dátummal és az állomás kialakításával. Contains 53 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Budapest metróállomásai | ListBase",
+    "seo_description": "Download Budapest metróállomásai — 53 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 53 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Budapest_metróállomásainak_listája"
+    ]
+  }
+}
