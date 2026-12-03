@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-02T02:26:37.282Z",
-  "total_datasets": 589,
-  "total_records": 280443,
+  "generated": "2026-12-03T02:19:08.710Z",
+  "total_datasets": 590,
+  "total_records": 280473,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "economy",
@@ -416,6 +416,31 @@
         "xlsx": {
           "name": "hu-kozteri-alkotasok_HU.xlsx",
           "size": 89142
+        }
+      }
+    },
+    {
+      "id": "hu-leghosszabb-ideig-megjelent-idoszaki-lapok",
+      "name": "A leghosszabb ideig megjelent magyar időszaki lapok",
+      "category": "culture",
+      "record_count": 30,
+      "columns": [
+        "periodical",
+        "years_published",
+        "age_years_2026",
+        "notes"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/A_leghosszabb_ideig_megjelent_magyar_időszaki_lapok_listája",
+      "updated": "2026-12",
+      "size": 7949,
+      "files": {
+        "csv": {
+          "name": "hu-leghosszabb-ideig-megjelent-idoszaki-lapok_HU.csv",
+          "size": 3163
+        },
+        "xlsx": {
+          "name": "hu-leghosszabb-ideig-megjelent-idoszaki-lapok_HU.xlsx",
+          "size": 8605
         }
       }
     },

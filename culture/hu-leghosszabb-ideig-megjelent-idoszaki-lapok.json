@@ -1,0 +1,226 @@
+{
+  "id": "hu-leghosszabb-ideig-megjelent-idoszaki-lapok",
+  "name": "A leghosszabb ideig megjelent magyar időszaki lapok",
+  "title": "A leghosszabb ideig megjelent magyar időszaki lapok",
+  "description": "A legrégebb óta (vagy leghosszabb ideig) megjelenő magyar újságok és folyóiratok listája a megjelenés éveivel, életkorukkal (2026) és megjegyzésekkel.",
+  "category": "culture",
+  "source": "https://hu.wikipedia.org/wiki/A_leghosszabb_ideig_megjelent_magyar_időszaki_lapok_listája",
+  "source_url": "https://hu.wikipedia.org/wiki/A_leghosszabb_ideig_megjelent_magyar_időszaki_lapok_listája",
+  "updated": "2026-12",
+  "record_count": 30,
+  "columns": [
+    {
+      "key": "periodical",
+      "label": "Periodical",
+      "type": "string"
+    },
+    {
+      "key": "years_published",
+      "label": "Years Published",
+      "type": "string"
+    },
+    {
+      "key": "age_years_2026",
+      "label": "Age Years 2026",
+      "type": "number"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "periodical": "Orvosi Hetilap",
+      "years_published": "1857–",
+      "age_years_2026": 169,
+      "notes": "A második világháború végén rövid szünetet tartott; azóta folyamatosan megjelenik. A világ 6. legrégebbi orvosi hetilapja."
+    },
+    {
+      "periodical": "Keresztény Magvető",
+      "years_published": "1862–",
+      "age_years_2026": 164,
+      "notes": "Unitárius teológiai, egyháztörténeti és művelődéstörténeti folyóirat. 1918 és 1922 között, illetve 1944 és 1971 között nem jelent meg."
+    },
+    {
+      "periodical": "Erdészeti Lapok",
+      "years_published": "1862–",
+      "age_years_2026": 164,
+      "notes": "1952–1990 között Az Erdő címen jelent meg, 1991-től ismét Erdészeti Lapok."
+    },
+    {
+      "periodical": "Nyelvtudományi Közlemények",
+      "years_published": "1862–",
+      "age_years_2026": 164,
+      "notes": "Előzménye 1855-ben indult Magyar Nyelvészet néven."
+    },
+    {
+      "periodical": "Jogtudományi Közlöny",
+      "years_published": "1866–",
+      "age_years_2026": 160,
+      "notes": "Régi jogtudományi szaklap, 1934 és 1946 között nem jelent meg."
+    },
+    {
+      "periodical": "Századok",
+      "years_published": "1867–",
+      "age_years_2026": 159,
+      "notes": "A Magyar Történelmi Társulat folyóirata."
+    },
+    {
+      "periodical": "Archaeologiai Értesítő",
+      "years_published": "1868–",
+      "age_years_2026": 158,
+      "notes": "Régészeti folyóirat."
+    },
+    {
+      "periodical": "Bányászati és Kohászati Lapok",
+      "years_published": "1868–",
+      "age_years_2026": 158,
+      "notes": ""
+    },
+    {
+      "periodical": "Földtani Közlöny",
+      "years_published": "1871–",
+      "age_years_2026": 155,
+      "notes": "A Magyarhoni Földtani Társulat folyóirata."
+    },
+    {
+      "periodical": "Magyar Nyelvőr",
+      "years_published": "1872–",
+      "age_years_2026": 154,
+      "notes": "1940–1946 között szünetelt."
+    },
+    {
+      "periodical": "Földrajzi Közlemények",
+      "years_published": "1873–",
+      "age_years_2026": 153,
+      "notes": "A Magyar Földrajzi Társaság folyóirata; 1949–1952 között szünetelt, 1953-tól ismét megjelenik."
+    },
+    {
+      "periodical": "Magyar Könyvszemle",
+      "years_published": "1876–",
+      "age_years_2026": 150,
+      "notes": "1948-ban megszűnt, 1955-ben újraindult."
+    },
+    {
+      "periodical": "Közgazdasági Szemle",
+      "years_published": "1876–",
+      "age_years_2026": 150,
+      "notes": "1876-ban alapították; jelenlegi címét 1894-től használja, jelenlegi folyama 1954-ben indult."
+    },
+    {
+      "periodical": "Egyetemes Philologiai Közlöny, és jogutóda a Filológiai Közlöny",
+      "years_published": "1877–",
+      "age_years_2026": 149,
+      "notes": "Nyelv- és irodalomtudományi folyóirat."
+    },
+    {
+      "periodical": "Népszava",
+      "years_published": "1877–2026",
+      "age_years_2026": 149,
+      "notes": "Politikai napilap. 2026 májusában leállt a nyomtatott kiadása."
+    },
+    {
+      "periodical": "Turul",
+      "years_published": "1883–",
+      "age_years_2026": 143,
+      "notes": "A Magyar Heraldikai és Genealógiai Társaság folyóirata; 1951-től nem jelent meg, majd 1992-ben hosszabb szünet után újraindult."
+    },
+    {
+      "periodical": "Hadtörténelmi Közlemények",
+      "years_published": "1888–",
+      "age_years_2026": 138,
+      "notes": "1943–1954 között szünetelt."
+    },
+    {
+      "periodical": "Ethnographia",
+      "years_published": "1890–",
+      "age_years_2026": 136,
+      "notes": "A Magyar Néprajzi Társaság folyóirata. 1923–1925 között Népélet, 1926–1948 között Ethnographia–Népélet címen jelent meg."
+    },
+    {
+      "periodical": "Irodalomtörténeti Közlemények",
+      "years_published": "1891–",
+      "age_years_2026": 135,
+      "notes": ""
+    },
+    {
+      "periodical": "Aquila",
+      "years_published": "1894–",
+      "age_years_2026": 132,
+      "notes": "Ornitológiai tudományos folyóirat; a Magyar Madártani Intézet kiadványaként indult."
+    },
+    {
+      "periodical": "Néprajzi Értesítő",
+      "years_published": "1900–",
+      "age_years_2026": 126,
+      "notes": "1917–1925 és 1944–1953 között szünetelt; 1954-től folyamatosan megjelenik."
+    },
+    {
+      "periodical": "Botanikai Közlemények",
+      "years_published": "1902–",
+      "age_years_2026": 124,
+      "notes": "Növénytudományi folyóirat."
+    },
+    {
+      "periodical": "Állattani Közlemények",
+      "years_published": "1902–",
+      "age_years_2026": 124,
+      "notes": "Zoológiai tudományos folyóirat."
+    },
+    {
+      "periodical": "Nemzeti Sport",
+      "years_published": "1903–",
+      "age_years_2026": 123,
+      "notes": ""
+    },
+    {
+      "periodical": "Magyar Nyelv",
+      "years_published": "1905–",
+      "age_years_2026": 121,
+      "notes": "A Magyar Nyelvtudományi Társaság folyóirata."
+    },
+    {
+      "periodical": "Elektrotechnika",
+      "years_published": "1908–",
+      "age_years_2026": 118,
+      "notes": ""
+    },
+    {
+      "periodical": "Irodalomtörténet",
+      "years_published": "1912–",
+      "age_years_2026": 114,
+      "notes": ""
+    },
+    {
+      "periodical": "Állatorvosi Lapok",
+      "years_published": "1913–",
+      "age_years_2026": 113,
+      "notes": "1946-tól Magyar Állatorvosok Lapja néven."
+    },
+    {
+      "periodical": "Katholikus Szemle",
+      "years_published": "1887–1991",
+      "age_years_2026": 104,
+      "notes": "Katolikus irodalmi és tudományos folyóirat, szépirodalmi rovattal. Budapesti megjelenése 1944-ben megszűnt, 1949-ben Rómában indult újra."
+    },
+    {
+      "periodical": "Levéltári Közlemények",
+      "years_published": "1923–",
+      "age_years_2026": 103,
+      "notes": "1947–1953 között szünetelt, 1954-ben újraindult."
+    }
+  ],
+  "meta": {
+    "title": "A leghosszabb ideig megjelent magyar időszaki lapok - Free Download",
+    "description": "A legrégebb óta (vagy leghosszabb ideig) megjelenő magyar újságok és folyóiratok listája a megjelenés éveivel, életkorukkal (2026) és megjegyzésekkel. Contains 30 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "A leghosszabb ideig megjelent magyar időszaki lapok | ListBase",
+    "seo_description": "Download A leghosszabb ideig megjelent magyar időszaki lapok — 30 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 30 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/A_leghosszabb_ideig_megjelent_magyar_időszaki_lapok_listája"
+    ]
+  }
+}
