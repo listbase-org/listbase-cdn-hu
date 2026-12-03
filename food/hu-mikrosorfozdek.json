@@ -1,0 +1,451 @@
+{
+  "id": "hu-mikrosorfozdek",
+  "name": "Magyarországi mikrosörfőzdék listája vármegyénként",
+  "title": "Magyarországi mikrosörfőzdék listája vármegyénként",
+  "description": "Magyarországi kézműves- és mikrosörfőzdék listája vármegyénként (Budapest külön), a település vagy budapesti helyszín megadásával.",
+  "category": "food",
+  "source": "https://hu.wikipedia.org/wiki/Magyarországi_mikrosörfőzdék_listája",
+  "source_url": "https://hu.wikipedia.org/wiki/Magyarországi_mikrosörfőzdék_listája",
+  "updated": "2026-12",
+  "record_count": 82,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "county",
+      "label": "County",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Domján Sörfőzde",
+      "location": "Kerekegyháza",
+      "county": "Bács-Kiskun vármegye"
+    },
+    {
+      "name": "Bäder Sörfőzde",
+      "location": "Kiskunfélegyháza",
+      "county": "Bács-Kiskun vármegye"
+    },
+    {
+      "name": "Hopfanatic Brewery",
+      "location": "Kiskunhalas",
+      "county": "Bács-Kiskun vármegye"
+    },
+    {
+      "name": "JÄGER SÖRFŐZDE - AKPEDO KFT.",
+      "location": "Orgovány",
+      "county": "Bács-Kiskun vármegye"
+    },
+    {
+      "name": "Kárpi sörfőzde",
+      "location": "Soltvadkert",
+      "county": "Bács-Kiskun vármegye"
+    },
+    {
+      "name": "Kecskeméti Sörmesterek",
+      "location": "Kecskemét",
+      "county": "Bács-Kiskun vármegye"
+    },
+    {
+      "name": "Kecskeméti Sörmanufaktúra",
+      "location": "Kecskemét",
+      "county": "Bács-Kiskun vármegye"
+    },
+    {
+      "name": "Oázis Sörfőzde",
+      "location": "Kiskunhalas",
+      "county": "Bács-Kiskun vármegye"
+    },
+    {
+      "name": "Kapucinus Kézműves Sörfőzde",
+      "location": "Magyarhertelend",
+      "county": "Baranya vármegye"
+    },
+    {
+      "name": "Karl Mikro-sörfőzde",
+      "location": "Mecseknádasd",
+      "county": "Baranya vármegye"
+    },
+    {
+      "name": "Szarvasi Sörfőzde",
+      "location": "Szarvas",
+      "county": "Békés vármegye"
+    },
+    {
+      "name": "Szent András Sörfőzde",
+      "location": "Békésszentandrás",
+      "county": "Békés vármegye"
+    },
+    {
+      "name": "Körös-Maros Biofarm Kft.",
+      "location": "Gyula",
+      "county": "Békés vármegye"
+    },
+    {
+      "name": "Viharsarok Sörfőzde",
+      "location": "Gyula",
+      "county": "Békés vármegye"
+    },
+    {
+      "name": "Gyertyános Sörfőzde",
+      "location": "Miskolc",
+      "county": "Borsod-Abaúj-Zemplén vármegye"
+    },
+    {
+      "name": "Serforrás Sörfőzde",
+      "location": "Felsőzsolca",
+      "county": "Borsod-Abaúj-Zemplén vármegye"
+    },
+    {
+      "name": "Mályi Ászok Sörfőzde",
+      "location": "Mályi",
+      "county": "Borsod-Abaúj-Zemplén vármegye"
+    },
+    {
+      "name": "Big Face Sörfőzde",
+      "location": "Péterfy Sándor utca",
+      "county": "Budapest"
+    },
+    {
+      "name": "Csupor Sörfőzde",
+      "location": "",
+      "county": "Budapest"
+    },
+    {
+      "name": "First Craft Beer Co.",
+      "location": "",
+      "county": "Budapest"
+    },
+    {
+      "name": "Fehér Nyúl Sörfőzde",
+      "location": "",
+      "county": "Budapest"
+    },
+    {
+      "name": "Hedon Craft Beer",
+      "location": "Illyés Gyula u.",
+      "county": "Budapest"
+    },
+    {
+      "name": "Hopaholic",
+      "location": "Akácfa utca",
+      "county": "Budapest"
+    },
+    {
+      "name": "HopTop Brewery",
+      "location": "Maglódi út",
+      "county": "Budapest"
+    },
+    {
+      "name": "Horizont Sörfőzde",
+      "location": "Maglódi út",
+      "county": "Budapest"
+    },
+    {
+      "name": "Legenda Sörfőzde",
+      "location": "Sashalom, 16. kerület",
+      "county": "Budapest"
+    },
+    {
+      "name": "Lehmann Serfőzde és Pékség",
+      "location": "Aranyhegyi út",
+      "county": "Budapest"
+    },
+    {
+      "name": "Lőrinci Sörfőzde",
+      "location": "",
+      "county": "Budapest"
+    },
+    {
+      "name": "Mad Scientist",
+      "location": "Maglódi út",
+      "county": "Budapest"
+    },
+    {
+      "name": "Maltman",
+      "location": "Haraszt u.",
+      "county": "Budapest"
+    },
+    {
+      "name": "Monyo Brewing Co.",
+      "location": "Maglódi út",
+      "county": "Budapest"
+    },
+    {
+      "name": "Neked Csak Dezső",
+      "location": "Dohány utca",
+      "county": "Budapest"
+    },
+    {
+      "name": "Rizmajer Sörfőzde",
+      "location": "Csepel",
+      "county": "Budapest"
+    },
+    {
+      "name": "Rothbeer Brewery",
+      "location": "Váci út",
+      "county": "Budapest"
+    },
+    {
+      "name": "Sörök a Möszjö Vödréből",
+      "location": "Gyertyán utca",
+      "county": "Budapest"
+    },
+    {
+      "name": "Szögedi Sörfőzde",
+      "location": "Szeged",
+      "county": "Csongrád-Csanád vármegye"
+    },
+    {
+      "name": "Zentus Sörfőzde",
+      "location": "Szentes",
+      "county": "Csongrád-Csanád vármegye"
+    },
+    {
+      "name": "Zsombói Sörfőzde",
+      "location": "Zsombó",
+      "county": "Csongrád-Csanád vármegye"
+    },
+    {
+      "name": "Etyeki Sörmanufaktúra",
+      "location": "Etyek",
+      "county": "Fejér vármegye"
+    },
+    {
+      "name": "A székesfehérvári püspök sörei",
+      "location": "",
+      "county": "Fejér vármegye"
+    },
+    {
+      "name": "972 Sörfőzde",
+      "location": "Székesfehérvár",
+      "county": "Fejér vármegye"
+    },
+    {
+      "name": "Hübris Sörfőzde",
+      "location": "Székesfehérvár",
+      "county": "Fejér vármegye"
+    },
+    {
+      "name": "Vandál Brewing",
+      "location": "Martonvásár",
+      "county": "Fejér vármegye"
+    },
+    {
+      "name": "Cece Brewing co.",
+      "location": "Cece",
+      "county": "Fejér vármegye"
+    },
+    {
+      "name": "Nyéki Sör",
+      "location": "Kápolnásnyék",
+      "county": "Fejér vármegye"
+    },
+    {
+      "name": "Bors Serfőzde",
+      "location": "Győrzámoly",
+      "county": "Győr-Moson-Sopron vármegye"
+    },
+    {
+      "name": "Vaskakas Sörfőzde",
+      "location": "Győrújbarát",
+      "county": "Győr-Moson-Sopron vármegye"
+    },
+    {
+      "name": "Mighty Millers Brewing Company",
+      "location": "Győr",
+      "county": "Győr-Moson-Sopron vármegye"
+    },
+    {
+      "name": "Guri Sörfőzde",
+      "location": "Jászapáti",
+      "county": "Jász-Nagykun-Szolnok vármegye"
+    },
+    {
+      "name": "Pannonbräu",
+      "location": "Jászdózsa",
+      "county": "Jász-Nagykun-Szolnok vármegye"
+    },
+    {
+      "name": "Ugar Brewery",
+      "location": "Törökszentmiklós",
+      "county": "Jász-Nagykun-Szolnok vármegye"
+    },
+    {
+      "name": "Beerfort Sörfőzde",
+      "location": "Leányvár",
+      "county": "Komárom-Esztergom vármegye"
+    },
+    {
+      "name": "Fűtőház Sörfőzde",
+      "location": "Rétság",
+      "county": "Nógrád vármegye"
+    },
+    {
+      "name": "Széles & Széles Kft - Palóc sör",
+      "location": "Balassagyarmat",
+      "county": "Nógrád vármegye"
+    },
+    {
+      "name": "Áperte",
+      "location": "Újhartyán",
+      "county": "Pest vármegye"
+    },
+    {
+      "name": "Bandusz",
+      "location": "Tárnok",
+      "county": "Pest vármegye"
+    },
+    {
+      "name": "Bauer Sörfőzde",
+      "location": "Nagykáta",
+      "county": "Pest vármegye"
+    },
+    {
+      "name": "Bázis Sörfőzde",
+      "location": "Tárnok",
+      "county": "Pest vármegye"
+    },
+    {
+      "name": "BigFoot Sörfőzde",
+      "location": "Domony",
+      "county": "Pest vármegye"
+    },
+    {
+      "name": "District 7",
+      "location": "Dunakeszi",
+      "county": "Pest vármegye"
+    },
+    {
+      "name": "Fóti Sörfőzde",
+      "location": "",
+      "county": "Pest vármegye"
+    },
+    {
+      "name": "Franzberger sörfőzde",
+      "location": "Üllő",
+      "county": "Pest vármegye"
+    },
+    {
+      "name": "Reketye Sörfőzde",
+      "location": "Nagytarcsa",
+      "county": "Pest vármegye"
+    },
+    {
+      "name": "Brew Your Mind sörfőzde",
+      "location": "Szekszárd",
+      "county": "Tolna vármegye"
+    },
+    {
+      "name": "Kissler Sörfőzde",
+      "location": "Dombóvár",
+      "county": "Tolna vármegye"
+    },
+    {
+      "name": "Sümegi sörfőzde",
+      "location": "Sümeg",
+      "county": "Veszprém vármegye"
+    },
+    {
+      "name": "Szent Mauríciusz Monostor",
+      "location": "Bakonybél",
+      "county": "Veszprém vármegye"
+    },
+    {
+      "name": "Zirci Apátsági Manufaktúra",
+      "location": "Zirc",
+      "county": "Veszprém vármegye"
+    },
+    {
+      "name": "Stari sörfőzde",
+      "location": "Tapolca",
+      "county": "Veszprém vármegye"
+    },
+    {
+      "name": "Bolyki Söröző és Serfőzde",
+      "location": "Ózd",
+      "county": "Borsod-Abaúj-Zemplén vármegye"
+    },
+    {
+      "name": "HBH Bajor Sörház, Étterem és Panzió",
+      "location": "Kazincbarcika",
+      "county": "Borsod-Abaúj-Zemplén vármegye"
+    },
+    {
+      "name": "Mályi Ászok Kft.",
+      "location": "Mályi",
+      "county": "Borsod-Abaúj-Zemplén vármegye"
+    },
+    {
+      "name": "Zip's",
+      "location": "Miskolc",
+      "county": "Borsod-Abaúj-Zemplén vármegye"
+    },
+    {
+      "name": "Élesztőház",
+      "location": "IX. Tűzoltó utca",
+      "county": "Budapest"
+    },
+    {
+      "name": "Kaltenberg Sörház és étterem",
+      "location": "IX. Kinizsi u.",
+      "county": "Budapest"
+    },
+    {
+      "name": "Mister Sörház Étterme és Sörfőzde",
+      "location": "XV. Régi Fóti út",
+      "county": "Budapest"
+    },
+    {
+      "name": "Pedro sörfőző és söröző",
+      "location": "Zámoly",
+      "county": "Fejér vármegye"
+    },
+    {
+      "name": "Brandecker Sörház",
+      "location": "Ecser",
+      "county": "Pest vármegye"
+    },
+    {
+      "name": "Rotburger látványsörfőzde, söröző és sörkert",
+      "location": "Pilisvörösvár",
+      "county": "Pest vármegye"
+    },
+    {
+      "name": "Guri Serház Monor",
+      "location": "Monor",
+      "county": "Pest vármegye"
+    },
+    {
+      "name": "Stari Kézműves Sörfőzde, Pizzéria & Grillkert",
+      "location": "Tapolca",
+      "county": "Veszprém vármegye"
+    },
+    {
+      "name": "Blonder Sörfőzde és Panzió",
+      "location": "Vonyarcvashegy",
+      "county": "Zala vármegye"
+    }
+  ],
+  "meta": {
+    "title": "Magyarországi mikrosörfőzdék listája vármegyénként - Free Download",
+    "description": "Magyarországi kézműves- és mikrosörfőzdék listája vármegyénként (Budapest külön), a település vagy budapesti helyszín megadásával. Contains 82 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Magyarországi mikrosörfőzdék listája vármegyénként | ListBase",
+    "seo_description": "Download Magyarországi mikrosörfőzdék listája vármegyénként — 82 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 82 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Magyarországi_mikrosörfőzdék_listája"
+    ]
+  }
+}

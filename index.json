@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-03T02:19:08.710Z",
-  "total_datasets": 590,
-  "total_records": 280473,
+  "generated": "2026-12-03T02:19:17.823Z",
+  "total_datasets": 591,
+  "total_records": 280555,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "geography",
@@ -1953,6 +1953,30 @@
         "xlsx": {
           "name": "hu-michelin-ettermek_HU.xlsx",
           "size": 34339
+        }
+      }
+    },
+    {
+      "id": "hu-mikrosorfozdek",
+      "name": "Magyarországi mikrosörfőzdék listája vármegyénként",
+      "category": "food",
+      "record_count": 82,
+      "columns": [
+        "name",
+        "location",
+        "county"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Magyarországi_mikrosörfőzdék_listája",
+      "updated": "2026-12",
+      "size": 11534,
+      "files": {
+        "csv": {
+          "name": "hu-mikrosorfozdek_HU.csv",
+          "size": 4708
+        },
+        "xlsx": {
+          "name": "hu-mikrosorfozdek_HU.xlsx",
+          "size": 9527
         }
       }
     },
