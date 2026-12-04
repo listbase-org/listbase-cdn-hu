@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-04T02:17:48.191Z",
-  "total_datasets": 593,
-  "total_records": 280612,
+  "generated": "2026-12-04T02:17:57.511Z",
+  "total_datasets": 594,
+  "total_records": 280711,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "entertainment",
@@ -971,6 +971,34 @@
         "xlsx": {
           "name": "hu-felsooktatasi-intezmenyek_HU.xlsx",
           "size": 12606
+        }
+      }
+    },
+    {
+      "id": "hu-iskolai-vegzettseg-regionkent-2015-2025",
+      "name": "A lakosság iskolai végzettsége régiónként (2015–2025)",
+      "category": "education",
+      "record_count": 99,
+      "columns": [
+        "regio",
+        "nuts_kod",
+        "ev",
+        "legfeljebb_alapfoku_25_64_eves_szazalek",
+        "legalabb_kozepfoku_25_64_eves_szazalek",
+        "felsofoku_vegzettseg_25_34_eves_szazalek",
+        "felsofoku_vegzettseg_25_64_eves_szazalek"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_04/default/table",
+      "updated": "2026-12",
+      "size": 33262,
+      "files": {
+        "csv": {
+          "name": "hu-iskolai-vegzettseg-regionkent-2015-2025_HU.csv",
+          "size": 5956
+        },
+        "xlsx": {
+          "name": "hu-iskolai-vegzettseg-regionkent-2015-2025_HU.xlsx",
+          "size": 10237
         }
       }
     },

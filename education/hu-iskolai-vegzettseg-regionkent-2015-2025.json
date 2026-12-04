@@ -1,0 +1,952 @@
+{
+  "id": "hu-iskolai-vegzettseg-regionkent-2015-2025",
+  "name": "A lakosság iskolai végzettsége régiónként (2015–2025)",
+  "title": "A lakosság iskolai végzettsége régiónként (2015–2025)",
+  "description": "A felsőfokú végzettségűek aránya a 25–34 és a 25–64 évesek körében, valamint a legalább középfokú és a legfeljebb alapfokú végzettségűek aránya a 25–64 évesek között Magyarország NUTS 2 régióiban, évente 2015–2025 (munkaerő-felmérés). Forrás: Eurostat (edat_lfse_04).",
+  "category": "education",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_04/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_04/default/table",
+  "updated": "2026-12",
+  "record_count": 99,
+  "columns": [
+    {
+      "key": "regio",
+      "label": "Regio",
+      "type": "string"
+    },
+    {
+      "key": "nuts_kod",
+      "label": "Nuts Kod",
+      "type": "string"
+    },
+    {
+      "key": "ev",
+      "label": "Ev",
+      "type": "number"
+    },
+    {
+      "key": "legfeljebb_alapfoku_25_64_eves_szazalek",
+      "label": "Legfeljebb Alapfoku 25 64 Eves Szazalek",
+      "type": "number"
+    },
+    {
+      "key": "legalabb_kozepfoku_25_64_eves_szazalek",
+      "label": "Legalabb Kozepfoku 25 64 Eves Szazalek",
+      "type": "number"
+    },
+    {
+      "key": "felsofoku_vegzettseg_25_34_eves_szazalek",
+      "label": "Felsofoku Vegzettseg 25 34 Eves Szazalek",
+      "type": "number"
+    },
+    {
+      "key": "felsofoku_vegzettseg_25_64_eves_szazalek",
+      "label": "Felsofoku Vegzettseg 25 64 Eves Szazalek",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2015,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 7.9,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 92.1,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 51.6,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 44.7
+    },
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2016,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 8.4,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 91.6,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 47.7,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 41.9
+    },
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2017,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 7.8,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 92.2,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 50.1,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 41.7
+    },
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2018,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 7,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 93,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 53.6,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 46.5
+    },
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2019,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 6.9,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 93.1,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 52.6,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 47.5
+    },
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2020,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 6.6,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 93.4,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 54.8,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 49.8
+    },
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2021,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 4.5,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 95.5,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 61.7,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 55.6
+    },
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2022,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 3.8,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 96.2,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 62.6,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 55.8
+    },
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2023,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 3.8,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 96.2,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 60.9,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 56.2
+    },
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2024,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 3.3,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 96.7,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 62,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 59.1
+    },
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2025,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 3.4,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 96.6,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 62,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 59.3
+    },
+    {
+      "regio": "Pest",
+      "nuts_kod": "HU12",
+      "ev": 2015,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 13.2,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 86.8,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 30.5,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 26.2
+    },
+    {
+      "regio": "Pest",
+      "nuts_kod": "HU12",
+      "ev": 2016,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 12.7,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 87.3,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 29.8,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 26.2
+    },
+    {
+      "regio": "Pest",
+      "nuts_kod": "HU12",
+      "ev": 2017,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 13.2,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 86.8,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 27.6,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 26.9
+    },
+    {
+      "regio": "Pest",
+      "nuts_kod": "HU12",
+      "ev": 2018,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 13.4,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 86.6,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 26.9,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 26
+    },
+    {
+      "regio": "Pest",
+      "nuts_kod": "HU12",
+      "ev": 2019,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 11.6,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 88.4,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 27.6,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 27.1
+    },
+    {
+      "regio": "Pest",
+      "nuts_kod": "HU12",
+      "ev": 2020,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 10.8,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 89.2,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 32.5,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 30
+    },
+    {
+      "regio": "Pest",
+      "nuts_kod": "HU12",
+      "ev": 2021,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 10,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 90,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 36.1,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 33
+    },
+    {
+      "regio": "Pest",
+      "nuts_kod": "HU12",
+      "ev": 2022,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 10.4,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 89.6,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 32.2,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 32.3
+    },
+    {
+      "regio": "Pest",
+      "nuts_kod": "HU12",
+      "ev": 2023,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 9.8,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 90.2,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 30,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 33.3
+    },
+    {
+      "regio": "Pest",
+      "nuts_kod": "HU12",
+      "ev": 2024,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 8,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 92,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 31.7,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 34.1
+    },
+    {
+      "regio": "Pest",
+      "nuts_kod": "HU12",
+      "ev": 2025,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 8.4,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 91.6,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 33,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 34.1
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2015,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 17,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 83,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 24.7,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 19.4
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2016,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 17.4,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 82.6,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 22.3,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 19.1
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2017,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 16.2,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 83.8,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 21.6,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 20.1
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2018,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 15.9,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 84.1,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 22,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 19.7
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2019,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 16.2,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 83.8,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 24.2,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 21.2
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2020,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 14.5,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 85.5,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 23.6,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 22.2
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2021,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 13.5,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 86.5,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 26.9,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 23.2
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2022,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 13.2,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 86.8,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 25.5,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 22.6
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2023,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 12.8,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 87.2,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 21.4,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 23
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2024,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 12.1,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 87.9,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 25.3,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 23.6
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2025,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 12.6,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 87.4,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 23.2,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 23.1
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2015,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 14.7,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 85.3,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 27.9,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 20.1
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2016,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 14.8,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 85.2,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 25.3,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 19
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2017,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 14.2,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 85.8,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 27.5,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 20.8
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2018,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 14,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 86,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 25.3,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 20.3
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2019,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 12.9,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 87.1,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 24,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 22.1
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2020,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 11.5,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 88.5,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 26.5,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 25
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2021,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 12,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 88,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 29.1,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 25.3
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2022,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 10.4,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 89.6,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 22.9,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 22.8
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2023,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 10.8,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 89.2,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 21,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 22.9
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2024,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 10,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 90,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 24.3,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 24.6
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2025,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 9.3,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 90.7,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 21,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 26
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2015,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 22.1,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 77.9,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 26.5,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 18.5
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2016,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 21.3,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 78.7,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 28.5,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 18.9
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2017,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 21.1,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 78.9,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 25.5,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 18.4
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2018,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 19.2,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 80.8,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 21.8,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 18
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2019,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 20.8,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 79.2,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 24.4,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 18.3
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2020,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 21.2,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 78.8,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 24,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 18.4
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2021,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 18,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 82,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 25.8,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 20.4
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2022,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 17.4,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 82.6,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 25.8,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 22
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2023,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 18.1,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 81.9,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 24.6,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 22.3
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2024,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 16.8,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 83.2,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 22.4,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 22.1
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2025,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 16.6,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 83.4,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 22,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 21.6
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2015,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 21.5,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 78.5,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 26.1,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 17.9
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2016,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 21.2,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 78.8,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 24.9,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 17.2
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2017,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 20.2,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 79.8,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 25,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 17.5
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2018,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 19.6,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 80.4,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 25.2,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 17.5
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2019,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 20.7,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 79.3,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 22.3,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 17.1
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2020,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 20.8,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 79.2,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 19.4,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 16.9
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2021,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 21.6,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 78.4,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 19.5,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 18.8
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2022,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 20.3,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 79.7,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 18.5,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 20
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2023,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 19.3,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 80.7,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 16.6,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 20.4
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2024,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 20.1,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 79.9,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 20.7,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 21
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2025,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 19.3,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 80.7,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 20.9,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 21.1
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2015,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 23.9,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 76.1,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 24.6,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 17.1
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2016,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 24.1,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 75.9,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 24.1,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 17.1
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2017,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 22.6,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 77.4,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 22.3,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 17.4
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2018,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 20.4,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 79.6,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 23.3,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 18.5
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2019,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 20.7,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 79.3,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 26.1,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 19.4
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2020,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 20.4,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 79.6,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 25.4,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 19.3
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2021,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 20.7,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 79.3,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 23.8,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 20.1
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2022,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 19,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 81,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 22.8,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 20.8
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2023,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 18.1,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 81.9,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 19,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 21.6
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2024,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 17.9,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 82.1,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 22.2,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 21.9
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2025,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 18.7,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 81.3,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 26,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 23.4
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2015,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 18.1,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 81.9,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 28.5,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 18.8
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2016,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 17.1,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 82.9,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 27,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 20
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2017,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 16.5,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 83.5,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 26.6,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 19.6
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2018,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 15.5,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 84.5,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 28.7,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 20.8
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2019,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 15.7,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 84.3,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 26.8,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 21.5
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2020,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 14.7,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 85.3,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 22.4,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 21.6
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2021,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 13.9,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 86.1,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 23,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 22.1
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2022,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 14.1,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 85.9,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 25.8,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 22.8
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2023,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 13.6,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 86.4,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 22.4,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 22.2
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2024,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 13.1,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 86.9,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 22.5,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 23.5
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2025,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 12.2,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 87.8,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 23.3,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 24.8
+    },
+    {
+      "regio": "Magyarország összesen",
+      "nuts_kod": "HU",
+      "ev": 2015,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 16.8,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 83.2,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 32.1,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 24.2
+    },
+    {
+      "regio": "Magyarország összesen",
+      "nuts_kod": "HU",
+      "ev": 2016,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 16.6,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 83.4,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 30.4,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 23.7
+    },
+    {
+      "regio": "Magyarország összesen",
+      "nuts_kod": "HU",
+      "ev": 2017,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 16,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 84,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 30.2,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 24.1
+    },
+    {
+      "regio": "Magyarország összesen",
+      "nuts_kod": "HU",
+      "ev": 2018,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 15.1,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 84.9,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 30.9,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 25
+    },
+    {
+      "regio": "Magyarország összesen",
+      "nuts_kod": "HU",
+      "ev": 2019,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 15.1,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 84.9,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 30.9,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 25.9
+    },
+    {
+      "regio": "Magyarország összesen",
+      "nuts_kod": "HU",
+      "ev": 2020,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 14.4,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 85.6,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 31,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 27.1
+    },
+    {
+      "regio": "Magyarország összesen",
+      "nuts_kod": "HU",
+      "ev": 2021,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 13.6,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 86.4,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 33.4,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 29.3
+    },
+    {
+      "regio": "Magyarország összesen",
+      "nuts_kod": "HU",
+      "ev": 2022,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 12.9,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 87.1,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 32.5,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 29.4
+    },
+    {
+      "regio": "Magyarország összesen",
+      "nuts_kod": "HU",
+      "ev": 2023,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 12.6,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 87.4,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 30.1,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 29.8
+    },
+    {
+      "regio": "Magyarország összesen",
+      "nuts_kod": "HU",
+      "ev": 2024,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 11.9,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 88.1,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 32.3,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 31.1
+    },
+    {
+      "regio": "Magyarország összesen",
+      "nuts_kod": "HU",
+      "ev": 2025,
+      "legfeljebb_alapfoku_25_64_eves_szazalek": 11.9,
+      "legalabb_kozepfoku_25_64_eves_szazalek": 88.1,
+      "felsofoku_vegzettseg_25_34_eves_szazalek": 32.6,
+      "felsofoku_vegzettseg_25_64_eves_szazalek": 31.6
+    }
+  ],
+  "meta": {
+    "title": "A lakosság iskolai végzettsége régiónként (2015–2025) - Free Download",
+    "description": "A felsőfokú végzettségűek aránya a 25–34 és a 25–64 évesek körében, valamint a legalább középfokú és a legfeljebb alapfokú végzettségűek aránya a 25–64 évesek között Magyarország NUTS 2 régióiban, évente 2015–2025 (munkaerő-felmérés). Forrás: Eurostat (edat_lfse_04). Contains 99 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "A lakosság iskolai végzettsége régiónként (2015–2025) | ListBase",
+    "seo_description": "Download A lakosság iskolai végzettsége régiónként (2015–2025) — 99 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 99 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_04/default/table"
+    ]
+  }
+}
