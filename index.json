@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-04T02:17:38.946Z",
-  "total_datasets": 592,
-  "total_records": 280586,
+  "generated": "2026-12-04T02:17:48.191Z",
+  "total_datasets": 593,
+  "total_records": 280612,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "education",
@@ -688,6 +688,41 @@
         "xlsx": {
           "name": "hu-gdp-varmegyenkent-2019-2024_HU.xlsx",
           "size": 10542
+        }
+      }
+    },
+    {
+      "id": "hu-inflacio-termekcsoportonkent-2000-2025",
+      "name": "Infláció termékcsoportonként Magyarországon (2000–2025)",
+      "category": "economy",
+      "record_count": 26,
+      "columns": [
+        "ev",
+        "osszesen",
+        "elelmiszerek_alkoholmentes_italok",
+        "szeszes_italok_dohanyaru",
+        "ruhazat_labbeli",
+        "lakas_viz_energia",
+        "lakberendezes_haztartas",
+        "egeszsegugy",
+        "kozlekedes",
+        "hirkozles",
+        "szabadido_kultura",
+        "oktatas",
+        "vendeglatas_szallas",
+        "egyeb_termekek_szolgaltatasok"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table",
+      "updated": "2026-12",
+      "size": 14947,
+      "files": {
+        "csv": {
+          "name": "hu-inflacio-termekcsoportonkent-2000-2025_HU.csv",
+          "size": 2479
+        },
+        "xlsx": {
+          "name": "hu-inflacio-termekcsoportonkent-2000-2025_HU.xlsx",
+          "size": 8771
         }
       }
     },
