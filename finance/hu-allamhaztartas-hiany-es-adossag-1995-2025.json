@@ -1,0 +1,340 @@
+{
+  "id": "hu-allamhaztartas-hiany-es-adossag-1995-2025",
+  "name": "Az államháztartás hiánya és adóssága Magyarországon (1995–2025)",
+  "title": "Az államháztartás hiánya és adóssága Magyarországon (1995–2025)",
+  "description": "A magyar kormányzati szektor (S13) éves egyenlege (hiány/többlet) és bruttó konszolidált (maastrichti) adóssága milliárd forintban és a GDP százalékában, valamint a kamatkiadások és a kormányzati beruházások GDP-arányos értéke, 1995–2025. Forrás: Eurostat (gov_10dd_edpt1, túlzotthiány-eljárás adatai).",
+  "category": "finance",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table",
+  "updated": "2026-12",
+  "record_count": 31,
+  "columns": [
+    {
+      "key": "ev",
+      "label": "Ev",
+      "type": "number"
+    },
+    {
+      "key": "egyenleg_mrd_ft",
+      "label": "Egyenleg Mrd Ft",
+      "type": "number"
+    },
+    {
+      "key": "egyenleg_gdp_szazalek",
+      "label": "Egyenleg Gdp Szazalek",
+      "type": "number"
+    },
+    {
+      "key": "brutto_adossag_mrd_ft",
+      "label": "Brutto Adossag Mrd Ft",
+      "type": "number"
+    },
+    {
+      "key": "brutto_adossag_gdp_szazalek",
+      "label": "Brutto Adossag Gdp Szazalek",
+      "type": "number"
+    },
+    {
+      "key": "kamatkiadas_gdp_szazalek",
+      "label": "Kamatkiadas Gdp Szazalek",
+      "type": "number"
+    },
+    {
+      "key": "beruhazas_gdp_szazalek",
+      "label": "Beruhazas Gdp Szazalek",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "ev": 1995,
+      "egyenleg_mrd_ft": -501.9,
+      "egyenleg_gdp_szazalek": -8.6,
+      "brutto_adossag_mrd_ft": 4911,
+      "brutto_adossag_gdp_szazalek": 83.9,
+      "kamatkiadas_gdp_szazalek": 8.7,
+      "beruhazas_gdp_szazalek": 0.6
+    },
+    {
+      "ev": 1996,
+      "egyenleg_mrd_ft": -311.7,
+      "egyenleg_gdp_szazalek": -4.4,
+      "brutto_adossag_mrd_ft": 5087.8,
+      "brutto_adossag_gdp_szazalek": 71.2,
+      "kamatkiadas_gdp_szazalek": 9,
+      "beruhazas_gdp_szazalek": 1.9
+    },
+    {
+      "ev": 1997,
+      "egyenleg_mrd_ft": -490.4,
+      "egyenleg_gdp_szazalek": -5.5,
+      "brutto_adossag_mrd_ft": 5506.5,
+      "brutto_adossag_gdp_szazalek": 62.2,
+      "kamatkiadas_gdp_szazalek": 8.4,
+      "beruhazas_gdp_szazalek": 2.9
+    },
+    {
+      "ev": 1998,
+      "egyenleg_mrd_ft": -775.3,
+      "egyenleg_gdp_szazalek": -7.4,
+      "brutto_adossag_mrd_ft": 6319.8,
+      "brutto_adossag_gdp_szazalek": 60.4,
+      "kamatkiadas_gdp_szazalek": 7.1,
+      "beruhazas_gdp_szazalek": 3.5
+    },
+    {
+      "ev": 1999,
+      "egyenleg_mrd_ft": -614.1,
+      "egyenleg_gdp_szazalek": -5.3,
+      "brutto_adossag_mrd_ft": 7029.5,
+      "brutto_adossag_gdp_szazalek": 60.3,
+      "kamatkiadas_gdp_szazalek": 6.7,
+      "beruhazas_gdp_szazalek": 3.4
+    },
+    {
+      "ev": 2000,
+      "egyenleg_mrd_ft": -405.2,
+      "egyenleg_gdp_szazalek": -3,
+      "brutto_adossag_mrd_ft": 7422.2,
+      "brutto_adossag_gdp_szazalek": 55.6,
+      "kamatkiadas_gdp_szazalek": 5.3,
+      "beruhazas_gdp_szazalek": 3.6
+    },
+    {
+      "ev": 2001,
+      "egyenleg_mrd_ft": -615.9,
+      "egyenleg_gdp_szazalek": -4,
+      "brutto_adossag_mrd_ft": 8046.3,
+      "brutto_adossag_gdp_szazalek": 52.2,
+      "kamatkiadas_gdp_szazalek": 4.7,
+      "beruhazas_gdp_szazalek": 3.9
+    },
+    {
+      "ev": 2002,
+      "egyenleg_mrd_ft": -1533.8,
+      "egyenleg_gdp_szazalek": -8.8,
+      "brutto_adossag_mrd_ft": 9689.6,
+      "brutto_adossag_gdp_szazalek": 55.6,
+      "kamatkiadas_gdp_szazalek": 4,
+      "beruhazas_gdp_szazalek": 5.1
+    },
+    {
+      "ev": 2003,
+      "egyenleg_mrd_ft": -1374.1,
+      "egyenleg_gdp_szazalek": -7.2,
+      "brutto_adossag_mrd_ft": 11116.4,
+      "brutto_adossag_gdp_szazalek": 58.2,
+      "kamatkiadas_gdp_szazalek": 4,
+      "beruhazas_gdp_szazalek": 3.8
+    },
+    {
+      "ev": 2004,
+      "egyenleg_mrd_ft": -1391.3,
+      "egyenleg_gdp_szazalek": -6.6,
+      "brutto_adossag_mrd_ft": 12422.7,
+      "brutto_adossag_gdp_szazalek": 58.9,
+      "kamatkiadas_gdp_szazalek": 4.3,
+      "beruhazas_gdp_szazalek": 3.8
+    },
+    {
+      "ev": 2005,
+      "egyenleg_mrd_ft": -1757.6,
+      "egyenleg_gdp_szazalek": -7.8,
+      "brutto_adossag_mrd_ft": 13674.1,
+      "brutto_adossag_gdp_szazalek": 60.6,
+      "kamatkiadas_gdp_szazalek": 4.1,
+      "beruhazas_gdp_szazalek": 4.2
+    },
+    {
+      "ev": 2006,
+      "egyenleg_mrd_ft": -2254.3,
+      "egyenleg_gdp_szazalek": -9.3,
+      "brutto_adossag_mrd_ft": 15685,
+      "brutto_adossag_gdp_szazalek": 64.5,
+      "kamatkiadas_gdp_szazalek": 3.8,
+      "beruhazas_gdp_szazalek": 5.1
+    },
+    {
+      "ev": 2007,
+      "egyenleg_mrd_ft": -1308.5,
+      "egyenleg_gdp_szazalek": -5.1,
+      "brutto_adossag_mrd_ft": 16873.9,
+      "brutto_adossag_gdp_szazalek": 65.6,
+      "kamatkiadas_gdp_szazalek": 4,
+      "beruhazas_gdp_szazalek": 4.2
+    },
+    {
+      "ev": 2008,
+      "egyenleg_mrd_ft": -1030.7,
+      "egyenleg_gdp_szazalek": -3.8,
+      "brutto_adossag_mrd_ft": 19553.7,
+      "brutto_adossag_gdp_szazalek": 71.8,
+      "kamatkiadas_gdp_szazalek": 4.1,
+      "beruhazas_gdp_szazalek": 3.2
+    },
+    {
+      "ev": 2009,
+      "egyenleg_mrd_ft": -1259.7,
+      "egyenleg_gdp_szazalek": -4.8,
+      "brutto_adossag_mrd_ft": 20694.7,
+      "brutto_adossag_gdp_szazalek": 78.2,
+      "kamatkiadas_gdp_szazalek": 4.5,
+      "beruhazas_gdp_szazalek": 3.4
+    },
+    {
+      "ev": 2010,
+      "egyenleg_mrd_ft": -1216.7,
+      "egyenleg_gdp_szazalek": -4.4,
+      "brutto_adossag_mrd_ft": 21989.9,
+      "brutto_adossag_gdp_szazalek": 80.2,
+      "kamatkiadas_gdp_szazalek": 4.1,
+      "beruhazas_gdp_szazalek": 3.6
+    },
+    {
+      "ev": 2011,
+      "egyenleg_mrd_ft": -1487.2,
+      "egyenleg_gdp_szazalek": -5.2,
+      "brutto_adossag_mrd_ft": 22927.1,
+      "brutto_adossag_gdp_szazalek": 80.5,
+      "kamatkiadas_gdp_szazalek": 4.1,
+      "beruhazas_gdp_szazalek": 3.3
+    },
+    {
+      "ev": 2012,
+      "egyenleg_mrd_ft": -674,
+      "egyenleg_gdp_szazalek": -2.3,
+      "brutto_adossag_mrd_ft": 22662.2,
+      "brutto_adossag_gdp_szazalek": 78.4,
+      "kamatkiadas_gdp_szazalek": 4.6,
+      "beruhazas_gdp_szazalek": 3.7
+    },
+    {
+      "ev": 2013,
+      "egyenleg_mrd_ft": -788.4,
+      "egyenleg_gdp_szazalek": -2.6,
+      "brutto_adossag_mrd_ft": 23431.2,
+      "brutto_adossag_gdp_szazalek": 77.2,
+      "kamatkiadas_gdp_szazalek": 4.5,
+      "beruhazas_gdp_szazalek": 4.4
+    },
+    {
+      "ev": 2014,
+      "egyenleg_mrd_ft": -910.3,
+      "egyenleg_gdp_szazalek": -2.8,
+      "brutto_adossag_mrd_ft": 25109.4,
+      "brutto_adossag_gdp_szazalek": 76.5,
+      "kamatkiadas_gdp_szazalek": 4,
+      "beruhazas_gdp_szazalek": 5.3
+    },
+    {
+      "ev": 2015,
+      "egyenleg_mrd_ft": -700.7,
+      "egyenleg_gdp_szazalek": -2,
+      "brutto_adossag_mrd_ft": 26491.9,
+      "brutto_adossag_gdp_szazalek": 75.7,
+      "kamatkiadas_gdp_szazalek": 3.4,
+      "beruhazas_gdp_szazalek": 6.5
+    },
+    {
+      "ev": 2016,
+      "egyenleg_mrd_ft": -650.6,
+      "egyenleg_gdp_szazalek": -1.8,
+      "brutto_adossag_mrd_ft": 27105.3,
+      "brutto_adossag_gdp_szazalek": 74.6,
+      "kamatkiadas_gdp_szazalek": 3.1,
+      "beruhazas_gdp_szazalek": 3.1
+    },
+    {
+      "ev": 2017,
+      "egyenleg_mrd_ft": -965.7,
+      "egyenleg_gdp_szazalek": -2.5,
+      "brutto_adossag_mrd_ft": 28322.5,
+      "brutto_adossag_gdp_szazalek": 72,
+      "kamatkiadas_gdp_szazalek": 2.6,
+      "beruhazas_gdp_szazalek": 4.5
+    },
+    {
+      "ev": 2018,
+      "egyenleg_mrd_ft": -891.3,
+      "egyenleg_gdp_szazalek": -2,
+      "brutto_adossag_mrd_ft": 29972.2,
+      "brutto_adossag_gdp_szazalek": 68.8,
+      "kamatkiadas_gdp_szazalek": 2.3,
+      "beruhazas_gdp_szazalek": 5.8
+    },
+    {
+      "ev": 2019,
+      "egyenleg_mrd_ft": -970.5,
+      "egyenleg_gdp_szazalek": -2,
+      "brutto_adossag_mrd_ft": 31155.8,
+      "brutto_adossag_gdp_szazalek": 65,
+      "kamatkiadas_gdp_szazalek": 2.2,
+      "beruhazas_gdp_szazalek": 6.2
+    },
+    {
+      "ev": 2020,
+      "egyenleg_mrd_ft": -3654.2,
+      "egyenleg_gdp_szazalek": -7.5,
+      "brutto_adossag_mrd_ft": 38405.2,
+      "brutto_adossag_gdp_szazalek": 78.7,
+      "kamatkiadas_gdp_szazalek": 2.3,
+      "beruhazas_gdp_szazalek": 6.4
+    },
+    {
+      "ev": 2021,
+      "egyenleg_mrd_ft": -3950.4,
+      "egyenleg_gdp_szazalek": -7.1,
+      "brutto_adossag_mrd_ft": 42345.6,
+      "brutto_adossag_gdp_szazalek": 76.2,
+      "kamatkiadas_gdp_szazalek": 2.2,
+      "beruhazas_gdp_szazalek": 6.2
+    },
+    {
+      "ev": 2022,
+      "egyenleg_mrd_ft": -4101.4,
+      "egyenleg_gdp_szazalek": -6.2,
+      "brutto_adossag_mrd_ft": 48854.8,
+      "brutto_adossag_gdp_szazalek": 74.1,
+      "kamatkiadas_gdp_szazalek": 2.8,
+      "beruhazas_gdp_szazalek": 5.3
+    },
+    {
+      "ev": 2023,
+      "egyenleg_mrd_ft": -5252.9,
+      "egyenleg_gdp_szazalek": -7,
+      "brutto_adossag_mrd_ft": 55132.8,
+      "brutto_adossag_gdp_szazalek": 73.2,
+      "kamatkiadas_gdp_szazalek": 4.7,
+      "beruhazas_gdp_szazalek": 5.3
+    },
+    {
+      "ev": 2024,
+      "egyenleg_mrd_ft": -4185.6,
+      "egyenleg_gdp_szazalek": -5.1,
+      "brutto_adossag_mrd_ft": 59866.6,
+      "brutto_adossag_gdp_szazalek": 73.5,
+      "kamatkiadas_gdp_szazalek": 4.9,
+      "beruhazas_gdp_szazalek": 4.3
+    },
+    {
+      "ev": 2025,
+      "egyenleg_mrd_ft": -4145,
+      "egyenleg_gdp_szazalek": -4.7,
+      "brutto_adossag_mrd_ft": 64923.1,
+      "brutto_adossag_gdp_szazalek": 74.4,
+      "kamatkiadas_gdp_szazalek": 3.8,
+      "beruhazas_gdp_szazalek": 4.1
+    }
+  ],
+  "meta": {
+    "title": "Az államháztartás hiánya és adóssága Magyarországon (1995–2025) - Free Download",
+    "description": "A magyar kormányzati szektor (S13) éves egyenlege (hiány/többlet) és bruttó konszolidált (maastrichti) adóssága milliárd forintban és a GDP százalékában, valamint a kamatkiadások és a kormányzati beruházások GDP-arányos értéke, 1995–2025. Forrás: Eurostat (gov_10dd_edpt1, túlzotthiány-eljárás adatai). Contains 31 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Az államháztartás hiánya és adóssága Magyarországon (1995–2025) | ListBase",
+    "seo_description": "Download Az államháztartás hiánya és adóssága Magyarországon (1995–2025) — 31 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 31 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table"
+    ]
+  }
+}

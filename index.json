@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-03T02:19:17.823Z",
-  "total_datasets": 591,
-  "total_records": 280555,
+  "generated": "2026-12-04T02:17:38.946Z",
+  "total_datasets": 592,
+  "total_records": 280586,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "food",
@@ -1585,6 +1585,34 @@
         "xlsx": {
           "name": "hu-tavak_HU.xlsx",
           "size": 17015
+        }
+      }
+    },
+    {
+      "id": "hu-allamhaztartas-hiany-es-adossag-1995-2025",
+      "name": "Az államháztartás hiánya és adóssága Magyarországon (1995–2025)",
+      "category": "finance",
+      "record_count": 31,
+      "columns": [
+        "ev",
+        "egyenleg_mrd_ft",
+        "egyenleg_gdp_szazalek",
+        "brutto_adossag_mrd_ft",
+        "brutto_adossag_gdp_szazalek",
+        "kamatkiadas_gdp_szazalek",
+        "beruhazas_gdp_szazalek"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table",
+      "updated": "2026-12",
+      "size": 10691,
+      "files": {
+        "csv": {
+          "name": "hu-allamhaztartas-hiany-es-adossag-1995-2025_HU.csv",
+          "size": 1741
+        },
+        "xlsx": {
+          "name": "hu-allamhaztartas-hiany-es-adossag-1995-2025_HU.xlsx",
+          "size": 8098
         }
       }
     },
