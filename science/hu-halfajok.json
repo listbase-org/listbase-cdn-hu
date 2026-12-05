@@ -1,0 +1,580 @@
+{
+  "id": "hu-halfajok",
+  "name": "Magyarország halfajai",
+  "title": "Magyarország halfajai",
+  "description": "Magyarországon előforduló hal- és ingolafajok listája magyar és tudományos névvel, családdal és renddel, valamint megjegyzéssel (pl. betelepített, inváziós faj).",
+  "category": "science",
+  "source": "https://hu.wikipedia.org/wiki/Magyarország_halfajainak_listája",
+  "source_url": "https://hu.wikipedia.org/wiki/Magyarország_halfajainak_listája",
+  "updated": "2026-12",
+  "record_count": 89,
+  "columns": [
+    {
+      "key": "nev",
+      "label": "Nev",
+      "type": "string"
+    },
+    {
+      "key": "tudomanyos_nev",
+      "label": "Tudomanyos Nev",
+      "type": "string"
+    },
+    {
+      "key": "csalad",
+      "label": "Csalad",
+      "type": "string"
+    },
+    {
+      "key": "rend",
+      "label": "Rend",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nev": "tiszai ingola",
+      "tudomanyos_nev": "Eudontomyzon danfordi",
+      "csalad": "ingolafélék (Petromyzontidae)",
+      "rend": "ingolaalakúak (Petromyzontiformes)"
+    },
+    {
+      "nev": "dunai ingola",
+      "tudomanyos_nev": "Eudontomyzon mariae",
+      "csalad": "ingolafélék (Petromyzontidae)",
+      "rend": "ingolaalakúak (Petromyzontiformes)"
+    },
+    {
+      "nev": "vágó tok",
+      "tudomanyos_nev": "Acipenser gueldenstaedtii",
+      "csalad": "valódi tokfélék (Acipenseridae)",
+      "rend": "tokalakúak (Acipenseriformes)"
+    },
+    {
+      "nev": "sima tok",
+      "tudomanyos_nev": "Acipenser nudiventris",
+      "csalad": "valódi tokfélék (Acipenseridae)",
+      "rend": "tokalakúak (Acipenseriformes)"
+    },
+    {
+      "nev": "kecsege",
+      "tudomanyos_nev": "Acipenser ruthenus",
+      "csalad": "valódi tokfélék (Acipenseridae)",
+      "rend": "tokalakúak (Acipenseriformes)"
+    },
+    {
+      "nev": "sőregtok",
+      "tudomanyos_nev": "Acipenser stellatus",
+      "csalad": "valódi tokfélék (Acipenseridae)",
+      "rend": "tokalakúak (Acipenseriformes)"
+    },
+    {
+      "nev": "viza",
+      "tudomanyos_nev": "Huso huso",
+      "csalad": "valódi tokfélék (Acipenseridae)",
+      "rend": "tokalakúak (Acipenseriformes)"
+    },
+    {
+      "nev": "szibériai tok",
+      "tudomanyos_nev": "Acipenser baeri",
+      "csalad": "valódi tokfélék (Acipenseridae)",
+      "rend": "tokalakúak (Acipenseriformes)"
+    },
+    {
+      "nev": "angolna",
+      "tudomanyos_nev": "Anguilla anguilla",
+      "csalad": "angolnafélék (Anguillidae)",
+      "rend": "angolnaalakúak (Anguilliformes)"
+    },
+    {
+      "nev": "dunai hering",
+      "tudomanyos_nev": "Alosa pontica",
+      "csalad": "heringfélék (Clupeidae)",
+      "rend": "heringfélék (Clupeidae)"
+    },
+    {
+      "nev": "kövi csík",
+      "tudomanyos_nev": "Barbatula barbatula",
+      "csalad": "csíkfélék (Cobitidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "vágó csík",
+      "tudomanyos_nev": "Cobitis taenia",
+      "csalad": "csíkfélék (Cobitidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "réti csík",
+      "tudomanyos_nev": "Misgurnus fossilis",
+      "csalad": "csíkfélék (Cobitidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "kőfúró csík",
+      "tudomanyos_nev": "Sabanejewia aurata",
+      "csalad": "csíkfélék (Cobitidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "lapos keszeg",
+      "tudomanyos_nev": "Abramis ballerus",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "dévérkeszeg",
+      "tudomanyos_nev": "Abramis brama",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "bagolykeszeg",
+      "tudomanyos_nev": "Abramis sapa",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "karikakeszeg",
+      "tudomanyos_nev": "Blicca bjoerkna",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "sujtásos küsz",
+      "tudomanyos_nev": "Alburnoides bipunctatus",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "szélhajtó küsz",
+      "tudomanyos_nev": "Alburnus alburnus",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "állas küsz",
+      "tudomanyos_nev": "Alburnus mento",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "balin",
+      "tudomanyos_nev": "Aspius aspius",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "márna",
+      "tudomanyos_nev": "Barbus barbus",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "petényi-márna",
+      "tudomanyos_nev": "Barbus peloponnesius",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "ezüstkárász",
+      "tudomanyos_nev": "Carassius auratus",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "aranykárász",
+      "tudomanyos_nev": "Carassius carassius",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "paduc",
+      "tudomanyos_nev": "Chondrostoma nasus",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "amur",
+      "tudomanyos_nev": "Ctenopharyngodon idella",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "ponty",
+      "tudomanyos_nev": "Cyprinus carpio",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "fenékjáró küllő",
+      "tudomanyos_nev": "Gobio gobio",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "homoki küllő",
+      "tudomanyos_nev": "Gobio kessleri",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "felpillantó küllő",
+      "tudomanyos_nev": "Gobio uranoscopus",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "halványfoltú küllő",
+      "tudomanyos_nev": "Romanogobio albipinnatus",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "fehér busa",
+      "tudomanyos_nev": "Hypophthalmichtys molitrix",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "pettyes busa",
+      "tudomanyos_nev": "Hypophthalmichtys nobilis",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "kurta baing",
+      "tudomanyos_nev": "Leucaspius delineatus",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "fejes domolykó",
+      "tudomanyos_nev": "Leuciscus cephalus",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "jászkeszeg",
+      "tudomanyos_nev": "Leuciscus idus",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "nyúldomolykó",
+      "tudomanyos_nev": "Leuciscus leuciscus",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "vaskos csabak",
+      "tudomanyos_nev": "Leuciscus souffia",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "fekete amur",
+      "tudomanyos_nev": "Mylopharyngodon piceus",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "garda",
+      "tudomanyos_nev": "Pelecus cultratus",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "fürge cselle",
+      "tudomanyos_nev": "Phoxinus phoxinus",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "kínai razbóra",
+      "tudomanyos_nev": "Pseudorasbora parva",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "szivárványos ökle",
+      "tudomanyos_nev": "Rhodeus sericeus",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "gyöngyös koncér",
+      "tudomanyos_nev": "Rutilus frisii",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "leánykoncér",
+      "tudomanyos_nev": "Rutilus pigus",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "bodorka",
+      "tudomanyos_nev": "Rutilus rutilus",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "vörösszárnyú keszeg",
+      "tudomanyos_nev": "Scardinius erythrophthalmus",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "compó",
+      "tudomanyos_nev": "Tinca tinca",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "szilvaorrú keszeg",
+      "tudomanyos_nev": "Vimba vimba",
+      "csalad": "pontyfélék (Cyprinidae)",
+      "rend": "pontyalakúak (Cypriniformes)"
+    },
+    {
+      "nev": "európai harcsa",
+      "tudomanyos_nev": "Silurus glanis",
+      "csalad": "harcsafélék (Siluridae)",
+      "rend": "harcsaalakúak (Siluriformes)"
+    },
+    {
+      "nev": "afrikai harcsa",
+      "tudomanyos_nev": "Clarias gariepinus",
+      "csalad": "zacskósharcsafélék (Clariidae)",
+      "rend": "harcsaalakúak (Siluriformes)"
+    },
+    {
+      "nev": "fekete törpeharcsa",
+      "tudomanyos_nev": "Ameiurus melas",
+      "csalad": "törpeharcsafélék (Ictaluridae)",
+      "rend": "harcsaalakúak (Siluriformes)"
+    },
+    {
+      "nev": "törpeharcsa",
+      "tudomanyos_nev": "Ameiurus nebulosus",
+      "csalad": "törpeharcsafélék (Ictaluridae)",
+      "rend": "harcsaalakúak (Siluriformes)"
+    },
+    {
+      "nev": "pettyes harcsa",
+      "tudomanyos_nev": "Ictalurus punctatus",
+      "csalad": "törpeharcsafélék (Ictaluridae)",
+      "rend": "harcsaalakúak (Siluriformes)"
+    },
+    {
+      "nev": "törpemaréna",
+      "tudomanyos_nev": "Coregonus albula",
+      "csalad": "lazacfélék (Salmonidae)",
+      "rend": "lazacalakúak (Salmoniformes)"
+    },
+    {
+      "nev": "nagy maréna",
+      "tudomanyos_nev": "Coregonus lavaretus",
+      "csalad": "lazacfélék (Salmonidae)",
+      "rend": "lazacalakúak (Salmoniformes)"
+    },
+    {
+      "nev": "dunai galóca",
+      "tudomanyos_nev": "Hucho hucho",
+      "csalad": "lazacfélék (Salmonidae)",
+      "rend": "lazacalakúak (Salmoniformes)"
+    },
+    {
+      "nev": "szivárványos pisztráng",
+      "tudomanyos_nev": "Oncorhynchus mykiss",
+      "csalad": "lazacfélék (Salmonidae)",
+      "rend": "lazacalakúak (Salmoniformes)"
+    },
+    {
+      "nev": "sebes pisztráng",
+      "tudomanyos_nev": "Salmo trutta fario",
+      "csalad": "lazacfélék (Salmonidae)",
+      "rend": "lazacalakúak (Salmoniformes)"
+    },
+    {
+      "nev": "pataki szajbling",
+      "tudomanyos_nev": "Salvelinus fontinalis",
+      "csalad": "lazacfélék (Salmonidae)",
+      "rend": "lazacalakúak (Salmoniformes)"
+    },
+    {
+      "nev": "pénzes pér",
+      "tudomanyos_nev": "Thymallus thymallus",
+      "csalad": "lazacfélék (Salmonidae)",
+      "rend": "lazacalakúak (Salmoniformes)"
+    },
+    {
+      "nev": "csuka",
+      "tudomanyos_nev": "Esox lucius",
+      "csalad": "csukafélék (Esocidae)",
+      "rend": "csukaalakúak (Esociformes)"
+    },
+    {
+      "nev": "lápi póc",
+      "tudomanyos_nev": "Umbra krameri",
+      "csalad": "pócfélék (Umbridae)",
+      "rend": "csukaalakúak (Esociformes)"
+    },
+    {
+      "nev": "menyhal",
+      "tudomanyos_nev": "Lota lota",
+      "csalad": "tőkehalfélék (Gadidae)",
+      "rend": "tőkehalalakúak (Gadiformes)"
+    },
+    {
+      "nev": "szúnyogirtó fogasponty",
+      "tudomanyos_nev": "Gambusia affinis",
+      "csalad": "fogaspontyfélék (Poecilidae)",
+      "rend": "fogaspontyalakúak (Cyprinodontiformes)"
+    },
+    {
+      "nev": "Szivárványos guppi",
+      "tudomanyos_nev": "Poecilia reticulata",
+      "csalad": "fogaspontyfélék (Poecilidae)",
+      "rend": "fogaspontyalakúak (Cyprinodontiformes)"
+    },
+    {
+      "nev": "tüskés pikó",
+      "tudomanyos_nev": "Gasterosteus aculeatus",
+      "csalad": "pikófélék (Gasterosteidae)",
+      "rend": "pikóalakúak (Gasterosteiformes)"
+    },
+    {
+      "nev": "szivárványsügér",
+      "tudomanyos_nev": "Archocentrus multispinosus",
+      "csalad": "Bölcsőszájúhal-félék",
+      "rend": "sügéralakúak (Perciformes)"
+    },
+    {
+      "nev": "folyami géb",
+      "tudomanyos_nev": "Neogobius fluviatilis",
+      "csalad": "gébfélék (Gobiidae)",
+      "rend": "sügéralakúak (Perciformes)"
+    },
+    {
+      "nev": "csupasztorkú géb",
+      "tudomanyos_nev": "Neogobius gymnotrachelus",
+      "csalad": "gébfélék (Gobiidae)",
+      "rend": "sügéralakúak (Perciformes)"
+    },
+    {
+      "nev": "kessler géb",
+      "tudomanyos_nev": "Neogobius kessleri",
+      "csalad": "gébfélék (Gobiidae)",
+      "rend": "sügéralakúak (Perciformes)"
+    },
+    {
+      "nev": "feketeszájú géb",
+      "tudomanyos_nev": "Neogobius melanostomus",
+      "csalad": "gébfélék (Gobiidae)",
+      "rend": "sügéralakúak (Perciformes)"
+    },
+    {
+      "nev": "szirman géb",
+      "tudomanyos_nev": "Neogobius syrman",
+      "csalad": "gébfélék (Gobiidae)",
+      "rend": "sügéralakúak (Perciformes)"
+    },
+    {
+      "nev": "tarka géb",
+      "tudomanyos_nev": "Proterorhinus marmoratus",
+      "csalad": "gébfélék (Gobiidae)",
+      "rend": "sügéralakúak (Perciformes)"
+    },
+    {
+      "nev": "amurgéb",
+      "tudomanyos_nev": "Perccottus glenii",
+      "csalad": "alvógébfélék (Odontobutidae)",
+      "rend": "sügéralakúak (Perciformes)"
+    },
+    {
+      "nev": "széles durbincs",
+      "tudomanyos_nev": "Gymnocephalus baloni",
+      "csalad": "sügérfélék (Percidae)",
+      "rend": "sügéralakúak (Perciformes)"
+    },
+    {
+      "nev": "vágó durbincs",
+      "tudomanyos_nev": "Gymnocephalus cernuus",
+      "csalad": "sügérfélék (Percidae)",
+      "rend": "sügéralakúak (Perciformes)"
+    },
+    {
+      "nev": "selymes durbincs",
+      "tudomanyos_nev": "Gymnocephalus schraetzer",
+      "csalad": "sügérfélék (Percidae)",
+      "rend": "sügéralakúak (Perciformes)"
+    },
+    {
+      "nev": "csapósügér",
+      "tudomanyos_nev": "Perca fluviatilis",
+      "csalad": "sügérfélék (Percidae)",
+      "rend": "sügéralakúak (Perciformes)"
+    },
+    {
+      "nev": "süllő",
+      "tudomanyos_nev": "Sander lucioperca",
+      "csalad": "sügérfélék (Percidae)",
+      "rend": "sügéralakúak (Perciformes)"
+    },
+    {
+      "nev": "kősüllő",
+      "tudomanyos_nev": "Sander volgensis",
+      "csalad": "sügérfélék (Percidae)",
+      "rend": "sügéralakúak (Perciformes)"
+    },
+    {
+      "nev": "német bucó",
+      "tudomanyos_nev": "Zingel streber",
+      "csalad": "sügérfélék (Percidae)",
+      "rend": "sügéralakúak (Perciformes)"
+    },
+    {
+      "nev": "magyar bucó",
+      "tudomanyos_nev": "Zingel zingel",
+      "csalad": "sügérfélék (Percidae)",
+      "rend": "sügéralakúak (Perciformes)"
+    },
+    {
+      "nev": "naphal",
+      "tudomanyos_nev": "Lepomis gibbosus",
+      "csalad": "díszsügérfélék (Centrarchidae)",
+      "rend": "sügéralakúak (Perciformes)"
+    },
+    {
+      "nev": "pisztrángsügér",
+      "tudomanyos_nev": "Micropterus salmoides",
+      "csalad": "díszsügérfélék (Centrarchidae)",
+      "rend": "sügéralakúak (Perciformes)"
+    },
+    {
+      "nev": "botos kölönte",
+      "tudomanyos_nev": "Cottus gobio",
+      "csalad": "kölöntefélék (Cottidae)",
+      "rend": "skorpióhal-alakúak (Scorpaeniformes)"
+    },
+    {
+      "nev": "cifra kölönte",
+      "tudomanyos_nev": "Cottus poecilopus",
+      "csalad": "kölöntefélék (Cottidae)",
+      "rend": "skorpióhal-alakúak (Scorpaeniformes)"
+    }
+  ],
+  "meta": {
+    "title": "Magyarország halfajai - Free Download",
+    "description": "Magyarországon előforduló hal- és ingolafajok listája magyar és tudományos névvel, családdal és renddel, valamint megjegyzéssel (pl. betelepített, inváziós faj). Contains 89 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Magyarország halfajai | ListBase",
+    "seo_description": "Download Magyarország halfajai — 89 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 89 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Magyarország_halfajainak_listája"
+    ]
+  }
+}

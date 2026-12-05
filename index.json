@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-05T02:18:55.616Z",
-  "total_datasets": 595,
-  "total_records": 280793,
+  "generated": "2026-12-05T02:19:05.176Z",
+  "total_datasets": 596,
+  "total_records": 280882,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "society",
@@ -15971,6 +15971,31 @@
         "xlsx": {
           "name": "hu-csillagvizsgalok_HU.xlsx",
           "size": 9464
+        }
+      }
+    },
+    {
+      "id": "hu-halfajok",
+      "name": "Magyarország halfajai",
+      "category": "science",
+      "record_count": 89,
+      "columns": [
+        "nev",
+        "tudomanyos_nev",
+        "csalad",
+        "rend"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Magyarország_halfajainak_listája",
+      "updated": "2026-12",
+      "size": 17760,
+      "files": {
+        "csv": {
+          "name": "hu-halfajok_HU.csv",
+          "size": 8785
+        },
+        "xlsx": {
+          "name": "hu-halfajok_HU.xlsx",
+          "size": 10270
         }
       }
     },
