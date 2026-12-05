@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-04T02:17:57.511Z",
-  "total_datasets": 594,
-  "total_records": 280711,
+  "generated": "2026-12-05T02:18:55.616Z",
+  "total_datasets": 595,
+  "total_records": 280793,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "language",
@@ -10044,6 +10044,33 @@
         "xlsx": {
           "name": "hu-erdelyi-fejedelmek_HU.xlsx",
           "size": 10975
+        }
+      }
+    },
+    {
+      "id": "hu-esztergomi-ersekek",
+      "name": "Esztergomi érsekek listája",
+      "category": "history",
+      "record_count": 82,
+      "columns": [
+        "sorszam",
+        "nev",
+        "elet",
+        "ersekseg_kezdete",
+        "ersekseg_vege",
+        "megjegyzes"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Esztergomi_érsekek_listája",
+      "updated": "2026-12",
+      "size": 23307,
+      "files": {
+        "csv": {
+          "name": "hu-esztergomi-ersekek_HU.csv",
+          "size": 10933
+        },
+        "xlsx": {
+          "name": "hu-esztergomi-ersekek_HU.xlsx",
+          "size": 13037
         }
       }
     },

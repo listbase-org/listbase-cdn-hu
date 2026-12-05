@@ -1,0 +1,712 @@
+{
+  "id": "hu-esztergomi-ersekek",
+  "name": "Esztergomi érsekek listája",
+  "title": "Esztergomi érsekek listája",
+  "description": "Az esztergomi (1993-tól esztergom-budapesti) érsekek listája 1001-től napjainkig sorszámmal, életadatokkal, az érseki hivatal kezdetével és végével, valamint megjegyzésekkel.",
+  "category": "history",
+  "source": "https://hu.wikipedia.org/wiki/Esztergomi_érsekek_listája",
+  "source_url": "https://hu.wikipedia.org/wiki/Esztergomi_érsekek_listája",
+  "updated": "2026-12",
+  "record_count": 82,
+  "columns": [
+    {
+      "key": "sorszam",
+      "label": "Sorszam",
+      "type": "number"
+    },
+    {
+      "key": "nev",
+      "label": "Nev",
+      "type": "string"
+    },
+    {
+      "key": "elet",
+      "label": "Elet",
+      "type": "string"
+    },
+    {
+      "key": "ersekseg_kezdete",
+      "label": "Ersekseg Kezdete",
+      "type": "number"
+    },
+    {
+      "key": "ersekseg_vege",
+      "label": "Ersekseg Vege",
+      "type": "number"
+    },
+    {
+      "key": "megjegyzes",
+      "label": "Megjegyzes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "sorszam": 1,
+      "nev": "Domonkos",
+      "elet": "954 körül – 1002",
+      "ersekseg_kezdete": "1001",
+      "ersekseg_vege": "1002",
+      "megjegyzes": "Néhol korábban I. Domonkosként jelölték"
+    },
+    {
+      "sorszam": 2,
+      "nev": "Sebestyén",
+      "elet": "950 és 970 között – 1036. december 20.",
+      "ersekseg_kezdete": "1001",
+      "ersekseg_vege": "1002",
+      "megjegyzes": "Egyes elképzelések szerint Sebestyén azonos volt Radlával, ez azonban kizárt"
+    },
+    {
+      "sorszam": 3,
+      "nev": "Radla",
+      "elet": "? – 1007 körül",
+      "ersekseg_kezdete": "1002",
+      "ersekseg_vege": "1007",
+      "megjegyzes": ""
+    },
+    {
+      "sorszam": 4,
+      "nev": "Asztrik",
+      "elet": "955 – 1037. november 13.",
+      "ersekseg_kezdete": "1007",
+      "ersekseg_vege": "1012",
+      "megjegyzes": ""
+    },
+    {
+      "sorszam": 5,
+      "nev": "Sebestyén",
+      "elet": "950 és 970 között – 1036. december 20.",
+      "ersekseg_kezdete": "1012 után",
+      "ersekseg_vege": "1036. december 20.",
+      "megjegyzes": "A vakságából való felépülését követően visszatért az érseki székbe"
+    },
+    {
+      "sorszam": 6,
+      "nev": "I. Benedek",
+      "elet": "1010 körül – 1055",
+      "ersekseg_kezdete": "1046",
+      "ersekseg_vege": "1055",
+      "megjegyzes": ""
+    },
+    {
+      "sorszam": 7,
+      "nev": "Nehémiás",
+      "elet": "? – 1077. június 9. után",
+      "ersekseg_kezdete": "1075 körül",
+      "ersekseg_vege": "1077 vagy 1079",
+      "megjegyzes": ""
+    },
+    {
+      "sorszam": 8,
+      "nev": "Acha",
+      "elet": "? – 1095",
+      "ersekseg_kezdete": "1087 körül",
+      "ersekseg_vege": "1095 körül",
+      "megjegyzes": "Csak a nevét említi egy Szent László korabeli oklevél"
+    },
+    {
+      "sorszam": 9,
+      "nev": "Szerafin",
+      "elet": "1050 körül – 1104",
+      "ersekseg_kezdete": "1095 körül",
+      "ersekseg_vege": "1104",
+      "megjegyzes": ""
+    },
+    {
+      "sorszam": 10,
+      "nev": "Lőrinc",
+      "elet": "? – 1116 vagy 1117",
+      "ersekseg_kezdete": "1105 vagy 1106",
+      "ersekseg_vege": "1116 vagy 1117",
+      "megjegyzes": "Halálának időpontja bizonytalan"
+    },
+    {
+      "sorszam": 11,
+      "nev": "Marcell",
+      "elet": "? – 1124 után",
+      "ersekseg_kezdete": "1116 körül",
+      "ersekseg_vege": "1124 körül",
+      "megjegyzes": "A püspöki trónra lépés dátuma bizonytalan és halálának időpontja ismeretlen"
+    },
+    {
+      "sorszam": 12,
+      "nev": "Felicián",
+      "elet": "? – 1139 után",
+      "ersekseg_kezdete": "1125 körül",
+      "ersekseg_vege": "1139 körül",
+      "megjegyzes": ""
+    },
+    {
+      "sorszam": 13,
+      "nev": "Makár",
+      "elet": "? – 1150. január 25.",
+      "ersekseg_kezdete": "1142",
+      "ersekseg_vege": "1150. január 25.",
+      "megjegyzes": "A püspöki trónra lépés dátuma bizonytalan és halálának időpontja ismeretlen"
+    },
+    {
+      "sorszam": 14,
+      "nev": "Kökényes",
+      "elet": "? – 1151 körül",
+      "ersekseg_kezdete": "1150",
+      "ersekseg_vege": "1151",
+      "megjegyzes": ""
+    },
+    {
+      "sorszam": 15,
+      "nev": "Márton",
+      "elet": "? – Esztergom, 1158. április 26.",
+      "ersekseg_kezdete": "1151",
+      "ersekseg_vege": "1158. április 26.",
+      "megjegyzes": ""
+    },
+    {
+      "sorszam": 16,
+      "nev": "Lukács",
+      "elet": "1120 körül – 1181",
+      "ersekseg_kezdete": "1158",
+      "ersekseg_vege": "1181",
+      "megjegyzes": "1156 – 1158 egri püspök"
+    },
+    {
+      "sorszam": 17,
+      "nev": "Miklós",
+      "elet": "? – 1183 körül",
+      "ersekseg_kezdete": "1181",
+      "ersekseg_vege": "1183",
+      "megjegyzes": ""
+    },
+    {
+      "sorszam": 18,
+      "nev": "Jób",
+      "elet": "? – 1204. február 1.",
+      "ersekseg_kezdete": "1185",
+      "ersekseg_vege": "1204",
+      "megjegyzes": "1203-tól pápai legátus"
+    },
+    {
+      "sorszam": 19,
+      "nev": "Csák Ugrin",
+      "elet": "? – 1204. augusztus 20. előtt",
+      "ersekseg_kezdete": "1204",
+      "ersekseg_vege": "1204",
+      "megjegyzes": "Csak választott érsek"
+    },
+    {
+      "sorszam": 20,
+      "nev": "Bár–Kalán nembeli Kalán",
+      "elet": "1150 körül – 1218",
+      "ersekseg_kezdete": "1186",
+      "ersekseg_vege": "1218",
+      "megjegyzes": "Az esztergomi káptalan szabálytalan választása alapján választott érsek"
+    },
+    {
+      "sorszam": 21,
+      "nev": "János",
+      "elet": "? – 1223. november",
+      "ersekseg_kezdete": "1205. október 6.",
+      "ersekseg_vege": "1223. november",
+      "megjegyzes": ""
+    },
+    {
+      "sorszam": 22,
+      "nev": "I. Tamás",
+      "elet": "? – 1224. november",
+      "ersekseg_kezdete": "1224",
+      "ersekseg_vege": "1224. november",
+      "megjegyzes": "Egri püspök"
+    },
+    {
+      "sorszam": 23,
+      "nev": "Róbert",
+      "elet": "? – Esztergom, 1239. november 2.",
+      "ersekseg_kezdete": "1243. július 7.",
+      "ersekseg_vege": "1252",
+      "megjegyzes": "Veszprémi püspök"
+    },
+    {
+      "sorszam": 24,
+      "nev": "Rátót Mátyás",
+      "elet": "1200 körül – Muhi, 1241. április 11.",
+      "ersekseg_kezdete": "1240. március 6.",
+      "ersekseg_vege": "1241. április 11.",
+      "megjegyzes": "Váci püspök, a muhi csatában esett el"
+    },
+    {
+      "sorszam": 25,
+      "nev": "Báncsa István",
+      "elet": "1205 körül – Róma, 1270. július 9.",
+      "ersekseg_kezdete": "1243. július 7.",
+      "ersekseg_vege": "1252",
+      "megjegyzes": "Az első magyar bíboros volt"
+    },
+    {
+      "sorszam": 26,
+      "nev": "II. Benedek",
+      "elet": "? – Esztergom, 1261. július 2.",
+      "ersekseg_kezdete": "1253",
+      "ersekseg_vege": "1261. július 2.",
+      "megjegyzes": ""
+    },
+    {
+      "sorszam": 27,
+      "nev": "Szentgróti Fülöp",
+      "elet": "1218 – 1272. december 18.",
+      "ersekseg_kezdete": "1262",
+      "ersekseg_vege": "1272. december 18.",
+      "megjegyzes": ""
+    },
+    {
+      "sorszam": 28,
+      "nev": "III. Benedek",
+      "elet": "? - 1276. november",
+      "ersekseg_kezdete": "1274. február 22.",
+      "ersekseg_vege": "1276. november",
+      "megjegyzes": "Budai prépost, csak a káptalan választja, pápai megerősítést nem kap"
+    },
+    {
+      "sorszam": 29,
+      "nev": "Kőszegi Péter",
+      "elet": "? – Veszprém, 1289. május",
+      "ersekseg_kezdete": "1277",
+      "ersekseg_vege": "1279",
+      "megjegyzes": ""
+    },
+    {
+      "sorszam": 30,
+      "nev": "Monoszló Lodomér",
+      "elet": "1235. - 1298. január",
+      "ersekseg_kezdete": "1279. június 1.",
+      "ersekseg_vege": "1298. január",
+      "megjegyzes": "1268 -tól váradi püspök (Ladomér, illetve Monoszló nembeli Lodomér néven is)"
+    },
+    {
+      "sorszam": 31,
+      "nev": "Bicskei Gergely",
+      "elet": "? – Anagni, 1303. szeptember 7.",
+      "ersekseg_kezdete": "1299. január 28.",
+      "ersekseg_vege": "1303. szeptember 7.",
+      "megjegyzes": "Székesfehérvári prépost, érseki kormányzó"
+    },
+    {
+      "sorszam": 32,
+      "nev": "Bői Mihály",
+      "elet": "? - Pozsony, 1304. szeptember",
+      "ersekseg_kezdete": "1303",
+      "ersekseg_vege": "1304",
+      "megjegyzes": "Zágrábi püspök"
+    },
+    {
+      "sorszam": 33,
+      "nev": "II. Tamás",
+      "elet": "? – Esztergom, 1321. január 5. után",
+      "ersekseg_kezdete": "1305",
+      "ersekseg_vege": "1321. január 5.",
+      "megjegyzes": ""
+    },
+    {
+      "sorszam": 34,
+      "nev": "Piast Boleszláv",
+      "elet": "1280 – 1328. november 17. és 24 között",
+      "ersekseg_kezdete": "1321",
+      "ersekseg_vege": "1328",
+      "megjegyzes": ""
+    },
+    {
+      "sorszam": 35,
+      "nev": "Dörögdi Miklós",
+      "elet": "Felsődörögd,? – Eger, 1361. június 15.",
+      "ersekseg_kezdete": "1329",
+      "ersekseg_vege": "1330",
+      "megjegyzes": "A káptalan érseknek választja, a széket elfoglalja, de útban a pápához rablók elfogják és fogvatartják, közben a pápa Telegdit választja érseknek."
+    },
+    {
+      "sorszam": 36,
+      "nev": "Telegdi Csanád",
+      "elet": "Mezőtelegd, 1280 körül –?, 1349. december",
+      "ersekseg_kezdete": "1330",
+      "ersekseg_vege": "1349",
+      "megjegyzes": ""
+    },
+    {
+      "sorszam": 37,
+      "nev": "Vásári Miklós",
+      "elet": "Vásári, 1300 körül, – 1358. május 12. vagy augusztus 19.",
+      "ersekseg_kezdete": "1350",
+      "ersekseg_vege": "1358",
+      "megjegyzes": ""
+    },
+    {
+      "sorszam": 38,
+      "nev": "Keszei Miklós",
+      "elet": "wd) (? – 1366. november",
+      "ersekseg_kezdete": "1358",
+      "ersekseg_vege": "1366",
+      "megjegyzes": ";;"
+    },
+    {
+      "sorszam": 39,
+      "nev": "Demeter",
+      "elet": "? – Esztergom, 1387. február 20.",
+      "ersekseg_kezdete": "1378. augusztus 16.",
+      "ersekseg_vege": "1387. február 20.",
+      "megjegyzes": "Bíboros, 1379-től apostoli kormányzó"
+    },
+    {
+      "sorszam": 40,
+      "nev": "Kanizsai János",
+      "elet": "1350 körül. – 1418. május 30.",
+      "ersekseg_kezdete": "1387",
+      "ersekseg_vege": "1418. május 30.",
+      "megjegyzes": ""
+    },
+    {
+      "sorszam": 41,
+      "nev": "Hohenlohe György",
+      "elet": "1350 körül. – 1423. augusztus 3.",
+      "ersekseg_kezdete": "1418",
+      "ersekseg_vege": "1420",
+      "megjegyzes": "Apostoli kormányzó"
+    },
+    {
+      "sorszam": 42,
+      "nev": "Borsnitz János",
+      "elet": "? – 1420. március 27.",
+      "ersekseg_kezdete": "1420",
+      "ersekseg_vege": "1420. március 27.",
+      "megjegyzes": "Ismert még Borsnitz János, illetve anyanyelvén Jan z Borsznic néven is"
+    },
+    {
+      "sorszam": 43,
+      "nev": "Hohenlohe György",
+      "elet": "1350 körül. – 1423. augusztus 3.",
+      "ersekseg_kezdete": "1420",
+      "ersekseg_vege": "1423. augusztus 3.",
+      "megjegyzes": "Kommendába kapta"
+    },
+    {
+      "sorszam": 44,
+      "nev": "Pálóci György",
+      "elet": "nem ismert – Esztergom, 1439. május 10.",
+      "ersekseg_kezdete": "1423 október",
+      "ersekseg_vege": "1439. május 10.",
+      "megjegyzes": "Prímás"
+    },
+    {
+      "sorszam": 45,
+      "nev": "Szécsi Dénes",
+      "elet": "Felsőlendva, 1410 körül – Esztergom, 1465. február 1.",
+      "ersekseg_kezdete": "1439. december 18.",
+      "ersekseg_vege": "1465. február 1.",
+      "megjegyzes": "Prímás, egri püspök (1439 – 1440), 1439. december 18-ától bíboros"
+    },
+    {
+      "sorszam": 46,
+      "nev": "Vitéz János",
+      "elet": "Zredna, 1408 körül – Esztergom, 1472. augusztus 9.",
+      "ersekseg_kezdete": "1465 február",
+      "ersekseg_vege": "1472. augusztus 9.",
+      "megjegyzes": "Várad püspöke is, 1472. április 2-ától Beckensloer János egri püspök felügyelete alatt"
+    },
+    {
+      "sorszam": 47,
+      "nev": "Beckensloer János",
+      "elet": "Wrocław, 1427. – Salzb urg, 1489. december 15.",
+      "ersekseg_kezdete": "1474 tavasz",
+      "ersekseg_vege": "1479",
+      "megjegyzes": "1476-ban az érsekség vagyonával együtt megszökik, és Mátyás ellen fordul: az esztergomi érseki címéről élete végéig nem mond le, de a tisztséget többé már nem töltheti be"
+    },
+    {
+      "sorszam": 48,
+      "nev": "Estei Hippolit",
+      "elet": "Ferrara, 1479. november 2. – Ferrara, 1520. szeptember 3.",
+      "ersekseg_kezdete": "1486. április 1.",
+      "ersekseg_vege": "1497. december 20.",
+      "megjegyzes": "Hatéves, volt, mikor Mátyás kinevezte, ezért a pápa 1486. június 6-án csak mint adminisztrátort erősítette meg - utóbb méltóságát pápai jóváhagyással elcserélte Bakócz Tamással az egri püspökségre"
+    },
+    {
+      "sorszam": 49,
+      "nev": "Bakócz Tamás",
+      "elet": "Erdőd, 1442 – Esztergom, 1521. június 15.",
+      "ersekseg_kezdete": "1497. december 20.",
+      "ersekseg_vege": "1521. június 16.",
+      "megjegyzes": "Egri püspök (1493 – 1497), 1500 -tól bíboros"
+    },
+    {
+      "sorszam": 50,
+      "nev": "Szatmári György",
+      "elet": "Kassa, 1457. – Buda, 1524. április 7.",
+      "ersekseg_kezdete": "1522 május",
+      "ersekseg_vege": "1524. április 7.",
+      "megjegyzes": "Veszprém (1499–1501), Várad (1501–1505) és Pécs püspöke, néhol Szakmáry György néven"
+    },
+    {
+      "sorszam": 51,
+      "nev": "Szalkai László",
+      "elet": "Mátészalka, 1475 – Mohács, 1526. augusztus 29.",
+      "ersekseg_kezdete": "1524. május 6.",
+      "ersekseg_vege": "1526. augusztus 29.",
+      "megjegyzes": "Egri püspök (1520 / 1523 – 1524)"
+    },
+    {
+      "sorszam": 52,
+      "nev": "Várdai Pá l",
+      "elet": "Kisvárda, 1483 – Pozsony, 1549. október 12.",
+      "ersekseg_kezdete": "1526 november",
+      "ersekseg_vege": "1549. október 12.",
+      "megjegyzes": "Egri püspök (1524 – 1526), 1543 és 1820 között az érseki székhely Nagyszombatban volt"
+    },
+    {
+      "sorszam": 53,
+      "nev": "Fráter György",
+      "elet": "Kamicsác, 1482. június 18. – Alvinc, 1551. december 17.",
+      "ersekseg_kezdete": "1551 augusztus",
+      "ersekseg_vege": "1551. december 17.",
+      "megjegyzes": "Bíboros"
+    },
+    {
+      "sorszam": 54,
+      "nev": "Oláh Miklós",
+      "elet": "Nagyszeben, 1493. január 10. – Pozsony, 1568. január 15.",
+      "ersekseg_kezdete": "1553. március 20.",
+      "ersekseg_vege": "1568. január 15.",
+      "megjegyzes": "Egri püspök (1548 – 1553)"
+    },
+    {
+      "sorszam": 55,
+      "nev": "Verancsics Antal",
+      "elet": "Šibenik, 1504. május 29. – Eperjes, 1573. június 15.",
+      "ersekseg_kezdete": "1569. október 17.",
+      "ersekseg_vege": "1573. június 15.",
+      "megjegyzes": "Egri püspök (1557 – 1569)"
+    },
+    {
+      "sorszam": 56,
+      "nev": "Fejérkövy István",
+      "elet": "Kóny, 1522 – Pozsony (?), 1596. november 20.",
+      "ersekseg_kezdete": "1596. július 17.",
+      "ersekseg_vege": "1596. november 20.",
+      "megjegyzes": "Még beiktatása előtt meghalt."
+    },
+    {
+      "sorszam": 57,
+      "nev": "Kutassy János",
+      "elet": "1545 körül – Nagyszombat, 1601. szeptember 16.",
+      "ersekseg_kezdete": "1597. január 29.",
+      "ersekseg_vege": "1601. szeptember 16.",
+      "megjegyzes": ""
+    },
+    {
+      "sorszam": 58,
+      "nev": "Forgách Ferenc",
+      "elet": "1560 – Szentkereszt, 1615. október 16.",
+      "ersekseg_kezdete": "1607. július 4.",
+      "ersekseg_vege": "1615. október 16.",
+      "megjegyzes": "Bíboros"
+    },
+    {
+      "sorszam": 59,
+      "nev": "Pázmány Péter",
+      "elet": "1570. október 4. – 1637. március 19.",
+      "ersekseg_kezdete": "1616. szeptember 28.",
+      "ersekseg_vege": "1637. március 19.",
+      "megjegyzes": ""
+    },
+    {
+      "sorszam": 60,
+      "nev": "Lósy Imre",
+      "elet": "1580 körül – 1642. november 7.",
+      "ersekseg_kezdete": "1637. május 14.",
+      "ersekseg_vege": "1642. november 7.",
+      "megjegyzes": "Egri püspök (1633 – 1637)"
+    },
+    {
+      "sorszam": 61,
+      "nev": "gróf Lippay György",
+      "elet": "1600. október 9. – 1666. január 30.",
+      "ersekseg_kezdete": "1642. november 19.",
+      "ersekseg_vege": "1666. január 30.",
+      "megjegyzes": "Egri püspök (1637 – 1642)"
+    },
+    {
+      "sorszam": 62,
+      "nev": "Szelepcsényi György",
+      "elet": "1595. április 24. – 1685. január 14.",
+      "ersekseg_kezdete": "1666. január 15.",
+      "ersekseg_vege": "1685. január 14.",
+      "megjegyzes": "Kalocsai érsek"
+    },
+    {
+      "sorszam": 63,
+      "nev": "Széchényi György",
+      "elet": "1603 – 1695. február 18.",
+      "ersekseg_kezdete": "1685. március 21.",
+      "ersekseg_vege": "1695. február 18.",
+      "megjegyzes": ""
+    },
+    {
+      "sorszam": 64,
+      "nev": "gróf Kollonich Lipót",
+      "elet": "1631. október 26. – 1707. január 20.",
+      "ersekseg_kezdete": "1695. július 14.",
+      "ersekseg_vege": "1707. január 20.",
+      "megjegyzes": "Győri püspök (1685 – 1695) és kalocsai érsek (1688 / 1689 – 1695), 1686 -tól bíboros"
+    },
+    {
+      "sorszam": 65,
+      "nev": "Keresztély Ágost szász-zeitzi herceg",
+      "elet": "1666. október 9. – 1725. augusztus 23.",
+      "ersekseg_kezdete": "1707. január 21.",
+      "ersekseg_vege": "1725. augusztus 23.",
+      "megjegyzes": "Győri püspök (1695 – 1725), 1706 -tól bíboros, hercegprímás"
+    },
+    {
+      "sorszam": 66,
+      "nev": "gróf Esterházy Imre",
+      "elet": "1663. november 5. – 1745. december 6.",
+      "ersekseg_kezdete": "1725. augusztus 31.",
+      "ersekseg_vege": "1745. december 6.",
+      "megjegyzes": "Veszprémi püspök (1723 – 1725), hercegprímás"
+    },
+    {
+      "sorszam": 67,
+      "nev": "gróf Csáky Miklós",
+      "elet": "1698. december 5. – 1757. május 31.",
+      "ersekseg_kezdete": "1751. július 30.",
+      "ersekseg_vege": "1757. május 31.",
+      "megjegyzes": "Kalocsai érsek, bíboros, hercegprímás"
+    },
+    {
+      "sorszam": 68,
+      "nev": "gróf Barkóczy Ferenc",
+      "elet": "1710. október 15. – 1765. június 18.",
+      "ersekseg_kezdete": "1761. május 13.",
+      "ersekseg_vege": "1765. június 18.",
+      "megjegyzes": "Egri püspök (1744 – 1761), hercegprímás"
+    },
+    {
+      "sorszam": 69,
+      "nev": "gróf Batthyány József",
+      "elet": "1727. január 30. – 1799. október 23.",
+      "ersekseg_kezdete": "1776. január 1.",
+      "ersekseg_vege": "1799. október 23.",
+      "megjegyzes": "Kalocsai érsek, bíboros, hercegprímás Mária Terézia 11 évig törvényellenesen várt a szék betöltésével"
+    },
+    {
+      "sorszam": 70,
+      "nev": "Habsburg–Estei Károly Ambrus főherceg",
+      "elet": "1785. november 2. – 1809. szeptember 2.",
+      "ersekseg_kezdete": "1808. január 8.",
+      "ersekseg_vege": "1809. szeptember 2.",
+      "megjegyzes": "Hercegprímás"
+    },
+    {
+      "sorszam": 71,
+      "nev": "Rudnay Sándor",
+      "elet": "1760. október 4. – 1831. szeptember 13.",
+      "ersekseg_kezdete": "1819. december",
+      "ersekseg_vege": "1831. szeptember 13.",
+      "megjegyzes": "Bíboros, hercegprímás"
+    },
+    {
+      "sorszam": 72,
+      "nev": "Kopácsy József",
+      "elet": "1775. május 30. – 1847. szeptember 18.",
+      "ersekseg_kezdete": "1838. december 15.",
+      "ersekseg_vege": "1847. szeptember 18.",
+      "megjegyzes": "Hercegprímás"
+    },
+    {
+      "sorszam": 73,
+      "nev": "Hám János",
+      "elet": "1781. január 5. – 1857. december 30.",
+      "ersekseg_kezdete": "1848. június",
+      "ersekseg_vege": "1849. július",
+      "megjegyzes": "Kinevezett érsek, de állását mégsem foglalta el"
+    },
+    {
+      "sorszam": 74,
+      "nev": "Scitovszky János",
+      "elet": "1785. november 1. – 1866. október 19.",
+      "ersekseg_kezdete": "1849. július 21.",
+      "ersekseg_vege": "1866. október 19.",
+      "megjegyzes": "Bíboros, hercegprímás"
+    },
+    {
+      "sorszam": 75,
+      "nev": "Simor János",
+      "elet": "1813. augusztus 23. – 1891. január 23.",
+      "ersekseg_kezdete": "1867. január 20.",
+      "ersekseg_vege": "1891. október 27.",
+      "megjegyzes": ""
+    },
+    {
+      "sorszam": 76,
+      "nev": "Vaszary Kolos",
+      "elet": "1832. február 12. – 1915. szeptember 3.",
+      "ersekseg_kezdete": "1891. október 27.",
+      "ersekseg_vege": "1912. december 31.",
+      "megjegyzes": ""
+    },
+    {
+      "sorszam": 77,
+      "nev": "Csernoch János",
+      "elet": "1852. június 18. – 1927. július 25.",
+      "ersekseg_kezdete": "1912. december 13.",
+      "ersekseg_vege": "1927. július 25.",
+      "megjegyzes": ""
+    },
+    {
+      "sorszam": 78,
+      "nev": "Serédi Jusztinián",
+      "elet": "1884. április 24. – 1945. március 29.",
+      "ersekseg_kezdete": "1927. november 30.",
+      "ersekseg_vege": "1945. március 29.",
+      "megjegyzes": "Bíboros, hercegprímás"
+    },
+    {
+      "sorszam": 79,
+      "nev": "tiszteletreméltó Mindszenty József",
+      "elet": "1892. március 29. – 1975. május 6.",
+      "ersekseg_kezdete": "1945. október 2.",
+      "ersekseg_vege": "1973. december 19.",
+      "megjegyzes": "Bíboros, hercegprímás"
+    },
+    {
+      "sorszam": 80,
+      "nev": "Lékai László",
+      "elet": "1910. március 12. – 1986. június 30.",
+      "ersekseg_kezdete": "1976. február 24.",
+      "ersekseg_vege": "1986. június 30.",
+      "megjegyzes": "Bíboros, prímás"
+    },
+    {
+      "sorszam": 81,
+      "nev": "Paskai László",
+      "elet": "1927. május 8. – 2015. augusztus 17.",
+      "ersekseg_kezdete": "1987. március 3.",
+      "ersekseg_vege": "2002. december 7.",
+      "megjegyzes": "Bíboros, prímás; Az Esztergom-Budapesti főegyházmegye létrejöttével vált esztergom-budapesti érsekké. 2002-ben lemondott"
+    },
+    {
+      "sorszam": 82,
+      "nev": "Erdő Péter",
+      "elet": "1952. június 25. –",
+      "ersekseg_kezdete": "2002. december 7.",
+      "ersekseg_vege": "hivatalban",
+      "megjegyzes": "Bíboros, prímás"
+    }
+  ],
+  "meta": {
+    "title": "Esztergomi érsekek listája - Free Download",
+    "description": "Az esztergomi (1993-tól esztergom-budapesti) érsekek listája 1001-től napjainkig sorszámmal, életadatokkal, az érseki hivatal kezdetével és végével, valamint megjegyzésekkel. Contains 82 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Esztergomi érsekek listája | ListBase",
+    "seo_description": "Download Esztergomi érsekek listája — 82 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 82 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Esztergomi_érsekek_listája"
+    ]
+  }
+}
