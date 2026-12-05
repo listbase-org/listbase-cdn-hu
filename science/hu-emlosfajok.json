@@ -1,0 +1,667 @@
+{
+  "id": "hu-emlosfajok",
+  "name": "Magyarország emlősfajai",
+  "title": "Magyarország emlősfajai",
+  "description": "Magyarországon előforduló emlősfajok listája magyar és tudományos névvel, családdal és renddel, valamint megjegyzéssel (pl. ritka bevándorló, betelepített faj).",
+  "category": "science",
+  "source": "https://hu.wikipedia.org/wiki/Magyarország_emlősfajainak_listája",
+  "source_url": "https://hu.wikipedia.org/wiki/Magyarország_emlősfajainak_listája",
+  "updated": "2026-12",
+  "record_count": 88,
+  "columns": [
+    {
+      "key": "nev",
+      "label": "Nev",
+      "type": "string"
+    },
+    {
+      "key": "tudomanyos_nev",
+      "label": "Tudomanyos Nev",
+      "type": "string"
+    },
+    {
+      "key": "csalad",
+      "label": "Csalad",
+      "type": "string"
+    },
+    {
+      "key": "rend",
+      "label": "Rend",
+      "type": "string"
+    },
+    {
+      "key": "megjegyzes",
+      "label": "Megjegyzes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nev": "keleti sün",
+      "tudomanyos_nev": "Erinaceus roumanicus",
+      "csalad": "sünfélék (Erinaceidae)",
+      "rend": "sünalakúak (Erinaceomorpha)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "mezei cickány",
+      "tudomanyos_nev": "Crocidura leucodon",
+      "csalad": "cickányfélék (Soricidae)",
+      "rend": "cickányalakúak (Soricomorpha)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "keleti cickány",
+      "tudomanyos_nev": "Crocidura suaveolens",
+      "csalad": "cickányfélék (Soricidae)",
+      "rend": "cickányalakúak (Soricomorpha)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "havasi cickány",
+      "tudomanyos_nev": "Sorex alpinus",
+      "csalad": "cickányfélék (Soricidae)",
+      "rend": "cickányalakúak (Soricomorpha)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "erdei cickány",
+      "tudomanyos_nev": "Sorex araneus",
+      "csalad": "cickányfélék (Soricidae)",
+      "rend": "cickányalakúak (Soricomorpha)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "törpecickány",
+      "tudomanyos_nev": "Sorex minutus",
+      "csalad": "cickányfélék (Soricidae)",
+      "rend": "cickányalakúak (Soricomorpha)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "Miller-vízicickány",
+      "tudomanyos_nev": "Neomys anomalus",
+      "csalad": "cickányfélék (Soricidae)",
+      "rend": "cickányalakúak (Soricomorpha)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "közönséges vízicickány",
+      "tudomanyos_nev": "Neomys fodiens",
+      "csalad": "cickányfélék (Soricidae)",
+      "rend": "cickányalakúak (Soricomorpha)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "közönséges vakond",
+      "tudomanyos_nev": "Talpa europaea",
+      "csalad": "Vakondfélék (Talpidae)",
+      "rend": "cickányalakúak (Soricomorpha)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "nagy patkósdenevér",
+      "tudomanyos_nev": "Rhinolophus ferrumequinum",
+      "csalad": "patkósdenevér-félék (Rhinolophidae)",
+      "rend": "denevérek (Chiroptera)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "kis patkósdenevér",
+      "tudomanyos_nev": "Rhinolophus hipposideros",
+      "csalad": "patkósdenevér-félék (Rhinolophidae)",
+      "rend": "denevérek (Chiroptera)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "kereknyergű patkósdenevér",
+      "tudomanyos_nev": "Rhinolophus euryale",
+      "csalad": "patkósdenevér-félék (Rhinolophidae)",
+      "rend": "denevérek (Chiroptera)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "északi késeidenevér",
+      "tudomanyos_nev": "Eptesicus nilssonii",
+      "csalad": "simaorrúdenevér-félék (Vespertilionidae)",
+      "rend": "denevérek (Chiroptera)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "közönséges késeidenevér",
+      "tudomanyos_nev": "Eptesicus serotinus",
+      "csalad": "simaorrúdenevér-félék (Vespertilionidae)",
+      "rend": "denevérek (Chiroptera)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "fehérszélű törpedenevér",
+      "tudomanyos_nev": "Pipistrellus kuhlii",
+      "csalad": "simaorrúdenevér-félék (Vespertilionidae)",
+      "rend": "denevérek (Chiroptera)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "durvavitorlájú törpedenevér",
+      "tudomanyos_nev": "Pipistrellus nathusii",
+      "csalad": "simaorrúdenevér-félék (Vespertilionidae)",
+      "rend": "denevérek (Chiroptera)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "közönséges törpedenevér",
+      "tudomanyos_nev": "Pipistrellus pipistrellus",
+      "csalad": "simaorrúdenevér-félék (Vespertilionidae)",
+      "rend": "denevérek (Chiroptera)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "szoprán törpedenevér",
+      "tudomanyos_nev": "Pipistrellus pygmaeus",
+      "csalad": "simaorrúdenevér-félék (Vespertilionidae)",
+      "rend": "denevérek (Chiroptera)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "óriás koraidenevér",
+      "tudomanyos_nev": "Nyctalus lasiopterus",
+      "csalad": "simaorrúdenevér-félék (Vespertilionidae)",
+      "rend": "denevérek (Chiroptera)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "szőröskarú koraidenevér",
+      "tudomanyos_nev": "Nyctalus leisleri",
+      "csalad": "simaorrúdenevér-félék (Vespertilionidae)",
+      "rend": "denevérek (Chiroptera)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "rőt koraidenevér",
+      "tudomanyos_nev": "Nyctalus noctula",
+      "csalad": "simaorrúdenevér-félék (Vespertilionidae)",
+      "rend": "denevérek (Chiroptera)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "nyugati piszedenevér",
+      "tudomanyos_nev": "Barbastella barbastellus",
+      "csalad": "simaorrúdenevér-félék (Vespertilionidae)",
+      "rend": "denevérek (Chiroptera)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "barna hosszúfülű-denevér",
+      "tudomanyos_nev": "Plecotus auritus",
+      "csalad": "simaorrúdenevér-félék (Vespertilionidae)",
+      "rend": "denevérek (Chiroptera)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "szürke hosszúfülű-denevér",
+      "tudomanyos_nev": "Plecotus austriacus",
+      "csalad": "simaorrúdenevér-félék (Vespertilionidae)",
+      "rend": "denevérek (Chiroptera)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "alpesi denevér",
+      "tudomanyos_nev": "Hypsugo savii",
+      "csalad": "simaorrúdenevér-félék (Vespertilionidae)",
+      "rend": "denevérek (Chiroptera)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "fehértorkú denevér",
+      "tudomanyos_nev": "Vespertilio murinus",
+      "csalad": "simaorrúdenevér-félék (Vespertilionidae)",
+      "rend": "denevérek (Chiroptera)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "nimfadenevér",
+      "tudomanyos_nev": "Myotis alcathoe",
+      "csalad": "simaorrúdenevér-félék (Vespertilionidae)",
+      "rend": "denevérek (Chiroptera)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "nagyfülű denevér",
+      "tudomanyos_nev": "Myotis bechsteinii",
+      "csalad": "simaorrúdenevér-félék (Vespertilionidae)",
+      "rend": "denevérek (Chiroptera)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "Brandt-denevér",
+      "tudomanyos_nev": "Myotis brandtii",
+      "csalad": "simaorrúdenevér-félék (Vespertilionidae)",
+      "rend": "denevérek (Chiroptera)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "tavi denevér",
+      "tudomanyos_nev": "Myotis dasycneme",
+      "csalad": "simaorrúdenevér-félék (Vespertilionidae)",
+      "rend": "denevérek (Chiroptera)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "vízi denevér",
+      "tudomanyos_nev": "Myotis daubentonii",
+      "csalad": "simaorrúdenevér-félék (Vespertilionidae)",
+      "rend": "denevérek (Chiroptera)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "csonkafülű denevér",
+      "tudomanyos_nev": "Myotis emarginatus",
+      "csalad": "simaorrúdenevér-félék (Vespertilionidae)",
+      "rend": "denevérek (Chiroptera)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "közönséges denevér",
+      "tudomanyos_nev": "Myotis myotis",
+      "csalad": "simaorrúdenevér-félék (Vespertilionidae)",
+      "rend": "denevérek (Chiroptera)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "bajuszos denevér",
+      "tudomanyos_nev": "Myotis mystacinus",
+      "csalad": "simaorrúdenevér-félék (Vespertilionidae)",
+      "rend": "denevérek (Chiroptera)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "horgasszőrű denevér",
+      "tudomanyos_nev": "Myotis nattereri",
+      "csalad": "simaorrúdenevér-félék (Vespertilionidae)",
+      "rend": "denevérek (Chiroptera)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "hegyesorrú denevér",
+      "tudomanyos_nev": "Myotis blythii",
+      "csalad": "simaorrúdenevér-félék (Vespertilionidae)",
+      "rend": "denevérek (Chiroptera)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "hosszúszárnyú denevér",
+      "tudomanyos_nev": "Miniopterus schreibersii",
+      "csalad": "simaorrúdenevér-félék (Vespertilionidae)",
+      "rend": "denevérek (Chiroptera)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "mezei nyúl",
+      "tudomanyos_nev": "Lepus europaeus",
+      "csalad": "nyúlfélék (Leporidae)",
+      "rend": "nyúlalakúak (Lagomorpha)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "üregi nyúl",
+      "tudomanyos_nev": "Oryctolagus cuniculus",
+      "csalad": "nyúlfélék (Leporidae)",
+      "rend": "nyúlalakúak (Lagomorpha)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "európai mókus",
+      "tudomanyos_nev": "Sciurus vulgaris",
+      "csalad": "mókusfélék (Sciuridae)",
+      "rend": "rágcsálók (Rodentia)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "közönséges ürge",
+      "tudomanyos_nev": "Spermophilus citellus",
+      "csalad": "mókusfélék (Sciuridae)",
+      "rend": "rágcsálók (Rodentia)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "erdei pele",
+      "tudomanyos_nev": "Dryomys nitedula",
+      "csalad": "Pelefélék (Gliridae)",
+      "rend": "rágcsálók (Rodentia)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "mogyorós pele",
+      "tudomanyos_nev": "Muscardinus avellanarius",
+      "csalad": "Pelefélék (Gliridae)",
+      "rend": "rágcsálók (Rodentia)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "nagy pele",
+      "tudomanyos_nev": "Glis glis",
+      "csalad": "Pelefélék (Gliridae)",
+      "rend": "rágcsálók (Rodentia)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "eurázsiai hód",
+      "tudomanyos_nev": "Castor fiber",
+      "csalad": "hódfélék (Castoridae)",
+      "rend": "rágcsálók (Rodentia)",
+      "megjegyzes": "korábban kipusztult, újratelepítették"
+    },
+    {
+      "nev": "csíkos szöcskeegér",
+      "tudomanyos_nev": "Sicista subtilis",
+      "csalad": "ugróegérfélék (Dipodidae)",
+      "rend": "rágcsálók (Rodentia)",
+      "megjegyzes": "rendkívül ritka, fokozottan védett"
+    },
+    {
+      "nev": "nyugati földikutya",
+      "tudomanyos_nev": "Spalax leucodon",
+      "csalad": "földikutyafélék (Spalacidae)",
+      "rend": "rágcsálók (Rodentia)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "csalitjáró pocok",
+      "tudomanyos_nev": "Microtus agrestis",
+      "csalad": "hörcsögfélék (Cricetidae)",
+      "rend": "rágcsálók (Rodentia)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "mezei pocok",
+      "tudomanyos_nev": "Microtus arvalis",
+      "csalad": "hörcsögfélék (Cricetidae)",
+      "rend": "rágcsálók (Rodentia)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "északi pocok",
+      "tudomanyos_nev": "Microtus oeconomus",
+      "csalad": "hörcsögfélék (Cricetidae)",
+      "rend": "rágcsálók (Rodentia)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "közönséges földipocok",
+      "tudomanyos_nev": "Microtus subterraneus",
+      "csalad": "hörcsögfélék (Cricetidae)",
+      "rend": "rágcsálók (Rodentia)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "közönséges kószapocok",
+      "tudomanyos_nev": "Arvicola amphibius",
+      "csalad": "hörcsögfélék (Cricetidae)",
+      "rend": "rágcsálók (Rodentia)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "vöröshátú erdeipocok",
+      "tudomanyos_nev": "Myodes glareolus",
+      "csalad": "hörcsögfélék (Cricetidae)",
+      "rend": "rágcsálók (Rodentia)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "pézsmapocok",
+      "tudomanyos_nev": "Ondatra zibethicus",
+      "csalad": "hörcsögfélék (Cricetidae)",
+      "rend": "rágcsálók (Rodentia)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "mezei hörcsög",
+      "tudomanyos_nev": "Cricetus cricetus",
+      "csalad": "hörcsögfélék (Cricetidae)",
+      "rend": "rágcsálók (Rodentia)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "pirókegér",
+      "tudomanyos_nev": "Apodemus agrarius",
+      "csalad": "egérfélék (Muridae)",
+      "rend": "rágcsálók (Rodentia)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "sárganyakú erdeiegér",
+      "tudomanyos_nev": "Apodemus flavicollis",
+      "csalad": "egérfélék (Muridae)",
+      "rend": "rágcsálók (Rodentia)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "erdei egér",
+      "tudomanyos_nev": "Apodemus sylvaticus",
+      "csalad": "egérfélék (Muridae)",
+      "rend": "rágcsálók (Rodentia)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "kislábú erdeiegér",
+      "tudomanyos_nev": "Apodemus uralensis",
+      "csalad": "egérfélék (Muridae)",
+      "rend": "rágcsálók (Rodentia)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "törpeegér",
+      "tudomanyos_nev": "Micromys minutus",
+      "csalad": "egérfélék (Muridae)",
+      "rend": "rágcsálók (Rodentia)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "házi egér",
+      "tudomanyos_nev": "Mus musculus",
+      "csalad": "egérfélék (Muridae)",
+      "rend": "rágcsálók (Rodentia)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "güzüegér",
+      "tudomanyos_nev": "Mus spicilegus",
+      "csalad": "egérfélék (Muridae)",
+      "rend": "rágcsálók (Rodentia)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "vándorpatkány",
+      "tudomanyos_nev": "Rattus norvegicus",
+      "csalad": "egérfélék (Muridae)",
+      "rend": "rágcsálók (Rodentia)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "házi patkány",
+      "tudomanyos_nev": "Rattus rattus",
+      "csalad": "egérfélék (Muridae)",
+      "rend": "rágcsálók (Rodentia)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "ember",
+      "tudomanyos_nev": "Homo sapiens",
+      "csalad": "emberfélék (Hominidae)",
+      "rend": "főemlősök (Primata)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "vadmacska",
+      "tudomanyos_nev": "Felis silvestris",
+      "csalad": "macskafélék (Felidae)",
+      "rend": "ragadozók (Carnivora)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "eurázsiai hiúz",
+      "tudomanyos_nev": "Lynx lynx",
+      "csalad": "macskafélék (Felidae)",
+      "rend": "ragadozók (Carnivora)",
+      "megjegyzes": "korábban kipusztult, de újabban ismét megtelepült"
+    },
+    {
+      "nev": "vörös róka",
+      "tudomanyos_nev": "Vulpes vulpes",
+      "csalad": "kutyafélék (Canidae)",
+      "rend": "ragadozók (Carnivora)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "aranysakál",
+      "tudomanyos_nev": "Canis aureus",
+      "csalad": "kutyafélék (Canidae)",
+      "rend": "ragadozók (Carnivora)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "farkas",
+      "tudomanyos_nev": "Canis lupus",
+      "csalad": "kutyafélék (Canidae)",
+      "rend": "ragadozók (Carnivora)",
+      "megjegyzes": "korábban kipusztult, de újabban ismét megtelepült"
+    },
+    {
+      "nev": "nyestkutya",
+      "tudomanyos_nev": "Nyctereutes procyonoides",
+      "csalad": "kutyafélék (Canidae)",
+      "rend": "ragadozók (Carnivora)",
+      "megjegyzes": "újabban jelent meg"
+    },
+    {
+      "nev": "barna medve",
+      "tudomanyos_nev": "Ursus arctos",
+      "csalad": "medvefélék (Ursidae)",
+      "rend": "ragadozók (Carnivora)",
+      "megjegyzes": "rendkívül ritka bevándorló"
+    },
+    {
+      "nev": "hermelin",
+      "tudomanyos_nev": "Mustela erminea",
+      "csalad": "menyétfélék (Mustelidae)",
+      "rend": "ragadozók (Carnivora)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "molnárgörény",
+      "tudomanyos_nev": "Mustela eversmanni",
+      "csalad": "menyétfélék (Mustelidae)",
+      "rend": "ragadozók (Carnivora)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "menyét",
+      "tudomanyos_nev": "Mustela nivalis",
+      "csalad": "menyétfélék (Mustelidae)",
+      "rend": "ragadozók (Carnivora)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "közönséges görény",
+      "tudomanyos_nev": "Mustela putorius",
+      "csalad": "menyétfélék (Mustelidae)",
+      "rend": "ragadozók (Carnivora)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "nyest",
+      "tudomanyos_nev": "Martes foina",
+      "csalad": "menyétfélék (Mustelidae)",
+      "rend": "ragadozók (Carnivora)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "nyuszt",
+      "tudomanyos_nev": "Martes martes",
+      "csalad": "menyétfélék (Mustelidae)",
+      "rend": "ragadozók (Carnivora)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "borz",
+      "tudomanyos_nev": "Meles meles",
+      "csalad": "menyétfélék (Mustelidae)",
+      "rend": "ragadozók (Carnivora)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "európai vidra",
+      "tudomanyos_nev": "Lutra lutra",
+      "csalad": "menyétfélék (Mustelidae)",
+      "rend": "ragadozók (Carnivora)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "mosómedve",
+      "tudomanyos_nev": "Procyon lotor",
+      "csalad": "Mosómedvefélék (Procyonidae)",
+      "rend": "ragadozók (Carnivora)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "vaddisznó",
+      "tudomanyos_nev": "Sus scrofa",
+      "csalad": "disznófélék (Suidae)",
+      "rend": "párosujjú patások (Artiodactyla)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "európai őz",
+      "tudomanyos_nev": "Capreolus capreolus",
+      "csalad": "Szarvasfélék (Cervidae)",
+      "rend": "párosujjú patások (Artiodactyla)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "jávorszarvas",
+      "tudomanyos_nev": "Alces alces",
+      "csalad": "Szarvasfélék (Cervidae)",
+      "rend": "párosujjú patások (Artiodactyla)",
+      "megjegyzes": "rendkívül ritka bevándorló"
+    },
+    {
+      "nev": "gímszarvas",
+      "tudomanyos_nev": "Cervus elaphus",
+      "csalad": "Szarvasfélék (Cervidae)",
+      "rend": "párosujjú patások (Artiodactyla)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "európai dámvad",
+      "tudomanyos_nev": "Dama dama",
+      "csalad": "Szarvasfélék (Cervidae)",
+      "rend": "párosujjú patások (Artiodactyla)",
+      "megjegyzes": ""
+    },
+    {
+      "nev": "zerge",
+      "tudomanyos_nev": "Rupicapra rupicapra",
+      "csalad": "tülkösszarvúak (Bovidae)",
+      "rend": "párosujjú patások (Artiodactyla)",
+      "megjegyzes": "rendkívül ritka bevándorló"
+    },
+    {
+      "nev": "muflon",
+      "tudomanyos_nev": "Ovis aries",
+      "csalad": "tülkösszarvúak (Bovidae)",
+      "rend": "párosujjú patások (Artiodactyla)",
+      "megjegyzes": "betelepített faj"
+    }
+  ],
+  "meta": {
+    "title": "Magyarország emlősfajai - Free Download",
+    "description": "Magyarországon előforduló emlősfajok listája magyar és tudományos névvel, családdal és renddel, valamint megjegyzéssel (pl. ritka bevándorló, betelepített faj). Contains 88 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Magyarország emlősfajai | ListBase",
+    "seo_description": "Download Magyarország emlősfajai — 88 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 88 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Magyarország_emlősfajainak_listája"
+    ]
+  }
+}

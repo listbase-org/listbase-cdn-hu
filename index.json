@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-05T02:19:05.176Z",
-  "total_datasets": 596,
-  "total_records": 280882,
+  "generated": "2026-12-05T02:19:13.648Z",
+  "total_datasets": 597,
+  "total_records": 280970,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "society",
@@ -15971,6 +15971,32 @@
         "xlsx": {
           "name": "hu-csillagvizsgalok_HU.xlsx",
           "size": 9464
+        }
+      }
+    },
+    {
+      "id": "hu-emlosfajok",
+      "name": "Magyarország emlősfajai",
+      "category": "science",
+      "record_count": 88,
+      "columns": [
+        "nev",
+        "tudomanyos_nev",
+        "csalad",
+        "rend",
+        "megjegyzes"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Magyarország_emlősfajainak_listája",
+      "updated": "2026-12",
+      "size": 20287,
+      "files": {
+        "csv": {
+          "name": "hu-emlosfajok_HU.csv",
+          "size": 9444
+        },
+        "xlsx": {
+          "name": "hu-emlosfajok_HU.xlsx",
+          "size": 10638
         }
       }
     },
