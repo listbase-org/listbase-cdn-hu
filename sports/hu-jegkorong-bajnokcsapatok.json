@@ -1,0 +1,784 @@
+{
+  "id": "hu-jegkorong-bajnokcsapatok",
+  "name": "Magyar jégkorong-bajnokcsapatok (férfi és női)",
+  "title": "Magyar jégkorong-bajnokcsapatok (férfi és női)",
+  "description": "A magyar férfi (1937-től) és női (1994-től) jégkorong-bajnokság bajnokai és ezüstérmesei szezononként.",
+  "category": "sports",
+  "source": "https://hu.wikipedia.org/wiki/Magyar_jégkorong-bajnokcsapatok",
+  "source_url": "https://hu.wikipedia.org/wiki/Magyar_jégkorong-bajnokcsapatok",
+  "updated": "2026-12",
+  "record_count": 123,
+  "columns": [
+    {
+      "key": "szezon",
+      "label": "Szezon",
+      "type": "number"
+    },
+    {
+      "key": "bajnoksag",
+      "label": "Bajnoksag",
+      "type": "string"
+    },
+    {
+      "key": "bajnok",
+      "label": "Bajnok",
+      "type": "string"
+    },
+    {
+      "key": "ezustermes",
+      "label": "Ezustermes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "szezon": "1937",
+      "bajnoksag": "férfi",
+      "bajnok": "Budapesti Korcsolyázó Egylet",
+      "ezustermes": "Budapesti Budai TE"
+    },
+    {
+      "szezon": "1938",
+      "bajnoksag": "férfi",
+      "bajnok": "Budapesti Korcsolyázó Egylet",
+      "ezustermes": "Budapesti Budai TE"
+    },
+    {
+      "szezon": "1939",
+      "bajnoksag": "férfi",
+      "bajnok": "Budapesti Korcsolyázó Egylet",
+      "ezustermes": "Budapesti Budai TE"
+    },
+    {
+      "szezon": "1940",
+      "bajnoksag": "férfi",
+      "bajnok": "Budapesti Korcsolyázó Egylet",
+      "ezustermes": "Kassai AC"
+    },
+    {
+      "szezon": "1941",
+      "bajnoksag": "férfi",
+      "bajnok": "Budapesti Budai TE",
+      "ezustermes": "Kolozsvári KE"
+    },
+    {
+      "szezon": "1942",
+      "bajnoksag": "férfi",
+      "bajnok": "Budapesti Korcsolyázó Egylet",
+      "ezustermes": "Budapesti Budai TE"
+    },
+    {
+      "szezon": "1943",
+      "bajnoksag": "férfi",
+      "bajnok": "Budapesti Budai TE",
+      "ezustermes": "Marosvásárhelyi SE"
+    },
+    {
+      "szezon": "1944",
+      "bajnoksag": "férfi",
+      "bajnok": "Budapesti Korcsolyázó Egylet",
+      "ezustermes": ""
+    },
+    {
+      "szezon": "1945",
+      "bajnoksag": "férfi",
+      "bajnok": "Nem rendezték meg",
+      "ezustermes": ""
+    },
+    {
+      "szezon": "1946",
+      "bajnoksag": "férfi",
+      "bajnok": "Budapesti Korcsolyázó Egylet",
+      "ezustermes": "Ferencvárosi TC"
+    },
+    {
+      "szezon": "1947",
+      "bajnoksag": "férfi",
+      "bajnok": "MTK",
+      "ezustermes": "Ferencvárosi TC"
+    },
+    {
+      "szezon": "1948",
+      "bajnoksag": "férfi",
+      "bajnok": "MTK",
+      "ezustermes": "Ferencvárosi TC"
+    },
+    {
+      "szezon": "1949",
+      "bajnoksag": "férfi",
+      "bajnok": "MTK",
+      "ezustermes": "Ferencvárosi TC"
+    },
+    {
+      "szezon": "1950",
+      "bajnoksag": "férfi",
+      "bajnok": "Meteor Mallerd",
+      "ezustermes": "Textiles"
+    },
+    {
+      "szezon": "1951",
+      "bajnoksag": "férfi",
+      "bajnok": "Budapesti Kinizsi",
+      "ezustermes": "Budapesti Vörös Meteor"
+    },
+    {
+      "szezon": "1952",
+      "bajnoksag": "férfi",
+      "bajnok": "Budapesti Vörös Meteor",
+      "ezustermes": "Postás Közhír"
+    },
+    {
+      "szezon": "1953",
+      "bajnoksag": "férfi",
+      "bajnok": "Budapesti Postás",
+      "ezustermes": "Budapesti Kinizsi"
+    },
+    {
+      "szezon": "1954",
+      "bajnoksag": "férfi",
+      "bajnok": "Budapesti Postás",
+      "ezustermes": "Budapesti Vörös Meteor"
+    },
+    {
+      "szezon": "1955",
+      "bajnoksag": "férfi",
+      "bajnok": "Budapesti Kinizsi",
+      "ezustermes": "Budapesti Postás"
+    },
+    {
+      "szezon": "1956",
+      "bajnoksag": "férfi",
+      "bajnok": "Budapesti Kinizsi",
+      "ezustermes": "Budapesti Vörös Meteor"
+    },
+    {
+      "szezon": "1957",
+      "bajnoksag": "férfi",
+      "bajnok": "Budapesti Meteor",
+      "ezustermes": "BVSC"
+    },
+    {
+      "szezon": "1958",
+      "bajnoksag": "férfi",
+      "bajnok": "Újpesti Dózsa",
+      "ezustermes": "Budapesti Vörös Meteor"
+    },
+    {
+      "szezon": "1959",
+      "bajnoksag": "férfi",
+      "bajnok": "Budapesti Vörös Meteor",
+      "ezustermes": "Ferencvárosi TC"
+    },
+    {
+      "szezon": "1960",
+      "bajnoksag": "férfi",
+      "bajnok": "Újpesti Dózsa",
+      "ezustermes": "Budapesti Vörös Meteor"
+    },
+    {
+      "szezon": "1961",
+      "bajnoksag": "férfi",
+      "bajnok": "Ferencvárosi TC",
+      "ezustermes": "Budapesti Vörös Meteor"
+    },
+    {
+      "szezon": "1962",
+      "bajnoksag": "férfi",
+      "bajnok": "Ferencvárosi TC",
+      "ezustermes": "Újpesti Dózsa"
+    },
+    {
+      "szezon": "1963",
+      "bajnoksag": "férfi",
+      "bajnok": "Budapesti Vörös Meteor",
+      "ezustermes": "Újpesti Dózsa"
+    },
+    {
+      "szezon": "1964",
+      "bajnoksag": "férfi",
+      "bajnok": "Ferencvárosi TC",
+      "ezustermes": "BVSC"
+    },
+    {
+      "szezon": "1965",
+      "bajnoksag": "férfi",
+      "bajnok": "Újpesti Dózsa",
+      "ezustermes": "BVSC"
+    },
+    {
+      "szezon": "1966",
+      "bajnoksag": "férfi",
+      "bajnok": "Újpesti Dózsa",
+      "ezustermes": "Ferencvárosi TC"
+    },
+    {
+      "szezon": "1967",
+      "bajnoksag": "férfi",
+      "bajnok": "Ferencvárosi TC",
+      "ezustermes": "BVSC"
+    },
+    {
+      "szezon": "1968",
+      "bajnoksag": "férfi",
+      "bajnok": "Újpesti Dózsa",
+      "ezustermes": "Ferencvárosi TC"
+    },
+    {
+      "szezon": "1969",
+      "bajnoksag": "férfi",
+      "bajnok": "Újpesti Dózsa",
+      "ezustermes": "BVSC"
+    },
+    {
+      "szezon": "1970",
+      "bajnoksag": "férfi",
+      "bajnok": "Újpesti Dózsa",
+      "ezustermes": "Ferencvárosi TC"
+    },
+    {
+      "szezon": "1971",
+      "bajnoksag": "férfi",
+      "bajnok": "Ferencvárosi TC",
+      "ezustermes": "Újpesti Dózsa"
+    },
+    {
+      "szezon": "1972",
+      "bajnoksag": "férfi",
+      "bajnok": "Ferencvárosi TC",
+      "ezustermes": "Újpesti Dózsa"
+    },
+    {
+      "szezon": "1973",
+      "bajnoksag": "férfi",
+      "bajnok": "Ferencvárosi TC",
+      "ezustermes": "Újpesti Dózsa"
+    },
+    {
+      "szezon": "1974",
+      "bajnoksag": "férfi",
+      "bajnok": "Ferencvárosi TC",
+      "ezustermes": "Újpesti Dózsa"
+    },
+    {
+      "szezon": "1975",
+      "bajnoksag": "férfi",
+      "bajnok": "Ferencvárosi TC",
+      "ezustermes": "Újpesti Dózsa"
+    },
+    {
+      "szezon": "1976",
+      "bajnoksag": "férfi",
+      "bajnok": "Ferencvárosi TC",
+      "ezustermes": "Újpest Dózsa"
+    },
+    {
+      "szezon": "1977",
+      "bajnoksag": "férfi",
+      "bajnok": "Ferencvárosi TC",
+      "ezustermes": "Újpesti Dózsa"
+    },
+    {
+      "szezon": "1978",
+      "bajnoksag": "férfi",
+      "bajnok": "Ferencvárosi TC",
+      "ezustermes": "Újpesti Dózsa"
+    },
+    {
+      "szezon": "1979",
+      "bajnoksag": "férfi",
+      "bajnok": "Ferencvárosi TC",
+      "ezustermes": "Újpesti Dózsa"
+    },
+    {
+      "szezon": "1980",
+      "bajnoksag": "férfi",
+      "bajnok": "Ferencvárosi TC",
+      "ezustermes": "Újpesti Dózsa"
+    },
+    {
+      "szezon": "1981",
+      "bajnoksag": "férfi",
+      "bajnok": "Székesfehérvári Volán",
+      "ezustermes": "Újpesti Dózsa"
+    },
+    {
+      "szezon": "1982",
+      "bajnoksag": "férfi",
+      "bajnok": "Újpesti Dózsa",
+      "ezustermes": "Ferencvárosi TC"
+    },
+    {
+      "szezon": "1983",
+      "bajnoksag": "férfi",
+      "bajnok": "Újpesti Dózsa",
+      "ezustermes": "Ferencvárosi TC"
+    },
+    {
+      "szezon": "1984",
+      "bajnoksag": "férfi",
+      "bajnok": "Ferencvárosi TC",
+      "ezustermes": "Újpesti Dózsa"
+    },
+    {
+      "szezon": "1985",
+      "bajnoksag": "férfi",
+      "bajnok": "Újpesti Dózsa",
+      "ezustermes": "Ferencvárosi TC"
+    },
+    {
+      "szezon": "1986",
+      "bajnoksag": "férfi",
+      "bajnok": "Újpesti Dózsa",
+      "ezustermes": "Ferencvárosi TC"
+    },
+    {
+      "szezon": "1987",
+      "bajnoksag": "férfi",
+      "bajnok": "Újpesti Dózsa",
+      "ezustermes": "Ferencvárosi TC"
+    },
+    {
+      "szezon": "1988",
+      "bajnoksag": "férfi",
+      "bajnok": "Újpesti Dózsa",
+      "ezustermes": "Ferencvárosi TC"
+    },
+    {
+      "szezon": "1989",
+      "bajnoksag": "férfi",
+      "bajnok": "Ferencvárosi TC",
+      "ezustermes": "Újpesti Dózsa"
+    },
+    {
+      "szezon": "1990",
+      "bajnoksag": "férfi",
+      "bajnok": "Jászberényi Lehel",
+      "ezustermes": "Ferencvárosi TC"
+    },
+    {
+      "szezon": "1991",
+      "bajnoksag": "férfi",
+      "bajnok": "Ferencvárosi TC",
+      "ezustermes": "Generál Lehel"
+    },
+    {
+      "szezon": "1992",
+      "bajnoksag": "férfi",
+      "bajnok": "Ferencvárosi TC",
+      "ezustermes": "Újpesti TE"
+    },
+    {
+      "szezon": "1993",
+      "bajnoksag": "férfi",
+      "bajnok": "Ferencvárosi TC",
+      "ezustermes": "Lehel HC"
+    },
+    {
+      "szezon": "1994",
+      "bajnoksag": "férfi",
+      "bajnok": "Ferencvárosi TC",
+      "ezustermes": "Alba Volán"
+    },
+    {
+      "szezon": "1995",
+      "bajnoksag": "férfi",
+      "bajnok": "Ferencvárosi TC",
+      "ezustermes": "Alba Volán"
+    },
+    {
+      "szezon": "1996",
+      "bajnoksag": "férfi",
+      "bajnok": "Dunaferr SE",
+      "ezustermes": "Ferencvárosi TC"
+    },
+    {
+      "szezon": "1997",
+      "bajnoksag": "férfi",
+      "bajnok": "Ferencvárosi TC",
+      "ezustermes": "Dunaferr SE"
+    },
+    {
+      "szezon": "1998",
+      "bajnoksag": "férfi",
+      "bajnok": "Dunaferr SE",
+      "ezustermes": "Alba Volán - Riceland"
+    },
+    {
+      "szezon": "1999",
+      "bajnoksag": "férfi",
+      "bajnok": "Alba Volán - Riceland",
+      "ezustermes": "Dunaferr SE"
+    },
+    {
+      "szezon": "2000",
+      "bajnoksag": "férfi",
+      "bajnok": "Dunaferr SE",
+      "ezustermes": "Ferencvárosi TC"
+    },
+    {
+      "szezon": "2001",
+      "bajnoksag": "férfi",
+      "bajnok": "Alba Volán - Fevita",
+      "ezustermes": "Dunaferr SE"
+    },
+    {
+      "szezon": "2002",
+      "bajnoksag": "férfi",
+      "bajnok": "Dunaferr SE",
+      "ezustermes": "Alba Volán - Fevita"
+    },
+    {
+      "szezon": "2003",
+      "bajnoksag": "férfi",
+      "bajnok": "Alba Volán - Fevita",
+      "ezustermes": "Dunaferr SE"
+    },
+    {
+      "szezon": "2004",
+      "bajnoksag": "férfi",
+      "bajnok": "Alba Volán - Fevita",
+      "ezustermes": "Dunaújvárosi AC"
+    },
+    {
+      "szezon": "2005",
+      "bajnoksag": "férfi",
+      "bajnok": "Alba Volán - Fevita",
+      "ezustermes": "Dunaújvárosi AC"
+    },
+    {
+      "szezon": "2006",
+      "bajnoksag": "férfi",
+      "bajnok": "Alba Volán - Fevita",
+      "ezustermes": "Újpesti TE"
+    },
+    {
+      "szezon": "2007",
+      "bajnoksag": "férfi",
+      "bajnok": "Alba Volán - Fevita",
+      "ezustermes": "Dunaújvárosi Acélbikák"
+    },
+    {
+      "szezon": "2008",
+      "bajnoksag": "férfi",
+      "bajnok": "Alba Volán SC",
+      "ezustermes": "HC Csíkszereda"
+    },
+    {
+      "szezon": "2009",
+      "bajnoksag": "férfi",
+      "bajnok": "Alba Volán SC",
+      "ezustermes": "Újpesti TE"
+    },
+    {
+      "szezon": "2010",
+      "bajnoksag": "férfi",
+      "bajnok": "Sapa Fehérvár AV 19",
+      "ezustermes": "Dunaújvárosi Acélbikák"
+    },
+    {
+      "szezon": "2011",
+      "bajnoksag": "férfi",
+      "bajnok": "Sapa Fehérvár AV 19",
+      "ezustermes": "Dunaújvárosi Acélbikák"
+    },
+    {
+      "szezon": "2012",
+      "bajnoksag": "férfi",
+      "bajnok": "Sapa Fehérvár AV 19",
+      "ezustermes": "Miskolci Jegesmedve Jégkorong Sport Egyesület"
+    },
+    {
+      "szezon": "2013",
+      "bajnoksag": "férfi",
+      "bajnok": "Dunaújvárosi Acélbikák",
+      "ezustermes": "Miskolci Jegesmedve Jégkorong Sport Egyesület"
+    },
+    {
+      "szezon": "2014",
+      "bajnoksag": "férfi",
+      "bajnok": "Dunaújvárosi Acélbikák",
+      "ezustermes": "Miskolci Jegesmedve Jégkorong Sport Egyesület"
+    },
+    {
+      "szezon": "2015",
+      "bajnoksag": "férfi",
+      "bajnok": "Miskolci Jegesmedve Jégkorong Sport Egyesület",
+      "ezustermes": "Dunaújvárosi Acélbikák"
+    },
+    {
+      "szezon": "2016",
+      "bajnoksag": "férfi",
+      "bajnok": "DVTK Jegesmedvék",
+      "ezustermes": "MAC Budapest"
+    },
+    {
+      "szezon": "2017",
+      "bajnoksag": "férfi",
+      "bajnok": "DVTK Jegesmedvék",
+      "ezustermes": "MAC Budapest"
+    },
+    {
+      "szezon": "2018",
+      "bajnoksag": "férfi",
+      "bajnok": "MAC Budapest",
+      "ezustermes": "DVTK Jegesmedvék"
+    },
+    {
+      "szezon": "2019",
+      "bajnoksag": "férfi",
+      "bajnok": "FTC-Telekom",
+      "ezustermes": "Újpesti TE"
+    },
+    {
+      "szezon": "2020",
+      "bajnoksag": "férfi",
+      "bajnok": "FTC-Telekom",
+      "ezustermes": "Újpesti TE"
+    },
+    {
+      "szezon": "2021",
+      "bajnoksag": "férfi",
+      "bajnok": "FTC-Telekom",
+      "ezustermes": "Debreceni EAC"
+    },
+    {
+      "szezon": "2022",
+      "bajnoksag": "férfi",
+      "bajnok": "FTC-Telekom",
+      "ezustermes": "Debreceni EAC"
+    },
+    {
+      "szezon": "2023",
+      "bajnoksag": "férfi",
+      "bajnok": "FTC-Telekom",
+      "ezustermes": "Budapest Jégkorong Akadémia"
+    },
+    {
+      "szezon": "2024",
+      "bajnoksag": "férfi",
+      "bajnok": "FTC-Telekom",
+      "ezustermes": "Budapest Jégkorong Akadémia"
+    },
+    {
+      "szezon": "2025",
+      "bajnoksag": "férfi",
+      "bajnok": "Budapest Jégkorong Akadémia",
+      "ezustermes": "Debreceni EAC"
+    },
+    {
+      "szezon": "2026",
+      "bajnoksag": "férfi",
+      "bajnok": "Budapest Jégkorong Akadémia",
+      "ezustermes": "Debreceni EAC"
+    },
+    {
+      "szezon": "1994",
+      "bajnoksag": "női",
+      "bajnok": "Lombardi Marilyn HC",
+      "ezustermes": "Burger King"
+    },
+    {
+      "szezon": "1995",
+      "bajnoksag": "női",
+      "bajnok": "Marilyn HC",
+      "ezustermes": "Amazonok"
+    },
+    {
+      "szezon": "1996",
+      "bajnoksag": "női",
+      "bajnok": "Marilyn HC",
+      "ezustermes": "Amazonok"
+    },
+    {
+      "szezon": "1997",
+      "bajnoksag": "női",
+      "bajnok": "Marilyn HC",
+      "ezustermes": "Amazonok"
+    },
+    {
+      "szezon": "1998",
+      "bajnoksag": "női",
+      "bajnok": "Marilyn HC",
+      "ezustermes": "Amazonok"
+    },
+    {
+      "szezon": "1999",
+      "bajnoksag": "női",
+      "bajnok": "Marilyn HC",
+      "ezustermes": "Amazonok"
+    },
+    {
+      "szezon": "2000",
+      "bajnoksag": "női",
+      "bajnok": "Marilyn HC",
+      "ezustermes": "Amazonok"
+    },
+    {
+      "szezon": "2001",
+      "bajnoksag": "női",
+      "bajnok": "Marilyn HC",
+      "ezustermes": "Amazonok"
+    },
+    {
+      "szezon": "2002",
+      "bajnoksag": "női",
+      "bajnok": "Marilyn HC",
+      "ezustermes": "Amazonok"
+    },
+    {
+      "szezon": "2003",
+      "bajnoksag": "női",
+      "bajnok": "Marilyn HC",
+      "ezustermes": "FTC-Amazonok"
+    },
+    {
+      "szezon": "2004",
+      "bajnoksag": "női",
+      "bajnok": "UTE-Marilyn",
+      "ezustermes": "FTC-Amazonok"
+    },
+    {
+      "szezon": "2005",
+      "bajnoksag": "női",
+      "bajnok": "UTE-Marilyn",
+      "ezustermes": "Justicia SC"
+    },
+    {
+      "szezon": "2006",
+      "bajnoksag": "női",
+      "bajnok": "FTC Stars",
+      "ezustermes": "UTE-Marilyn"
+    },
+    {
+      "szezon": "2007",
+      "bajnoksag": "női",
+      "bajnok": "UTE-Marilyn",
+      "ezustermes": "FTC Stars"
+    },
+    {
+      "szezon": "2008",
+      "bajnoksag": "női",
+      "bajnok": "FTC Stars",
+      "ezustermes": "UTE-Marilyn"
+    },
+    {
+      "szezon": "2009",
+      "bajnoksag": "női",
+      "bajnok": "UTE-Marilyn",
+      "ezustermes": "UTE-Marilyn U18"
+    },
+    {
+      "szezon": "2010",
+      "bajnoksag": "női",
+      "bajnok": "UTE-Marilyn",
+      "ezustermes": "FTC"
+    },
+    {
+      "szezon": "2011",
+      "bajnoksag": "női",
+      "bajnok": "MTK-Ex HCit",
+      "ezustermes": "UTE-Marilyn"
+    },
+    {
+      "szezon": "2012",
+      "bajnoksag": "női",
+      "bajnok": "Budapest Stars",
+      "ezustermes": "Marilyn HC"
+    },
+    {
+      "szezon": "2013",
+      "bajnoksag": "női",
+      "bajnok": "Vasas HC",
+      "ezustermes": "Marilyn HC"
+    },
+    {
+      "szezon": "2014",
+      "bajnoksag": "női",
+      "bajnok": "Marilyn HC",
+      "ezustermes": "Vasas HC"
+    },
+    {
+      "szezon": "2015",
+      "bajnoksag": "női",
+      "bajnok": "KMH",
+      "ezustermes": "Marilyn HC"
+    },
+    {
+      "szezon": "2016",
+      "bajnoksag": "női",
+      "bajnok": "KMH",
+      "ezustermes": "MAC Budapest"
+    },
+    {
+      "szezon": "2017",
+      "bajnoksag": "női",
+      "bajnok": "KMH Budapest",
+      "ezustermes": "Gepárdok"
+    },
+    {
+      "szezon": "2018",
+      "bajnoksag": "női",
+      "bajnok": "KMH Budapest",
+      "ezustermes": "MAC"
+    },
+    {
+      "szezon": "2019",
+      "bajnoksag": "női",
+      "bajnok": "KMH Budapest",
+      "ezustermes": "MAC"
+    },
+    {
+      "szezon": "2020",
+      "bajnoksag": "női",
+      "bajnok": "KMH Budapest",
+      "ezustermes": "MAC"
+    },
+    {
+      "szezon": "2021",
+      "bajnoksag": "női",
+      "bajnok": "MAC",
+      "ezustermes": "KMH Budapest"
+    },
+    {
+      "szezon": "2022",
+      "bajnoksag": "női",
+      "bajnok": "KMH Budapest",
+      "ezustermes": "MAC"
+    },
+    {
+      "szezon": "2023",
+      "bajnoksag": "női",
+      "bajnok": "Hokiklub Budapest",
+      "ezustermes": "MAC"
+    },
+    {
+      "szezon": "2024",
+      "bajnoksag": "női",
+      "bajnok": "Hokiklub Budapest",
+      "ezustermes": "MAC"
+    },
+    {
+      "szezon": "2025",
+      "bajnoksag": "női",
+      "bajnok": "Hokiklub Budapest",
+      "ezustermes": "MAC"
+    },
+    {
+      "szezon": "2026",
+      "bajnoksag": "női",
+      "bajnok": "Hokiklub Budapest",
+      "ezustermes": "MAC"
+    }
+  ],
+  "meta": {
+    "title": "Magyar jégkorong-bajnokcsapatok (férfi és női) - Free Download",
+    "description": "A magyar férfi (1937-től) és női (1994-től) jégkorong-bajnokság bajnokai és ezüstérmesei szezononként. Contains 123 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Magyar jégkorong-bajnokcsapatok (férfi és női) | ListBase",
+    "seo_description": "Download Magyar jégkorong-bajnokcsapatok (férfi és női) — 123 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 123 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Magyar_jégkorong-bajnokcsapatok"
+    ]
+  }
+}

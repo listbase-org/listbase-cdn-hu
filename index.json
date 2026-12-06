@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-06T02:22:46.322Z",
-  "total_datasets": 598,
-  "total_records": 281035,
+  "generated": "2026-12-06T02:22:56.135Z",
+  "total_datasets": 599,
+  "total_records": 281158,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "tech",
@@ -16558,6 +16558,31 @@
         "xlsx": {
           "name": "hu-forma-1-magyar-nagydij-gyoztesek_HU.xlsx",
           "size": 9549
+        }
+      }
+    },
+    {
+      "id": "hu-jegkorong-bajnokcsapatok",
+      "name": "Magyar jégkorong-bajnokcsapatok (férfi és női)",
+      "category": "sports",
+      "record_count": 123,
+      "columns": [
+        "szezon",
+        "bajnoksag",
+        "bajnok",
+        "ezustermes"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Magyar_jégkorong-bajnokcsapatok",
+      "updated": "2026-12",
+      "size": 18694,
+      "files": {
+        "csv": {
+          "name": "hu-jegkorong-bajnokcsapatok_HU.csv",
+          "size": 6372
+        },
+        "xlsx": {
+          "name": "hu-jegkorong-bajnokcsapatok_HU.xlsx",
+          "size": 9877
         }
       }
     },
