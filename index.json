@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-06T02:22:56.135Z",
-  "total_datasets": 599,
-  "total_records": 281158,
+  "generated": "2026-12-06T02:23:05.253Z",
+  "total_datasets": 600,
+  "total_records": 281327,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "tech",
@@ -16637,6 +16637,34 @@
         "xlsx": {
           "name": "hu-magyar-kupa-dontok_HU.xlsx",
           "size": 10507
+        }
+      }
+    },
+    {
+      "id": "hu-magyar-sakkbajnoksag-ermesei",
+      "name": "A magyar sakkbajnokság érmesei (férfi és női)",
+      "category": "sports",
+      "record_count": 169,
+      "columns": [
+        "ev",
+        "bajnoksag",
+        "helyszin",
+        "gyoztes",
+        "masodik",
+        "harmadik",
+        "megjegyzes"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Magyar_sakkbajnokság",
+      "updated": "2026-12",
+      "size": 57452,
+      "files": {
+        "csv": {
+          "name": "hu-magyar-sakkbajnoksag-ermesei_HU.csv",
+          "size": 32195
+        },
+        "xlsx": {
+          "name": "hu-magyar-sakkbajnoksag-ermesei_HU.xlsx",
+          "size": 17538
         }
       }
     },

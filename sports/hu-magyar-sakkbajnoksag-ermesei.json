@@ -1,0 +1,1582 @@
+{
+  "id": "hu-magyar-sakkbajnoksag-ermesei",
+  "name": "A magyar sakkbajnokság érmesei (férfi és női)",
+  "title": "A magyar sakkbajnokság érmesei (férfi és női)",
+  "description": "A magyar egyéni sakkbajnokságok győztesei, második és harmadik helyezettjei évenként, a helyszínnel és megjegyzésekkel, külön a férfi és a női bajnokságra.",
+  "category": "sports",
+  "source": "https://hu.wikipedia.org/wiki/Magyar_sakkbajnokság",
+  "source_url": "https://hu.wikipedia.org/wiki/Magyar_sakkbajnokság",
+  "updated": "2026-12",
+  "record_count": 169,
+  "columns": [
+    {
+      "key": "ev",
+      "label": "Ev",
+      "type": "number"
+    },
+    {
+      "key": "bajnoksag",
+      "label": "Bajnoksag",
+      "type": "string"
+    },
+    {
+      "key": "helyszin",
+      "label": "Helyszin",
+      "type": "string"
+    },
+    {
+      "key": "gyoztes",
+      "label": "Gyoztes",
+      "type": "string"
+    },
+    {
+      "key": "masodik",
+      "label": "Masodik",
+      "type": "string"
+    },
+    {
+      "key": "harmadik",
+      "label": "Harmadik",
+      "type": "string"
+    },
+    {
+      "key": "megjegyzes",
+      "label": "Megjegyzes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "ev": 1906,
+      "bajnoksag": "férfi",
+      "helyszin": "Győr",
+      "gyoztes": "Balla Zoltán",
+      "masodik": "Barász Zsigmond",
+      "harmadik": "Bródy Miklós",
+      "megjegyzes": "Az első és második helyezett között holtverseny alakult ki, amit páros mérkőzésen döntöttek el, így lett az ezt megnyerő Balla Zoltáné a bajnoki cím."
+    },
+    {
+      "ev": 1907,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Forgács Leó",
+      "masodik": "Székely Jenő Abonyi István",
+      "harmadik": "",
+      "megjegyzes": "A 2. helyért páros mérkőzést kellett volna játszani, erre azonban Abonyi István többszöri halasztási kérelme miatt nem került sor."
+    },
+    {
+      "ev": 1911,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Balla Zoltán Barász Zsigmond",
+      "masodik": "",
+      "harmadik": "Bródy Miklós Sterk Károly Székely Jenő",
+      "megjegyzes": "A holtversenyek eldöntéséről nem áll rendelkezésre információ."
+    },
+    {
+      "ev": 1912,
+      "bajnoksag": "férfi",
+      "helyszin": "Temesvár",
+      "gyoztes": "Breyer Gyula",
+      "masodik": "Asztalos Lajos",
+      "harmadik": "Balla Zoltán Merényi Lajos",
+      "megjegyzes": "A 3–4. helyen előállt holtversenyt nem döntötték el, a díjat megosztva kapták."
+    },
+    {
+      "ev": 1913,
+      "bajnoksag": "férfi",
+      "helyszin": "Debrecen",
+      "gyoztes": "Asztalos Lajos",
+      "masodik": "Réti Richárd Sterk Károly",
+      "harmadik": "",
+      "megjegyzes": "A 2–3. helyen előállt holtversenyt nem döntötték el, a díjat megosztva kapták."
+    },
+    {
+      "ev": 1922,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Havasi Kornél",
+      "masodik": "Balogh János",
+      "harmadik": "Steiner Endre Schweiger József",
+      "megjegyzes": "A 3–4. helyen előállt holtversenyt nem döntötték el, a díjat megosztva kapták."
+    },
+    {
+      "ev": 1924,
+      "bajnoksag": "férfi",
+      "helyszin": "Győr",
+      "gyoztes": "Nagy Géza",
+      "masodik": "Dawid Przepiórka",
+      "harmadik": "Asztalos Lajos",
+      "megjegyzes": "Ezt a versenyt több szakirodalom nem sorolja a magyar bajnokságok közé."
+    },
+    {
+      "ev": 1928,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Vajda Árpád",
+      "masodik": "Havasi Kornél Steiner Endre Zinner Sándor",
+      "harmadik": "",
+      "megjegyzes": "A 2–4. helyen előállt holtverseny eldöntésének módjáról nem áll rendelkezésre információ. Előzetesen az első három helyezettet nevezték meg a hágai sakkolimpián részt vevő csapat tagjainak (Maróczy Géza mellé), ebből az következtethető, hogy Zinner Sándor végzett a 4. helyen."
+    },
+    {
+      "ev": 1931,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Steiner Lajos",
+      "masodik": "Sterk Károly",
+      "harmadik": "Lilienthal Andor",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 1932,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Maróczy Géza",
+      "masodik": "Esteban Canal",
+      "harmadik": "Steiner Endre",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 1933,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Esteban Canal",
+      "masodik": "Réthy Pál",
+      "harmadik": "Lilienthal Andor",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 1934,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Erich Eliskases",
+      "masodik": "Lilienthal Andor Réthy Pál",
+      "harmadik": "",
+      "megjegyzes": "A 2–3. helyen előállt holtverseny eldöntésének módjáról nem áll rendelkezésre információ."
+    },
+    {
+      "ev": 1935,
+      "bajnoksag": "férfi",
+      "helyszin": "Tatatóváros",
+      "gyoztes": "Szabó László",
+      "masodik": "Albert Becker Gereben Ernő",
+      "harmadik": "",
+      "megjegyzes": "A 2–3. helyen előállt holtverseny eldöntésének módjáról nem áll rendelkezésre információ."
+    },
+    {
+      "ev": 1936,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Miguel Najdorf Steiner Lajos",
+      "masodik": "",
+      "harmadik": "Steiner Endre",
+      "megjegyzes": "Az 1–2. helyen előállt holtverseny eldöntéséről nincs információ, a magyar bajnoki címet Steiner Lajos szerezte meg."
+    },
+    {
+      "ev": 1937,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Szabó László",
+      "masodik": "Gereben Ernő Havasi Kornél",
+      "harmadik": "",
+      "megjegyzes": "A 2–3. helyen előállt holtverseny eldöntéséről nincs információ."
+    },
+    {
+      "ev": 1939,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Szabó László",
+      "masodik": "Barcza Gedeon",
+      "harmadik": "Réthy Pál",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 1941,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Füstér Géza",
+      "masodik": "Barcza Gedeon Réthy Pál",
+      "harmadik": "",
+      "megjegyzes": "A 2–3. helyen előállt holtverseny eldöntéséről nincs információ. A győztes az ebben az évben első alkalommal átadott Maróczy-vándorserleget kapta."
+    },
+    {
+      "ev": 1942,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Barcza Gedeon",
+      "masodik": "Füstér Géza",
+      "harmadik": "Tipary Lajos",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 1943,
+      "bajnoksag": "férfi",
+      "helyszin": "Diósgyőr",
+      "gyoztes": "Barcza Gedeon",
+      "masodik": "Füstér Géza",
+      "harmadik": "Asztalos Lajos",
+      "megjegyzes": "Barcza Gedeon a Maróczy-vándordíj utolsó védője."
+    },
+    {
+      "ev": 1945,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Flórián Tibor",
+      "masodik": "Füstér Géza Sebestyén Béla",
+      "harmadik": "",
+      "megjegyzes": "A 2–3. helyen előállt holtverseny eldöntéséről nincs információ."
+    },
+    {
+      "ev": 1946,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Szabó László",
+      "masodik": "Gereben Ernő",
+      "harmadik": "Bakonyi Elek",
+      "megjegyzes": "A 2–3. helyen előállt holtversenyben a Sonneborn–Berger-számítás döntött."
+    },
+    {
+      "ev": 1947,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Barcza Gedeon",
+      "masodik": "Benkő Pál",
+      "harmadik": "Szily József",
+      "megjegyzes": "A 2–3. helyen előállt holtversenyben a Sonneborn–Berger-számítás döntött."
+    },
+    {
+      "ev": 1948,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Benkő Pál",
+      "masodik": "Gereben Ernő",
+      "harmadik": "Tipary Lajos",
+      "megjegyzes": "A 2–3. helyen előállt holtversenyben a Sonneborn–Berger-számítás döntött."
+    },
+    {
+      "ev": 1950,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Barcza Gedeon",
+      "masodik": "Kőberl Ferenc",
+      "harmadik": "Pogáts József, Szilágyi György",
+      "megjegyzes": "A 3–4. helyen előállt holtverseny eldöntéséről nincs információ. Egyes források szerint Pogáts József lett a bronzérmes."
+    },
+    {
+      "ev": 1950,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Szabó László",
+      "masodik": "Barcza Gedeon",
+      "harmadik": "Benkő Pál",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 1951,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Barcza Gedeon",
+      "masodik": "Szabó László",
+      "harmadik": "Bakonyi Elek",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 1952,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Szabó László",
+      "masodik": "Barcza Gedeon",
+      "harmadik": "Tipary Lajos",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 1953,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Sándor Béla",
+      "masodik": "Kluger Gyula",
+      "harmadik": "Barcza Gedeon",
+      "megjegyzes": "A 3–4. helyen Barcza Tipary Lajossal volt holtversenyben, köztük a Sonneborn–Berger-számítás döntött."
+    },
+    {
+      "ev": 1954,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Szabó László",
+      "masodik": "Benkő Pál",
+      "harmadik": "Barcza Gedeon",
+      "megjegyzes": "A 3–4. helyen Barcza Bély Miklóssal volt holtversenyben, köztük a Sonneborn–Berger-számítás döntött."
+    },
+    {
+      "ev": 1955,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Barcza Gedeon",
+      "masodik": "Szabó László",
+      "harmadik": "Szilágyi György",
+      "megjegyzes": "A 3–4. helyen Szilágyi György Benkő Pállal volt holtversenyben, köztük a Sonneborn–Berger-számítás döntött."
+    },
+    {
+      "ev": 1957,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Barcza Gedeon",
+      "masodik": "Benkő Pál",
+      "harmadik": "Bilek István",
+      "megjegyzes": "A 2–3. helyen holtverseny állt elő, amelyben a Sonneborn–Berger-számítás döntött."
+    },
+    {
+      "ev": 1958,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Portisch Lajos",
+      "masodik": "Honfi Károly",
+      "harmadik": "Barcza Gedeon",
+      "megjegyzes": "A 3–4. helyen Barcza Forintos Győzővel volt holtversenyben, köztük a Sonneborn–Berger-számítás döntött."
+    },
+    {
+      "ev": 1958,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Portisch Lajos",
+      "masodik": "Szabó László",
+      "harmadik": "Barcza Gedeon",
+      "megjegyzes": "Az élen hármas holtverseny alakult ki, amelyet hármas körmérkőzésen döntöttek el, ez alapján alakult ki a végeredmény."
+    },
+    {
+      "ev": 1959,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Szabó László",
+      "masodik": "Barcza Gedeon",
+      "harmadik": "Portisch Lajos",
+      "megjegyzes": "Az élen hármas holtverseny alakult ki, amelyet hármas körmérkőzésen döntöttek el, ez alapján alakult ki a végeredmény."
+    },
+    {
+      "ev": 1961,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Portisch Lajos",
+      "masodik": "Szabó László",
+      "harmadik": "Haág Ervin",
+      "megjegyzes": "Az 1–2. helyen holtverseny alakult ki, és a bajnoki cím eldöntésére négyjátszmás páros mérkőzést váltottak, amelyen Portisch Lajos győzött."
+    },
+    {
+      "ev": 1962,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Portisch Lajos",
+      "masodik": "Lengyel Levente",
+      "harmadik": "Szabó László",
+      "megjegyzes": "Az 1–2. helyen holtverseny alakult ki, és a bajnoki cím eldöntésére hatjátszmás páros mérkőzést váltottak, amelyen Portisch Lajos győzött."
+    },
+    {
+      "ev": 1963,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Bilek István",
+      "masodik": "Bárczay László Lengyel Levente",
+      "harmadik": "",
+      "megjegyzes": "A 2–3. helyen előállt holtverseny eldöntéséről nincs információ."
+    },
+    {
+      "ev": 1964,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Portisch Lajos",
+      "masodik": "Szabó László",
+      "harmadik": "Lengyel Levente",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 1965,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Bilek István",
+      "masodik": "Dely Péter",
+      "harmadik": "Honfi Károly",
+      "megjegyzes": "A 2–3. helyen előállt holtversenyt a Sonneborn–Berger-számítás alapján döntötték el."
+    },
+    {
+      "ev": 1965,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Portisch Lajos",
+      "masodik": "Honfi Károly",
+      "harmadik": "Bárczay László",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 1966,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Barcza Gedeon",
+      "masodik": "Haág Ervin",
+      "harmadik": "Tompa János",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 1967,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Szabó László",
+      "masodik": "Barcza Gedeon",
+      "harmadik": "Haág Ervin",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 1968,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Forintos Győző",
+      "masodik": "Portisch Lajos",
+      "harmadik": "Bilek István Dely Péter Szabó László",
+      "megjegyzes": "A 3–5. helyen előállt holtverseny eldöntéséről nincs információ."
+    },
+    {
+      "ev": 1969,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Dely Péter",
+      "masodik": "Forintos Győző",
+      "harmadik": "Csom István Barcza Gedeon",
+      "megjegyzes": "A 3–4. helyen előállt holtverseny eldöntéséről nincs információ."
+    },
+    {
+      "ev": 1970,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Bilek István",
+      "masodik": "Polgár István",
+      "harmadik": "Kluger Gyula Adorján András",
+      "megjegyzes": "A 3–4. helyen előállt holtverseny eldöntéséről nincs információ."
+    },
+    {
+      "ev": 1971,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Portisch Lajos",
+      "masodik": "Ribli Zoltán",
+      "harmadik": "Bilek István Adorján András Tóth Béla",
+      "megjegyzes": "A 3–5. helyen előállt holtverseny eldöntéséről nincs információ."
+    },
+    {
+      "ev": 1972,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Csom István",
+      "masodik": "Adorján András Ribli Zoltán",
+      "harmadik": "",
+      "megjegyzes": "A 2–3. helyen előállt holtversenyt nem döntötték el, mindkét versenyző ezüstérmet kapott."
+    },
+    {
+      "ev": 1973,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Ribli Zoltán",
+      "masodik": "Adorján András",
+      "harmadik": "Csom István",
+      "megjegyzes": "Az élen hármas holtverseny alakult ki, amelyet kétfordulós körmérkőzésen döntöttek el, ez alapján alakult ki a végeredmény."
+    },
+    {
+      "ev": 1974,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Ribli Zoltán",
+      "masodik": "Sax Gyula",
+      "harmadik": "Adorján András",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 1975,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Portisch Lajos",
+      "masodik": "Ribli Zoltán",
+      "harmadik": "Adorján András Sax Gyula",
+      "megjegyzes": "A 3–4. helyen előállt holtverseny eldöntéséről nincs információ."
+    },
+    {
+      "ev": 1976,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Sax Gyula",
+      "masodik": "Csom István",
+      "harmadik": "Vadász László",
+      "megjegyzes": "A 3–5. helyen előállt holtversenyben a Sonneborn–Berger-számítás alapján a bronzérmet Vadász László kapta. (4. Adorján András 5. Ribli Zoltán)"
+    },
+    {
+      "ev": 1977,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Sax Gyula Ribli Zoltán",
+      "masodik": "",
+      "harmadik": "Portisch Ferenc",
+      "megjegyzes": "Az 1–2. helyen előállt holtversenyt nem döntötték el, mindkét versenyző aranyérmet kapott."
+    },
+    {
+      "ev": 1978,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Pintér József",
+      "masodik": "Rigó János",
+      "harmadik": "Petrán Pál",
+      "megjegyzes": "A 3–5. helyen előállt holtversenyben a Sonneborn–Berger-számítás alapján a bronzérmet Petrán Pál kapta. (4. Faragó Iván 5. Grószpéter Attila)"
+    },
+    {
+      "ev": 1979,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Pintér József",
+      "masodik": "Faragó Iván Hazai László Lukács Péter",
+      "harmadik": "",
+      "megjegyzes": "A 2–4. helyen előállt holtverseny eldöntéséről nincs információ."
+    },
+    {
+      "ev": 1980,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Lukács Péter",
+      "masodik": "Horváth Tamás",
+      "harmadik": "Hazai László Grószpéter Attila",
+      "megjegyzes": "A 3–4. helyen előállt holtverseny eldöntéséről nincs információ."
+    },
+    {
+      "ev": 1981,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Portisch Lajos",
+      "masodik": "Faragó Iván",
+      "harmadik": "Ribli Zoltán",
+      "megjegyzes": "Az első szuperbajnokság. A 3–4. helyen előállt holtversenyben a Sonneborn–Berger-számítás alapján a bronzérmet Ribli Zoltán kapta. (4. Pintér József) 1. nyílt bajnokság: 1. Grószpéter Attila 2–3. Puschmann László, Lengyel Béla"
+    },
+    {
+      "ev": 1982,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Schneider Attila",
+      "masodik": "Horváth Tamás",
+      "harmadik": "Lukács Péter",
+      "megjegyzes": "Az 1–2. helyen előállt holtversenyben a Sonneborn–Berger-számítás alapján az aranyérmet Schneider Attila kapta."
+    },
+    {
+      "ev": 1984,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Adorján András",
+      "masodik": "Grószpéter Attila Portisch Lajos Faragó Iván",
+      "harmadik": "",
+      "megjegyzes": "2. szuperbajnokság A 2–4. helyen előállt holtversenyben a Sonneborn–Berger-számítás alapján Grószpéter és Portisch holtversenyben a 2–3. helyen végeztek. A nyílt bajnokságot Károlyi Tibor nyerte. (Az 1–3. helyen végzett még Kállai Gábor és Karsa László)"
+    },
+    {
+      "ev": 1986,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Faragó Iván",
+      "masodik": "Hazai László",
+      "harmadik": "Polgár Zsuzsa",
+      "megjegyzes": "A 2–3. helyen előállt holtversenyben a Sonneborn–Berger-számítás alapján az ezüstérmet Hazai László kapta, Polgár Zsuzsa a férfi mezőnyben bronzérmes lett."
+    },
+    {
+      "ev": 1989,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Schneider Attila",
+      "masodik": "Lukács Péter",
+      "harmadik": "Tolnai Tibor",
+      "megjegyzes": "A nyílt bajnokságon 1. Utasi Tamás"
+    },
+    {
+      "ev": 1991,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Polgár Judit",
+      "masodik": "Adorján András",
+      "harmadik": "Sax Gyula",
+      "megjegyzes": "A 3. szuperbajnokság. A 2–3. helyen előállt holtversenyben a Sonneborn–Berger-számítás alapján az ezüstérmet Adorján András kapta, Sax Gyula bronzérmes lett. A nyílt bajnokságon 1. Vidéki Sándor"
+    },
+    {
+      "ev": 1992,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Adorján András",
+      "masodik": "Csernyin Alexander",
+      "harmadik": "Horváth József",
+      "megjegyzes": "A 2–5. helyen előállt holtversenyben a Sonneborn–Berger-számítás alapján alakult ki az érmesek sorrendje. (A holtversenyesek közül a 4. helyezett Faragó Iván, az 5. helyezett Almási Zoltán lett.) Nyílt bajnokság: 1. Tolnai Tibor 2. Lékó Péter"
+    },
+    {
+      "ev": 1993,
+      "bajnoksag": "férfi",
+      "helyszin": "Gyula",
+      "gyoztes": "Adorján András",
+      "masodik": "Grószpéter Attila",
+      "harmadik": "Almási Zoltán",
+      "megjegyzes": "A 2–3. helyen előállt holtversenyben a Sonneborn–Berger-számítás alapján alakult ki az érmesek sorrendje. Nyílt bajnokság: 1. Horváth József 2. Tompa János 3. Horváth Gyula"
+    },
+    {
+      "ev": 1995,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Horváth Csaba",
+      "masodik": "Grószpéter Attila",
+      "harmadik": "Horváth József",
+      "megjegyzes": "A 3–6. helyen előállt holtversenyben a Sonneborn–Berger-számítás alapján a bronzérmet Horváth József kapta. (A holtversenyesek közül 4. Ruck Róbert, 5. Varga Zoltán, 6. Adorján András)."
+    },
+    {
+      "ev": 1995,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Almási Zoltán",
+      "masodik": "Gyimesi Zoltán",
+      "harmadik": "Tolnai Tibor",
+      "megjegyzes": "A 3–4. helyen előállt holtversenyben a Sonneborn–Berger-számítás alapján a bronzérmet Tolnai Tibor kapta, Fogarasi Tibor a 4. helyet szerezte meg. Nyílt bajnokság: 1. Grószpéter Attila 2. Varga Zoltán 3. Vidéki Sándor"
+    },
+    {
+      "ev": 1996,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Varga Zoltán",
+      "masodik": "Horváth Csaba",
+      "harmadik": "Lukács Péter",
+      "megjegyzes": "Az 1–6. helyezett között(!) holtverseny alakult ki, a végső sorrendet a Sonneborn–Berger-számítás döntötte el. (A további holtversenyesek közül 4. Gyimesi Zoltán, 5. Horváth József, 6. Fogarasi Tibor.) Nyílt bajnokság: 1. Tolnai Tibor 2. Fogarasi Tibor 3. Lukács Péter"
+    },
+    {
+      "ev": 1997,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Almási Zoltán",
+      "masodik": "Csernyin Alexander",
+      "harmadik": "Lékó Péter",
+      "megjegyzes": "4. szuperbajnokság A 2–3. helyezett között holtverseny alakult ki, az érmek sorsát a Sonneborn–Berger-számítás döntötte el. Nyílt bajnokság: 1. Horváth Csaba 2. Fogarasi Tibor"
+    },
+    {
+      "ev": 1998,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Horváth Csaba",
+      "masodik": "Ruck Róbert",
+      "harmadik": "Faragó Iván Izsák Gyula",
+      "megjegyzes": "Kieséses rendszerű bajnokság. Az elődöntő két vesztese holtversenyes 3. helyezést szerzett. Nyílt bajnokság: 1. Varga Zoltán 2. Faragó Iván 3. Gyimesi Zoltán"
+    },
+    {
+      "ev": 1999,
+      "bajnoksag": "férfi",
+      "helyszin": "Lillafüred",
+      "gyoztes": "Almási Zoltán",
+      "masodik": "Sax Gyula",
+      "harmadik": "Varga Zoltán",
+      "megjegyzes": "A 2–3. helyezett között holtverseny alakult ki, az érmek sorsát a Sonneborn–Berger-számítás döntötte el. Nyílt bajnokság: 1. Kustár Sándor 2. Varga Zoltán 3. Pálkövi József"
+    },
+    {
+      "ev": 2000,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Almási Zoltán",
+      "masodik": "Gyimesi Zoltán",
+      "harmadik": "Varga Zoltán Csernyin Alexander",
+      "megjegyzes": "Kieséses rendszerű bajnokság. Az elődöntő két vesztese holtversenyes 3. helyezést szerzett."
+    },
+    {
+      "ev": 2002,
+      "bajnoksag": "férfi",
+      "helyszin": "Balatonlelle",
+      "gyoztes": "Ruck Róbert",
+      "masodik": "Ács Péter",
+      "harmadik": "Cao Sang",
+      "megjegyzes": "A verseny két hatfős csoportban indult, majd az érmekért a csoportok első két helyezettje kieséses rendszerben két-két partit játszott. (Döntetlen esetén rapid, majd villámjátszmák döntöttek.) A döntőben Ruck-Ács 4-2 (1:1, 1:1, 2:0) négy döntetlen után. A harmadik helyért Cao-Berkes 1,5-0,5."
+    },
+    {
+      "ev": 2003,
+      "bajnoksag": "férfi",
+      "helyszin": "Hévíz",
+      "gyoztes": "Almási Zoltán",
+      "masodik": "Ruck Róbert",
+      "harmadik": "Portisch Lajos",
+      "megjegyzes": "A 2–3. helyezett között holtverseny alakult ki, az érmek sorsát a Sonneborn–Berger-számítás döntötte el. Nyílt bajnokság: 1. Sax Gyula 2. Jaab Attila 3. Petrán Pál"
+    },
+    {
+      "ev": 2004,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Berkes Ferenc",
+      "masodik": "Gyimesi Zoltán",
+      "harmadik": "Almási Zoltán",
+      "megjegyzes": "A 2–3. helyezett között holtverseny alakult ki, az érmek sorsát a Sonneborn–Berger-számítás döntötte el. Nyílt bajnokság: 1. Bérczes Csaba 2. Sax Gyula 3. Horváth Péter"
+    },
+    {
+      "ev": 2005,
+      "bajnoksag": "férfi",
+      "helyszin": "Kazincbarcika",
+      "gyoztes": "Gyimesi Zoltán",
+      "masodik": "Almási Zoltán",
+      "harmadik": "Ruck Róbert",
+      "megjegyzes": "Az 1–2. és a 3–6. helyezettek között holtverseny alakult ki, a sorrendet a Sonneborn–Berger-számítás döntötte el. (A további holtversenyesek közül 4. Balogh Csaba, 5. Berkes Ferenc, 6. Erdős Viktor). Nyílt bajnokság: 1. Sax Gyula"
+    },
+    {
+      "ev": 2006,
+      "bajnoksag": "férfi",
+      "helyszin": "Székesfehérvár",
+      "gyoztes": "Almási Zoltán",
+      "masodik": "Balogh Csaba",
+      "harmadik": "Gyimesi Zoltán",
+      "megjegyzes": "A 2–3. helyezett között holtverseny alakult ki. Az érmek sorsáról elsősorban a Sonneborn–Berger-számítás döntött, ami egyenlőséget mutatott. Végül a teljesítmény-mutatók közötti különbség döntött Balogh Csaba javára. A nyílt bajnokságon 1. Gonda László 2. Faragó Iván 3. Varga Zoltán"
+    },
+    {
+      "ev": 2007,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Berkes Ferenc",
+      "masodik": "Horváth Ádám",
+      "harmadik": "Horváth József",
+      "megjegyzes": "Kieséses rendszerű bajnokság. A 3. helyért Horváth József győzött Hoang Thanh Trang ellen. Nyílt bajnokság: 1. Medvegy Zoltán 2. Prohászka Péter 3. Horváth Péter"
+    },
+    {
+      "ev": 2008,
+      "bajnoksag": "férfi",
+      "helyszin": "Nyíregyháza",
+      "gyoztes": "Almási Zoltán",
+      "masodik": "Balogh Csaba",
+      "harmadik": "Ruck Róbert",
+      "megjegyzes": "Kieséses rendszerű bajnokság. A 3. helyért Ruck Róbert győzött Kovács Gábor ellen. Nyílt bajnokság: 1. Erdős Viktor"
+    },
+    {
+      "ev": 2009,
+      "bajnoksag": "férfi",
+      "helyszin": "Szeged",
+      "gyoztes": "Almási Zoltán",
+      "masodik": "Berkes Ferenc",
+      "harmadik": "Balogh Csaba",
+      "megjegyzes": "Az 1–2. helyezett között holtverseny alakult ki, az érmek sorsát a Sonneborn–Berger-számítás döntötte el. Nyílt bajnokság: 1. Erdős Viktor 2. Bánusz Tamás 3. Portisch Lajos"
+    },
+    {
+      "ev": 2010,
+      "bajnoksag": "férfi",
+      "helyszin": "Szeged",
+      "gyoztes": "Berkes Ferenc",
+      "masodik": "Gyimesi Zoltán",
+      "harmadik": "Medvegy Zoltán",
+      "megjegyzes": "A nyílt bajnokságon 1. Fodor Tamás 2. Bérczes Dávid 3. Erdős Viktor"
+    },
+    {
+      "ev": 2011,
+      "bajnoksag": "férfi",
+      "helyszin": "Hévíz",
+      "gyoztes": "Erdős Viktor",
+      "masodik": "Héra Imre",
+      "harmadik": "Pap Gyula",
+      "megjegyzes": "A 3–4. helyen holtverseny alakult ki, a bronzérem sorsát a Sonneborn–Berger-számítás döntötte el. (4. helyezett Berkes Ferenc lett.) Nyílt bajnokság: 1. Erdős Viktor 2. Varga Zoltán 3. Czebe Attila"
+    },
+    {
+      "ev": 2012,
+      "bajnoksag": "férfi",
+      "helyszin": "Hévíz",
+      "gyoztes": "Berkes Ferenc",
+      "masodik": "Bánusz Tamás",
+      "harmadik": "Medvegy Zoltán",
+      "megjegyzes": "Nyílt bajnokság: 1. Horváth József 2. Horváth Ádám 3. Nagy Gábor"
+    },
+    {
+      "ev": 2013,
+      "bajnoksag": "férfi",
+      "helyszin": "Gyula",
+      "gyoztes": "Berkes Ferenc",
+      "masodik": "Horváth Csaba",
+      "harmadik": "Pap Gyula",
+      "megjegyzes": "Nyílt bajnokság: 1. Gonda László 2. Medvegy Zoltán 3. Bérczes Dávid"
+    },
+    {
+      "ev": 2014,
+      "bajnoksag": "férfi",
+      "helyszin": "Zalakaros",
+      "gyoztes": "Berkes Ferenc",
+      "masodik": "Erdős Viktor",
+      "harmadik": "Rapport Richárd",
+      "megjegyzes": "Nyílt bajnokság. A magyar bajnoki cím a svájci rendszerű 33. Zalakaros Sakkfesztivál (egyben Sax Gyula emlékverseny) eredményei alapján dőlt el. A legjobb helyezést elért magyar versenyzők a versenyen elért helyezésük sorrendjében kapták a magyar bajnoki érmeket."
+    },
+    {
+      "ev": 2015,
+      "bajnoksag": "férfi",
+      "helyszin": "Zalakaros",
+      "gyoztes": "Horváth Ádám",
+      "masodik": "Papp Gábor",
+      "harmadik": "Berkes Ferenc",
+      "megjegyzes": "Nyílt bajnokság. A magyar bajnoki cím a svájci rendszerű 34. Zalakaros Sakkfesztivál (egyben Sax Gyula emlékverseny) eredményei alapján dőlt el."
+    },
+    {
+      "ev": 2016,
+      "bajnoksag": "férfi",
+      "helyszin": "Zalakaros",
+      "gyoztes": "Berkes Ferenc",
+      "masodik": "Bánusz Tamás",
+      "harmadik": "Prohászka Péter",
+      "megjegyzes": "Nyílt bajnokság. A magyar bajnoki cím a svájci rendszerű 35. Zalakaros Sakkfesztivál (egyben Sax Gyula emlékverseny) eredményei alapján dőlt el."
+    },
+    {
+      "ev": 2017,
+      "bajnoksag": "férfi",
+      "helyszin": "Zalakaros",
+      "gyoztes": "Rapport Richárd",
+      "masodik": "Bánusz Tamás",
+      "harmadik": "Papp Gábor",
+      "megjegyzes": "Nyílt bajnokság. A magyar bajnoki cím a svájci rendszerű 36. Zalakaros Sakkfesztivál (egyben Sax Gyula emlékverseny) eredményei alapján dőlt el."
+    },
+    {
+      "ev": 2018,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Berkes Ferenc",
+      "masodik": "Aczél Gergely",
+      "harmadik": "Bánusz Tamás",
+      "megjegyzes": "Kieséses rendszerű. A 3. helyért rájátszás történt, amelyen Bánusz Tamás legyőzte Gledura Benjámint."
+    },
+    {
+      "ev": 2019,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Almási Zoltán",
+      "masodik": "Bánusz Tamás",
+      "harmadik": "Erdős Viktor",
+      "megjegyzes": "Kieséses rendszerű. A döntőben Almási 2½–1½ arányban nyert. A 3. hely négy rapid játszma eredménye alapján dőlt el, amelyen Erdős Viktor 3–1 arányban legyőzte Ács Pétert."
+    },
+    {
+      "ev": 2021,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Ács Péter",
+      "masodik": "Kántor Gergely",
+      "harmadik": "Korpa Bence",
+      "megjegyzes": "Körmérkőzéses verseny."
+    },
+    {
+      "ev": 2023,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Antal Gergely",
+      "masodik": "Kozák Ádám",
+      "harmadik": "Prohászka Péter",
+      "megjegyzes": "Meghívásos bajnokság, ahol a férfiak a nőkkel egy mezőnyben versenyeztek."
+    },
+    {
+      "ev": 2024,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Kozák Ádám",
+      "masodik": "Berkes Ferenc",
+      "harmadik": "Prohászka Péter",
+      "megjegyzes": "Nyílt bajnokság"
+    },
+    {
+      "ev": 2025,
+      "bajnoksag": "férfi",
+      "helyszin": "Budapest",
+      "gyoztes": "Dudin Gleb",
+      "masodik": "Gledura Benjámin",
+      "harmadik": "Bánusz Tamás",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 1942,
+      "bajnoksag": "női",
+      "helyszin": "",
+      "gyoztes": "Lángos Józsa",
+      "masodik": "",
+      "harmadik": "",
+      "megjegyzes": "Lángos Józsa visszaemlékezései alapján."
+    },
+    {
+      "ev": 1943,
+      "bajnoksag": "női",
+      "helyszin": "",
+      "gyoztes": "Lángos Józsa",
+      "masodik": "",
+      "harmadik": "",
+      "megjegyzes": "Lángos Józsa visszaemlékezései alapján."
+    },
+    {
+      "ev": 1944,
+      "bajnoksag": "női",
+      "helyszin": "",
+      "gyoztes": "Lángos Józsa",
+      "masodik": "",
+      "harmadik": "",
+      "megjegyzes": "Magyar Sakkszövetség Hölgybajnokság. Lángos Józsa visszaemlékezései alapján."
+    },
+    {
+      "ev": 1947,
+      "bajnoksag": "női",
+      "helyszin": "Tatabánya",
+      "gyoztes": "Lángos Józsa",
+      "masodik": "Csáktornyai Lajosné",
+      "harmadik": "Csikós Istvánné",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 1949,
+      "bajnoksag": "női",
+      "helyszin": "Tatabánya",
+      "gyoztes": "Lángos Józsa",
+      "masodik": "Csáktornyai Lajosné",
+      "harmadik": "Hitzfeld Ludmilla",
+      "megjegyzes": "Nem tekintik hivatalos bajnokságnak, annak ellenére, hogy a korabeli lapok is magyar női bajnokságként számoltak be róla."
+    },
+    {
+      "ev": 1950,
+      "bajnoksag": "női",
+      "helyszin": "Tatabánya",
+      "gyoztes": "Lángos Józsa",
+      "masodik": "Ványi Márta",
+      "harmadik": "Finta Erzsébet",
+      "megjegyzes": "Az 1–2. helyen holtverseny volt, eldöntésére páros mérkőzést játszottak, amelyet Lángos Józsa nyert meg."
+    },
+    {
+      "ev": 1951,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Lángos Józsa",
+      "masodik": "Kertész Béláné",
+      "harmadik": "Dancs Klára Finta Erzsébet",
+      "megjegyzes": "Az 1–2. helyen holtverseny volt, eldöntésére páros mérkőzést játszottak, amelyet Lángos Józsa nyert meg. A 3–4. helyen előállt holtverseny eldöntéséről nincs információ."
+    },
+    {
+      "ev": 1952,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Lángos Józsa",
+      "masodik": "Kertész Béláné",
+      "harmadik": "Gurszky Lujza Hönsch Irén",
+      "megjegyzes": "A 3–4. helyen előállt holtversenyben a Sonneborn–Berger-számítás alapján a bronzérmet Gurszky Lujza kapta."
+    },
+    {
+      "ev": 1953,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Krcsmarik Jolán (Herendi Zoltánné)",
+      "masodik": "Brádt Borbála",
+      "harmadik": "Sinka Brigitta",
+      "megjegyzes": "A 2–3. helyen előállt holtversenyben a Sonneborn–Berger-számítás alapján az ezüstérmet Brádt Borbála kapta."
+    },
+    {
+      "ev": 1954,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Kertész Béláné",
+      "masodik": "Lángos Józsa",
+      "harmadik": "Brádt Borbála",
+      "megjegyzes": "Az élen hármas holtverseny alakult ki, amelynek eldöntésére hármas körmérkőzést rendeztek, az érmek sorsa ez alapján dőlt el."
+    },
+    {
+      "ev": 1955,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Finta Erzsébet",
+      "masodik": "Sinka Brigitta",
+      "harmadik": "Láng Edit",
+      "megjegyzes": "A 3–5. helyen előállt holtversenyben a Sonneborn–Berger-számítás alapján az bronzérmet Láng Edit kapta. (4. Honfi Károlyné (Gurszky Lujza), 5. Kertész Béláné)"
+    },
+    {
+      "ev": 1956,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Kertész Béláné",
+      "masodik": "Hönsch Irén",
+      "harmadik": "Lángos Józsa",
+      "megjegyzes": "Az 1–2. helyen holtverseny volt, eldöntésére páros mérkőzést játszottak, amelyet Kertész Béláné nyert meg."
+    },
+    {
+      "ev": 1957,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Hönsch Irén",
+      "masodik": "Sinka Brigitta",
+      "harmadik": "Kertész Béláné",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 1958,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Bilek Istvánné",
+      "masodik": "Karakas Gyuláné",
+      "harmadik": "Finta Erzsébet Lángos Józsa",
+      "megjegyzes": "A 3–4. helyen előállt holtversenyben a Sonneborn–Berger-számítás alapján a bronzérmet Finta Erzsébet kapta."
+    },
+    {
+      "ev": 1959,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Sillye Jenőné",
+      "masodik": "Honfi Károlyné",
+      "harmadik": "Bilek Istvánné",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 1960,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Sillye Jenőné",
+      "masodik": "Karakas Gyuláné",
+      "harmadik": "Lángos Józsa Honfi Károlyné",
+      "megjegyzes": "A 3–4. helyen előállt holtversenyben a Sonneborn–Berger-számítás alapján a bronzérmet Lángos Józsa kapta."
+    },
+    {
+      "ev": 1961,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Honfi Károlyné",
+      "masodik": "Bilek Istvánné",
+      "harmadik": "Finta Erzsébet",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 1962,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Karakas Gyuláné",
+      "masodik": "Lángos Józsa",
+      "harmadik": "Gombás Judit Bilek Istvánné",
+      "megjegyzes": "A 3–4. helyen előállt holtversenyben a Sonneborn–Berger-számítás alapján a bronzérmet Gombás Judit kapta."
+    },
+    {
+      "ev": 1963,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Bilek Istvánné",
+      "masodik": "Honfi Károlyné",
+      "harmadik": "Karakas Gyuláné",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 1964,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Finta Erzsébet",
+      "masodik": "Honfi Károlyné",
+      "harmadik": "Bilek Istvánné",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 1965,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Karakas Gyuláné",
+      "masodik": "Sillye Jenőné",
+      "harmadik": "Bilek Istvánné",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 1966,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Karakas Gyuláné",
+      "masodik": "Bilek Istvánné",
+      "harmadik": "Lángos Józsa",
+      "megjegyzes": "A 2–4. helyen előállt holtversenyben a Sonneborn–Berger-számítás alapján az ezüstérmet Bilek Istvánné, a bronzérmet Lángos Józsa kapta. (A 4. helyezett Ivánka Mária lett.)"
+    },
+    {
+      "ev": 1967,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Ivánka Mária",
+      "masodik": "Száday Lászlóné",
+      "harmadik": "Karakas Gyuláné",
+      "megjegyzes": "Az élen hármas holtverseny alakult ki, amelynek eldöntésére hármas körmérkőzést rendeztek, az érmek sorsa ez alapján dőlt el."
+    },
+    {
+      "ev": 1968,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Ivánka Mária",
+      "masodik": "Honfi Károlyné",
+      "harmadik": "Száday Lászlóné",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 1970,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Ivánka Mária",
+      "masodik": "Karakas Éva",
+      "harmadik": "Verőci Zsuzsa",
+      "megjegyzes": "Az 1–2. helyen holtverseny volt, eldöntésére páros mérkőzést játszottak, amelyet Ivánka Mária nyert meg."
+    },
+    {
+      "ev": 1970,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Ivánka Mária",
+      "masodik": "Finta Erzsébet",
+      "harmadik": "Sinka Brigitta",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 1971,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Ivánka Mária",
+      "masodik": "Karakas Éva",
+      "harmadik": "Verőci Zsuzsa",
+      "megjegyzes": "A 2–3. helyen előállt holtversenyben a Sonneborn–Berger-számítás alapján az ezüstérmet Karakas Gyuláné kapta."
+    },
+    {
+      "ev": 1972,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Ivánka Mária",
+      "masodik": "Porubszky Mária",
+      "harmadik": "Krizsán Gyuláné",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 1973,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Verőci Zsuzsa",
+      "masodik": "Porubszky Mária",
+      "harmadik": "Ivánka Mária",
+      "megjegyzes": "A 2–3. helyen előállt holtversenyben a Sonneborn–Berger-számítás alapján az ezüstérmet Porubszky Mária kapta."
+    },
+    {
+      "ev": 1974,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Ivánka Mária",
+      "masodik": "Verőci Zsuzsa",
+      "harmadik": "Porubszky Mária",
+      "megjegyzes": "A 2–4. helyen előállt holtversenyben a Sonneborn–Berger-számítás alapján az ezüstérmet Verőci Zsuzsa, a bronzérmet Porubszky Mária kapta. (A 4. helyezett Karakas Éva lett.)"
+    },
+    {
+      "ev": 1975,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Karakas Éva",
+      "masodik": "Verőci Zsuzsa",
+      "harmadik": "Porubszky Mária",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 1976,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Karakas Éva",
+      "masodik": "Kas Rita",
+      "harmadik": "Sinka Brigitta",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 1977,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Verőci Zsuzsa",
+      "masodik": "Ivánka Mária",
+      "harmadik": "Makai Zsuzsa",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 1978,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Ivánka Mária",
+      "masodik": "Porubszky Mária",
+      "harmadik": "Grosch Mária",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 1979,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Porubszky Mária",
+      "masodik": "Csonkics Tünde",
+      "harmadik": "Grosch Mária",
+      "megjegyzes": "Az 1–2. helyen előállt holtversenyt eldöntő párosmérkőzést, amely első két játszmáját Zalaegerszegen, második két játszmáját Budapesten bonyolították le 1980-ban, Porubszky 3–1-re nyert, ezzel övé lett a bajnoki aranyérem. A 3–5. helyen előállt holtversenyben a Sonneborn–Berger-számítás alapján a bronzérmet Grosch Mária kapta. (A 4. helyezett Kovács Márta, az 5. Makai Zsuzsa lett.)"
+    },
+    {
+      "ev": 1980,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Makai Zsuzsa",
+      "masodik": "Kovács Márta",
+      "harmadik": "Karakas Éva",
+      "megjegyzes": "A 2–5. helyen előállt holtversenyben a Sonneborn–Berger-számítás alapján az ezüstérmet Kovács Márta, a bronzérmet Karakas Éva kapta. (A 4. helyezett Keresztúri Sára, az 5. Grosch Mária lett.)"
+    },
+    {
+      "ev": 1981,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Csonkics Tünde",
+      "masodik": "Porubszky Mária",
+      "harmadik": "Grosch Mária",
+      "megjegyzes": "Az 1–2. helyen előállt holtversenyt eldöntő négyjátszmás párosmérkőzés után (2,5-1,5) Csonkics kapta a bajnoki aranyat."
+    },
+    {
+      "ev": 1982,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Kurucsai Ilona",
+      "masodik": "Kovács Márta",
+      "harmadik": "Mádl Ildikó",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 1983,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Verőci Zsuzsa",
+      "masodik": "Kas Rita",
+      "harmadik": "Mádl Ildikó",
+      "megjegyzes": "1. női szuperbajnokság Nyílt bajnokság: 1. Csom Etelka 2. Forgó Éva"
+    },
+    {
+      "ev": 1985,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Mádl Ildikó",
+      "masodik": "Porubszky Mária",
+      "harmadik": "Csonkics Tünde",
+      "megjegyzes": "2. női szuperbajnokság Nemzetközi körverseny Alföldy László emlékére, amelyet a szovjet Jelena Ahmilovszkaja nyert meg, Mádl Ildikó legjobb magyarként nyerte a szuperbajnoki címet. Nyílt bajnokság: 1. Sziva Erika"
+    },
+    {
+      "ev": 1986,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Ivánka Mária",
+      "masodik": "Grosch Mária",
+      "harmadik": "Csonkics Tünde",
+      "megjegyzes": "Az 1–2. helyen holtversenyben végzettek között a több győzelem döntött, ezzel Ivánka Mária szerezte meg az aranyérmet."
+    },
+    {
+      "ev": 1988,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Sziva Erika",
+      "masodik": "Velvárt Péterné",
+      "harmadik": "Forgó Éva",
+      "megjegyzes": "A 2–4. helyen holtversenyben végzett versenyző körmérkőzésen döntötték el a helyezéseket, mely alapján az ezüstérmet Velvárt Péterné (Csatári Mariann), a bronzérmet Forgó Éva kapta. (A 4. helyezett Keresztúri Sára lett.)"
+    },
+    {
+      "ev": 1990,
+      "bajnoksag": "női",
+      "helyszin": "Győr",
+      "gyoztes": "Mádl Ildikó",
+      "masodik": "Ivánka Mária",
+      "harmadik": "Forgó Éva",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 1991,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Mádl Ildikó",
+      "masodik": "Horváth Júlia",
+      "harmadik": "Porubszky Mária",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 1992,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Zimmersmann Rita",
+      "masodik": "Forgó Éva",
+      "harmadik": "Lendvai Noémi",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 1993,
+      "bajnoksag": "női",
+      "helyszin": "Gyula",
+      "gyoztes": "Mádl Ildikó",
+      "masodik": "Horváth Júlia",
+      "harmadik": "Verőci Zsuzsa",
+      "megjegyzes": "A 2-3. helyezett azonos pontszámot ért el. Az egymás elleni eredménye döntetlen lett, a több győzelem és Sonneborn–Berger-számítás is Horváth Júliának kedvezett."
+    },
+    {
+      "ev": 1995,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Forgó Éva",
+      "masodik": "Csonkics Tünde",
+      "harmadik": "Lakos Nikoletta Horváth Júlia",
+      "megjegyzes": "A 3–4. helyen előállt holtversenyt nem döntötték el."
+    },
+    {
+      "ev": 1995,
+      "bajnoksag": "női",
+      "helyszin": "Eger",
+      "gyoztes": "Medvegy Nóra",
+      "masodik": "Mádl Ildikó",
+      "harmadik": "Szőnyi Kata",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 1996,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Grábics Mónika",
+      "masodik": "Gara Anita",
+      "harmadik": "Medvegy Nóra",
+      "megjegyzes": "A 3–4. helyen előállt holtversenyben a Sonneborn–Berger-számítás alapján a bronzérmet Medvegy Nóra kapta. (A 4. helyezett Porubszky Mária lett.)"
+    },
+    {
+      "ev": 1997,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Lakos Nikoletta",
+      "masodik": "Mádl Ildikó",
+      "harmadik": "Medvegy Nóra",
+      "megjegyzes": "A 2–3. helyen előállt holtversenyben a Sonneborn–Berger-számítás alapján az ezüstérmet Mádl Ildikó kapta."
+    },
+    {
+      "ev": 1999,
+      "bajnoksag": "női",
+      "helyszin": "Lillafüred",
+      "gyoztes": "Medvegy Nóra",
+      "masodik": "Mádl Ildikó",
+      "harmadik": "Gara Anita",
+      "megjegyzes": "Az 1–2. és a 3–6. helyen előállt holtverseny eldöntésére először a Sonneborn–Berger-számítást, másodszor a jobb teljesítményértéket vették alapul. Ezek alapján Medvegy Nóra nyerte az aranyérmet és Gara Anita lett a 3. helyezett. (A 4. Lakos Nikoletta, az 5. Horváth Júlia, a 6. Grábics Mónika)"
+    },
+    {
+      "ev": 2000,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Gara Anita",
+      "masodik": "Lakos Nikoletta",
+      "harmadik": "Dembo Jelena",
+      "megjegyzes": "A 3–5. helyen előállt holtversenyben a Sonneborn–Berger-számítás alapján a bronzérmet Dembo Jelena kapta. (4. Medvegy Nóra, 5. Vajda Szidónia)"
+    },
+    {
+      "ev": 2001,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Gara Anita",
+      "masodik": "Göcző Melinda",
+      "harmadik": "Dembo Jelena",
+      "megjegyzes": "A 2–6. helyen előállt holtversenyben a Sonneborn–Berger-számítás alapján az ezüstérmet Göcző Melinda, a bronzérmet Dembo Jelena kapta. (A 4. helyezett Horváth Júlia, az 5. Grábics Mónika, a 6. Tóth Lili lett.)"
+    },
+    {
+      "ev": 2002,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Lakos Nikoletta",
+      "masodik": "Vajda Szidónia",
+      "harmadik": "Medvegy Nóra",
+      "megjegyzes": "A holtversenyek eldöntésére a Sonneborn–Berger-számítást vették alapul. Azonos Sonneborn-Berger érték esetén a jobb teljesítményérték döntött. Ezek alapján Lakos Nikoletta nyerte az aranyérmet és Medvegy Nóra lett a 3. helyezett. (A 4. helyen Dembo Jelena végzett.)"
+    },
+    {
+      "ev": 2003,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Dembo Jelena",
+      "masodik": "Medvegy Nóra",
+      "harmadik": "Vajda Szidónia",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 2004,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Vajda Szidónia",
+      "masodik": "Lakos Nikoletta",
+      "harmadik": "Gara Anita",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 2005,
+      "bajnoksag": "női",
+      "helyszin": "Szeged",
+      "gyoztes": "Lakos Nikoletta",
+      "masodik": "Mádl Ildikó",
+      "harmadik": "Schneider Veronika",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 2006,
+      "bajnoksag": "női",
+      "helyszin": "Szeged",
+      "gyoztes": "Gara Tícia",
+      "masodik": "Schneider Veronika",
+      "harmadik": "Mádl Ildikó",
+      "megjegyzes": "Nemzetközi nyílt verseny volt, Gara Tícia a legjobb magyarként nyerte a bajnoki címet."
+    },
+    {
+      "ev": 2007,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Gara Tícia",
+      "masodik": "Medvegy Nóra",
+      "harmadik": "Ignácz Mária",
+      "megjegyzes": "Kieséses rendszerű verseny volt. A 3. helyért lejátszott mérkőzést Ignácz Mária nyerte meg Mádl Ildikó ellen, aki így 4. lett."
+    },
+    {
+      "ev": 2008,
+      "bajnoksag": "női",
+      "helyszin": "Visegrád",
+      "gyoztes": "Rudolf Anna",
+      "masodik": "Schneider Veronika",
+      "harmadik": "Ignácz Mária",
+      "megjegyzes": "Kieséses rendszerű verseny volt. A 3. helyért lejátszott mérkőzést Ignácz Mária nyerte meg Tóth Lili ellen, aki így 4. lett."
+    },
+    {
+      "ev": 2009,
+      "bajnoksag": "női",
+      "helyszin": "Eger",
+      "gyoztes": "Gara Anita",
+      "masodik": "Gara Tícia",
+      "harmadik": "Papp Petra",
+      "megjegyzes": "Az 1–2. helyen a holtversenyt a több győzelem döntötte el. A 3–4. helyen is holtverseny volt, köztük a Sonneborn–Berger-számítás döntött. (A 4. helyen Medvegy Nóra végzett.)"
+    },
+    {
+      "ev": 2010,
+      "bajnoksag": "női",
+      "helyszin": "Nagykanizsa",
+      "gyoztes": "Rudolf Anna",
+      "masodik": "Tóth Lili",
+      "harmadik": "Göcző Melinda",
+      "megjegyzes": "Kanizsa Kupa. A 2–3. helyen előállt holtversenyben a Sonneborn–Berger-számítás alapján az ezüstérmet Tóth Lili, a bronzérmet Göcző Melinda kapta."
+    },
+    {
+      "ev": 2011,
+      "bajnoksag": "női",
+      "helyszin": "Szeged",
+      "gyoztes": "Rudolf Anna",
+      "masodik": "Schneider Veronika",
+      "harmadik": "Gara Tícia",
+      "megjegyzes": "Szeged Kupa. Az első három versenyző között holtverseny alakult ki. A helyezések elsőként a több győzelem, másodikként a Sonneborn–Berger-számítás alapján kerültek megállapításra."
+    },
+    {
+      "ev": 2012,
+      "bajnoksag": "női",
+      "helyszin": "Kisvárda",
+      "gyoztes": "Papp Petra",
+      "masodik": "Gara Tícia",
+      "harmadik": "Dudás Eszter",
+      "megjegyzes": "A 2–3. helyen előállt holtversenyben a Sonneborn–Berger-számítás alapján az ezüstérmet Gara Tícia, a bronzérmet Dudás Eszter kapta."
+    },
+    {
+      "ev": 2013,
+      "bajnoksag": "női",
+      "helyszin": "Hévíz",
+      "gyoztes": "Gara Anita",
+      "masodik": "Papp Petra",
+      "harmadik": "Rudolf Anna",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 2014,
+      "bajnoksag": "női",
+      "helyszin": "Zalakaros",
+      "gyoztes": "Mádl Ildikó",
+      "masodik": "Hoang Thanh Trang",
+      "harmadik": "Gara Tícia",
+      "megjegyzes": "Az azonos pontszámot elért versenyzők között a Buchholz-számítás alapján osztották el a helyezéseket."
+    },
+    {
+      "ev": 2015,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Vajda Szidónia",
+      "masodik": "Havanecz Bianka",
+      "harmadik": "Gara Anita",
+      "megjegyzes": "Duna Kupa, amely egyben Magyar Női (Nyílt) Bajnokság. A versenyen férfiak is játszhattak. Összességében Czebe Attila lett a győztes. Az azonos pontszámot elért versenyzők között a Buchholz-számítás alapján osztották el a helyezéseket."
+    },
+    {
+      "ev": 2016,
+      "bajnoksag": "női",
+      "helyszin": "Mándok",
+      "gyoztes": "Gara Anita",
+      "masodik": "Gara Tícia",
+      "harmadik": "Marjanovics Annamária",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 2017,
+      "bajnoksag": "női",
+      "helyszin": "Zalakaros",
+      "gyoztes": "Gara Anita",
+      "masodik": "Vajda Szidónia",
+      "harmadik": "Havanecz Bianka",
+      "megjegyzes": "Magyar Nyílt bajnokság. A magyar bajnoki cím a 36. Zalakaros Sakkfesztivál főcsoportjának (Sax Gyula emlékverseny) eredményei alapján dőlt el."
+    },
+    {
+      "ev": 2018,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Havanecz Bianka",
+      "masodik": "Gál Hanna Krisztina",
+      "harmadik": "Varga Klára",
+      "megjegyzes": "Körmérkőzéses verseny."
+    },
+    {
+      "ev": 2019,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Gara Tícia",
+      "masodik": "Vajda Szidónia",
+      "harmadik": "Papp Petra",
+      "megjegyzes": "Körmérkőzéses verseny. A döntőben Gara Tícia a rájátszás után 5–3 arányban győzött. A 3. hely sorsa a négy rapid játszma utáni rájátszásban dőlt el, amikor Papp Petra két villámjátszmában győzte le 4–2 arányban Gara Anitát."
+    },
+    {
+      "ev": 2021,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Terbe Zsuzsanna",
+      "masodik": "Gara Anita",
+      "harmadik": "Terbe Julianna",
+      "megjegyzes": "Körmérkőzéses verseny."
+    },
+    {
+      "ev": 2022,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Terbe Zsuzsanna",
+      "masodik": "Terbe Julianna",
+      "harmadik": "Iván-Gál Hanna Krisztina",
+      "megjegyzes": "Körmérkőzéses verseny."
+    },
+    {
+      "ev": 2023,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Gaál Zsóka",
+      "masodik": "Terbe Julianna",
+      "harmadik": "Mihók-Juhász Barbara",
+      "megjegyzes": "Meghívásos bajnokság, ahol a férfiak a nőkkel egy mezőnyben versenyeztek."
+    },
+    {
+      "ev": 2024,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Vajda Szidónia",
+      "masodik": "Karácsonyi Kata",
+      "harmadik": "Hoang Thanh Trang",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 2025,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Vajda Szidónia",
+      "masodik": "Karácsonyi Kata",
+      "harmadik": "Nomin-Erdene Davaademberel",
+      "megjegyzes": ""
+    },
+    {
+      "ev": 2026,
+      "bajnoksag": "női",
+      "helyszin": "Budapest",
+      "gyoztes": "Gaál Zsóka",
+      "masodik": "Terbe Julianna",
+      "harmadik": "Nomin-Erdene Davaademberel",
+      "megjegyzes": "Körmérkőzéses verseny."
+    }
+  ],
+  "meta": {
+    "title": "A magyar sakkbajnokság érmesei (férfi és női) - Free Download",
+    "description": "A magyar egyéni sakkbajnokságok győztesei, második és harmadik helyezettjei évenként, a helyszínnel és megjegyzésekkel, külön a férfi és a női bajnokságra. Contains 169 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "A magyar sakkbajnokság érmesei (férfi és női) | ListBase",
+    "seo_description": "Download A magyar sakkbajnokság érmesei (férfi és női) — 169 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 169 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Magyar_sakkbajnokság"
+    ]
+  }
+}
