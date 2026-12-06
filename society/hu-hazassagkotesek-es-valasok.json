@@ -1,0 +1,716 @@
+{
+  "id": "hu-hazassagkotesek-es-valasok",
+  "name": "Házasságkötések és válások Magyarországon (1960–2024)",
+  "title": "Házasságkötések és válások Magyarországon (1960–2024)",
+  "description": "A házasságkötések és válások éves száma és ezer lakosra jutó aránya Magyarországon, a 100 házasságkötésre jutó válások száma, valamint a férfiak és nők átlagos életkora első házasságkötéskor (1960–2024). Forrás: Eurostat (demo_nind, demo_ndivind).",
+  "category": "society",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/demo_nind/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_nind/default/table",
+  "updated": "2026-12",
+  "record_count": 65,
+  "columns": [
+    {
+      "key": "ev",
+      "label": "Ev",
+      "type": "number"
+    },
+    {
+      "key": "hazassagkotesek",
+      "label": "Hazassagkotesek",
+      "type": "number"
+    },
+    {
+      "key": "hazassagkotes_ezer_lakosra",
+      "label": "Hazassagkotes Ezer Lakosra",
+      "type": "number"
+    },
+    {
+      "key": "ferfiak_atlagos_eletkora_elso_hazassagkor",
+      "label": "Ferfiak Atlagos Eletkora Elso Hazassagkor",
+      "type": "number"
+    },
+    {
+      "key": "nok_atlagos_eletkora_elso_hazassagkor",
+      "label": "Nok Atlagos Eletkora Elso Hazassagkor",
+      "type": "number"
+    },
+    {
+      "key": "valasok",
+      "label": "Valasok",
+      "type": "number"
+    },
+    {
+      "key": "valas_ezer_lakosra",
+      "label": "Valas Ezer Lakosra",
+      "type": "number"
+    },
+    {
+      "key": "valas_100_hazassagkotesre",
+      "label": "Valas 100 Hazassagkotesre",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "ev": 1960,
+      "hazassagkotesek": 88566,
+      "hazassagkotes_ezer_lakosra": 8.9,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": "",
+      "nok_atlagos_eletkora_elso_hazassagkor": "",
+      "valasok": 16590,
+      "valas_ezer_lakosra": 1.7,
+      "valas_100_hazassagkotesre": 18.7
+    },
+    {
+      "ev": 1961,
+      "hazassagkotesek": 83072,
+      "hazassagkotes_ezer_lakosra": 8.3,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": "",
+      "nok_atlagos_eletkora_elso_hazassagkor": "",
+      "valasok": 17480,
+      "valas_ezer_lakosra": 1.7,
+      "valas_100_hazassagkotesre": 21
+    },
+    {
+      "ev": 1962,
+      "hazassagkotesek": 81354,
+      "hazassagkotes_ezer_lakosra": 8.1,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": "",
+      "nok_atlagos_eletkora_elso_hazassagkor": "",
+      "valasok": 17410,
+      "valas_ezer_lakosra": 1.7,
+      "valas_100_hazassagkotesre": 21.4
+    },
+    {
+      "ev": 1963,
+      "hazassagkotesek": 84387,
+      "hazassagkotes_ezer_lakosra": 8.4,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": "",
+      "nok_atlagos_eletkora_elso_hazassagkor": "",
+      "valasok": 18364,
+      "valas_ezer_lakosra": 1.8,
+      "valas_100_hazassagkotesre": 21.8
+    },
+    {
+      "ev": 1964,
+      "hazassagkotesek": 87581,
+      "hazassagkotes_ezer_lakosra": 8.7,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": "",
+      "nok_atlagos_eletkora_elso_hazassagkor": "",
+      "valasok": 19700,
+      "valas_ezer_lakosra": 1.9,
+      "valas_100_hazassagkotesre": 22.5
+    },
+    {
+      "ev": 1965,
+      "hazassagkotesek": 89611,
+      "hazassagkotes_ezer_lakosra": 8.8,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": "",
+      "nok_atlagos_eletkora_elso_hazassagkor": "",
+      "valasok": 20363,
+      "valas_ezer_lakosra": 2,
+      "valas_100_hazassagkotesre": 22.7
+    },
+    {
+      "ev": 1966,
+      "hazassagkotesek": 93230,
+      "hazassagkotes_ezer_lakosra": 9.2,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": "",
+      "nok_atlagos_eletkora_elso_hazassagkor": "",
+      "valasok": 20631,
+      "valas_ezer_lakosra": 2,
+      "valas_100_hazassagkotesre": 22.1
+    },
+    {
+      "ev": 1967,
+      "hazassagkotesek": 96199,
+      "hazassagkotes_ezer_lakosra": 9.4,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": "",
+      "nok_atlagos_eletkora_elso_hazassagkor": "",
+      "valasok": 21078,
+      "valas_ezer_lakosra": 2.1,
+      "valas_100_hazassagkotesre": 21.9
+    },
+    {
+      "ev": 1968,
+      "hazassagkotesek": 95613,
+      "hazassagkotes_ezer_lakosra": 9.3,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": "",
+      "nok_atlagos_eletkora_elso_hazassagkor": "",
+      "valasok": 21265,
+      "valas_ezer_lakosra": 2.1,
+      "valas_100_hazassagkotesre": 22.2
+    },
+    {
+      "ev": 1969,
+      "hazassagkotesek": 95614,
+      "hazassagkotes_ezer_lakosra": 9.3,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": "",
+      "nok_atlagos_eletkora_elso_hazassagkor": "",
+      "valasok": 21855,
+      "valas_ezer_lakosra": 2.1,
+      "valas_100_hazassagkotesre": 22.9
+    },
+    {
+      "ev": 1970,
+      "hazassagkotesek": 96612,
+      "hazassagkotes_ezer_lakosra": 9.3,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": "",
+      "nok_atlagos_eletkora_elso_hazassagkor": "",
+      "valasok": 22841,
+      "valas_ezer_lakosra": 2.2,
+      "valas_100_hazassagkotesre": 23.6
+    },
+    {
+      "ev": 1971,
+      "hazassagkotesek": 94202,
+      "hazassagkotes_ezer_lakosra": 9.1,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": "",
+      "nok_atlagos_eletkora_elso_hazassagkor": "",
+      "valasok": 23560,
+      "valas_ezer_lakosra": 2.3,
+      "valas_100_hazassagkotesre": 25
+    },
+    {
+      "ev": 1972,
+      "hazassagkotesek": 97710,
+      "hazassagkotes_ezer_lakosra": 9.4,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": "",
+      "nok_atlagos_eletkora_elso_hazassagkor": "",
+      "valasok": 24190,
+      "valas_ezer_lakosra": 2.3,
+      "valas_100_hazassagkotesre": 24.8
+    },
+    {
+      "ev": 1973,
+      "hazassagkotesek": 101614,
+      "hazassagkotes_ezer_lakosra": 9.7,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": "",
+      "nok_atlagos_eletkora_elso_hazassagkor": "",
+      "valasok": 25354,
+      "valas_ezer_lakosra": 2.4,
+      "valas_100_hazassagkotesre": 25
+    },
+    {
+      "ev": 1974,
+      "hazassagkotesek": 99962,
+      "hazassagkotes_ezer_lakosra": 9.5,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": "",
+      "nok_atlagos_eletkora_elso_hazassagkor": "",
+      "valasok": 24517,
+      "valas_ezer_lakosra": 2.3,
+      "valas_100_hazassagkotesre": 24.5
+    },
+    {
+      "ev": 1975,
+      "hazassagkotesek": 103775,
+      "hazassagkotes_ezer_lakosra": 9.8,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": "",
+      "nok_atlagos_eletkora_elso_hazassagkor": "",
+      "valasok": 25997,
+      "valas_ezer_lakosra": 2.5,
+      "valas_100_hazassagkotesre": 25.1
+    },
+    {
+      "ev": 1976,
+      "hazassagkotesek": 100472,
+      "hazassagkotes_ezer_lakosra": 9.5,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": "",
+      "nok_atlagos_eletkora_elso_hazassagkor": "",
+      "valasok": 27075,
+      "valas_ezer_lakosra": 2.6,
+      "valas_100_hazassagkotesre": 26.9
+    },
+    {
+      "ev": 1977,
+      "hazassagkotesek": 97015,
+      "hazassagkotes_ezer_lakosra": 9.1,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": "",
+      "nok_atlagos_eletkora_elso_hazassagkor": "",
+      "valasok": 27167,
+      "valas_ezer_lakosra": 2.6,
+      "valas_100_hazassagkotesre": 28
+    },
+    {
+      "ev": 1978,
+      "hazassagkotesek": 92438,
+      "hazassagkotes_ezer_lakosra": 8.7,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": "",
+      "nok_atlagos_eletkora_elso_hazassagkor": "",
+      "valasok": 28407,
+      "valas_ezer_lakosra": 2.7,
+      "valas_100_hazassagkotesre": 30.7
+    },
+    {
+      "ev": 1979,
+      "hazassagkotesek": 87172,
+      "hazassagkotes_ezer_lakosra": 8.1,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": "",
+      "nok_atlagos_eletkora_elso_hazassagkor": "",
+      "valasok": 27606,
+      "valas_ezer_lakosra": 2.6,
+      "valas_100_hazassagkotesre": 31.7
+    },
+    {
+      "ev": 1980,
+      "hazassagkotesek": 80331,
+      "hazassagkotes_ezer_lakosra": 7.5,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": "",
+      "nok_atlagos_eletkora_elso_hazassagkor": "",
+      "valasok": 27797,
+      "valas_ezer_lakosra": 2.6,
+      "valas_100_hazassagkotesre": 34.6
+    },
+    {
+      "ev": 1981,
+      "hazassagkotesek": 77131,
+      "hazassagkotes_ezer_lakosra": 7.2,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": "",
+      "nok_atlagos_eletkora_elso_hazassagkor": "",
+      "valasok": 27426,
+      "valas_ezer_lakosra": 2.6,
+      "valas_100_hazassagkotesre": 35.6
+    },
+    {
+      "ev": 1982,
+      "hazassagkotesek": 75550,
+      "hazassagkotes_ezer_lakosra": 7.1,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": "",
+      "nok_atlagos_eletkora_elso_hazassagkor": "",
+      "valasok": 28587,
+      "valas_ezer_lakosra": 2.7,
+      "valas_100_hazassagkotesre": 37.8
+    },
+    {
+      "ev": 1983,
+      "hazassagkotesek": 75969,
+      "hazassagkotes_ezer_lakosra": 7.1,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": "",
+      "nok_atlagos_eletkora_elso_hazassagkor": "",
+      "valasok": 29337,
+      "valas_ezer_lakosra": 2.7,
+      "valas_100_hazassagkotesre": 38.6
+    },
+    {
+      "ev": 1984,
+      "hazassagkotesek": 74951,
+      "hazassagkotes_ezer_lakosra": 7,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": "",
+      "nok_atlagos_eletkora_elso_hazassagkor": "",
+      "valasok": 28711,
+      "valas_ezer_lakosra": 2.7,
+      "valas_100_hazassagkotesre": 38.3
+    },
+    {
+      "ev": 1985,
+      "hazassagkotesek": 73238,
+      "hazassagkotes_ezer_lakosra": 6.9,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": "",
+      "nok_atlagos_eletkora_elso_hazassagkor": "",
+      "valasok": 29309,
+      "valas_ezer_lakosra": 2.8,
+      "valas_100_hazassagkotesre": 40
+    },
+    {
+      "ev": 1986,
+      "hazassagkotesek": 72434,
+      "hazassagkotes_ezer_lakosra": 6.8,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": "",
+      "nok_atlagos_eletkora_elso_hazassagkor": "",
+      "valasok": 29557,
+      "valas_ezer_lakosra": 2.8,
+      "valas_100_hazassagkotesre": 40.8
+    },
+    {
+      "ev": 1987,
+      "hazassagkotesek": 66082,
+      "hazassagkotes_ezer_lakosra": 6.2,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": "",
+      "nok_atlagos_eletkora_elso_hazassagkor": "",
+      "valasok": 29856,
+      "valas_ezer_lakosra": 2.8,
+      "valas_100_hazassagkotesre": 45.2
+    },
+    {
+      "ev": 1988,
+      "hazassagkotesek": 65907,
+      "hazassagkotes_ezer_lakosra": 6.2,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": "",
+      "nok_atlagos_eletkora_elso_hazassagkor": "",
+      "valasok": 23868,
+      "valas_ezer_lakosra": 2.3,
+      "valas_100_hazassagkotesre": 36.2
+    },
+    {
+      "ev": 1989,
+      "hazassagkotesek": 66949,
+      "hazassagkotes_ezer_lakosra": 6.4,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": "",
+      "nok_atlagos_eletkora_elso_hazassagkor": "",
+      "valasok": 24952,
+      "valas_ezer_lakosra": 2.4,
+      "valas_100_hazassagkotesre": 37.3
+    },
+    {
+      "ev": 1990,
+      "hazassagkotesek": 66405,
+      "hazassagkotes_ezer_lakosra": 6.4,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": 24.7,
+      "nok_atlagos_eletkora_elso_hazassagkor": 22,
+      "valasok": 24888,
+      "valas_ezer_lakosra": 2.4,
+      "valas_100_hazassagkotesre": 37.5
+    },
+    {
+      "ev": 1991,
+      "hazassagkotesek": 61198,
+      "hazassagkotes_ezer_lakosra": 5.9,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": 24.8,
+      "nok_atlagos_eletkora_elso_hazassagkor": 22.1,
+      "valasok": 24433,
+      "valas_ezer_lakosra": 2.4,
+      "valas_100_hazassagkotesre": 39.9
+    },
+    {
+      "ev": 1992,
+      "hazassagkotesek": 57005,
+      "hazassagkotes_ezer_lakosra": 5.5,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": 25,
+      "nok_atlagos_eletkora_elso_hazassagkor": 22.3,
+      "valasok": 21607,
+      "valas_ezer_lakosra": 2.1,
+      "valas_100_hazassagkotesre": 37.9
+    },
+    {
+      "ev": 1993,
+      "hazassagkotesek": 54099,
+      "hazassagkotes_ezer_lakosra": 5.2,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": 25.1,
+      "nok_atlagos_eletkora_elso_hazassagkor": 22.5,
+      "valasok": 22350,
+      "valas_ezer_lakosra": 2.2,
+      "valas_100_hazassagkotesre": 41.3
+    },
+    {
+      "ev": 1994,
+      "hazassagkotesek": 54114,
+      "hazassagkotes_ezer_lakosra": 5.2,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": 25.5,
+      "nok_atlagos_eletkora_elso_hazassagkor": 22.8,
+      "valasok": 23417,
+      "valas_ezer_lakosra": 2.3,
+      "valas_100_hazassagkotesre": 43.3
+    },
+    {
+      "ev": 1995,
+      "hazassagkotesek": 53463,
+      "hazassagkotes_ezer_lakosra": 5.2,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": 25.8,
+      "nok_atlagos_eletkora_elso_hazassagkor": 23.1,
+      "valasok": 24857,
+      "valas_ezer_lakosra": 2.4,
+      "valas_100_hazassagkotesre": 46.5
+    },
+    {
+      "ev": 1996,
+      "hazassagkotesek": 48930,
+      "hazassagkotes_ezer_lakosra": 4.7,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": 26.1,
+      "nok_atlagos_eletkora_elso_hazassagkor": 23.4,
+      "valasok": 22590,
+      "valas_ezer_lakosra": 2.2,
+      "valas_100_hazassagkotesre": 46.2
+    },
+    {
+      "ev": 1997,
+      "hazassagkotesek": 46905,
+      "hazassagkotes_ezer_lakosra": 4.6,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": 26.6,
+      "nok_atlagos_eletkora_elso_hazassagkor": 23.7,
+      "valasok": 24992,
+      "valas_ezer_lakosra": 2.4,
+      "valas_100_hazassagkotesre": 53.3
+    },
+    {
+      "ev": 1998,
+      "hazassagkotesek": 44915,
+      "hazassagkotes_ezer_lakosra": 4.4,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": 26.8,
+      "nok_atlagos_eletkora_elso_hazassagkor": 24.1,
+      "valasok": 25763,
+      "valas_ezer_lakosra": 2.5,
+      "valas_100_hazassagkotesre": 57.4
+    },
+    {
+      "ev": 1999,
+      "hazassagkotesek": 45465,
+      "hazassagkotes_ezer_lakosra": 4.4,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": 27.3,
+      "nok_atlagos_eletkora_elso_hazassagkor": 24.4,
+      "valasok": 25605,
+      "valas_ezer_lakosra": 2.5,
+      "valas_100_hazassagkotesre": 56.3
+    },
+    {
+      "ev": 2000,
+      "hazassagkotesek": 48110,
+      "hazassagkotes_ezer_lakosra": 4.7,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": 27.6,
+      "nok_atlagos_eletkora_elso_hazassagkor": 24.8,
+      "valasok": 23987,
+      "valas_ezer_lakosra": 2.3,
+      "valas_100_hazassagkotesre": 49.9
+    },
+    {
+      "ev": 2001,
+      "hazassagkotesek": 43583,
+      "hazassagkotes_ezer_lakosra": 4.3,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": 28.2,
+      "nok_atlagos_eletkora_elso_hazassagkor": 25.2,
+      "valasok": 24391,
+      "valas_ezer_lakosra": 2.4,
+      "valas_100_hazassagkotesre": 56
+    },
+    {
+      "ev": 2002,
+      "hazassagkotesek": 46008,
+      "hazassagkotes_ezer_lakosra": 4.5,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": 28.5,
+      "nok_atlagos_eletkora_elso_hazassagkor": 25.7,
+      "valasok": 25506,
+      "valas_ezer_lakosra": 2.5,
+      "valas_100_hazassagkotesre": 55.4
+    },
+    {
+      "ev": 2003,
+      "hazassagkotesek": 45398,
+      "hazassagkotes_ezer_lakosra": 4.5,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": 28.9,
+      "nok_atlagos_eletkora_elso_hazassagkor": 26,
+      "valasok": 25046,
+      "valas_ezer_lakosra": 2.5,
+      "valas_100_hazassagkotesre": 55.2
+    },
+    {
+      "ev": 2004,
+      "hazassagkotesek": 43791,
+      "hazassagkotes_ezer_lakosra": 4.3,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": 29.2,
+      "nok_atlagos_eletkora_elso_hazassagkor": 26.4,
+      "valasok": 24638,
+      "valas_ezer_lakosra": 2.4,
+      "valas_100_hazassagkotesre": 56.3
+    },
+    {
+      "ev": 2005,
+      "hazassagkotesek": 44234,
+      "hazassagkotes_ezer_lakosra": 4.4,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": 29.4,
+      "nok_atlagos_eletkora_elso_hazassagkor": 26.7,
+      "valasok": 24804,
+      "valas_ezer_lakosra": 2.5,
+      "valas_100_hazassagkotesre": 56.1
+    },
+    {
+      "ev": 2006,
+      "hazassagkotesek": 44528,
+      "hazassagkotes_ezer_lakosra": 4.4,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": 29.8,
+      "nok_atlagos_eletkora_elso_hazassagkor": 27,
+      "valasok": 24869,
+      "valas_ezer_lakosra": 2.5,
+      "valas_100_hazassagkotesre": 55.9
+    },
+    {
+      "ev": 2007,
+      "hazassagkotesek": 40842,
+      "hazassagkotes_ezer_lakosra": 4.1,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": 30.1,
+      "nok_atlagos_eletkora_elso_hazassagkor": 27.2,
+      "valasok": 25160,
+      "valas_ezer_lakosra": 2.5,
+      "valas_100_hazassagkotesre": 61.6
+    },
+    {
+      "ev": 2008,
+      "hazassagkotesek": 40105,
+      "hazassagkotes_ezer_lakosra": 4,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": 30.4,
+      "nok_atlagos_eletkora_elso_hazassagkor": 27.5,
+      "valasok": 25155,
+      "valas_ezer_lakosra": 2.5,
+      "valas_100_hazassagkotesre": 62.7
+    },
+    {
+      "ev": 2009,
+      "hazassagkotesek": 36730,
+      "hazassagkotes_ezer_lakosra": 3.7,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": 30.8,
+      "nok_atlagos_eletkora_elso_hazassagkor": 28,
+      "valasok": 23820,
+      "valas_ezer_lakosra": 2.4,
+      "valas_100_hazassagkotesre": 64.9
+    },
+    {
+      "ev": 2010,
+      "hazassagkotesek": 35520,
+      "hazassagkotes_ezer_lakosra": 3.6,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": 31.2,
+      "nok_atlagos_eletkora_elso_hazassagkor": 28.3,
+      "valasok": 23873,
+      "valas_ezer_lakosra": 2.4,
+      "valas_100_hazassagkotesre": 67.2
+    },
+    {
+      "ev": 2011,
+      "hazassagkotesek": 35812,
+      "hazassagkotes_ezer_lakosra": 3.6,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": 31.6,
+      "nok_atlagos_eletkora_elso_hazassagkor": 28.6,
+      "valasok": 23335,
+      "valas_ezer_lakosra": 2.3,
+      "valas_100_hazassagkotesre": 65.2
+    },
+    {
+      "ev": 2012,
+      "hazassagkotesek": 36161,
+      "hazassagkotes_ezer_lakosra": 3.6,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": "",
+      "nok_atlagos_eletkora_elso_hazassagkor": "",
+      "valasok": 21830,
+      "valas_ezer_lakosra": 2.2,
+      "valas_100_hazassagkotesre": 60.4
+    },
+    {
+      "ev": 2013,
+      "hazassagkotesek": 36986,
+      "hazassagkotes_ezer_lakosra": 3.7,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": 31.9,
+      "nok_atlagos_eletkora_elso_hazassagkor": 29,
+      "valasok": 20209,
+      "valas_ezer_lakosra": 2,
+      "valas_100_hazassagkotesre": 54.6
+    },
+    {
+      "ev": 2014,
+      "hazassagkotesek": 38780,
+      "hazassagkotes_ezer_lakosra": 3.9,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": 32.1,
+      "nok_atlagos_eletkora_elso_hazassagkor": 29.3,
+      "valasok": 19576,
+      "valas_ezer_lakosra": 2,
+      "valas_100_hazassagkotesre": 50.5
+    },
+    {
+      "ev": 2015,
+      "hazassagkotesek": 46137,
+      "hazassagkotes_ezer_lakosra": 4.7,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": 32,
+      "nok_atlagos_eletkora_elso_hazassagkor": 29.2,
+      "valasok": 20315,
+      "valas_ezer_lakosra": 2.1,
+      "valas_100_hazassagkotesre": 44
+    },
+    {
+      "ev": 2016,
+      "hazassagkotesek": 51805,
+      "hazassagkotes_ezer_lakosra": 5.3,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": 32.1,
+      "nok_atlagos_eletkora_elso_hazassagkor": 29.2,
+      "valasok": 19552,
+      "valas_ezer_lakosra": 2,
+      "valas_100_hazassagkotesre": 37.7
+    },
+    {
+      "ev": 2017,
+      "hazassagkotesek": 50572,
+      "hazassagkotes_ezer_lakosra": 5.2,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": 32.3,
+      "nok_atlagos_eletkora_elso_hazassagkor": 29.4,
+      "valasok": 18495,
+      "valas_ezer_lakosra": 1.9,
+      "valas_100_hazassagkotesre": 36.6
+    },
+    {
+      "ev": 2018,
+      "hazassagkotesek": 50828,
+      "hazassagkotes_ezer_lakosra": 5.2,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": 32.4,
+      "nok_atlagos_eletkora_elso_hazassagkor": 29.6,
+      "valasok": 16952,
+      "valas_ezer_lakosra": 1.7,
+      "valas_100_hazassagkotesre": 33.4
+    },
+    {
+      "ev": 2019,
+      "hazassagkotesek": 65268,
+      "hazassagkotes_ezer_lakosra": 6.7,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": 32.4,
+      "nok_atlagos_eletkora_elso_hazassagkor": 29.6,
+      "valasok": 17600,
+      "valas_ezer_lakosra": 1.8,
+      "valas_100_hazassagkotesre": 27
+    },
+    {
+      "ev": 2020,
+      "hazassagkotesek": 67095,
+      "hazassagkotes_ezer_lakosra": 6.9,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": 32.3,
+      "nok_atlagos_eletkora_elso_hazassagkor": 29.5,
+      "valasok": 14979,
+      "valas_ezer_lakosra": 1.5,
+      "valas_100_hazassagkotesre": 22.3
+    },
+    {
+      "ev": 2021,
+      "hazassagkotesek": 72030,
+      "hazassagkotes_ezer_lakosra": 7.4,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": 32.4,
+      "nok_atlagos_eletkora_elso_hazassagkor": 29.7,
+      "valasok": "",
+      "valas_ezer_lakosra": 1.9,
+      "valas_100_hazassagkotesre": 25.1
+    },
+    {
+      "ev": 2022,
+      "hazassagkotesek": 63967,
+      "hazassagkotes_ezer_lakosra": 6.6,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": 32.5,
+      "nok_atlagos_eletkora_elso_hazassagkor": 29.8,
+      "valasok": 17695,
+      "valas_ezer_lakosra": 1.8,
+      "valas_100_hazassagkotesre": 27.7
+    },
+    {
+      "ev": 2023,
+      "hazassagkotesek": 50139,
+      "hazassagkotes_ezer_lakosra": 5.2,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": 32.9,
+      "nok_atlagos_eletkora_elso_hazassagkor": 30.2,
+      "valasok": 16791,
+      "valas_ezer_lakosra": 1.8,
+      "valas_100_hazassagkotesre": 33.5
+    },
+    {
+      "ev": 2024,
+      "hazassagkotesek": 46561,
+      "hazassagkotes_ezer_lakosra": 4.9,
+      "ferfiak_atlagos_eletkora_elso_hazassagkor": 32.5,
+      "nok_atlagos_eletkora_elso_hazassagkor": 29.8,
+      "valasok": 17732,
+      "valas_ezer_lakosra": 1.9,
+      "valas_100_hazassagkotesre": 38.1
+    }
+  ],
+  "meta": {
+    "title": "Házasságkötések és válások Magyarországon (1960–2024) - Free Download",
+    "description": "A házasságkötések és válások éves száma és ezer lakosra jutó aránya Magyarországon, a 100 házasságkötésre jutó válások száma, valamint a férfiak és nők átlagos életkora első házasságkötéskor (1960–2024). Forrás: Eurostat (demo_nind, demo_ndivind). Contains 65 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Házasságkötések és válások Magyarországon (1960–2024) | ListBase",
+    "seo_description": "Download Házasságkötések és válások Magyarországon (1960–2024) — 65 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 65 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/demo_nind/default/table"
+    ]
+  }
+}

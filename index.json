@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-05T02:19:13.648Z",
-  "total_datasets": 597,
-  "total_records": 280970,
+  "generated": "2026-12-06T02:22:46.322Z",
+  "total_datasets": 598,
+  "total_records": 281035,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "sports",
@@ -16208,6 +16208,35 @@
         "xlsx": {
           "name": "hu-nagyobb-foldrengesek-magyarorszagon_HU.xlsx",
           "size": 8583
+        }
+      }
+    },
+    {
+      "id": "hu-hazassagkotesek-es-valasok",
+      "name": "Házasságkötések és válások Magyarországon (1960–2024)",
+      "category": "society",
+      "record_count": 65,
+      "columns": [
+        "ev",
+        "hazassagkotesek",
+        "hazassagkotes_ezer_lakosra",
+        "ferfiak_atlagos_eletkora_elso_hazassagkor",
+        "nok_atlagos_eletkora_elso_hazassagkor",
+        "valasok",
+        "valas_ezer_lakosra",
+        "valas_100_hazassagkotesre"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/demo_nind/default/table",
+      "updated": "2026-12",
+      "size": 22705,
+      "files": {
+        "csv": {
+          "name": "hu-hazassagkotesek-es-valasok_HU.csv",
+          "size": 3543
+        },
+        "xlsx": {
+          "name": "hu-hazassagkotesek-es-valasok_HU.xlsx",
+          "size": 9553
         }
       }
     },
