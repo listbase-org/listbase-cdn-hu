@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-07T02:22:36.624Z",
-  "total_datasets": 601,
-  "total_records": 281350,
+  "generated": "2026-12-07T02:22:46.196Z",
+  "total_datasets": 602,
+  "total_records": 281871,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "politics",
@@ -10860,6 +10860,32 @@
         "xlsx": {
           "name": "hu-magyar-zeneszerzok_HU.xlsx",
           "size": 38550
+        }
+      }
+    },
+    {
+      "id": "hu-mahasz-album-top40-elso-helyezettek-2010-2019",
+      "name": "A Mahasz Top 40 albumlista első helyezettjei (2010–2019)",
+      "category": "music",
+      "record_count": 521,
+      "columns": [
+        "lista_eve",
+        "datum",
+        "album",
+        "eloado",
+        "ev_legkelendobb_albuma"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/A_Mahasz_Top_40_albumlistájának_első_helyezettjei_2010–2019_között",
+      "updated": "2026-12",
+      "size": 93098,
+      "files": {
+        "csv": {
+          "name": "hu-mahasz-album-top40-elso-helyezettek-2010-2019_HU.csv",
+          "size": 32746
+        },
+        "xlsx": {
+          "name": "hu-mahasz-album-top40-elso-helyezettek-2010-2019_HU.xlsx",
+          "size": 23093
         }
       }
     },
