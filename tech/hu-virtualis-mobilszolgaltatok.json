@@ -1,0 +1,178 @@
+{
+  "id": "hu-virtualis-mobilszolgaltatok",
+  "name": "Magyarországi virtuális és kisebb mobilszolgáltatók",
+  "title": "Magyarországi virtuális és kisebb mobilszolgáltatók",
+  "description": "A magyarországi virtuális (MVNO) és kisebb mobilszolgáltatói márkák listája: üzemeltető, használt hálózat, szolgáltatás típusa, indulás és megszűnés éve, hálózatkijelölő szám.",
+  "category": "tech",
+  "source": "https://hu.wikipedia.org/wiki/Magyar_mobilszolgáltatók",
+  "source_url": "https://hu.wikipedia.org/wiki/Magyar_mobilszolgáltatók",
+  "updated": "2026-12",
+  "record_count": 13,
+  "columns": [
+    {
+      "key": "nev",
+      "label": "Nev",
+      "type": "string"
+    },
+    {
+      "key": "szolgaltato",
+      "label": "Szolgaltato",
+      "type": "string"
+    },
+    {
+      "key": "halozat",
+      "label": "Halozat",
+      "type": "string"
+    },
+    {
+      "key": "szolgaltatas_tipusa",
+      "label": "Szolgaltatas Tipusa",
+      "type": "string"
+    },
+    {
+      "key": "indulas",
+      "label": "Indulas",
+      "type": "number"
+    },
+    {
+      "key": "megszunes",
+      "label": "Megszunes",
+      "type": "number"
+    },
+    {
+      "key": "halozatkijelolo_szam",
+      "label": "Halozatkijelolo Szam",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "nev": "Blue Mobile",
+      "szolgaltato": "",
+      "halozat": "Telekom",
+      "szolgaltatas_tipusa": "Prepaid mobil",
+      "indulas": 2012,
+      "megszunes": 2021,
+      "halozatkijelolo_szam": ""
+    },
+    {
+      "nev": "MOL Mobile",
+      "szolgaltato": "",
+      "halozat": "Telekom",
+      "szolgaltatas_tipusa": "Prepaid mobil",
+      "indulas": 2013,
+      "megszunes": 2025,
+      "halozatkijelolo_szam": ""
+    },
+    {
+      "nev": "BirtOKOS Mobil",
+      "szolgaltato": "Netfone Telecom",
+      "halozat": "Netfone Telecom",
+      "szolgaltatas_tipusa": "Postpaid",
+      "indulas": 2017,
+      "megszunes": "",
+      "halozatkijelolo_szam": ""
+    },
+    {
+      "nev": "RockMobil",
+      "szolgaltato": "Netfone Telecom",
+      "halozat": "Netfone Telecom",
+      "szolgaltatas_tipusa": "Postpaid",
+      "indulas": 2021,
+      "megszunes": "",
+      "halozatkijelolo_szam": ""
+    },
+    {
+      "nev": "JuPiNet",
+      "szolgaltato": "Netfone Telecom",
+      "halozat": "Netfone Telecom",
+      "szolgaltatas_tipusa": "Postpaid",
+      "indulas": 2024,
+      "megszunes": "",
+      "halozatkijelolo_szam": ""
+    },
+    {
+      "nev": "BestFleet",
+      "szolgaltato": "BestFleet",
+      "halozat": "Yettel",
+      "szolgaltatas_tipusa": "Postpaid",
+      "indulas": 2013,
+      "megszunes": "",
+      "halozatkijelolo_szam": ""
+    },
+    {
+      "nev": "Red Bull Mobile",
+      "szolgaltato": "",
+      "halozat": "Telenor",
+      "szolgaltatas_tipusa": "előfizetéses és feltöltőkártyás mobil",
+      "indulas": 2010,
+      "megszunes": 2012,
+      "halozatkijelolo_szam": ""
+    },
+    {
+      "nev": "MPVI Mobil",
+      "szolgaltato": "",
+      "halozat": "Saját (de nem valósult meg)",
+      "szolgaltatas_tipusa": "Teljeskörű mobilszolgáltató (4.)",
+      "indulas": "Nem indult el",
+      "megszunes": "",
+      "halozatkijelolo_szam": "50"
+    },
+    {
+      "nev": "Postafon",
+      "szolgaltato": "",
+      "halozat": "Vodafone",
+      "szolgaltatas_tipusa": "Prepaid mobil",
+      "indulas": 2009,
+      "megszunes": 2014,
+      "halozatkijelolo_szam": ""
+    },
+    {
+      "nev": "TV2 Mobilnet",
+      "szolgaltato": "",
+      "halozat": "Vodafone",
+      "szolgaltatas_tipusa": "Prepaid mobilinternet",
+      "indulas": 2011,
+      "megszunes": 2013,
+      "halozatkijelolo_szam": ""
+    },
+    {
+      "nev": "Tesco Mobile",
+      "szolgaltato": "",
+      "halozat": "Vodafone",
+      "szolgaltatas_tipusa": "",
+      "indulas": 2012,
+      "megszunes": 2016,
+      "halozatkijelolo_szam": "31"
+    },
+    {
+      "nev": "UPC Mobile",
+      "szolgaltato": "",
+      "halozat": "Vodafone",
+      "szolgaltatas_tipusa": "",
+      "indulas": 2014,
+      "megszunes": 2019,
+      "halozatkijelolo_szam": "31"
+    },
+    {
+      "nev": "Digi Mobile",
+      "szolgaltato": "",
+      "halozat": "Digi",
+      "szolgaltatas_tipusa": "",
+      "indulas": 2019,
+      "megszunes": 2024,
+      "halozatkijelolo_szam": "50"
+    }
+  ],
+  "meta": {
+    "title": "Magyarországi virtuális és kisebb mobilszolgáltatók - Free Download",
+    "description": "A magyarországi virtuális (MVNO) és kisebb mobilszolgáltatói márkák listája: üzemeltető, használt hálózat, szolgáltatás típusa, indulás és megszűnés éve, hálózatkijelölő szám. Contains 13 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Magyarországi virtuális és kisebb mobilszolgáltatók | ListBase",
+    "seo_description": "Download Magyarországi virtuális és kisebb mobilszolgáltatók — 13 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 13 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Magyar_mobilszolgáltatók"
+    ]
+  }
+}

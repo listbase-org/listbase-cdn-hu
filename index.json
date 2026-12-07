@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-07T02:22:46.196Z",
-  "total_datasets": 602,
-  "total_records": 281871,
+  "generated": "2026-12-07T02:23:26.414Z",
+  "total_datasets": 603,
+  "total_records": 281884,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "time",
@@ -17000,6 +17000,34 @@
         "xlsx": {
           "name": "hu-telefon-korzetszamok_HU.xlsx",
           "size": 7909
+        }
+      }
+    },
+    {
+      "id": "hu-virtualis-mobilszolgaltatok",
+      "name": "Magyarországi virtuális és kisebb mobilszolgáltatók",
+      "category": "tech",
+      "record_count": 13,
+      "columns": [
+        "nev",
+        "szolgaltato",
+        "halozat",
+        "szolgaltatas_tipusa",
+        "indulas",
+        "megszunes",
+        "halozatkijelolo_szam"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Magyar_mobilszolgáltatók",
+      "updated": "2026-12",
+      "size": 5137,
+      "files": {
+        "csv": {
+          "name": "hu-virtualis-mobilszolgaltatok_HU.csv",
+          "size": 974
+        },
+        "xlsx": {
+          "name": "hu-virtualis-mobilszolgaltatok_HU.xlsx",
+          "size": 7475
         }
       }
     },
