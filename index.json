@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-06T02:23:05.253Z",
-  "total_datasets": 600,
-  "total_records": 281327,
+  "generated": "2026-12-07T02:22:36.624Z",
+  "total_datasets": 601,
+  "total_records": 281350,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "music",
@@ -10652,6 +10652,31 @@
         "xlsx": {
           "name": "hu-koncepcios-perek-1945-1949_HU.xlsx",
           "size": 10437
+        }
+      }
+    },
+    {
+      "id": "hu-legfelsobb-birosag-kuria-elnokei",
+      "name": "A Kúria és a Legfelsőbb Bíróság elnökei (1884–)",
+      "category": "law",
+      "record_count": 23,
+      "columns": [
+        "nev",
+        "testulet",
+        "kezdete",
+        "vege"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Magyarország_bíróságai",
+      "updated": "2026-12",
+      "size": 4957,
+      "files": {
+        "csv": {
+          "name": "hu-legfelsobb-birosag-kuria-elnokei_HU.csv",
+          "size": 1578
+        },
+        "xlsx": {
+          "name": "hu-legfelsobb-birosag-kuria-elnokei_HU.xlsx",
+          "size": 7513
         }
       }
     },
