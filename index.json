@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-08T02:18:57.340Z",
-  "total_datasets": 605,
-  "total_records": 281950,
+  "generated": "2026-12-08T02:45:29.503Z",
+  "total_datasets": 606,
+  "total_records": 282029,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "transport",
@@ -17413,6 +17413,32 @@
         "xlsx": {
           "name": "hu-panziok_HU.xlsx",
           "size": 109246
+        }
+      }
+    },
+    {
+      "id": "hu-szallashelyek-kapacitasa-regionkent",
+      "name": "Kereskedelmi szálláshelyek kapacitása régiónként",
+      "category": "tourism",
+      "record_count": 79,
+      "columns": [
+        "ev",
+        "nuts_kod",
+        "regio",
+        "szallashelyek",
+        "ferohelyek"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/tour_cap_nuts2/default/table",
+      "updated": "2026-12",
+      "size": 13659,
+      "files": {
+        "csv": {
+          "name": "hu-szallashelyek-kapacitasa-regionkent_HU.csv",
+          "size": 3672
+        },
+        "xlsx": {
+          "name": "hu-szallashelyek-kapacitasa-regionkent_HU.xlsx",
+          "size": 8853
         }
       }
     },

@@ -1,0 +1,604 @@
+{
+  "id": "hu-szallashelyek-kapacitasa-regionkent",
+  "name": "Kereskedelmi szálláshelyek kapacitása régiónként",
+  "title": "Kereskedelmi szálláshelyek kapacitása régiónként",
+  "description": "A turisztikai szálláshelyek (szállodák, üdülési és egyéb rövid távú szálláshelyek, kempingek) száma és férőhelyszáma Magyarország NUTS 2 régióiban és országosan, évente 2016–2025 között (a 2020-as év és 2017 egyes régiói hiányoznak a forrásban). Forrás: Eurostat tour_cap_nuts2.",
+  "category": "tourism",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/tour_cap_nuts2/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/tour_cap_nuts2/default/table",
+  "updated": "2026-12",
+  "record_count": 79,
+  "columns": [
+    {
+      "key": "ev",
+      "label": "Ev",
+      "type": "number"
+    },
+    {
+      "key": "nuts_kod",
+      "label": "Nuts Kod",
+      "type": "string"
+    },
+    {
+      "key": "regio",
+      "label": "Regio",
+      "type": "string"
+    },
+    {
+      "key": "szallashelyek",
+      "label": "Szallashelyek",
+      "type": "number"
+    },
+    {
+      "key": "ferohelyek",
+      "label": "Ferohelyek",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "ev": 2016,
+      "nuts_kod": "HU",
+      "regio": "Magyarország összesen",
+      "szallashelyek": 4436,
+      "ferohelyek": 446400
+    },
+    {
+      "ev": 2016,
+      "nuts_kod": "HU11",
+      "regio": "Budapest",
+      "szallashelyek": 359,
+      "ferohelyek": 57210
+    },
+    {
+      "ev": 2016,
+      "nuts_kod": "HU12",
+      "regio": "Pest",
+      "szallashelyek": 232,
+      "ferohelyek": 16348
+    },
+    {
+      "ev": 2016,
+      "nuts_kod": "HU21",
+      "regio": "Közép-Dunántúl",
+      "szallashelyek": 625,
+      "ferohelyek": 63641
+    },
+    {
+      "ev": 2016,
+      "nuts_kod": "HU22",
+      "regio": "Nyugat-Dunántúl",
+      "szallashelyek": 700,
+      "ferohelyek": 62552
+    },
+    {
+      "ev": 2016,
+      "nuts_kod": "HU23",
+      "regio": "Dél-Dunántúl",
+      "szallashelyek": 779,
+      "ferohelyek": 106681
+    },
+    {
+      "ev": 2016,
+      "nuts_kod": "HU31",
+      "regio": "Észak-Magyarország",
+      "szallashelyek": 704,
+      "ferohelyek": 47921
+    },
+    {
+      "ev": 2016,
+      "nuts_kod": "HU32",
+      "regio": "Észak-Alföld",
+      "szallashelyek": 542,
+      "ferohelyek": 50948
+    },
+    {
+      "ev": 2016,
+      "nuts_kod": "HU33",
+      "regio": "Dél-Alföld",
+      "szallashelyek": 496,
+      "ferohelyek": 41099
+    },
+    {
+      "ev": 2017,
+      "nuts_kod": "HU",
+      "regio": "Magyarország összesen",
+      "szallashelyek": 4457,
+      "ferohelyek": 418912
+    },
+    {
+      "ev": 2017,
+      "nuts_kod": "HU21",
+      "regio": "Közép-Dunántúl",
+      "szallashelyek": 651,
+      "ferohelyek": 65846
+    },
+    {
+      "ev": 2017,
+      "nuts_kod": "HU22",
+      "regio": "Nyugat-Dunántúl",
+      "szallashelyek": 699,
+      "ferohelyek": 61355
+    },
+    {
+      "ev": 2017,
+      "nuts_kod": "HU23",
+      "regio": "Dél-Dunántúl",
+      "szallashelyek": 774,
+      "ferohelyek": 77557
+    },
+    {
+      "ev": 2017,
+      "nuts_kod": "HU31",
+      "regio": "Észak-Magyarország",
+      "szallashelyek": 701,
+      "ferohelyek": 50252
+    },
+    {
+      "ev": 2017,
+      "nuts_kod": "HU32",
+      "regio": "Észak-Alföld",
+      "szallashelyek": 544,
+      "ferohelyek": 50118
+    },
+    {
+      "ev": 2017,
+      "nuts_kod": "HU33",
+      "regio": "Dél-Alföld",
+      "szallashelyek": 487,
+      "ferohelyek": 41128
+    },
+    {
+      "ev": 2018,
+      "nuts_kod": "HU",
+      "regio": "Magyarország összesen",
+      "szallashelyek": 4587,
+      "ferohelyek": 419199
+    },
+    {
+      "ev": 2018,
+      "nuts_kod": "HU11",
+      "regio": "Budapest",
+      "szallashelyek": 375,
+      "ferohelyek": 56213
+    },
+    {
+      "ev": 2018,
+      "nuts_kod": "HU12",
+      "regio": "Pest",
+      "szallashelyek": 248,
+      "ferohelyek": 17816
+    },
+    {
+      "ev": 2018,
+      "nuts_kod": "HU21",
+      "regio": "Közép-Dunántúl",
+      "szallashelyek": 685,
+      "ferohelyek": 70627
+    },
+    {
+      "ev": 2018,
+      "nuts_kod": "HU22",
+      "regio": "Nyugat-Dunántúl",
+      "szallashelyek": 740,
+      "ferohelyek": 62348
+    },
+    {
+      "ev": 2018,
+      "nuts_kod": "HU23",
+      "regio": "Dél-Dunántúl",
+      "szallashelyek": 780,
+      "ferohelyek": 77554
+    },
+    {
+      "ev": 2018,
+      "nuts_kod": "HU31",
+      "regio": "Észak-Magyarország",
+      "szallashelyek": 716,
+      "ferohelyek": 47295
+    },
+    {
+      "ev": 2018,
+      "nuts_kod": "HU32",
+      "regio": "Észak-Alföld",
+      "szallashelyek": 555,
+      "ferohelyek": 47768
+    },
+    {
+      "ev": 2018,
+      "nuts_kod": "HU33",
+      "regio": "Dél-Alföld",
+      "szallashelyek": 488,
+      "ferohelyek": 39578
+    },
+    {
+      "ev": 2019,
+      "nuts_kod": "HU",
+      "regio": "Magyarország összesen",
+      "szallashelyek": 4444,
+      "ferohelyek": 414233
+    },
+    {
+      "ev": 2019,
+      "nuts_kod": "HU11",
+      "regio": "Budapest",
+      "szallashelyek": 379,
+      "ferohelyek": 58711
+    },
+    {
+      "ev": 2019,
+      "nuts_kod": "HU12",
+      "regio": "Pest",
+      "szallashelyek": 240,
+      "ferohelyek": 16927
+    },
+    {
+      "ev": 2019,
+      "nuts_kod": "HU21",
+      "regio": "Közép-Dunántúl",
+      "szallashelyek": 692,
+      "ferohelyek": 69919
+    },
+    {
+      "ev": 2019,
+      "nuts_kod": "HU22",
+      "regio": "Nyugat-Dunántúl",
+      "szallashelyek": 692,
+      "ferohelyek": 60510
+    },
+    {
+      "ev": 2019,
+      "nuts_kod": "HU23",
+      "regio": "Dél-Dunántúl",
+      "szallashelyek": 751,
+      "ferohelyek": 76438
+    },
+    {
+      "ev": 2019,
+      "nuts_kod": "HU31",
+      "regio": "Észak-Magyarország",
+      "szallashelyek": 673,
+      "ferohelyek": 45076
+    },
+    {
+      "ev": 2019,
+      "nuts_kod": "HU32",
+      "regio": "Észak-Alföld",
+      "szallashelyek": 530,
+      "ferohelyek": 46338
+    },
+    {
+      "ev": 2019,
+      "nuts_kod": "HU33",
+      "regio": "Dél-Alföld",
+      "szallashelyek": 486,
+      "ferohelyek": 40297
+    },
+    {
+      "ev": 2021,
+      "nuts_kod": "HU",
+      "regio": "Magyarország összesen",
+      "szallashelyek": 3793,
+      "ferohelyek": 344327
+    },
+    {
+      "ev": 2021,
+      "nuts_kod": "HU11",
+      "regio": "Budapest",
+      "szallashelyek": 274,
+      "ferohelyek": 47135
+    },
+    {
+      "ev": 2021,
+      "nuts_kod": "HU12",
+      "regio": "Pest",
+      "szallashelyek": 195,
+      "ferohelyek": 16028
+    },
+    {
+      "ev": 2021,
+      "nuts_kod": "HU21",
+      "regio": "Közép-Dunántúl",
+      "szallashelyek": 590,
+      "ferohelyek": 55938
+    },
+    {
+      "ev": 2021,
+      "nuts_kod": "HU22",
+      "regio": "Nyugat-Dunántúl",
+      "szallashelyek": 595,
+      "ferohelyek": 53111
+    },
+    {
+      "ev": 2021,
+      "nuts_kod": "HU23",
+      "regio": "Dél-Dunántúl",
+      "szallashelyek": 647,
+      "ferohelyek": 55240
+    },
+    {
+      "ev": 2021,
+      "nuts_kod": "HU31",
+      "regio": "Észak-Magyarország",
+      "szallashelyek": 587,
+      "ferohelyek": 38056
+    },
+    {
+      "ev": 2021,
+      "nuts_kod": "HU32",
+      "regio": "Észak-Alföld",
+      "szallashelyek": 474,
+      "ferohelyek": 42421
+    },
+    {
+      "ev": 2021,
+      "nuts_kod": "HU33",
+      "regio": "Dél-Alföld",
+      "szallashelyek": 431,
+      "ferohelyek": 36398
+    },
+    {
+      "ev": 2022,
+      "nuts_kod": "HU",
+      "regio": "Magyarország összesen",
+      "szallashelyek": 4023,
+      "ferohelyek": 368759
+    },
+    {
+      "ev": 2022,
+      "nuts_kod": "HU11",
+      "regio": "Budapest",
+      "szallashelyek": 349,
+      "ferohelyek": 66745
+    },
+    {
+      "ev": 2022,
+      "nuts_kod": "HU12",
+      "regio": "Pest",
+      "szallashelyek": 243,
+      "ferohelyek": 18751
+    },
+    {
+      "ev": 2022,
+      "nuts_kod": "HU21",
+      "regio": "Közép-Dunántúl",
+      "szallashelyek": 612,
+      "ferohelyek": 61743
+    },
+    {
+      "ev": 2022,
+      "nuts_kod": "HU22",
+      "regio": "Nyugat-Dunántúl",
+      "szallashelyek": 642,
+      "ferohelyek": 51156
+    },
+    {
+      "ev": 2022,
+      "nuts_kod": "HU23",
+      "regio": "Dél-Dunántúl",
+      "szallashelyek": 674,
+      "ferohelyek": 59131
+    },
+    {
+      "ev": 2022,
+      "nuts_kod": "HU31",
+      "regio": "Észak-Magyarország",
+      "szallashelyek": 596,
+      "ferohelyek": 38889
+    },
+    {
+      "ev": 2022,
+      "nuts_kod": "HU32",
+      "regio": "Észak-Alföld",
+      "szallashelyek": 451,
+      "ferohelyek": 39184
+    },
+    {
+      "ev": 2022,
+      "nuts_kod": "HU33",
+      "regio": "Dél-Alföld",
+      "szallashelyek": 456,
+      "ferohelyek": 33160
+    },
+    {
+      "ev": 2023,
+      "nuts_kod": "HU",
+      "regio": "Magyarország összesen",
+      "szallashelyek": 3959,
+      "ferohelyek": 361716
+    },
+    {
+      "ev": 2023,
+      "nuts_kod": "HU11",
+      "regio": "Budapest",
+      "szallashelyek": 380,
+      "ferohelyek": 62994
+    },
+    {
+      "ev": 2023,
+      "nuts_kod": "HU12",
+      "regio": "Pest",
+      "szallashelyek": 234,
+      "ferohelyek": 18212
+    },
+    {
+      "ev": 2023,
+      "nuts_kod": "HU21",
+      "regio": "Közép-Dunántúl",
+      "szallashelyek": 602,
+      "ferohelyek": 66250
+    },
+    {
+      "ev": 2023,
+      "nuts_kod": "HU22",
+      "regio": "Nyugat-Dunántúl",
+      "szallashelyek": 618,
+      "ferohelyek": 49175
+    },
+    {
+      "ev": 2023,
+      "nuts_kod": "HU23",
+      "regio": "Dél-Dunántúl",
+      "szallashelyek": 682,
+      "ferohelyek": 58081
+    },
+    {
+      "ev": 2023,
+      "nuts_kod": "HU31",
+      "regio": "Észak-Magyarország",
+      "szallashelyek": 564,
+      "ferohelyek": 37112
+    },
+    {
+      "ev": 2023,
+      "nuts_kod": "HU32",
+      "regio": "Észak-Alföld",
+      "szallashelyek": 442,
+      "ferohelyek": 39214
+    },
+    {
+      "ev": 2023,
+      "nuts_kod": "HU33",
+      "regio": "Dél-Alföld",
+      "szallashelyek": 437,
+      "ferohelyek": 30678
+    },
+    {
+      "ev": 2024,
+      "nuts_kod": "HU",
+      "regio": "Magyarország összesen",
+      "szallashelyek": 3895,
+      "ferohelyek": 366331
+    },
+    {
+      "ev": 2024,
+      "nuts_kod": "HU11",
+      "regio": "Budapest",
+      "szallashelyek": 374,
+      "ferohelyek": 67767
+    },
+    {
+      "ev": 2024,
+      "nuts_kod": "HU12",
+      "regio": "Pest",
+      "szallashelyek": 234,
+      "ferohelyek": 17942
+    },
+    {
+      "ev": 2024,
+      "nuts_kod": "HU21",
+      "regio": "Közép-Dunántúl",
+      "szallashelyek": 605,
+      "ferohelyek": 64549
+    },
+    {
+      "ev": 2024,
+      "nuts_kod": "HU22",
+      "regio": "Nyugat-Dunántúl",
+      "szallashelyek": 606,
+      "ferohelyek": 50217
+    },
+    {
+      "ev": 2024,
+      "nuts_kod": "HU23",
+      "regio": "Dél-Dunántúl",
+      "szallashelyek": 681,
+      "ferohelyek": 65318
+    },
+    {
+      "ev": 2024,
+      "nuts_kod": "HU31",
+      "regio": "Észak-Magyarország",
+      "szallashelyek": 541,
+      "ferohelyek": 36845
+    },
+    {
+      "ev": 2024,
+      "nuts_kod": "HU32",
+      "regio": "Észak-Alföld",
+      "szallashelyek": 434,
+      "ferohelyek": 35879
+    },
+    {
+      "ev": 2024,
+      "nuts_kod": "HU33",
+      "regio": "Dél-Alföld",
+      "szallashelyek": 420,
+      "ferohelyek": 27814
+    },
+    {
+      "ev": 2025,
+      "nuts_kod": "HU",
+      "regio": "Magyarország összesen",
+      "szallashelyek": 3905,
+      "ferohelyek": 367397
+    },
+    {
+      "ev": 2025,
+      "nuts_kod": "HU11",
+      "regio": "Budapest",
+      "szallashelyek": 401,
+      "ferohelyek": 69931
+    },
+    {
+      "ev": 2025,
+      "nuts_kod": "HU12",
+      "regio": "Pest",
+      "szallashelyek": 248,
+      "ferohelyek": 20075
+    },
+    {
+      "ev": 2025,
+      "nuts_kod": "HU21",
+      "regio": "Közép-Dunántúl",
+      "szallashelyek": 598,
+      "ferohelyek": 65675
+    },
+    {
+      "ev": 2025,
+      "nuts_kod": "HU22",
+      "regio": "Nyugat-Dunántúl",
+      "szallashelyek": 591,
+      "ferohelyek": 52553
+    },
+    {
+      "ev": 2025,
+      "nuts_kod": "HU23",
+      "regio": "Dél-Dunántúl",
+      "szallashelyek": 680,
+      "ferohelyek": 54257
+    },
+    {
+      "ev": 2025,
+      "nuts_kod": "HU31",
+      "regio": "Észak-Magyarország",
+      "szallashelyek": 524,
+      "ferohelyek": 38049
+    },
+    {
+      "ev": 2025,
+      "nuts_kod": "HU32",
+      "regio": "Észak-Alföld",
+      "szallashelyek": 442,
+      "ferohelyek": 37735
+    },
+    {
+      "ev": 2025,
+      "nuts_kod": "HU33",
+      "regio": "Dél-Alföld",
+      "szallashelyek": 421,
+      "ferohelyek": 29122
+    }
+  ],
+  "meta": {
+    "title": "Kereskedelmi szálláshelyek kapacitása régiónként - Free Download",
+    "description": "A turisztikai szálláshelyek (szállodák, üdülési és egyéb rövid távú szálláshelyek, kempingek) száma és férőhelyszáma Magyarország NUTS 2 régióiban és országosan, évente 2016–2025 között (a 2020-as év és 2017 egyes régiói hiányoznak a forrásban). Forrás: Eurostat tour_cap_nuts2. Contains 79 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Kereskedelmi szálláshelyek kapacitása régiónként | ListBase",
+    "seo_description": "Download Kereskedelmi szálláshelyek kapacitása régiónként — 79 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 79 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/tour_cap_nuts2/default/table"
+    ]
+  }
+}
