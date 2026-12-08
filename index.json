@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-08T02:18:48.204Z",
-  "total_datasets": 604,
-  "total_records": 281935,
+  "generated": "2026-12-08T02:18:57.340Z",
+  "total_datasets": 605,
+  "total_records": 281950,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "education",
@@ -830,6 +830,34 @@
         "xlsx": {
           "name": "hu-legnagyobb-cegek-kozep-kelet-europa_HU.xlsx",
           "size": 10529
+        }
+      }
+    },
+    {
+      "id": "hu-magannyugdijpenztarak-fo-adatai-1998-2012",
+      "name": "A magánnyugdíjpénztárak fő adatai Magyarországon (1998–2012)",
+      "category": "economy",
+      "record_count": 15,
+      "columns": [
+        "ev",
+        "tagletszam_ev_vegen",
+        "vagyon_millio_ft",
+        "tagdij_bevetelek_millio_ft",
+        "mukodesi_raforditasok_millio_ft",
+        "mukodesi_raforditasok_tagdij_szazalekaban",
+        "mukodesi_raforditasok_vagyon_szazalekaban"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Magánnyugdíjpénztár",
+      "updated": "2026-12",
+      "size": 7196,
+      "files": {
+        "csv": {
+          "name": "hu-magannyugdijpenztarak-fo-adatai-1998-2012_HU.csv",
+          "size": 999
+        },
+        "xlsx": {
+          "name": "hu-magannyugdijpenztarak-fo-adatai-1998-2012_HU.xlsx",
+          "size": 7515
         }
       }
     },

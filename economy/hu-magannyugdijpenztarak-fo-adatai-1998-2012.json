@@ -1,0 +1,196 @@
+{
+  "id": "hu-magannyugdijpenztarak-fo-adatai-1998-2012",
+  "name": "A magánnyugdíjpénztárak fő adatai Magyarországon (1998–2012)",
+  "title": "A magánnyugdíjpénztárak fő adatai Magyarországon (1998–2012)",
+  "description": "A magyar kötelező magánnyugdíjpénztári rendszer éves adatai a bevezetéstől a 2011-es megszüntetésig és utána: taglétszám év végén, vagyon piaci értéken, tagdíjbevételek és működési ráfordítások (millió Ft), valamint a ráfordítások aránya a tagdíjakhoz és a vagyonhoz.",
+  "category": "economy",
+  "source": "https://hu.wikipedia.org/wiki/Magánnyugdíjpénztár",
+  "source_url": "https://hu.wikipedia.org/wiki/Magánnyugdíjpénztár",
+  "updated": "2026-12",
+  "record_count": 15,
+  "columns": [
+    {
+      "key": "ev",
+      "label": "Ev",
+      "type": "number"
+    },
+    {
+      "key": "tagletszam_ev_vegen",
+      "label": "Tagletszam Ev Vegen",
+      "type": "number"
+    },
+    {
+      "key": "vagyon_millio_ft",
+      "label": "Vagyon Millio Ft",
+      "type": "number"
+    },
+    {
+      "key": "tagdij_bevetelek_millio_ft",
+      "label": "Tagdij Bevetelek Millio Ft",
+      "type": "number"
+    },
+    {
+      "key": "mukodesi_raforditasok_millio_ft",
+      "label": "Mukodesi Raforditasok Millio Ft",
+      "type": "number"
+    },
+    {
+      "key": "mukodesi_raforditasok_tagdij_szazalekaban",
+      "label": "Mukodesi Raforditasok Tagdij Szazalekaban",
+      "type": "number"
+    },
+    {
+      "key": "mukodesi_raforditasok_vagyon_szazalekaban",
+      "label": "Mukodesi Raforditasok Vagyon Szazalekaban",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "ev": 1998,
+      "tagletszam_ev_vegen": 1338901,
+      "vagyon_millio_ft": 25069,
+      "tagdij_bevetelek_millio_ft": 34256,
+      "mukodesi_raforditasok_millio_ft": 3068,
+      "mukodesi_raforditasok_tagdij_szazalekaban": 9,
+      "mukodesi_raforditasok_vagyon_szazalekaban": 12.2
+    },
+    {
+      "ev": 1999,
+      "tagletszam_ev_vegen": 2020581,
+      "vagyon_millio_ft": 89341,
+      "tagdij_bevetelek_millio_ft": 67261,
+      "mukodesi_raforditasok_millio_ft": 4163,
+      "mukodesi_raforditasok_tagdij_szazalekaban": 6.2,
+      "mukodesi_raforditasok_vagyon_szazalekaban": 4.7
+    },
+    {
+      "ev": 2000,
+      "tagletszam_ev_vegen": 2279685,
+      "vagyon_millio_ft": 171665,
+      "tagdij_bevetelek_millio_ft": 79844,
+      "mukodesi_raforditasok_millio_ft": 5281,
+      "mukodesi_raforditasok_tagdij_szazalekaban": 6.6,
+      "mukodesi_raforditasok_vagyon_szazalekaban": 3.1
+    },
+    {
+      "ev": 2001,
+      "tagletszam_ev_vegen": 2222030,
+      "vagyon_millio_ft": 283524,
+      "tagdij_bevetelek_millio_ft": 97698,
+      "mukodesi_raforditasok_millio_ft": 5982,
+      "mukodesi_raforditasok_tagdij_szazalekaban": 6.1,
+      "mukodesi_raforditasok_vagyon_szazalekaban": 2.1
+    },
+    {
+      "ev": 2002,
+      "tagletszam_ev_vegen": 2212595,
+      "vagyon_millio_ft": 409754,
+      "tagdij_bevetelek_millio_ft": 114559,
+      "mukodesi_raforditasok_millio_ft": 7194,
+      "mukodesi_raforditasok_tagdij_szazalekaban": 6.3,
+      "mukodesi_raforditasok_vagyon_szazalekaban": 1.8
+    },
+    {
+      "ev": 2003,
+      "tagletszam_ev_vegen": 2303972,
+      "vagyon_millio_ft": 570225,
+      "tagdij_bevetelek_millio_ft": 161556,
+      "mukodesi_raforditasok_millio_ft": 9353,
+      "mukodesi_raforditasok_tagdij_szazalekaban": 5.8,
+      "mukodesi_raforditasok_vagyon_szazalekaban": 1.6
+    },
+    {
+      "ev": 2004,
+      "tagletszam_ev_vegen": 2403012,
+      "vagyon_millio_ft": 953297,
+      "tagdij_bevetelek_millio_ft": 212423,
+      "mukodesi_raforditasok_millio_ft": 11410,
+      "mukodesi_raforditasok_tagdij_szazalekaban": 5.4,
+      "mukodesi_raforditasok_vagyon_szazalekaban": 1.2
+    },
+    {
+      "ev": 2005,
+      "tagletszam_ev_vegen": 2511110,
+      "vagyon_millio_ft": 1311310,
+      "tagdij_bevetelek_millio_ft": 244348,
+      "mukodesi_raforditasok_millio_ft": 12744,
+      "mukodesi_raforditasok_tagdij_szazalekaban": 5.2,
+      "mukodesi_raforditasok_vagyon_szazalekaban": 1
+    },
+    {
+      "ev": 2006,
+      "tagletszam_ev_vegen": 2655341,
+      "vagyon_millio_ft": 1672689,
+      "tagdij_bevetelek_millio_ft": 277291,
+      "mukodesi_raforditasok_millio_ft": 14100,
+      "mukodesi_raforditasok_tagdij_szazalekaban": 5.1,
+      "mukodesi_raforditasok_vagyon_szazalekaban": 0.8
+    },
+    {
+      "ev": 2007,
+      "tagletszam_ev_vegen": 2787799,
+      "vagyon_millio_ft": 2033122,
+      "tagdij_bevetelek_millio_ft": 199812,
+      "mukodesi_raforditasok_millio_ft": 14682,
+      "mukodesi_raforditasok_tagdij_szazalekaban": 7.3,
+      "mukodesi_raforditasok_vagyon_szazalekaban": 0.7
+    },
+    {
+      "ev": 2008,
+      "tagletszam_ev_vegen": 2955404,
+      "vagyon_millio_ft": 1765748,
+      "tagdij_bevetelek_millio_ft": 445563,
+      "mukodesi_raforditasok_millio_ft": 20983,
+      "mukodesi_raforditasok_tagdij_szazalekaban": 4.7,
+      "mukodesi_raforditasok_vagyon_szazalekaban": 1.2
+    },
+    {
+      "ev": 2009,
+      "tagletszam_ev_vegen": 3019284,
+      "vagyon_millio_ft": 2845782,
+      "tagdij_bevetelek_millio_ft": 357090,
+      "mukodesi_raforditasok_millio_ft": 17980,
+      "mukodesi_raforditasok_tagdij_szazalekaban": 5,
+      "mukodesi_raforditasok_vagyon_szazalekaban": 0.6
+    },
+    {
+      "ev": 2010,
+      "tagletszam_ev_vegen": 3114617,
+      "vagyon_millio_ft": 3498741,
+      "tagdij_bevetelek_millio_ft": 294586,
+      "mukodesi_raforditasok_millio_ft": 17190,
+      "mukodesi_raforditasok_tagdij_szazalekaban": 5.8,
+      "mukodesi_raforditasok_vagyon_szazalekaban": 0.5
+    },
+    {
+      "ev": 2011,
+      "tagletszam_ev_vegen": 99601,
+      "vagyon_millio_ft": 210517,
+      "tagdij_bevetelek_millio_ft": 3240,
+      "mukodesi_raforditasok_millio_ft": 8453,
+      "mukodesi_raforditasok_tagdij_szazalekaban": 260.9,
+      "mukodesi_raforditasok_vagyon_szazalekaban": 4
+    },
+    {
+      "ev": 2012,
+      "tagletszam_ev_vegen": "",
+      "vagyon_millio_ft": 216938,
+      "tagdij_bevetelek_millio_ft": 164,
+      "mukodesi_raforditasok_millio_ft": 1531,
+      "mukodesi_raforditasok_tagdij_szazalekaban": 935.1,
+      "mukodesi_raforditasok_vagyon_szazalekaban": 0.7
+    }
+  ],
+  "meta": {
+    "title": "A magánnyugdíjpénztárak fő adatai Magyarországon (1998–2012) - Free Download",
+    "description": "A magyar kötelező magánnyugdíjpénztári rendszer éves adatai a bevezetéstől a 2011-es megszüntetésig és utána: taglétszám év végén, vagyon piaci értéken, tagdíjbevételek és működési ráfordítások (millió Ft), valamint a ráfordítások aránya a tagdíjakhoz és a vagyonhoz. Contains 15 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "A magánnyugdíjpénztárak fő adatai Magyarországon (1998–2012) | ListBase",
+    "seo_description": "Download A magánnyugdíjpénztárak fő adatai Magyarországon (1998–2012) — 15 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 15 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Magánnyugdíjpénztár"
+    ]
+  }
+}
