@@ -1,12 +1,12 @@
 {
   "lang": "hu",
-  "generated": "2026-12-07T02:23:26.414Z",
-  "total_datasets": 603,
-  "total_records": 281884,
+  "generated": "2026-12-08T02:18:48.204Z",
+  "total_datasets": 604,
+  "total_records": 281935,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "culture",
@@ -124,6 +124,36 @@
         "xlsx": {
           "name": "hu-agrarmuzeumok_HU.xlsx",
           "size": 8186
+        }
+      }
+    },
+    {
+      "id": "hu-allatallomany-regionkent",
+      "name": "Állatállomány és állattartó gazdaságok régiónként (2005–2023)",
+      "category": "agriculture",
+      "record_count": 51,
+      "columns": [
+        "regio",
+        "nuts2",
+        "ev",
+        "allattarto_gazdasagok",
+        "szarvasmarha_db",
+        "sertes_db",
+        "juh_db",
+        "kecske_db",
+        "baromfi_db"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/ef_lsk_main/default/table",
+      "updated": "2026-12",
+      "size": 16066,
+      "files": {
+        "csv": {
+          "name": "hu-allatallomany-regionkent_HU.csv",
+          "size": 4358
+        },
+        "xlsx": {
+          "name": "hu-allatallomany-regionkent_HU.xlsx",
+          "size": 9520
         }
       }
     },

@@ -1,0 +1,632 @@
+{
+  "id": "hu-allatallomany-regionkent",
+  "name": "Állatállomány és állattartó gazdaságok régiónként (2005–2023)",
+  "title": "Állatállomány és állattartó gazdaságok régiónként (2005–2023)",
+  "description": "Az állattartó mezőgazdasági gazdaságok száma, valamint a szarvasmarha-, sertés-, juh-, kecske- és baromfiállomány (darab) Magyarország NUTS 2 régióiban a gazdaságszerkezeti összeírások éveiben (2005, 2007, 2010, 2013, 2016, 2020, 2023). Az üres cellák bizalmas vagy nem közölt adatot jelölnek.",
+  "category": "agriculture",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/ef_lsk_main/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/ef_lsk_main/default/table",
+  "updated": "2026-12",
+  "record_count": 51,
+  "columns": [
+    {
+      "key": "regio",
+      "label": "Regio",
+      "type": "string"
+    },
+    {
+      "key": "nuts2",
+      "label": "Nuts2",
+      "type": "string"
+    },
+    {
+      "key": "ev",
+      "label": "Ev",
+      "type": "number"
+    },
+    {
+      "key": "allattarto_gazdasagok",
+      "label": "Allattarto Gazdasagok",
+      "type": "number"
+    },
+    {
+      "key": "szarvasmarha_db",
+      "label": "Szarvasmarha Db",
+      "type": "number"
+    },
+    {
+      "key": "sertes_db",
+      "label": "Sertes Db",
+      "type": "number"
+    },
+    {
+      "key": "juh_db",
+      "label": "Juh Db",
+      "type": "number"
+    },
+    {
+      "key": "kecske_db",
+      "label": "Kecske Db",
+      "type": "number"
+    },
+    {
+      "key": "baromfi_db",
+      "label": "Baromfi Db",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "regio": "Közép-Magyarország",
+      "nuts2": "HU10",
+      "ev": 2005,
+      "allattarto_gazdasagok": 45080,
+      "szarvasmarha_db": 55830,
+      "sertes_db": 183450,
+      "juh_db": 130110,
+      "kecske_db": 7630,
+      "baromfi_db": 2895980
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts2": "HU21",
+      "ev": 2005,
+      "allattarto_gazdasagok": 39280,
+      "szarvasmarha_db": 91250,
+      "sertes_db": 456490,
+      "juh_db": 124770,
+      "kecske_db": 7270,
+      "baromfi_db": 6689230
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts2": "HU22",
+      "ev": 2005,
+      "allattarto_gazdasagok": 51430,
+      "szarvasmarha_db": 103620,
+      "sertes_db": 343570,
+      "juh_db": 20980,
+      "kecske_db": 5150,
+      "baromfi_db": 5685980
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts2": "HU23",
+      "ev": 2005,
+      "allattarto_gazdasagok": 61720,
+      "szarvasmarha_db": 87060,
+      "sertes_db": 723230,
+      "juh_db": 123220,
+      "kecske_db": 7620,
+      "baromfi_db": 4571370
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts2": "HU31",
+      "ev": 2005,
+      "allattarto_gazdasagok": 57830,
+      "szarvasmarha_db": 62730,
+      "sertes_db": 197520,
+      "juh_db": 108180,
+      "kecske_db": 12800,
+      "baromfi_db": 2791840
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts2": "HU32",
+      "ev": 2005,
+      "allattarto_gazdasagok": 121420,
+      "szarvasmarha_db": 168470,
+      "sertes_db": 927990,
+      "juh_db": 532110,
+      "kecske_db": 18830,
+      "baromfi_db": 9063380
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts2": "HU33",
+      "ev": 2005,
+      "allattarto_gazdasagok": 113400,
+      "szarvasmarha_db": 137990,
+      "sertes_db": 1027470,
+      "juh_db": 365660,
+      "kecske_db": 20930,
+      "baromfi_db": 9898200
+    },
+    {
+      "regio": "Közép-Magyarország",
+      "nuts2": "HU10",
+      "ev": 2007,
+      "allattarto_gazdasagok": 40260,
+      "szarvasmarha_db": 61810,
+      "sertes_db": 189710,
+      "juh_db": 72490,
+      "kecske_db": 5590,
+      "baromfi_db": 2193560
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts2": "HU21",
+      "ev": 2007,
+      "allattarto_gazdasagok": 33730,
+      "szarvasmarha_db": 89320,
+      "sertes_db": 393030,
+      "juh_db": 106760,
+      "kecske_db": 5650,
+      "baromfi_db": 5350980
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts2": "HU22",
+      "ev": 2007,
+      "allattarto_gazdasagok": 39940,
+      "szarvasmarha_db": 106580,
+      "sertes_db": 291890,
+      "juh_db": 29420,
+      "kecske_db": 5340,
+      "baromfi_db": 5279530
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts2": "HU23",
+      "ev": 2007,
+      "allattarto_gazdasagok": 52930,
+      "szarvasmarha_db": 81600,
+      "sertes_db": 713620,
+      "juh_db": 103330,
+      "kecske_db": 6460,
+      "baromfi_db": 3927360
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts2": "HU31",
+      "ev": 2007,
+      "allattarto_gazdasagok": 51030,
+      "szarvasmarha_db": 60810,
+      "sertes_db": 195790,
+      "juh_db": 88520,
+      "kecske_db": 9370,
+      "baromfi_db": 3250590
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts2": "HU32",
+      "ev": 2007,
+      "allattarto_gazdasagok": 107500,
+      "szarvasmarha_db": 164330,
+      "sertes_db": 952000,
+      "juh_db": 545550,
+      "kecske_db": 18290,
+      "baromfi_db": 9426900
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts2": "HU33",
+      "ev": 2007,
+      "allattarto_gazdasagok": 103110,
+      "szarvasmarha_db": 139040,
+      "sertes_db": 1086620,
+      "juh_db": 285870,
+      "kecske_db": 16580,
+      "baromfi_db": 9280160
+    },
+    {
+      "regio": "Közép-Magyarország",
+      "nuts2": "HU10",
+      "ev": 2010,
+      "allattarto_gazdasagok": 28430,
+      "szarvasmarha_db": 48180,
+      "sertes_db": 121590,
+      "juh_db": 58480,
+      "kecske_db": 8150,
+      "baromfi_db": 1616880
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts2": "HU21",
+      "ev": 2010,
+      "allattarto_gazdasagok": 30820,
+      "szarvasmarha_db": 91190,
+      "sertes_db": 378000,
+      "juh_db": 107600,
+      "kecske_db": 8310,
+      "baromfi_db": 6422070
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts2": "HU22",
+      "ev": 2010,
+      "allattarto_gazdasagok": 35850,
+      "szarvasmarha_db": 99560,
+      "sertes_db": 256090,
+      "juh_db": 29270,
+      "kecske_db": 8260,
+      "baromfi_db": 5658370
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts2": "HU23",
+      "ev": 2010,
+      "allattarto_gazdasagok": 46490,
+      "szarvasmarha_db": 80550,
+      "sertes_db": 522510,
+      "juh_db": 110530,
+      "kecske_db": 10290,
+      "baromfi_db": 4279850
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts2": "HU31",
+      "ev": 2010,
+      "allattarto_gazdasagok": 43000,
+      "szarvasmarha_db": 69460,
+      "sertes_db": 185140,
+      "juh_db": 103850,
+      "kecske_db": 12210,
+      "baromfi_db": 3248990
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts2": "HU32",
+      "ev": 2010,
+      "allattarto_gazdasagok": 96740,
+      "szarvasmarha_db": 164770,
+      "sertes_db": 899890,
+      "juh_db": 450970,
+      "kecske_db": 22240,
+      "baromfi_db": 12363090
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts2": "HU33",
+      "ev": 2010,
+      "allattarto_gazdasagok": 87850,
+      "szarvasmarha_db": 153690,
+      "sertes_db": 844690,
+      "juh_db": 343640,
+      "kecske_db": 22260,
+      "baromfi_db": 15108640
+    },
+    {
+      "regio": "Közép-Magyarország",
+      "nuts2": "HU10",
+      "ev": 2013,
+      "allattarto_gazdasagok": 26870,
+      "szarvasmarha_db": 49330,
+      "sertes_db": 86330,
+      "juh_db": 64380,
+      "kecske_db": 9930,
+      "baromfi_db": 1721070
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts2": "HU21",
+      "ev": 2013,
+      "allattarto_gazdasagok": 26130,
+      "szarvasmarha_db": 92990,
+      "sertes_db": 334540,
+      "juh_db": 96820,
+      "kecske_db": 9350,
+      "baromfi_db": 5243300
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts2": "HU22",
+      "ev": 2013,
+      "allattarto_gazdasagok": 28080,
+      "szarvasmarha_db": 109080,
+      "sertes_db": 234890,
+      "juh_db": 25350,
+      "kecske_db": 7590,
+      "baromfi_db": 4664040
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts2": "HU23",
+      "ev": 2013,
+      "allattarto_gazdasagok": 36590,
+      "szarvasmarha_db": 87200,
+      "sertes_db": 527280,
+      "juh_db": 91610,
+      "kecske_db": 10250,
+      "baromfi_db": 2955330
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts2": "HU31",
+      "ev": 2013,
+      "allattarto_gazdasagok": 34010,
+      "szarvasmarha_db": 74220,
+      "sertes_db": 142810,
+      "juh_db": 110720,
+      "kecske_db": 11070,
+      "baromfi_db": 2658690
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts2": "HU32",
+      "ev": 2013,
+      "allattarto_gazdasagok": 76890,
+      "szarvasmarha_db": 175760,
+      "sertes_db": 793950,
+      "juh_db": 429100,
+      "kecske_db": 19210,
+      "baromfi_db": 11061280
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts2": "HU33",
+      "ev": 2013,
+      "allattarto_gazdasagok": 70300,
+      "szarvasmarha_db": 166500,
+      "sertes_db": 746100,
+      "juh_db": 331820,
+      "kecske_db": 21650,
+      "baromfi_db": 12796250
+    },
+    {
+      "regio": "Közép-Magyarország",
+      "nuts2": "HU10",
+      "ev": 2016,
+      "allattarto_gazdasagok": 16920,
+      "szarvasmarha_db": 68190,
+      "sertes_db": 199070,
+      "juh_db": 77560,
+      "kecske_db": 9800,
+      "baromfi_db": 4261700
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts2": "HU21",
+      "ev": 2016,
+      "allattarto_gazdasagok": 20390,
+      "szarvasmarha_db": 104600,
+      "sertes_db": 271240,
+      "juh_db": 98050,
+      "kecske_db": 11050,
+      "baromfi_db": 5150660
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts2": "HU22",
+      "ev": 2016,
+      "allattarto_gazdasagok": 22760,
+      "szarvasmarha_db": 107210,
+      "sertes_db": 258240,
+      "juh_db": 28450,
+      "kecske_db": 9120,
+      "baromfi_db": 5451460
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts2": "HU23",
+      "ev": 2016,
+      "allattarto_gazdasagok": 31170,
+      "szarvasmarha_db": 99320,
+      "sertes_db": 516380,
+      "juh_db": 109870,
+      "kecske_db": 12740,
+      "baromfi_db": 2961040
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts2": "HU31",
+      "ev": 2016,
+      "allattarto_gazdasagok": 28170,
+      "szarvasmarha_db": 82260,
+      "sertes_db": 122840,
+      "juh_db": 113360,
+      "kecske_db": 13660,
+      "baromfi_db": 2565450
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts2": "HU32",
+      "ev": 2016,
+      "allattarto_gazdasagok": 65630,
+      "szarvasmarha_db": 208060,
+      "sertes_db": 789120,
+      "juh_db": 455070,
+      "kecske_db": 22990,
+      "baromfi_db": 12609170
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts2": "HU33",
+      "ev": 2016,
+      "allattarto_gazdasagok": 60290,
+      "szarvasmarha_db": 177880,
+      "sertes_db": 821960,
+      "juh_db": 331160,
+      "kecske_db": 20850,
+      "baromfi_db": 13692490
+    },
+    {
+      "regio": "Budapest",
+      "nuts2": "HU11",
+      "ev": 2020,
+      "allattarto_gazdasagok": 170,
+      "szarvasmarha_db": 910,
+      "sertes_db": 460,
+      "juh_db": 970,
+      "kecske_db": 370,
+      "baromfi_db": 61300
+    },
+    {
+      "regio": "Pest",
+      "nuts2": "HU12",
+      "ev": 2020,
+      "allattarto_gazdasagok": 7050,
+      "szarvasmarha_db": 76320,
+      "sertes_db": 53340,
+      "juh_db": 55140,
+      "kecske_db": 7610,
+      "baromfi_db": 1447920
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts2": "HU21",
+      "ev": 2020,
+      "allattarto_gazdasagok": 8840,
+      "szarvasmarha_db": 117580,
+      "sertes_db": 327400,
+      "juh_db": 88000,
+      "kecske_db": 6330,
+      "baromfi_db": 4073280
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts2": "HU22",
+      "ev": 2020,
+      "allattarto_gazdasagok": 10090,
+      "szarvasmarha_db": 118540,
+      "sertes_db": 235010,
+      "juh_db": 30150,
+      "kecske_db": 5310,
+      "baromfi_db": 7084100
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts2": "HU23",
+      "ev": 2020,
+      "allattarto_gazdasagok": 12770,
+      "szarvasmarha_db": 106390,
+      "sertes_db": 666970,
+      "juh_db": 81590,
+      "kecske_db": 7220,
+      "baromfi_db": 2425450
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts2": "HU31",
+      "ev": 2020,
+      "allattarto_gazdasagok": 9920,
+      "szarvasmarha_db": 92250,
+      "sertes_db": 122580,
+      "juh_db": 104990,
+      "kecske_db": 7540,
+      "baromfi_db": 2629450
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts2": "HU32",
+      "ev": 2020,
+      "allattarto_gazdasagok": 31620,
+      "szarvasmarha_db": 234160,
+      "sertes_db": 749980,
+      "juh_db": 376480,
+      "kecske_db": 11180,
+      "baromfi_db": 11083510
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts2": "HU33",
+      "ev": 2020,
+      "allattarto_gazdasagok": 30010,
+      "szarvasmarha_db": 195650,
+      "sertes_db": 764110,
+      "juh_db": 256270,
+      "kecske_db": 11330,
+      "baromfi_db": 9436990
+    },
+    {
+      "regio": "Budapest",
+      "nuts2": "HU11",
+      "ev": 2023,
+      "allattarto_gazdasagok": 30,
+      "szarvasmarha_db": "",
+      "sertes_db": "",
+      "juh_db": 90,
+      "kecske_db": "",
+      "baromfi_db": ""
+    },
+    {
+      "regio": "Pest",
+      "nuts2": "HU12",
+      "ev": 2023,
+      "allattarto_gazdasagok": 4270,
+      "szarvasmarha_db": "",
+      "sertes_db": 23320,
+      "juh_db": 52030,
+      "kecske_db": 4290,
+      "baromfi_db": 1138220
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts2": "HU21",
+      "ev": 2023,
+      "allattarto_gazdasagok": 5880,
+      "szarvasmarha_db": 119340,
+      "sertes_db": 264160,
+      "juh_db": 81090,
+      "kecske_db": 6080,
+      "baromfi_db": 4084000
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts2": "HU22",
+      "ev": 2023,
+      "allattarto_gazdasagok": 6420,
+      "szarvasmarha_db": 107400,
+      "sertes_db": 230540,
+      "juh_db": 26900,
+      "kecske_db": 3600,
+      "baromfi_db": 5854430
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts2": "HU23",
+      "ev": 2023,
+      "allattarto_gazdasagok": 7910,
+      "szarvasmarha_db": 101800,
+      "sertes_db": 702500,
+      "juh_db": 78690,
+      "kecske_db": 6120,
+      "baromfi_db": 2215730
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts2": "HU31",
+      "ev": 2023,
+      "allattarto_gazdasagok": 5900,
+      "szarvasmarha_db": 89250,
+      "sertes_db": 78970,
+      "juh_db": 92040,
+      "kecske_db": 5660,
+      "baromfi_db": 2666820
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts2": "HU32",
+      "ev": 2023,
+      "allattarto_gazdasagok": 19150,
+      "szarvasmarha_db": 210620,
+      "sertes_db": 644540,
+      "juh_db": 325760,
+      "kecske_db": 7430,
+      "baromfi_db": 14020520
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts2": "HU33",
+      "ev": 2023,
+      "allattarto_gazdasagok": 21360,
+      "szarvasmarha_db": 180490,
+      "sertes_db": 603280,
+      "juh_db": 265760,
+      "kecske_db": 7640,
+      "baromfi_db": 8858340
+    }
+  ],
+  "meta": {
+    "title": "Állatállomány és állattartó gazdaságok régiónként (2005–2023) - Free Download",
+    "description": "Az állattartó mezőgazdasági gazdaságok száma, valamint a szarvasmarha-, sertés-, juh-, kecske- és baromfiállomány (darab) Magyarország NUTS 2 régióiban a gazdaságszerkezeti összeírások éveiben (2005, 2007, 2010, 2013, 2016, 2020, 2023). Az üres cellák bizalmas vagy nem közölt adatot jelölnek. Contains 51 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Állatállomány és állattartó gazdaságok régiónként (2005–2023) | ListBase",
+    "seo_description": "Download Állatállomány és állattartó gazdaságok régiónként (2005–2023) — 51 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 51 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/ef_lsk_main/default/table"
+    ]
+  }
+}
