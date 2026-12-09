@@ -1,0 +1,288 @@
+{
+  "id": "hu-ramsari-teruletek",
+  "name": "Magyarország ramsari területei (nemzetközi jelentőségű vadvizek)",
+  "title": "Magyarország ramsari területei (nemzetközi jelentőségű vadvizek)",
+  "description": "A ramsari egyezmény alapján nemzetközi jelentőségűnek nyilvánított magyarországi vizes élőhelyek: földrajzi kistáj, kezelő nemzeti park igazgatóság, ramsari azonosító, felvétel dátuma és terület hektárban.",
+  "category": "environment",
+  "source": "https://hu.wikipedia.org/wiki/Ramszári_egyezmény",
+  "source_url": "https://hu.wikipedia.org/wiki/Ramszári_egyezmény",
+  "updated": "2026-12",
+  "record_count": 29,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "landscape",
+      "label": "Landscape",
+      "type": "string"
+    },
+    {
+      "key": "national_park_directorate",
+      "label": "National Park Directorate",
+      "type": "string"
+    },
+    {
+      "key": "ramsar_site_no",
+      "label": "Ramsar Site No",
+      "type": "number"
+    },
+    {
+      "key": "designation_date",
+      "label": "Designation Date",
+      "type": "date"
+    },
+    {
+      "key": "area_ha",
+      "label": "Area Ha",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Balaton",
+      "landscape": "Balaton",
+      "national_park_directorate": "Balaton-felvidéki Nemzeti Park",
+      "ramsar_site_no": 421,
+      "designation_date": "1989-03-17",
+      "area_ha": 59800
+    },
+    {
+      "name": "Baradla-barlangrendszer",
+      "landscape": "Aggteleki-hegység",
+      "national_park_directorate": "Aggteleki Nemzeti Park",
+      "ramsar_site_no": 1092,
+      "designation_date": "2001-08-14",
+      "area_ha": 2056
+    },
+    {
+      "name": "Béda-Karapancsa",
+      "landscape": "Mohácsi-sziget, Mohácsi teraszos sík",
+      "national_park_directorate": "Duna–Dráva Nemzeti Park",
+      "ramsar_site_no": 901,
+      "designation_date": "1997-04-30",
+      "area_ha": 8669
+    },
+    {
+      "name": "Biharugrai-halastavak",
+      "landscape": "Kis-Sárrét",
+      "national_park_directorate": "Körös–Maros Nemzeti Park",
+      "ramsar_site_no": 903,
+      "designation_date": "1997-05-26",
+      "area_ha": 2791
+    },
+    {
+      "name": "Bodrogzug",
+      "landscape": "Bodrogköz",
+      "national_park_directorate": "Aggteleki Nemzeti Park",
+      "ramsar_site_no": 422,
+      "designation_date": "1989-03-17",
+      "area_ha": 4220
+    },
+    {
+      "name": "Borsodi-Mezőség",
+      "landscape": "Borsodi-Mezőség",
+      "national_park_directorate": "Bükki Nemzeti Park",
+      "ramsar_site_no": 1745,
+      "designation_date": "2008-02-20",
+      "area_ha": 18471
+    },
+    {
+      "name": "Csongrád-bokrosi Sós-tó",
+      "landscape": "Kiskunsági löszös hát",
+      "national_park_directorate": "Kiskunsági Nemzeti Park",
+      "ramsar_site_no": 1409,
+      "designation_date": "2004-12-04",
+      "area_ha": 865
+    },
+    {
+      "name": "Dél-balatoni halastavak és berkek",
+      "landscape": "Somogyi parti sík",
+      "national_park_directorate": "Balaton-felvidéki Nemzeti Park",
+      "ramsar_site_no": 1963,
+      "designation_date": "2011-06-09",
+      "area_ha": 9483
+    },
+    {
+      "name": "Felső-kiskunsági-puszta",
+      "landscape": "Csepeli-sík",
+      "national_park_directorate": "Kiskunsági Nemzeti Park",
+      "ramsar_site_no": 1646,
+      "designation_date": "2006-10-06",
+      "area_ha": 13177
+    },
+    {
+      "name": "Felső-kiskunsági-tavak",
+      "landscape": "Solti-sík",
+      "national_park_directorate": "Kiskunsági Nemzeti Park",
+      "ramsar_site_no": 187,
+      "designation_date": "1979-04-11",
+      "area_ha": 7393
+    },
+    {
+      "name": "Felső-Tisza",
+      "landscape": "Beregi-sík, Rétköz",
+      "national_park_directorate": "Hortobágyi Nemzeti Park",
+      "ramsar_site_no": 1410,
+      "designation_date": "2004-01-10",
+      "area_ha": 26871
+    },
+    {
+      "name": "Fertő tó",
+      "landscape": "Fertő-medence",
+      "national_park_directorate": "Fertő–Hanság Nemzeti Park",
+      "ramsar_site_no": 420,
+      "designation_date": "1989-03-17",
+      "area_ha": 8432
+    },
+    {
+      "name": "Gemenc",
+      "landscape": "Tolnai-Sárköz",
+      "national_park_directorate": "Duna–Dráva Nemzeti Park",
+      "ramsar_site_no": 900,
+      "designation_date": "1997-04-30",
+      "area_ha": 19770
+    },
+    {
+      "name": "Hortobágy",
+      "landscape": "Hortobágy",
+      "national_park_directorate": "Hortobágyi Nemzeti Park",
+      "ramsar_site_no": 189,
+      "designation_date": "1979-04-11",
+      "area_ha": 32037
+    },
+    {
+      "name": "Ipoly-völgy",
+      "landscape": "Alsó-Ipoly-völgy, Középső-Ipoly-völgy",
+      "national_park_directorate": "Duna–Ipoly Nemzeti Park Igazgatóság",
+      "ramsar_site_no": 1093,
+      "designation_date": "2001-08-14",
+      "area_ha": 2304
+    },
+    {
+      "name": "Kardoskúti Fehér-tó",
+      "landscape": "Csongrádi-sík",
+      "national_park_directorate": "Körös–Maros Nemzeti Park",
+      "ramsar_site_no": 184,
+      "designation_date": "1979-04-11",
+      "area_ha": 492
+    },
+    {
+      "name": "Kis-Balaton",
+      "landscape": "Kis-Balaton-medence",
+      "national_park_directorate": "",
+      "ramsar_site_no": 185,
+      "designation_date": "1979-04-11",
+      "area_ha": 14659
+    },
+    {
+      "name": "Kolon-tó",
+      "landscape": "Kiskunsági-homokhát",
+      "national_park_directorate": "Kiskunsági Nemzeti Park",
+      "ramsar_site_no": 902,
+      "designation_date": "1997-04-30",
+      "area_ha": 3059
+    },
+    {
+      "name": "Mártély",
+      "landscape": "Dél-Tisza-völgy",
+      "national_park_directorate": "Kiskunsági Nemzeti Park",
+      "ramsar_site_no": 186,
+      "designation_date": "1979-04-11",
+      "area_ha": 2324
+    },
+    {
+      "name": "Montág-puszta",
+      "landscape": "Csongrádi-sík",
+      "national_park_directorate": "Körös–Maros Nemzeti Park",
+      "ramsar_site_no": 1746,
+      "designation_date": "2008-02-20",
+      "area_ha": 2203
+    },
+    {
+      "name": "Nyirkai-Hany",
+      "landscape": "Hanság",
+      "national_park_directorate": "Fertő–Hanság Nemzeti Park",
+      "ramsar_site_no": 1644,
+      "designation_date": "2006-10-06",
+      "area_ha": 421
+    },
+    {
+      "name": "Ócsai-turjános",
+      "landscape": "Pesti-hordalékkúpsíkság",
+      "national_park_directorate": "Duna–Ipoly Nemzeti Park Igazgatóság",
+      "ramsar_site_no": 418,
+      "designation_date": "1989-03-17",
+      "area_ha": 1146
+    },
+    {
+      "name": "Pacsmagi-tavak",
+      "landscape": "Kelet-Külső-Somogy",
+      "national_park_directorate": "Duna–Dráva Nemzeti Park",
+      "ramsar_site_no": 904,
+      "designation_date": "1997-04-30",
+      "area_ha": 439
+    },
+    {
+      "name": "Pusztaszer (Fehér-tó, Csaj-tó, Büdös-szék, Labodár, Sasér)",
+      "landscape": "Dél-Tisza-völgy, Kiskunsági löszös hát",
+      "national_park_directorate": "Kiskunsági Nemzeti Park",
+      "ramsar_site_no": 188,
+      "designation_date": "1979-04-11",
+      "area_ha": 5000
+    },
+    {
+      "name": "Rába-völgy",
+      "landscape": "Alsó-Rába-völgy",
+      "national_park_directorate": "Őrségi Nemzeti Park",
+      "ramsar_site_no": 1645,
+      "designation_date": "2006-10-06",
+      "area_ha": 9552
+    },
+    {
+      "name": "Rétszilasi-tavak",
+      "landscape": "Sárvíz-völgy",
+      "national_park_directorate": "Duna–Ipoly Nemzeti Park Igazgatóság",
+      "ramsar_site_no": 899,
+      "designation_date": "1997-04-30",
+      "area_ha": 1494
+    },
+    {
+      "name": "Szaporcai-Ős-Dráva",
+      "landscape": "Dráva-sík",
+      "national_park_directorate": "Duna–Dráva Nemzeti Park",
+      "ramsar_site_no": 182,
+      "designation_date": "1979-04-11",
+      "area_ha": 289
+    },
+    {
+      "name": "Tatai tóvidék (Öreg-tó, Réti-tavak, Fényes-tavak)",
+      "landscape": "Győr–Tatai-teraszvidék",
+      "national_park_directorate": "Duna–Ipoly Nemzeti Park Igazgatóság",
+      "ramsar_site_no": 419,
+      "designation_date": "1989-03-17",
+      "area_ha": 1897
+    },
+    {
+      "name": "Velencei és dinnyési természetvédelmi területek",
+      "landscape": "Velencei-medence",
+      "national_park_directorate": "Duna–Ipoly Nemzeti Park Igazgatóság",
+      "ramsar_site_no": 183,
+      "designation_date": "1979-04-11",
+      "area_ha": 1354
+    }
+  ],
+  "meta": {
+    "title": "Magyarország ramsari területei (nemzetközi jelentőségű vadvizek) - Free Download",
+    "description": "A ramsari egyezmény alapján nemzetközi jelentőségűnek nyilvánított magyarországi vizes élőhelyek: földrajzi kistáj, kezelő nemzeti park igazgatóság, ramsari azonosító, felvétel dátuma és terület hektárban. Contains 29 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Magyarország ramsari területei (nemzetközi jelentőségű vadvizek) | ListBase",
+    "seo_description": "Download Magyarország ramsari területei (nemzetközi jelentőségű vadvizek) — 29 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 29 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Ramszári_egyezmény"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-09T02:23:27.300Z",
-  "total_datasets": 608,
-  "total_records": 282219,
+  "generated": "2026-12-09T02:23:36.624Z",
+  "total_datasets": 609,
+  "total_records": 282248,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "finance",
@@ -1681,6 +1681,33 @@
         "xlsx": {
           "name": "hu-nemzeti-parkok_HU.xlsx",
           "size": 7197
+        }
+      }
+    },
+    {
+      "id": "hu-ramsari-teruletek",
+      "name": "Magyarország ramsari területei (nemzetközi jelentőségű vadvizek)",
+      "category": "environment",
+      "record_count": 29,
+      "columns": [
+        "name",
+        "landscape",
+        "national_park_directorate",
+        "ramsar_site_no",
+        "designation_date",
+        "area_ha"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Ramszári_egyezmény",
+      "updated": "2026-12",
+      "size": 9435,
+      "files": {
+        "csv": {
+          "name": "hu-ramsari-teruletek_HU.csv",
+          "size": 3025
+        },
+        "xlsx": {
+          "name": "hu-ramsari-teruletek_HU.xlsx",
+          "size": 8572
         }
       }
     },
