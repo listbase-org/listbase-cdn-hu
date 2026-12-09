@@ -1,0 +1,925 @@
+{
+  "id": "hu-haztartasok-rendelkezesre-allo-jovedelme-regionkent",
+  "name": "A háztartások rendelkezésre álló nettó jövedelme régiónként (2012–2023)",
+  "title": "A háztartások rendelkezésre álló nettó jövedelme régiónként (2012–2023)",
+  "description": "A magánháztartások rendelkezésre álló nettó jövedelme Magyarország régióiban (NUTS 2) évenként: egy főre jutó összeg euróban és vásárlóerő-egységben (PPS), a régió teljes összege millió forintban, valamint az országos egy főre jutó érték (Eurostat).",
+  "category": "finance",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2hhinc/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2hhinc/default/table",
+  "updated": "2026-12",
+  "record_count": 96,
+  "columns": [
+    {
+      "key": "regio",
+      "label": "Regio",
+      "type": "string"
+    },
+    {
+      "key": "nuts_kod",
+      "label": "Nuts Kod",
+      "type": "string"
+    },
+    {
+      "key": "ev",
+      "label": "Ev",
+      "type": "number"
+    },
+    {
+      "key": "euro_per_fo",
+      "label": "Euro Per Fo",
+      "type": "number"
+    },
+    {
+      "key": "pps_per_fo",
+      "label": "Pps Per Fo",
+      "type": "number"
+    },
+    {
+      "key": "osszesen_millio_forint",
+      "label": "Osszesen Millio Forint",
+      "type": "number"
+    },
+    {
+      "key": "orszagos_euro_per_fo",
+      "label": "Orszagos Euro Per Fo",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2012,
+      "euro_per_fo": 8400,
+      "pps_per_fo": 13400,
+      "osszesen_millio_forint": 4193036,
+      "orszagos_euro_per_fo": 5600
+    },
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2013,
+      "euro_per_fo": 8400,
+      "pps_per_fo": 13800,
+      "osszesen_millio_forint": 4326918,
+      "orszagos_euro_per_fo": 5700
+    },
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2014,
+      "euro_per_fo": 7800,
+      "pps_per_fo": 12900,
+      "osszesen_millio_forint": 4166956,
+      "orszagos_euro_per_fo": 5700
+    },
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2015,
+      "euro_per_fo": 8800,
+      "pps_per_fo": 14300,
+      "osszesen_millio_forint": 4726567,
+      "orszagos_euro_per_fo": 5900
+    },
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2016,
+      "euro_per_fo": 8700,
+      "pps_per_fo": 14000,
+      "osszesen_millio_forint": 4720987,
+      "orszagos_euro_per_fo": 6200
+    },
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2017,
+      "euro_per_fo": 9800,
+      "pps_per_fo": 14900,
+      "osszesen_millio_forint": 5233162,
+      "orszagos_euro_per_fo": 6900
+    },
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2018,
+      "euro_per_fo": 10900,
+      "pps_per_fo": 16600,
+      "osszesen_millio_forint": 6003371,
+      "orszagos_euro_per_fo": 7500
+    },
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2019,
+      "euro_per_fo": 12500,
+      "pps_per_fo": 18500,
+      "osszesen_millio_forint": 6967289,
+      "orszagos_euro_per_fo": 8200
+    },
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2020,
+      "euro_per_fo": 11700,
+      "pps_per_fo": 17700,
+      "osszesen_millio_forint": 7000690,
+      "orszagos_euro_per_fo": 7700
+    },
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2021,
+      "euro_per_fo": 13500,
+      "pps_per_fo": 19700,
+      "osszesen_millio_forint": 8115943,
+      "orszagos_euro_per_fo": 8700
+    },
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2022,
+      "euro_per_fo": 15100,
+      "pps_per_fo": 22300,
+      "osszesen_millio_forint": 9896197,
+      "orszagos_euro_per_fo": 9500
+    },
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2023,
+      "euro_per_fo": 18600,
+      "pps_per_fo": 25100,
+      "osszesen_millio_forint": 11927817,
+      "orszagos_euro_per_fo": 11500
+    },
+    {
+      "regio": "Pest megye",
+      "nuts_kod": "HU12",
+      "ev": 2012,
+      "euro_per_fo": 5500,
+      "pps_per_fo": 8900,
+      "osszesen_millio_forint": 1948352,
+      "orszagos_euro_per_fo": 5600
+    },
+    {
+      "regio": "Pest megye",
+      "nuts_kod": "HU12",
+      "ev": 2013,
+      "euro_per_fo": 5600,
+      "pps_per_fo": 9100,
+      "osszesen_millio_forint": 2017132,
+      "orszagos_euro_per_fo": 5700
+    },
+    {
+      "regio": "Pest megye",
+      "nuts_kod": "HU12",
+      "ev": 2014,
+      "euro_per_fo": 5600,
+      "pps_per_fo": 9400,
+      "osszesen_millio_forint": 2122995,
+      "orszagos_euro_per_fo": 5700
+    },
+    {
+      "regio": "Pest megye",
+      "nuts_kod": "HU12",
+      "ev": 2015,
+      "euro_per_fo": 5700,
+      "pps_per_fo": 9300,
+      "osszesen_millio_forint": 2174437,
+      "orszagos_euro_per_fo": 5900
+    },
+    {
+      "regio": "Pest megye",
+      "nuts_kod": "HU12",
+      "ev": 2016,
+      "euro_per_fo": 6200,
+      "pps_per_fo": 9900,
+      "osszesen_millio_forint": 2386581,
+      "orszagos_euro_per_fo": 6200
+    },
+    {
+      "regio": "Pest megye",
+      "nuts_kod": "HU12",
+      "ev": 2017,
+      "euro_per_fo": 6700,
+      "pps_per_fo": 10100,
+      "osszesen_millio_forint": 2569553,
+      "orszagos_euro_per_fo": 6900
+    },
+    {
+      "regio": "Pest megye",
+      "nuts_kod": "HU12",
+      "ev": 2018,
+      "euro_per_fo": 7000,
+      "pps_per_fo": 10600,
+      "osszesen_millio_forint": 2811285,
+      "orszagos_euro_per_fo": 7500
+    },
+    {
+      "regio": "Pest megye",
+      "nuts_kod": "HU12",
+      "ev": 2019,
+      "euro_per_fo": 8000,
+      "pps_per_fo": 11800,
+      "osszesen_millio_forint": 3318172,
+      "orszagos_euro_per_fo": 8200
+    },
+    {
+      "regio": "Pest megye",
+      "nuts_kod": "HU12",
+      "ev": 2020,
+      "euro_per_fo": 7800,
+      "pps_per_fo": 11800,
+      "osszesen_millio_forint": 3545824,
+      "orszagos_euro_per_fo": 7700
+    },
+    {
+      "regio": "Pest megye",
+      "nuts_kod": "HU12",
+      "ev": 2021,
+      "euro_per_fo": 8900,
+      "pps_per_fo": 13100,
+      "osszesen_millio_forint": 4186901,
+      "orszagos_euro_per_fo": 8700
+    },
+    {
+      "regio": "Pest megye",
+      "nuts_kod": "HU12",
+      "ev": 2022,
+      "euro_per_fo": 9900,
+      "pps_per_fo": 14600,
+      "osszesen_millio_forint": 5111740,
+      "orszagos_euro_per_fo": 9500
+    },
+    {
+      "regio": "Pest megye",
+      "nuts_kod": "HU12",
+      "ev": 2023,
+      "euro_per_fo": 11600,
+      "pps_per_fo": 15600,
+      "osszesen_millio_forint": 5883406,
+      "orszagos_euro_per_fo": 11500
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2012,
+      "euro_per_fo": 5400,
+      "pps_per_fo": 8700,
+      "osszesen_millio_forint": 1694240,
+      "orszagos_euro_per_fo": 5600
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2013,
+      "euro_per_fo": 5500,
+      "pps_per_fo": 9100,
+      "osszesen_millio_forint": 1766578,
+      "orszagos_euro_per_fo": 5700
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2014,
+      "euro_per_fo": 5700,
+      "pps_per_fo": 9500,
+      "osszesen_millio_forint": 1878210,
+      "orszagos_euro_per_fo": 5700
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2015,
+      "euro_per_fo": 5700,
+      "pps_per_fo": 9300,
+      "osszesen_millio_forint": 1888352,
+      "orszagos_euro_per_fo": 5900
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2016,
+      "euro_per_fo": 6300,
+      "pps_per_fo": 10000,
+      "osszesen_millio_forint": 2063594,
+      "orszagos_euro_per_fo": 6200
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2017,
+      "euro_per_fo": 6800,
+      "pps_per_fo": 10300,
+      "osszesen_millio_forint": 2228150,
+      "orszagos_euro_per_fo": 6900
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2018,
+      "euro_per_fo": 7400,
+      "pps_per_fo": 11300,
+      "osszesen_millio_forint": 2507635,
+      "orszagos_euro_per_fo": 7500
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2019,
+      "euro_per_fo": 8200,
+      "pps_per_fo": 12100,
+      "osszesen_millio_forint": 2815431,
+      "orszagos_euro_per_fo": 8200
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2020,
+      "euro_per_fo": 7600,
+      "pps_per_fo": 11400,
+      "osszesen_millio_forint": 2825575,
+      "orszagos_euro_per_fo": 7700
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2021,
+      "euro_per_fo": 8600,
+      "pps_per_fo": 12700,
+      "osszesen_millio_forint": 3279220,
+      "orszagos_euro_per_fo": 8700
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2022,
+      "euro_per_fo": 9400,
+      "pps_per_fo": 13800,
+      "osszesen_millio_forint": 3882758,
+      "orszagos_euro_per_fo": 9500
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2023,
+      "euro_per_fo": 11000,
+      "pps_per_fo": 14900,
+      "osszesen_millio_forint": 4456238,
+      "orszagos_euro_per_fo": 11500
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2012,
+      "euro_per_fo": 5900,
+      "pps_per_fo": 9400,
+      "osszesen_millio_forint": 1670977,
+      "orszagos_euro_per_fo": 5600
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2013,
+      "euro_per_fo": 5700,
+      "pps_per_fo": 9400,
+      "osszesen_millio_forint": 1664881,
+      "orszagos_euro_per_fo": 5700
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2014,
+      "euro_per_fo": 5800,
+      "pps_per_fo": 9600,
+      "osszesen_millio_forint": 1743655,
+      "orszagos_euro_per_fo": 5700
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2015,
+      "euro_per_fo": 5800,
+      "pps_per_fo": 9500,
+      "osszesen_millio_forint": 1760317,
+      "orszagos_euro_per_fo": 5900
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2016,
+      "euro_per_fo": 6200,
+      "pps_per_fo": 9900,
+      "osszesen_millio_forint": 1876090,
+      "orszagos_euro_per_fo": 6200
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2017,
+      "euro_per_fo": 6800,
+      "pps_per_fo": 10300,
+      "osszesen_millio_forint": 2036119,
+      "orszagos_euro_per_fo": 6900
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2018,
+      "euro_per_fo": 7300,
+      "pps_per_fo": 11100,
+      "osszesen_millio_forint": 2263391,
+      "orszagos_euro_per_fo": 7500
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2019,
+      "euro_per_fo": 7800,
+      "pps_per_fo": 11600,
+      "osszesen_millio_forint": 2475368,
+      "orszagos_euro_per_fo": 8200
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2020,
+      "euro_per_fo": 7400,
+      "pps_per_fo": 11100,
+      "osszesen_millio_forint": 2527820,
+      "orszagos_euro_per_fo": 7700
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2021,
+      "euro_per_fo": 8200,
+      "pps_per_fo": 12000,
+      "osszesen_millio_forint": 2868393,
+      "orszagos_euro_per_fo": 8700
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2022,
+      "euro_per_fo": 8900,
+      "pps_per_fo": 13200,
+      "osszesen_millio_forint": 3430140,
+      "orszagos_euro_per_fo": 9500
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2023,
+      "euro_per_fo": 10600,
+      "pps_per_fo": 14200,
+      "osszesen_millio_forint": 3964943,
+      "orszagos_euro_per_fo": 11500
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2012,
+      "euro_per_fo": 4800,
+      "pps_per_fo": 7700,
+      "osszesen_millio_forint": 1287074,
+      "orszagos_euro_per_fo": 5600
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2013,
+      "euro_per_fo": 4900,
+      "pps_per_fo": 8100,
+      "osszesen_millio_forint": 1348628,
+      "orszagos_euro_per_fo": 5700
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2014,
+      "euro_per_fo": 5000,
+      "pps_per_fo": 8300,
+      "osszesen_millio_forint": 1415671,
+      "orszagos_euro_per_fo": 5700
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2015,
+      "euro_per_fo": 5100,
+      "pps_per_fo": 8300,
+      "osszesen_millio_forint": 1422315,
+      "orszagos_euro_per_fo": 5900
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2016,
+      "euro_per_fo": 5400,
+      "pps_per_fo": 8700,
+      "osszesen_millio_forint": 1508576,
+      "orszagos_euro_per_fo": 6200
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2017,
+      "euro_per_fo": 6000,
+      "pps_per_fo": 9100,
+      "osszesen_millio_forint": 1654039,
+      "orszagos_euro_per_fo": 6900
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2018,
+      "euro_per_fo": 6400,
+      "pps_per_fo": 9800,
+      "osszesen_millio_forint": 1813178,
+      "orszagos_euro_per_fo": 7500
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2019,
+      "euro_per_fo": 6800,
+      "pps_per_fo": 10100,
+      "osszesen_millio_forint": 1938349,
+      "orszagos_euro_per_fo": 8200
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2020,
+      "euro_per_fo": 6500,
+      "pps_per_fo": 9700,
+      "osszesen_millio_forint": 1976478,
+      "orszagos_euro_per_fo": 7700
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2021,
+      "euro_per_fo": 7300,
+      "pps_per_fo": 10700,
+      "osszesen_millio_forint": 2259271,
+      "orszagos_euro_per_fo": 8700
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2022,
+      "euro_per_fo": 7800,
+      "pps_per_fo": 11500,
+      "osszesen_millio_forint": 2633977,
+      "orszagos_euro_per_fo": 9500
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2023,
+      "euro_per_fo": 9200,
+      "pps_per_fo": 12500,
+      "osszesen_millio_forint": 3019923,
+      "orszagos_euro_per_fo": 11500
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2012,
+      "euro_per_fo": 4400,
+      "pps_per_fo": 7100,
+      "osszesen_millio_forint": 1526603,
+      "orszagos_euro_per_fo": 5600
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2013,
+      "euro_per_fo": 4500,
+      "pps_per_fo": 7300,
+      "osszesen_millio_forint": 1567390,
+      "orszagos_euro_per_fo": 5700
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2014,
+      "euro_per_fo": 4700,
+      "pps_per_fo": 7800,
+      "osszesen_millio_forint": 1689915,
+      "orszagos_euro_per_fo": 5700
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2015,
+      "euro_per_fo": 4700,
+      "pps_per_fo": 7700,
+      "osszesen_millio_forint": 1695781,
+      "orszagos_euro_per_fo": 5900
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2016,
+      "euro_per_fo": 5000,
+      "pps_per_fo": 8100,
+      "osszesen_millio_forint": 1796781,
+      "orszagos_euro_per_fo": 6200
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2017,
+      "euro_per_fo": 5500,
+      "pps_per_fo": 8400,
+      "osszesen_millio_forint": 1950993,
+      "orszagos_euro_per_fo": 6900
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2018,
+      "euro_per_fo": 6000,
+      "pps_per_fo": 9100,
+      "osszesen_millio_forint": 2153226,
+      "orszagos_euro_per_fo": 7500
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2019,
+      "euro_per_fo": 6300,
+      "pps_per_fo": 9300,
+      "osszesen_millio_forint": 2289655,
+      "orszagos_euro_per_fo": 8200
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2020,
+      "euro_per_fo": 5900,
+      "pps_per_fo": 9000,
+      "osszesen_millio_forint": 2328062,
+      "orszagos_euro_per_fo": 7700
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2021,
+      "euro_per_fo": 6500,
+      "pps_per_fo": 9600,
+      "osszesen_millio_forint": 2592530,
+      "orszagos_euro_per_fo": 8700
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2022,
+      "euro_per_fo": 7000,
+      "pps_per_fo": 10300,
+      "osszesen_millio_forint": 2991877,
+      "orszagos_euro_per_fo": 9500
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2023,
+      "euro_per_fo": 8700,
+      "pps_per_fo": 11700,
+      "osszesen_millio_forint": 3611030,
+      "orszagos_euro_per_fo": 11500
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2012,
+      "euro_per_fo": 4400,
+      "pps_per_fo": 7100,
+      "osszesen_millio_forint": 1915501,
+      "orszagos_euro_per_fo": 5600
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2013,
+      "euro_per_fo": 4600,
+      "pps_per_fo": 7500,
+      "osszesen_millio_forint": 2009987,
+      "orszagos_euro_per_fo": 5700
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2014,
+      "euro_per_fo": 4800,
+      "pps_per_fo": 7900,
+      "osszesen_millio_forint": 2180692,
+      "orszagos_euro_per_fo": 5700
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2015,
+      "euro_per_fo": 4800,
+      "pps_per_fo": 7900,
+      "osszesen_millio_forint": 2199954,
+      "orszagos_euro_per_fo": 5900
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2016,
+      "euro_per_fo": 5100,
+      "pps_per_fo": 8200,
+      "osszesen_millio_forint": 2332415,
+      "orszagos_euro_per_fo": 6200
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2017,
+      "euro_per_fo": 5700,
+      "pps_per_fo": 8600,
+      "osszesen_millio_forint": 2562813,
+      "orszagos_euro_per_fo": 6900
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2018,
+      "euro_per_fo": 6200,
+      "pps_per_fo": 9400,
+      "osszesen_millio_forint": 2870861,
+      "orszagos_euro_per_fo": 7500
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2019,
+      "euro_per_fo": 6600,
+      "pps_per_fo": 9800,
+      "osszesen_millio_forint": 3067645,
+      "orszagos_euro_per_fo": 8200
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2020,
+      "euro_per_fo": 6300,
+      "pps_per_fo": 9500,
+      "osszesen_millio_forint": 3160139,
+      "orszagos_euro_per_fo": 7700
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2021,
+      "euro_per_fo": 7000,
+      "pps_per_fo": 10300,
+      "osszesen_millio_forint": 3556282,
+      "orszagos_euro_per_fo": 8700
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2022,
+      "euro_per_fo": 7300,
+      "pps_per_fo": 10800,
+      "osszesen_millio_forint": 4048361,
+      "orszagos_euro_per_fo": 9500
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2023,
+      "euro_per_fo": 9300,
+      "pps_per_fo": 12600,
+      "osszesen_millio_forint": 4992337,
+      "orszagos_euro_per_fo": 11500
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2012,
+      "euro_per_fo": 4700,
+      "pps_per_fo": 7600,
+      "osszesen_millio_forint": 1773265,
+      "orszagos_euro_per_fo": 5600
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2013,
+      "euro_per_fo": 4900,
+      "pps_per_fo": 8000,
+      "osszesen_millio_forint": 1868349,
+      "orszagos_euro_per_fo": 5700
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2014,
+      "euro_per_fo": 5100,
+      "pps_per_fo": 8400,
+      "osszesen_millio_forint": 1992602,
+      "orszagos_euro_per_fo": 5700
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2015,
+      "euro_per_fo": 5200,
+      "pps_per_fo": 8400,
+      "osszesen_millio_forint": 2025107,
+      "orszagos_euro_per_fo": 5900
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2016,
+      "euro_per_fo": 5600,
+      "pps_per_fo": 8900,
+      "osszesen_millio_forint": 2170152,
+      "orszagos_euro_per_fo": 6200
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2017,
+      "euro_per_fo": 6200,
+      "pps_per_fo": 9500,
+      "osszesen_millio_forint": 2394961,
+      "orszagos_euro_per_fo": 6900
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2018,
+      "euro_per_fo": 6700,
+      "pps_per_fo": 10200,
+      "osszesen_millio_forint": 2653381,
+      "orszagos_euro_per_fo": 7500
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2019,
+      "euro_per_fo": 7200,
+      "pps_per_fo": 10600,
+      "osszesen_millio_forint": 2855212,
+      "orszagos_euro_per_fo": 8200
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2020,
+      "euro_per_fo": 6700,
+      "pps_per_fo": 10200,
+      "osszesen_millio_forint": 2886560,
+      "orszagos_euro_per_fo": 7700
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2021,
+      "euro_per_fo": 7700,
+      "pps_per_fo": 11300,
+      "osszesen_millio_forint": 3335231,
+      "orszagos_euro_per_fo": 8700
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2022,
+      "euro_per_fo": 8000,
+      "pps_per_fo": 11800,
+      "osszesen_millio_forint": 3771629,
+      "orszagos_euro_per_fo": 9500
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2023,
+      "euro_per_fo": 9600,
+      "pps_per_fo": 12900,
+      "osszesen_millio_forint": 4373722,
+      "orszagos_euro_per_fo": 11500
+    }
+  ],
+  "meta": {
+    "title": "A háztartások rendelkezésre álló nettó jövedelme régiónként (2012–2023) - Free Download",
+    "description": "A magánháztartások rendelkezésre álló nettó jövedelme Magyarország régióiban (NUTS 2) évenként: egy főre jutó összeg euróban és vásárlóerő-egységben (PPS), a régió teljes összege millió forintban, valamint az országos egy főre jutó érték (Eurostat). Contains 96 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "A háztartások rendelkezésre álló nettó jövedelme régiónként (2012–2023) | ListBase",
+    "seo_description": "Download A háztartások rendelkezésre álló nettó jövedelme régiónként (2012–2023) — 96 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 96 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2hhinc/default/table"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-08T02:45:29.503Z",
-  "total_datasets": 606,
-  "total_records": 282029,
+  "generated": "2026-12-09T02:23:18.253Z",
+  "total_datasets": 607,
+  "total_records": 282125,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "food",
@@ -1860,6 +1860,34 @@
         "xlsx": {
           "name": "hu-forint-euro-arfolyam-1999-ota_HU.xlsx",
           "size": 7294
+        }
+      }
+    },
+    {
+      "id": "hu-haztartasok-rendelkezesre-allo-jovedelme-regionkent",
+      "name": "A háztartások rendelkezésre álló nettó jövedelme régiónként (2012–2023)",
+      "category": "finance",
+      "record_count": 96,
+      "columns": [
+        "regio",
+        "nuts_kod",
+        "ev",
+        "euro_per_fo",
+        "pps_per_fo",
+        "osszesen_millio_forint",
+        "orszagos_euro_per_fo"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2hhinc/default/table",
+      "updated": "2026-12",
+      "size": 23658,
+      "files": {
+        "csv": {
+          "name": "hu-haztartasok-rendelkezesre-allo-jovedelme-regionkent_HU.csv",
+          "size": 6144
+        },
+        "xlsx": {
+          "name": "hu-haztartasok-rendelkezesre-allo-jovedelme-regionkent_HU.xlsx",
+          "size": 10193
         }
       }
     },
