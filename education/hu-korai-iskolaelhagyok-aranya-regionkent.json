@@ -1,0 +1,709 @@
+{
+  "id": "hu-korai-iskolaelhagyok-aranya-regionkent",
+  "name": "Korai iskolaelhagyók aránya régiónként (2014–2025)",
+  "title": "Korai iskolaelhagyók aránya régiónként (2014–2025)",
+  "description": "A 18–24 éves, legfeljebb alapfokú végzettséggel rendelkező és oktatásban/képzésben nem részt vevő fiatalok (korai iskolaelhagyók) aránya Magyarország régióiban (NUTS 2) évenként, az országos átlaggal együtt (Eurostat).",
+  "category": "education",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_16/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_16/default/table",
+  "updated": "2026-12",
+  "record_count": 94,
+  "columns": [
+    {
+      "key": "regio",
+      "label": "Regio",
+      "type": "string"
+    },
+    {
+      "key": "nuts_kod",
+      "label": "Nuts Kod",
+      "type": "string"
+    },
+    {
+      "key": "ev",
+      "label": "Ev",
+      "type": "number"
+    },
+    {
+      "key": "korai_iskolaelhagyok_aranya_szazalek",
+      "label": "Korai Iskolaelhagyok Aranya Szazalek",
+      "type": "number"
+    },
+    {
+      "key": "orszagos_atlag_szazalek",
+      "label": "Orszagos Atlag Szazalek",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2014,
+      "korai_iskolaelhagyok_aranya_szazalek": 4.8,
+      "orszagos_atlag_szazalek": 11.4
+    },
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2015,
+      "korai_iskolaelhagyok_aranya_szazalek": 7,
+      "orszagos_atlag_szazalek": 11.6
+    },
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2016,
+      "korai_iskolaelhagyok_aranya_szazalek": 9.3,
+      "orszagos_atlag_szazalek": 12.4
+    },
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2017,
+      "korai_iskolaelhagyok_aranya_szazalek": 7.2,
+      "orszagos_atlag_szazalek": 12.5
+    },
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2018,
+      "korai_iskolaelhagyok_aranya_szazalek": 4.1,
+      "orszagos_atlag_szazalek": 12.4
+    },
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2021,
+      "korai_iskolaelhagyok_aranya_szazalek": 5.3,
+      "orszagos_atlag_szazalek": 12
+    },
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2022,
+      "korai_iskolaelhagyok_aranya_szazalek": 6,
+      "orszagos_atlag_szazalek": 12.2
+    },
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2023,
+      "korai_iskolaelhagyok_aranya_szazalek": 6,
+      "orszagos_atlag_szazalek": 11.6
+    },
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2024,
+      "korai_iskolaelhagyok_aranya_szazalek": 4.9,
+      "orszagos_atlag_szazalek": 10.3
+    },
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2025,
+      "korai_iskolaelhagyok_aranya_szazalek": 3.5,
+      "orszagos_atlag_szazalek": 9.3
+    },
+    {
+      "regio": "Pest megye",
+      "nuts_kod": "HU12",
+      "ev": 2014,
+      "korai_iskolaelhagyok_aranya_szazalek": 9.9,
+      "orszagos_atlag_szazalek": 11.4
+    },
+    {
+      "regio": "Pest megye",
+      "nuts_kod": "HU12",
+      "ev": 2015,
+      "korai_iskolaelhagyok_aranya_szazalek": 11.2,
+      "orszagos_atlag_szazalek": 11.6
+    },
+    {
+      "regio": "Pest megye",
+      "nuts_kod": "HU12",
+      "ev": 2016,
+      "korai_iskolaelhagyok_aranya_szazalek": 9.9,
+      "orszagos_atlag_szazalek": 12.4
+    },
+    {
+      "regio": "Pest megye",
+      "nuts_kod": "HU12",
+      "ev": 2017,
+      "korai_iskolaelhagyok_aranya_szazalek": 8.1,
+      "orszagos_atlag_szazalek": 12.5
+    },
+    {
+      "regio": "Pest megye",
+      "nuts_kod": "HU12",
+      "ev": 2018,
+      "korai_iskolaelhagyok_aranya_szazalek": 8.6,
+      "orszagos_atlag_szazalek": 12.4
+    },
+    {
+      "regio": "Pest megye",
+      "nuts_kod": "HU12",
+      "ev": 2019,
+      "korai_iskolaelhagyok_aranya_szazalek": 9.1,
+      "orszagos_atlag_szazalek": 11.9
+    },
+    {
+      "regio": "Pest megye",
+      "nuts_kod": "HU12",
+      "ev": 2020,
+      "korai_iskolaelhagyok_aranya_szazalek": 11.9,
+      "orszagos_atlag_szazalek": 12
+    },
+    {
+      "regio": "Pest megye",
+      "nuts_kod": "HU12",
+      "ev": 2021,
+      "korai_iskolaelhagyok_aranya_szazalek": 8.5,
+      "orszagos_atlag_szazalek": 12
+    },
+    {
+      "regio": "Pest megye",
+      "nuts_kod": "HU12",
+      "ev": 2022,
+      "korai_iskolaelhagyok_aranya_szazalek": 8.5,
+      "orszagos_atlag_szazalek": 12.2
+    },
+    {
+      "regio": "Pest megye",
+      "nuts_kod": "HU12",
+      "ev": 2023,
+      "korai_iskolaelhagyok_aranya_szazalek": 10.5,
+      "orszagos_atlag_szazalek": 11.6
+    },
+    {
+      "regio": "Pest megye",
+      "nuts_kod": "HU12",
+      "ev": 2024,
+      "korai_iskolaelhagyok_aranya_szazalek": 7,
+      "orszagos_atlag_szazalek": 10.3
+    },
+    {
+      "regio": "Pest megye",
+      "nuts_kod": "HU12",
+      "ev": 2025,
+      "korai_iskolaelhagyok_aranya_szazalek": 5.5,
+      "orszagos_atlag_szazalek": 9.3
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2014,
+      "korai_iskolaelhagyok_aranya_szazalek": 12.1,
+      "orszagos_atlag_szazalek": 11.4
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2015,
+      "korai_iskolaelhagyok_aranya_szazalek": 10.2,
+      "orszagos_atlag_szazalek": 11.6
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2016,
+      "korai_iskolaelhagyok_aranya_szazalek": 10.4,
+      "orszagos_atlag_szazalek": 12.4
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2017,
+      "korai_iskolaelhagyok_aranya_szazalek": 12.9,
+      "orszagos_atlag_szazalek": 12.5
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2018,
+      "korai_iskolaelhagyok_aranya_szazalek": 12.6,
+      "orszagos_atlag_szazalek": 12.4
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2019,
+      "korai_iskolaelhagyok_aranya_szazalek": 12.7,
+      "orszagos_atlag_szazalek": 11.9
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2020,
+      "korai_iskolaelhagyok_aranya_szazalek": 13,
+      "orszagos_atlag_szazalek": 12
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2021,
+      "korai_iskolaelhagyok_aranya_szazalek": 11,
+      "orszagos_atlag_szazalek": 12
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2022,
+      "korai_iskolaelhagyok_aranya_szazalek": 9.5,
+      "orszagos_atlag_szazalek": 12.2
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2023,
+      "korai_iskolaelhagyok_aranya_szazalek": 10.6,
+      "orszagos_atlag_szazalek": 11.6
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2024,
+      "korai_iskolaelhagyok_aranya_szazalek": 8.8,
+      "orszagos_atlag_szazalek": 10.3
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2025,
+      "korai_iskolaelhagyok_aranya_szazalek": 8.9,
+      "orszagos_atlag_szazalek": 9.3
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2014,
+      "korai_iskolaelhagyok_aranya_szazalek": 9.6,
+      "orszagos_atlag_szazalek": 11.4
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2015,
+      "korai_iskolaelhagyok_aranya_szazalek": 8.2,
+      "orszagos_atlag_szazalek": 11.6
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2016,
+      "korai_iskolaelhagyok_aranya_szazalek": 7.6,
+      "orszagos_atlag_szazalek": 12.4
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2017,
+      "korai_iskolaelhagyok_aranya_szazalek": 9.9,
+      "orszagos_atlag_szazalek": 12.5
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2018,
+      "korai_iskolaelhagyok_aranya_szazalek": 10.5,
+      "orszagos_atlag_szazalek": 12.4
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2019,
+      "korai_iskolaelhagyok_aranya_szazalek": 9.1,
+      "orszagos_atlag_szazalek": 11.9
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2020,
+      "korai_iskolaelhagyok_aranya_szazalek": 6.5,
+      "orszagos_atlag_szazalek": 12
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2021,
+      "korai_iskolaelhagyok_aranya_szazalek": 6.6,
+      "orszagos_atlag_szazalek": 12
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2022,
+      "korai_iskolaelhagyok_aranya_szazalek": 6.3,
+      "orszagos_atlag_szazalek": 12.2
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2023,
+      "korai_iskolaelhagyok_aranya_szazalek": 5.3,
+      "orszagos_atlag_szazalek": 11.6
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2024,
+      "korai_iskolaelhagyok_aranya_szazalek": 8,
+      "orszagos_atlag_szazalek": 10.3
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2025,
+      "korai_iskolaelhagyok_aranya_szazalek": 4.7,
+      "orszagos_atlag_szazalek": 9.3
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2014,
+      "korai_iskolaelhagyok_aranya_szazalek": 14.4,
+      "orszagos_atlag_szazalek": 11.4
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2015,
+      "korai_iskolaelhagyok_aranya_szazalek": 14.1,
+      "orszagos_atlag_szazalek": 11.6
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2016,
+      "korai_iskolaelhagyok_aranya_szazalek": 14.7,
+      "orszagos_atlag_szazalek": 12.4
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2017,
+      "korai_iskolaelhagyok_aranya_szazalek": 15.7,
+      "orszagos_atlag_szazalek": 12.5
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2018,
+      "korai_iskolaelhagyok_aranya_szazalek": 15.5,
+      "orszagos_atlag_szazalek": 12.4
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2019,
+      "korai_iskolaelhagyok_aranya_szazalek": 17.3,
+      "orszagos_atlag_szazalek": 11.9
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2020,
+      "korai_iskolaelhagyok_aranya_szazalek": 17.4,
+      "orszagos_atlag_szazalek": 12
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2021,
+      "korai_iskolaelhagyok_aranya_szazalek": 13.1,
+      "orszagos_atlag_szazalek": 12
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2022,
+      "korai_iskolaelhagyok_aranya_szazalek": 15,
+      "orszagos_atlag_szazalek": 12.2
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2023,
+      "korai_iskolaelhagyok_aranya_szazalek": 13.8,
+      "orszagos_atlag_szazalek": 11.6
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2024,
+      "korai_iskolaelhagyok_aranya_szazalek": 11.4,
+      "orszagos_atlag_szazalek": 10.3
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2025,
+      "korai_iskolaelhagyok_aranya_szazalek": 11.5,
+      "orszagos_atlag_szazalek": 9.3
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2014,
+      "korai_iskolaelhagyok_aranya_szazalek": 18.4,
+      "orszagos_atlag_szazalek": 11.4
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2015,
+      "korai_iskolaelhagyok_aranya_szazalek": 16.8,
+      "orszagos_atlag_szazalek": 11.6
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2016,
+      "korai_iskolaelhagyok_aranya_szazalek": 19.3,
+      "orszagos_atlag_szazalek": 12.4
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2017,
+      "korai_iskolaelhagyok_aranya_szazalek": 21.6,
+      "orszagos_atlag_szazalek": 12.5
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2018,
+      "korai_iskolaelhagyok_aranya_szazalek": 22.1,
+      "orszagos_atlag_szazalek": 12.4
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2019,
+      "korai_iskolaelhagyok_aranya_szazalek": 21.1,
+      "orszagos_atlag_szazalek": 11.9
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2020,
+      "korai_iskolaelhagyok_aranya_szazalek": 20.4,
+      "orszagos_atlag_szazalek": 12
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2021,
+      "korai_iskolaelhagyok_aranya_szazalek": 22.7,
+      "orszagos_atlag_szazalek": 12
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2022,
+      "korai_iskolaelhagyok_aranya_szazalek": 23.7,
+      "orszagos_atlag_szazalek": 12.2
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2023,
+      "korai_iskolaelhagyok_aranya_szazalek": 18.3,
+      "orszagos_atlag_szazalek": 11.6
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2024,
+      "korai_iskolaelhagyok_aranya_szazalek": 21.6,
+      "orszagos_atlag_szazalek": 10.3
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2025,
+      "korai_iskolaelhagyok_aranya_szazalek": 18.8,
+      "orszagos_atlag_szazalek": 9.3
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2014,
+      "korai_iskolaelhagyok_aranya_szazalek": 14.4,
+      "orszagos_atlag_szazalek": 11.4
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2015,
+      "korai_iskolaelhagyok_aranya_szazalek": 13.7,
+      "orszagos_atlag_szazalek": 11.6
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2016,
+      "korai_iskolaelhagyok_aranya_szazalek": 15.1,
+      "orszagos_atlag_szazalek": 12.4
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2017,
+      "korai_iskolaelhagyok_aranya_szazalek": 14.2,
+      "orszagos_atlag_szazalek": 12.5
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2018,
+      "korai_iskolaelhagyok_aranya_szazalek": 16.5,
+      "orszagos_atlag_szazalek": 12.4
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2019,
+      "korai_iskolaelhagyok_aranya_szazalek": 16.2,
+      "orszagos_atlag_szazalek": 11.9
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2020,
+      "korai_iskolaelhagyok_aranya_szazalek": 15.3,
+      "orszagos_atlag_szazalek": 12
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2021,
+      "korai_iskolaelhagyok_aranya_szazalek": 16.9,
+      "orszagos_atlag_szazalek": 12
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2022,
+      "korai_iskolaelhagyok_aranya_szazalek": 16.9,
+      "orszagos_atlag_szazalek": 12.2
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2023,
+      "korai_iskolaelhagyok_aranya_szazalek": 16.5,
+      "orszagos_atlag_szazalek": 11.6
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2024,
+      "korai_iskolaelhagyok_aranya_szazalek": 14.9,
+      "orszagos_atlag_szazalek": 10.3
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2025,
+      "korai_iskolaelhagyok_aranya_szazalek": 14.7,
+      "orszagos_atlag_szazalek": 9.3
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2014,
+      "korai_iskolaelhagyok_aranya_szazalek": 8.4,
+      "orszagos_atlag_szazalek": 11.4
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2015,
+      "korai_iskolaelhagyok_aranya_szazalek": 11.3,
+      "orszagos_atlag_szazalek": 11.6
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2016,
+      "korai_iskolaelhagyok_aranya_szazalek": 11.5,
+      "orszagos_atlag_szazalek": 12.4
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2017,
+      "korai_iskolaelhagyok_aranya_szazalek": 11,
+      "orszagos_atlag_szazalek": 12.5
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2018,
+      "korai_iskolaelhagyok_aranya_szazalek": 10.3,
+      "orszagos_atlag_szazalek": 12.4
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2019,
+      "korai_iskolaelhagyok_aranya_szazalek": 9.9,
+      "orszagos_atlag_szazalek": 11.9
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2020,
+      "korai_iskolaelhagyok_aranya_szazalek": 10.5,
+      "orszagos_atlag_szazalek": 12
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2021,
+      "korai_iskolaelhagyok_aranya_szazalek": 10.5,
+      "orszagos_atlag_szazalek": 12
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2022,
+      "korai_iskolaelhagyok_aranya_szazalek": 11.7,
+      "orszagos_atlag_szazalek": 12.2
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2023,
+      "korai_iskolaelhagyok_aranya_szazalek": 11.2,
+      "orszagos_atlag_szazalek": 11.6
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2024,
+      "korai_iskolaelhagyok_aranya_szazalek": 7.4,
+      "orszagos_atlag_szazalek": 10.3
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2025,
+      "korai_iskolaelhagyok_aranya_szazalek": 7.8,
+      "orszagos_atlag_szazalek": 9.3
+    }
+  ],
+  "meta": {
+    "title": "Korai iskolaelhagyók aránya régiónként (2014–2025) - Free Download",
+    "description": "A 18–24 éves, legfeljebb alapfokú végzettséggel rendelkező és oktatásban/képzésben nem részt vevő fiatalok (korai iskolaelhagyók) aránya Magyarország régióiban (NUTS 2) évenként, az országos átlaggal együtt (Eurostat). Contains 94 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Korai iskolaelhagyók aránya régiónként (2014–2025) | ListBase",
+    "seo_description": "Download Korai iskolaelhagyók aránya régiónként (2014–2025) — 94 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 94 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_16/default/table"
+    ]
+  }
+}

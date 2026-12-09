@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-09T02:23:18.253Z",
-  "total_datasets": 607,
-  "total_records": 282125,
+  "generated": "2026-12-09T02:23:27.300Z",
+  "total_datasets": 608,
+  "total_records": 282219,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "entertainment",
@@ -1081,6 +1081,32 @@
         "xlsx": {
           "name": "hu-iskolak_HU.xlsx",
           "size": 110273
+        }
+      }
+    },
+    {
+      "id": "hu-korai-iskolaelhagyok-aranya-regionkent",
+      "name": "Korai iskolaelhagyók aránya régiónként (2014–2025)",
+      "category": "education",
+      "record_count": 94,
+      "columns": [
+        "regio",
+        "nuts_kod",
+        "ev",
+        "korai_iskolaelhagyok_aranya_szazalek",
+        "orszagos_atlag_szazalek"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_16/default/table",
+      "updated": "2026-12",
+      "size": 19024,
+      "files": {
+        "csv": {
+          "name": "hu-korai-iskolaelhagyok-aranya-regionkent_HU.csv",
+          "size": 4264
+        },
+        "xlsx": {
+          "name": "hu-korai-iskolaelhagyok-aranya-regionkent_HU.xlsx",
+          "size": 8978
         }
       }
     },
