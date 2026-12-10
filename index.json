@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-09T02:23:36.624Z",
-  "total_datasets": 609,
-  "total_records": 282248,
+  "generated": "2026-12-10T02:15:05.892Z",
+  "total_datasets": 610,
+  "total_records": 282340,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "economy",
@@ -398,6 +398,32 @@
         "xlsx": {
           "name": "hu-budapesti-zsinagogak_HU.xlsx",
           "size": 10395
+        }
+      }
+    },
+    {
+      "id": "hu-hungarikumok-gyujtemenye",
+      "name": "A Hungarikumok Gyűjteménye",
+      "category": "culture",
+      "record_count": 92,
+      "columns": [
+        "sorszam",
+        "megnevezes",
+        "szakterulet",
+        "ertektar",
+        "datum"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Hungarikum_(jog)",
+      "updated": "2026-12",
+      "size": 20992,
+      "files": {
+        "csv": {
+          "name": "hu-hungarikumok-gyujtemenye_HU.csv",
+          "size": 9365
+        },
+        "xlsx": {
+          "name": "hu-hungarikumok-gyujtemenye_HU.xlsx",
+          "size": 11202
         }
       }
     },

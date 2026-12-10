@@ -1,0 +1,695 @@
+{
+  "id": "hu-hungarikumok-gyujtemenye",
+  "name": "A Hungarikumok Gyűjteménye",
+  "title": "A Hungarikumok Gyűjteménye",
+  "description": "A Hungarikum Bizottság által hungarikummá nyilvánított nemzeti értékek listája szakterületenként (agrár- és élelmiszergazdaság, egészség és életmód, kulturális örökség, turizmus és vendéglátás stb.), a forrásként megjelölt értéktárral és dátummal.",
+  "category": "culture",
+  "source": "https://hu.wikipedia.org/wiki/Hungarikum_(jog)",
+  "source_url": "https://hu.wikipedia.org/wiki/Hungarikum_(jog)",
+  "updated": "2026-12",
+  "record_count": 92,
+  "columns": [
+    {
+      "key": "sorszam",
+      "label": "Sorszam",
+      "type": "number"
+    },
+    {
+      "key": "megnevezes",
+      "label": "Megnevezes",
+      "type": "string"
+    },
+    {
+      "key": "szakterulet",
+      "label": "Szakterulet",
+      "type": "string"
+    },
+    {
+      "key": "ertektar",
+      "label": "Ertektar",
+      "type": "string"
+    },
+    {
+      "key": "datum",
+      "label": "Datum",
+      "type": "date"
+    }
+  ],
+  "rows": [
+    {
+      "sorszam": 1,
+      "megnevezes": "Pálinka",
+      "szakterulet": "Agrár- és élelmiszergazdaság",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2013-03-21"
+    },
+    {
+      "sorszam": 2,
+      "megnevezes": "Törkölypálinka",
+      "szakterulet": "Agrár- és élelmiszergazdaság",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2013-03-21"
+    },
+    {
+      "sorszam": 3,
+      "megnevezes": "Csabai kolbász vagy Csabai vastagkolbász",
+      "szakterulet": "Agrár- és élelmiszergazdaság",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2013-09-24"
+    },
+    {
+      "sorszam": 4,
+      "megnevezes": "Tokaji aszú",
+      "szakterulet": "Agrár- és élelmiszergazdaság",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2013-09-24"
+    },
+    {
+      "sorszam": 7,
+      "megnevezes": "Szikvíz, szódavíz",
+      "szakterulet": "Agrár- és élelmiszergazdaság",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2013-11-28"
+    },
+    {
+      "sorszam": 8,
+      "megnevezes": "Kalocsai fűszerpaprika-őrlemény",
+      "szakterulet": "Agrár- és élelmiszergazdaság",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2014-01-30"
+    },
+    {
+      "sorszam": 9,
+      "megnevezes": "PICK téliszalámi",
+      "szakterulet": "Agrár- és élelmiszergazdaság",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2014-03-18"
+    },
+    {
+      "sorszam": 10,
+      "megnevezes": "Magyar akác",
+      "szakterulet": "Agrár- és élelmiszergazdaság",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2014-05-16"
+    },
+    {
+      "sorszam": 11,
+      "megnevezes": "Magyar akácméz",
+      "szakterulet": "Agrár- és élelmiszergazdaság",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2014-05-16"
+    },
+    {
+      "sorszam": 12,
+      "megnevezes": "HERZ Classic téliszalámi",
+      "szakterulet": "Agrár- és élelmiszergazdaság",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2014-05-16"
+    },
+    {
+      "sorszam": 13,
+      "megnevezes": "Makói vöröshagyma",
+      "szakterulet": "Agrár- és élelmiszergazdaság",
+      "ertektar": "Csongrád Megyei Értéktár",
+      "datum": "2014-05-16"
+    },
+    {
+      "sorszam": 14,
+      "megnevezes": "Szegedi fűszerpaprika-őrlemény",
+      "szakterulet": "Agrár- és élelmiszergazdaság",
+      "ertektar": "Csongrád Megyei Értéktár",
+      "datum": "2015-01-29"
+    },
+    {
+      "sorszam": 15,
+      "megnevezes": "Magyar szürke szarvasmarha",
+      "szakterulet": "Agrár- és élelmiszergazdaság",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2015-04-23"
+    },
+    {
+      "sorszam": 16,
+      "megnevezes": "Unicum keserűlikőr",
+      "szakterulet": "Agrár- és élelmiszergazdaság",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2015-04-23"
+    },
+    {
+      "sorszam": 17,
+      "megnevezes": "Debreceni páros kolbász",
+      "szakterulet": "Agrár- és élelmiszergazdaság",
+      "ertektar": "Debrecen",
+      "datum": "2015-10-13"
+    },
+    {
+      "sorszam": 18,
+      "megnevezes": "Fröccs",
+      "szakterulet": "Agrár- és élelmiszergazdaság",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2015-10-13"
+    },
+    {
+      "sorszam": 19,
+      "megnevezes": "Alföldi kamillavirágzat (orvosi székfű gyógynövény)",
+      "szakterulet": "Agrár- és élelmiszergazdaság",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2015-10-13"
+    },
+    {
+      "sorszam": 20,
+      "megnevezes": "Kürtőskalács",
+      "szakterulet": "Agrár- és élelmiszergazdaság",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2015-12-03"
+    },
+    {
+      "sorszam": 21,
+      "megnevezes": "Törley pezsgő",
+      "szakterulet": "Agrár- és élelmiszergazdaság",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2016-06-17"
+    },
+    {
+      "sorszam": 22,
+      "megnevezes": "Piros Arany és Erős Pista",
+      "szakterulet": "Agrár- és élelmiszergazdaság",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2016-06-17"
+    },
+    {
+      "sorszam": 23,
+      "megnevezes": "Egri bikavér",
+      "szakterulet": "Agrár- és élelmiszergazdaság",
+      "ertektar": "Eger",
+      "datum": "2017-03-21"
+    },
+    {
+      "sorszam": 24,
+      "megnevezes": "A magyar pásztor- és vadászkutya fajták",
+      "szakterulet": "Agrár- és élelmiszergazdaság",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2017-03-21"
+    },
+    {
+      "sorszam": 25,
+      "megnevezes": "Szőregi rózsatő",
+      "szakterulet": "Agrár- és élelmiszergazdaság",
+      "ertektar": "Szőreg",
+      "datum": "2020-05-21"
+    },
+    {
+      "sorszam": 26,
+      "megnevezes": "Szentesi paprika",
+      "szakterulet": "Agrár- és élelmiszergazdaság",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2021-12-07"
+    },
+    {
+      "sorszam": 27,
+      "megnevezes": "Szaloncukor",
+      "szakterulet": "Agrár- és élelmiszergazdaság",
+      "ertektar": "ágazati értéktár",
+      "datum": "2024-06-18"
+    },
+    {
+      "sorszam": 28,
+      "megnevezes": "Hatvani Aranyfácán sűrített paradicsom",
+      "szakterulet": "Agrár- és élelmiszergazdaság",
+      "ertektar": "Heves Megyei Értéktár",
+      "datum": "2024-06-18"
+    },
+    {
+      "sorszam": 29,
+      "megnevezes": "Béres Csepp és Béres Csepp Extra",
+      "szakterulet": "Egészség és életmód",
+      "ertektar": "ágazati értéktár – EMMI",
+      "datum": "2013-09-24"
+    },
+    {
+      "sorszam": 30,
+      "megnevezes": "ILCSI szépítőfüvek natúrkozmetikai termékek",
+      "szakterulet": "Egészség és életmód",
+      "ertektar": "tájegységi értéktár",
+      "datum": "2014-05-16"
+    },
+    {
+      "sorszam": 31,
+      "megnevezes": "Magyar Védőnői Szolgálat, mint nemzetközileg is egyedülálló, tradicionális ellátási rendszer",
+      "szakterulet": "Egészség és életmód",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2015-04-23"
+    },
+    {
+      "sorszam": 32,
+      "megnevezes": "A Hévízi-tó és a tradicionális hévízi gyógyászat",
+      "szakterulet": "Egészség és életmód",
+      "ertektar": "Hévíz",
+      "datum": "2015-06-25"
+    },
+    {
+      "sorszam": 33,
+      "megnevezes": "Kabay János gyógyszervegyészeti tevékenysége és életműve",
+      "szakterulet": "Egészség és életmód",
+      "ertektar": "Tiszavasvári",
+      "datum": "2016-04-19"
+    },
+    {
+      "sorszam": 34,
+      "megnevezes": "Torockó épített öröksége",
+      "szakterulet": "Épített környezet",
+      "ertektar": "Erdélyi Magyar Értéktár",
+      "datum": "2017-06-20"
+    },
+    {
+      "sorszam": 35,
+      "megnevezes": "Kürt Adatmentés",
+      "szakterulet": "Ipari és műszaki megoldások",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2014-01-30"
+    },
+    {
+      "sorszam": 36,
+      "megnevezes": "Zsolnay porcelán és kerámia",
+      "szakterulet": "Ipari és műszaki megoldások",
+      "ertektar": "Pécs",
+      "datum": "2014-03-18"
+    },
+    {
+      "sorszam": 37,
+      "megnevezes": "Neumann János életműve az informatika és a számítógépek világában",
+      "szakterulet": "Ipari és műszaki megoldások",
+      "ertektar": "ágazati értéktár",
+      "datum": "2015-06-25"
+    },
+    {
+      "sorszam": 38,
+      "megnevezes": "Kocsi",
+      "szakterulet": "Ipari és műszaki megoldások",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2024-06-18"
+    },
+    {
+      "sorszam": 39,
+      "megnevezes": "Budapest – a Duna-partok, a Budai Várnegyed és az Andrássy út",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2012-10-18"
+    },
+    {
+      "sorszam": 40,
+      "megnevezes": "Hollókő ófalu és környezete",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2012-10-18"
+    },
+    {
+      "sorszam": 41,
+      "megnevezes": "Az Ezeréves Pannonhalmi Bencés Főapátság és természeti környezete",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2012-10-18"
+    },
+    {
+      "sorszam": 42,
+      "megnevezes": "Pécs (Sopiane) ókeresztény temetője",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2012-10-18"
+    },
+    {
+      "sorszam": 43,
+      "megnevezes": "A táncház módszer mint a szellemi kulturális örökség átörökítésének magyar modellje",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2012-10-18"
+    },
+    {
+      "sorszam": 44,
+      "megnevezes": "Mohácsi busójárás, maszkos télűző szokás",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2012-10-18"
+    },
+    {
+      "sorszam": 45,
+      "megnevezes": "Hortobágyi Nemzeti Park – a Puszta",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2012-10-18"
+    },
+    {
+      "sorszam": 46,
+      "megnevezes": "Solymászat mint élő emberi örökség",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2013-01-31"
+    },
+    {
+      "sorszam": 47,
+      "megnevezes": "Fertő / Neusiedler See kultúrtáj",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2012-10-18"
+    },
+    {
+      "sorszam": 48,
+      "megnevezes": "A Matyó népművészet – egy hagyományos közösség hímzéskultúrája",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2013-01-31"
+    },
+    {
+      "sorszam": 49,
+      "megnevezes": "A Tokaji történelmi borvidék kultúrtája",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2012-10-18"
+    },
+    {
+      "sorszam": 50,
+      "megnevezes": "Herendi porcelán",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2013-03-21"
+    },
+    {
+      "sorszam": 51,
+      "megnevezes": "Magyar operett",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2013-11-28"
+    },
+    {
+      "sorszam": 52,
+      "megnevezes": "Kassai-féle lovasíjász módszer",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2013-11-28"
+    },
+    {
+      "sorszam": 53,
+      "megnevezes": "Halasi csipke",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2014-01-30"
+    },
+    {
+      "sorszam": 54,
+      "megnevezes": "Kalocsai népművészet: írás, hímzés, pingálás",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2014-01-30"
+    },
+    {
+      "sorszam": 55,
+      "megnevezes": "100 Tagú Cigányzenekar művészi és hagyományőrző gyakorlata",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2014-03-18"
+    },
+    {
+      "sorszam": 56,
+      "megnevezes": "Gróf Széchenyi István szellemi hagyatéka",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2014-03-18"
+    },
+    {
+      "sorszam": 57,
+      "megnevezes": "Klasszikus magyar nóta",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2014-05-16"
+    },
+    {
+      "sorszam": 58,
+      "megnevezes": "Zsolnay Kulturális Negyed",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Pécs",
+      "datum": "2014-05-16"
+    },
+    {
+      "sorszam": 59,
+      "megnevezes": "Tárogató",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2014-12-02"
+    },
+    {
+      "sorszam": 60,
+      "megnevezes": "Vizsolyi Biblia",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Borsod-Abaúj-Zemplén Megyei Értéktár",
+      "datum": "2015-01-29"
+    },
+    {
+      "sorszam": 61,
+      "megnevezes": "IX–XI. századi Magyar Íj",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2015-01-29"
+    },
+    {
+      "sorszam": 62,
+      "megnevezes": "Magyar cimbalom",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Szolnok",
+      "datum": "2016-06-17"
+    },
+    {
+      "sorszam": 63,
+      "megnevezes": "A Kodály-módszer",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2017-03-21"
+    },
+    {
+      "sorszam": 64,
+      "megnevezes": "Magyar Huszár",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2017-06-20"
+    },
+    {
+      "sorszam": 65,
+      "megnevezes": "A magyar tanya",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Csongrád Megyei Értéktár",
+      "datum": "2017-06-20"
+    },
+    {
+      "sorszam": 66,
+      "megnevezes": "Magyar Pálos Rend",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "ágazati értéktár",
+      "datum": "2017-12-05"
+    },
+    {
+      "sorszam": 67,
+      "megnevezes": "Hollóházi porcelán",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Hollóháza",
+      "datum": "2017-12-05"
+    },
+    {
+      "sorszam": 68,
+      "megnevezes": "Csíksomlyói pünkösdi búcsú és kegyhely",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Erdélyi Magyar Értéktár",
+      "datum": "2020-05-21"
+    },
+    {
+      "sorszam": 69,
+      "megnevezes": "Magyar népmesék rajzfilmsorozat",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Kecskemét",
+      "datum": "2020-10-15"
+    },
+    {
+      "sorszam": 70,
+      "megnevezes": "Máriapócsi nemzeti kegyhely és búcsú",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Szabolcs-Szatmár-Bereg Megyei Értéktár",
+      "datum": "2021-06-22"
+    },
+    {
+      "sorszam": 71,
+      "megnevezes": "Vallásszabadság törvénye (1568)",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Erdélyi Magyar Értéktár",
+      "datum": "2021-06-22"
+    },
+    {
+      "sorszam": 72,
+      "megnevezes": "Karikás ostor",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Doboz",
+      "datum": "2021-06-22"
+    },
+    {
+      "sorszam": 73,
+      "megnevezes": "Magyar cifraszűr",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2021-12-07"
+    },
+    {
+      "sorszam": 74,
+      "megnevezes": "Hagyományos fejfák a Kárpát-medencében",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2021-12-07"
+    },
+    {
+      "sorszam": 75,
+      "megnevezes": "Felső-Tisza-vidéki beregi keresztszemes hímzés",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Szabolcs-Szatmár-Bereg Megyei Értéktár",
+      "datum": "2022-01-22"
+    },
+    {
+      "sorszam": 76,
+      "megnevezes": "Füredi Anna-bál",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Balatonfüred",
+      "datum": "2022-10-22"
+    },
+    {
+      "sorszam": 77,
+      "megnevezes": "Höveji csipke",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Hövej",
+      "datum": "2023-04-18"
+    },
+    {
+      "sorszam": 78,
+      "megnevezes": "Székelykapu",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Erdélyi Magyar Értéktár",
+      "datum": "2023-10-17"
+    },
+    {
+      "sorszam": 79,
+      "megnevezes": "Déli harangszó",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2025-02-11"
+    },
+    {
+      "sorszam": 80,
+      "megnevezes": "A csárdás tánc hagyománya",
+      "szakterulet": "Kulturális örökség",
+      "ertektar": "UNESCO",
+      "datum": "2025-02-11"
+    },
+    {
+      "sorszam": 81,
+      "megnevezes": "Puskás Ferenc életműve",
+      "szakterulet": "Sport",
+      "ertektar": "ágazati értéktár",
+      "datum": "2013-11-28"
+    },
+    {
+      "sorszam": 82,
+      "megnevezes": "Klasszikus magyar szablyavívás hagyománya",
+      "szakterulet": "Sport",
+      "ertektar": "Megyei Értéktár",
+      "datum": "2020-05-21"
+    },
+    {
+      "sorszam": 83,
+      "megnevezes": "Teqball",
+      "szakterulet": "Sport",
+      "ertektar": "ágazati értéktár – EMMI",
+      "datum": "2022-10-22"
+    },
+    {
+      "sorszam": 84,
+      "megnevezes": "Az Aggteleki-karszt és a Szlovák-karszt barlangjai",
+      "szakterulet": "Természeti környezet",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2012-10-18"
+    },
+    {
+      "sorszam": 85,
+      "megnevezes": "Kaptárkövek és bükkaljai kőkultúra",
+      "szakterulet": "Természeti környezet",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2016-06-17"
+    },
+    {
+      "sorszam": 86,
+      "megnevezes": "Tiszavirág és tiszavirágzás",
+      "szakterulet": "Természeti környezet",
+      "ertektar": "Megyei Értéktár",
+      "datum": "2020-05-21"
+    },
+    {
+      "sorszam": 87,
+      "megnevezes": "Karcagi birkapörkölt",
+      "szakterulet": "Turizmus és vendéglátás",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2013-05-30"
+    },
+    {
+      "sorszam": 88,
+      "megnevezes": "Gundel Károly gasztronómiai és vendéglátóipari öröksége és a Gundel étterem",
+      "szakterulet": "Turizmus és vendéglátás",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2014-03-18"
+    },
+    {
+      "sorszam": 89,
+      "megnevezes": "Bajai halászlé",
+      "szakterulet": "Turizmus és vendéglátás",
+      "ertektar": "Baja",
+      "datum": "2015-10-13"
+    },
+    {
+      "sorszam": 90,
+      "megnevezes": "Tiszai halászlé",
+      "szakterulet": "Turizmus és vendéglátás",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2017-03-21"
+    },
+    {
+      "sorszam": 91,
+      "megnevezes": "Gulyásleves",
+      "szakterulet": "Turizmus és vendéglátás",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2017-12-05"
+    },
+    {
+      "sorszam": 92,
+      "megnevezes": "Dobostorta",
+      "szakterulet": "Turizmus és vendéglátás",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2019-11-05"
+    },
+    {
+      "sorszam": 93,
+      "megnevezes": "Pozsonyi kifli",
+      "szakterulet": "Turizmus és vendéglátás",
+      "ertektar": "Magyar Értéktár",
+      "datum": "2023-04-18"
+    },
+    {
+      "sorszam": 94,
+      "megnevezes": "Lángos",
+      "szakterulet": "Turizmus és vendéglátás",
+      "ertektar": "ágazati értéktár",
+      "datum": "2023-10-17"
+    }
+  ],
+  "meta": {
+    "title": "A Hungarikumok Gyűjteménye - Free Download",
+    "description": "A Hungarikum Bizottság által hungarikummá nyilvánított nemzeti értékek listája szakterületenként (agrár- és élelmiszergazdaság, egészség és életmód, kulturális örökség, turizmus és vendéglátás stb.), a forrásként megjelölt értéktárral és dátummal. Contains 92 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "A Hungarikumok Gyűjteménye | ListBase",
+    "seo_description": "Download A Hungarikumok Gyűjteménye — 92 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 92 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Hungarikum_(jog)"
+    ]
+  }
+}
