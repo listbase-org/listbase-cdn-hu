@@ -1,0 +1,385 @@
+{
+  "id": "hu-korhazi-agyak-es-orvosok-regionkent",
+  "name": "Kórházi ágyak és orvosok száma régiónként (2021–2024)",
+  "title": "Kórházi ágyak és orvosok száma régiónként (2021–2024)",
+  "description": "A kórházi ágyak és a (praktizáló) orvosok száma, valamint 100 ezer lakosra jutó értéke Magyarország NUTS 2 régióiban és országosan, 2021–2024. Forrás: Eurostat (hlth_rs_bdsrg2, hlth_rs_physreg).",
+  "category": "health",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/hlth_rs_bdsrg2/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_rs_bdsrg2/default/table",
+  "updated": "2026-12",
+  "record_count": 36,
+  "columns": [
+    {
+      "key": "regio",
+      "label": "Regio",
+      "type": "string"
+    },
+    {
+      "key": "nuts_kod",
+      "label": "Nuts Kod",
+      "type": "string"
+    },
+    {
+      "key": "ev",
+      "label": "Ev",
+      "type": "number"
+    },
+    {
+      "key": "korhazi_agyak_szama",
+      "label": "Korhazi Agyak Szama",
+      "type": "number"
+    },
+    {
+      "key": "korhazi_agyak_100ezer_lakosra",
+      "label": "Korhazi Agyak 100ezer Lakosra",
+      "type": "number"
+    },
+    {
+      "key": "orvosok_szama",
+      "label": "Orvosok Szama",
+      "type": "number"
+    },
+    {
+      "key": "orvosok_100ezer_lakosra",
+      "label": "Orvosok 100ezer Lakosra",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2021,
+      "korhazi_agyak_szama": 17022,
+      "korhazi_agyak_100ezer_lakosra": 1017.79,
+      "orvosok_szama": 9401,
+      "orvosok_100ezer_lakosra": 562.11
+    },
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2022,
+      "korhazi_agyak_szama": 16745,
+      "korhazi_agyak_100ezer_lakosra": 1001.66,
+      "orvosok_szama": 9915,
+      "orvosok_100ezer_lakosra": 593.1
+    },
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2023,
+      "korhazi_agyak_szama": 16278,
+      "korhazi_agyak_100ezer_lakosra": 969.73,
+      "orvosok_szama": 10306,
+      "orvosok_100ezer_lakosra": 613.96
+    },
+    {
+      "regio": "Budapest",
+      "nuts_kod": "HU11",
+      "ev": 2024,
+      "korhazi_agyak_szama": 15686,
+      "korhazi_agyak_100ezer_lakosra": 930.25,
+      "orvosok_szama": 10519,
+      "orvosok_100ezer_lakosra": 623.82
+    },
+    {
+      "regio": "Pest megye",
+      "nuts_kod": "HU12",
+      "ev": 2021,
+      "korhazi_agyak_szama": 2900,
+      "korhazi_agyak_100ezer_lakosra": 220.37,
+      "orvosok_szama": 3244,
+      "orvosok_100ezer_lakosra": 246.51
+    },
+    {
+      "regio": "Pest megye",
+      "nuts_kod": "HU12",
+      "ev": 2022,
+      "korhazi_agyak_szama": 2863,
+      "korhazi_agyak_100ezer_lakosra": 216.5,
+      "orvosok_szama": 3528,
+      "orvosok_100ezer_lakosra": 266.79
+    },
+    {
+      "regio": "Pest megye",
+      "nuts_kod": "HU12",
+      "ev": 2023,
+      "korhazi_agyak_szama": 2867,
+      "korhazi_agyak_100ezer_lakosra": 215.4,
+      "orvosok_szama": 3681,
+      "orvosok_100ezer_lakosra": 276.55
+    },
+    {
+      "regio": "Pest megye",
+      "nuts_kod": "HU12",
+      "ev": 2024,
+      "korhazi_agyak_szama": 2697,
+      "korhazi_agyak_100ezer_lakosra": 202.29,
+      "orvosok_szama": 3840,
+      "orvosok_100ezer_lakosra": 288.02
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2021,
+      "korhazi_agyak_szama": 6829,
+      "korhazi_agyak_100ezer_lakosra": 644.91,
+      "orvosok_szama": 2469,
+      "orvosok_100ezer_lakosra": 233.16
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2022,
+      "korhazi_agyak_szama": 6655,
+      "korhazi_agyak_100ezer_lakosra": 628.33,
+      "orvosok_szama": 2546,
+      "orvosok_100ezer_lakosra": 240.38
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2023,
+      "korhazi_agyak_szama": 6520,
+      "korhazi_agyak_100ezer_lakosra": 616.05,
+      "orvosok_szama": 2625,
+      "orvosok_100ezer_lakosra": 248.03
+    },
+    {
+      "regio": "Közép-Dunántúl",
+      "nuts_kod": "HU21",
+      "ev": 2024,
+      "korhazi_agyak_szama": 6523,
+      "korhazi_agyak_100ezer_lakosra": 616.95,
+      "orvosok_szama": 2686,
+      "orvosok_100ezer_lakosra": 254.04
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2021,
+      "korhazi_agyak_szama": 7091,
+      "korhazi_agyak_100ezer_lakosra": 723.76,
+      "orvosok_szama": 2633,
+      "orvosok_100ezer_lakosra": 268.74
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2022,
+      "korhazi_agyak_szama": 6895,
+      "korhazi_agyak_100ezer_lakosra": 702.62,
+      "orvosok_szama": 2771,
+      "orvosok_100ezer_lakosra": 282.37
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2023,
+      "korhazi_agyak_szama": 6659,
+      "korhazi_agyak_100ezer_lakosra": 677.94,
+      "orvosok_szama": 2917,
+      "orvosok_100ezer_lakosra": 296.97
+    },
+    {
+      "regio": "Nyugat-Dunántúl",
+      "nuts_kod": "HU22",
+      "ev": 2024,
+      "korhazi_agyak_szama": 6580,
+      "korhazi_agyak_100ezer_lakosra": 670.36,
+      "orvosok_szama": 2956,
+      "orvosok_100ezer_lakosra": 301.15
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2021,
+      "korhazi_agyak_szama": 6421,
+      "korhazi_agyak_100ezer_lakosra": 743.98,
+      "orvosok_szama": 3004,
+      "orvosok_100ezer_lakosra": 348.07
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2022,
+      "korhazi_agyak_szama": 6161,
+      "korhazi_agyak_100ezer_lakosra": 715.67,
+      "orvosok_szama": 3163,
+      "orvosok_100ezer_lakosra": 367.42
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2023,
+      "korhazi_agyak_szama": 5891,
+      "korhazi_agyak_100ezer_lakosra": 688.56,
+      "orvosok_szama": 3253,
+      "orvosok_100ezer_lakosra": 380.22
+    },
+    {
+      "regio": "Dél-Dunántúl",
+      "nuts_kod": "HU23",
+      "ev": 2024,
+      "korhazi_agyak_szama": 5773,
+      "korhazi_agyak_100ezer_lakosra": 677.25,
+      "orvosok_szama": 3306,
+      "orvosok_100ezer_lakosra": 387.84
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2021,
+      "korhazi_agyak_szama": 8151,
+      "korhazi_agyak_100ezer_lakosra": 740.08,
+      "orvosok_szama": 2394,
+      "orvosok_100ezer_lakosra": 217.37
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2022,
+      "korhazi_agyak_szama": 7781,
+      "korhazi_agyak_100ezer_lakosra": 708.92,
+      "orvosok_szama": 2487,
+      "orvosok_100ezer_lakosra": 226.59
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2023,
+      "korhazi_agyak_szama": 7528,
+      "korhazi_agyak_100ezer_lakosra": 691.56,
+      "orvosok_szama": 2542,
+      "orvosok_100ezer_lakosra": 233.52
+    },
+    {
+      "regio": "Észak-Magyarország",
+      "nuts_kod": "HU31",
+      "ev": 2024,
+      "korhazi_agyak_szama": 7540,
+      "korhazi_agyak_100ezer_lakosra": 696,
+      "orvosok_szama": 2580,
+      "orvosok_100ezer_lakosra": 238.16
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2021,
+      "korhazi_agyak_szama": 9176,
+      "korhazi_agyak_100ezer_lakosra": 649.61,
+      "orvosok_szama": 4565,
+      "orvosok_100ezer_lakosra": 323.18
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2022,
+      "korhazi_agyak_szama": 8855,
+      "korhazi_agyak_100ezer_lakosra": 628.56,
+      "orvosok_szama": 4676,
+      "orvosok_100ezer_lakosra": 331.92
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2023,
+      "korhazi_agyak_szama": 8535,
+      "korhazi_agyak_100ezer_lakosra": 608.86,
+      "orvosok_szama": 4880,
+      "orvosok_100ezer_lakosra": 348.13
+    },
+    {
+      "regio": "Észak-Alföld",
+      "nuts_kod": "HU32",
+      "ev": 2024,
+      "korhazi_agyak_szama": 8434,
+      "korhazi_agyak_100ezer_lakosra": 603.04,
+      "orvosok_szama": 4948,
+      "orvosok_100ezer_lakosra": 353.79
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2021,
+      "korhazi_agyak_szama": 8297,
+      "korhazi_agyak_100ezer_lakosra": 687.76,
+      "orvosok_szama": 3994,
+      "orvosok_100ezer_lakosra": 331.07
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2022,
+      "korhazi_agyak_szama": 8211,
+      "korhazi_agyak_100ezer_lakosra": 682.39,
+      "orvosok_szama": 4227,
+      "orvosok_100ezer_lakosra": 351.29
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2023,
+      "korhazi_agyak_szama": 8153,
+      "korhazi_agyak_100ezer_lakosra": 681.66,
+      "orvosok_szama": 4399,
+      "orvosok_100ezer_lakosra": 367.79
+    },
+    {
+      "regio": "Dél-Alföld",
+      "nuts_kod": "HU33",
+      "ev": 2024,
+      "korhazi_agyak_szama": 7689,
+      "korhazi_agyak_100ezer_lakosra": 645.07,
+      "orvosok_szama": 4516,
+      "orvosok_100ezer_lakosra": 378.87
+    },
+    {
+      "regio": "Magyarország összesen",
+      "nuts_kod": "HU",
+      "ev": 2021,
+      "korhazi_agyak_szama": 65887,
+      "korhazi_agyak_100ezer_lakosra": 684.12,
+      "orvosok_szama": 32026,
+      "orvosok_100ezer_lakosra": 332.53
+    },
+    {
+      "regio": "Magyarország összesen",
+      "nuts_kod": "HU",
+      "ev": 2022,
+      "korhazi_agyak_szama": 64166,
+      "korhazi_agyak_100ezer_lakosra": 668.04,
+      "orvosok_szama": 33473,
+      "orvosok_100ezer_lakosra": 348.49
+    },
+    {
+      "regio": "Magyarország összesen",
+      "nuts_kod": "HU",
+      "ev": 2023,
+      "korhazi_agyak_szama": 62431,
+      "korhazi_agyak_100ezer_lakosra": 650.85,
+      "orvosok_szama": 34743,
+      "orvosok_100ezer_lakosra": 362.2
+    },
+    {
+      "regio": "Magyarország összesen",
+      "nuts_kod": "HU",
+      "ev": 2024,
+      "korhazi_agyak_szama": 60922,
+      "korhazi_agyak_100ezer_lakosra": 637.12,
+      "orvosok_szama": 35526,
+      "orvosok_100ezer_lakosra": 371.53
+    }
+  ],
+  "meta": {
+    "title": "Kórházi ágyak és orvosok száma régiónként (2021–2024) - Free Download",
+    "description": "A kórházi ágyak és a (praktizáló) orvosok száma, valamint 100 ezer lakosra jutó értéke Magyarország NUTS 2 régióiban és országosan, 2021–2024. Forrás: Eurostat (hlth_rs_bdsrg2, hlth_rs_physreg). Contains 36 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Kórházi ágyak és orvosok száma régiónként (2021–2024) | ListBase",
+    "seo_description": "Download Kórházi ágyak és orvosok száma régiónként (2021–2024) — 36 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 36 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/hlth_rs_bdsrg2/default/table"
+    ]
+  }
+}

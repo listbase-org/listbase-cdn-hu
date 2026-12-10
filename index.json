@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-10T02:15:14.672Z",
-  "total_datasets": 611,
-  "total_records": 282361,
+  "generated": "2026-12-10T02:15:24.494Z",
+  "total_datasets": 612,
+  "total_records": 282397,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "history",
@@ -10079,6 +10079,34 @@
         "xlsx": {
           "name": "hu-gyogyszertarak_HU.xlsx",
           "size": 58663
+        }
+      }
+    },
+    {
+      "id": "hu-korhazi-agyak-es-orvosok-regionkent",
+      "name": "Kórházi ágyak és orvosok száma régiónként (2021–2024)",
+      "category": "health",
+      "record_count": 36,
+      "columns": [
+        "regio",
+        "nuts_kod",
+        "ev",
+        "korhazi_agyak_szama",
+        "korhazi_agyak_100ezer_lakosra",
+        "orvosok_szama",
+        "orvosok_100ezer_lakosra"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/hlth_rs_bdsrg2/default/table",
+      "updated": "2026-12",
+      "size": 11048,
+      "files": {
+        "csv": {
+          "name": "hu-korhazi-agyak-es-orvosok-regionkent_HU.csv",
+          "size": 2435
+        },
+        "xlsx": {
+          "name": "hu-korhazi-agyak-es-orvosok-regionkent_HU.xlsx",
+          "size": 8321
         }
       }
     },
