@@ -1,0 +1,276 @@
+{
+  "id": "hu-aradi-vertanuk-tisztsegei",
+  "name": "Az aradi vértanúk és tisztségeik az 1848–49-es szabadságharcban",
+  "title": "Az aradi vértanúk és tisztségeik az 1848–49-es szabadságharcban",
+  "description": "Az 1849. október 6-án Aradon kivégzett honvédtisztek: rang, nemzetiség, a szabadságharcban betöltött fontosabb tisztségek és hivatali idejük, valamint a kivégzés módja (tisztségenként egy sor).",
+  "category": "history",
+  "source": "https://hu.wikipedia.org/wiki/Aradi_vértanúk",
+  "source_url": "https://hu.wikipedia.org/wiki/Aradi_vértanúk",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "sorszam",
+      "label": "Sorszam",
+      "type": "number"
+    },
+    {
+      "key": "tabornok",
+      "label": "Tabornok",
+      "type": "string"
+    },
+    {
+      "key": "szuletes_eve",
+      "label": "Szuletes Eve",
+      "type": "number"
+    },
+    {
+      "key": "rang",
+      "label": "Rang",
+      "type": "string"
+    },
+    {
+      "key": "nemzetiseg",
+      "label": "Nemzetiseg",
+      "type": "string"
+    },
+    {
+      "key": "tisztseg",
+      "label": "Tisztseg",
+      "type": "string"
+    },
+    {
+      "key": "hivatali_ido",
+      "label": "Hivatali Ido",
+      "type": "string"
+    },
+    {
+      "key": "kivegzes_modja",
+      "label": "Kivegzes Modja",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "sorszam": 1,
+      "tabornok": "Aulich Lajos",
+      "szuletes_eve": 1793,
+      "rang": "vezérőrnagy",
+      "nemzetiseg": "magyar",
+      "tisztseg": "A Magyar Királyság hadügyminisztere",
+      "hivatali_ido": "1849. július 14. – augusztus 11.",
+      "kivegzes_modja": "Kötél által (akasztás)"
+    },
+    {
+      "sorszam": 1,
+      "tabornok": "Aulich Lajos",
+      "szuletes_eve": 1793,
+      "rang": "vezérőrnagy",
+      "nemzetiseg": "magyar",
+      "tisztseg": "A 2. gyalogezred parancsnoka",
+      "hivatali_ido": "1848 július – 1849 február",
+      "kivegzes_modja": "Kötél által (akasztás)"
+    },
+    {
+      "sorszam": 1,
+      "tabornok": "Aulich Lajos",
+      "szuletes_eve": 1793,
+      "rang": "vezérőrnagy",
+      "nemzetiseg": "magyar",
+      "tisztseg": "A II. hadtest parancsnoka",
+      "hivatali_ido": "1849 február – május 22.",
+      "kivegzes_modja": "Kötél által (akasztás)"
+    },
+    {
+      "sorszam": 2,
+      "tabornok": "Damjanich János Jovan Damjanić",
+      "szuletes_eve": 1804,
+      "rang": "vezérőrnagy",
+      "nemzetiseg": "szerb",
+      "tisztseg": "A Magyar Királyság hadügyminisztere",
+      "hivatali_ido": "1849. április 28. – május 7.",
+      "kivegzes_modja": "Kötél által (akasztás)"
+    },
+    {
+      "sorszam": 2,
+      "tabornok": "Damjanich János Jovan Damjanić",
+      "szuletes_eve": 1804,
+      "rang": "vezérőrnagy",
+      "nemzetiseg": "szerb",
+      "tisztseg": "A III. Bánsági hadtest parancsnoka",
+      "hivatali_ido": "1849. január 9. – április 28.",
+      "kivegzes_modja": "Kötél által (akasztás)"
+    },
+    {
+      "sorszam": 2,
+      "tabornok": "Damjanich János Jovan Damjanić",
+      "szuletes_eve": 1804,
+      "rang": "vezérőrnagy",
+      "nemzetiseg": "szerb",
+      "tisztseg": "Az aradi vár parancsnoka",
+      "hivatali_ido": "1849. július 27. – augusztus 17.",
+      "kivegzes_modja": "Kötél által (akasztás)"
+    },
+    {
+      "sorszam": 3,
+      "tabornok": "cserneki és tarkői Dessewffy Arisztid",
+      "szuletes_eve": 1802,
+      "rang": "vezérőrnagy",
+      "nemzetiseg": "magyar",
+      "tisztseg": "A IX. hadtest parancsnoka",
+      "hivatali_ido": "1849. június 2. – augusztus 16.",
+      "kivegzes_modja": "golyó által (lőtt seb)"
+    },
+    {
+      "sorszam": 3,
+      "tabornok": "cserneki és tarkői Dessewffy Arisztid",
+      "szuletes_eve": 1802,
+      "rang": "vezérőrnagy",
+      "nemzetiseg": "magyar",
+      "tisztseg": "Magyar főerők lovassági főparancsnoka",
+      "hivatali_ido": "1849 július – augusztus",
+      "kivegzes_modja": "golyó által (lőtt seb)"
+    },
+    {
+      "sorszam": 4,
+      "tabornok": "eleméri és ittebei Kiss Ernő Kisi Ázád",
+      "szuletes_eve": 1799,
+      "rang": "altábornagy",
+      "nemzetiseg": "örmény – magyar",
+      "tisztseg": "A bánsági hadtest parancsnoka",
+      "hivatali_ido": "1848 október – 1849 január",
+      "kivegzes_modja": "golyó által (lőtt seb)"
+    },
+    {
+      "sorszam": 4,
+      "tabornok": "eleméri és ittebei Kiss Ernő Kisi Ázád",
+      "szuletes_eve": 1799,
+      "rang": "altábornagy",
+      "nemzetiseg": "örmény – magyar",
+      "tisztseg": "Az Országos Főhadparancsnokság vezetője",
+      "hivatali_ido": "1849 március – augusztus",
+      "kivegzes_modja": "golyó által (lőtt seb)"
+    },
+    {
+      "sorszam": 5,
+      "tabornok": "Knezić Károly Karlo Knezić",
+      "szuletes_eve": 1808,
+      "rang": "vezérőrnagy",
+      "nemzetiseg": "horvát",
+      "tisztseg": "A III. hadtest parancsnoka",
+      "hivatali_ido": "1849. április 28. – június 20.",
+      "kivegzes_modja": "Kötél által (akasztás)"
+    },
+    {
+      "sorszam": 5,
+      "tabornok": "Knezić Károly Karlo Knezić",
+      "szuletes_eve": 1808,
+      "rang": "vezérőrnagy",
+      "nemzetiseg": "horvát",
+      "tisztseg": "A felső-tiszai hadtest parancsnoka",
+      "hivatali_ido": "1849. június 20. –?",
+      "kivegzes_modja": "Kötél által (akasztás)"
+    },
+    {
+      "sorszam": 6,
+      "tabornok": "Lahner György Georg Lahner",
+      "szuletes_eve": 1795,
+      "rang": "vezérőrnagy",
+      "nemzetiseg": "német",
+      "tisztseg": "A harmadik honvédzászlóalj parancsnoka",
+      "hivatali_ido": "1848 szeptember",
+      "kivegzes_modja": "Kötél által (akasztás)"
+    },
+    {
+      "sorszam": 6,
+      "tabornok": "Lahner György Georg Lahner",
+      "szuletes_eve": 1795,
+      "rang": "vezérőrnagy",
+      "nemzetiseg": "német",
+      "tisztseg": "A hadfelszerelés és fegyverkezés főfelügyelője",
+      "hivatali_ido": "1848 szeptember – 1849 augusztus",
+      "kivegzes_modja": "Kötél által (akasztás)"
+    },
+    {
+      "sorszam": 7,
+      "tabornok": "szkárosi Lázár Vilmos",
+      "szuletes_eve": 1815,
+      "rang": "ezredes",
+      "nemzetiseg": "magyar",
+      "tisztseg": "A IX. hadtest parancsnoka",
+      "hivatali_ido": "1849 augusztus",
+      "kivegzes_modja": "golyó által (lőtt seb)"
+    },
+    {
+      "sorszam": 8,
+      "tabornok": "altleiningeni gróf Leiningen-Westerburg Károly Karl August Graf zu Leiningen-Westerburg",
+      "szuletes_eve": 1819,
+      "rang": "vezérőrnagy",
+      "nemzetiseg": "osztrák",
+      "tisztseg": "",
+      "hivatali_ido": "",
+      "kivegzes_modja": "Kötél által (akasztás)"
+    },
+    {
+      "sorszam": 9,
+      "tabornok": "Nagysándor József",
+      "szuletes_eve": 1804,
+      "rang": "vezérőrnagy",
+      "nemzetiseg": "magyar",
+      "tisztseg": "Damjanich János általános helyettese",
+      "hivatali_ido": "1849. január – május",
+      "kivegzes_modja": "Kötél által (akasztás)"
+    },
+    {
+      "sorszam": 10,
+      "tabornok": "lovag Poeltenberg Ernő Ernst Poelt, Ritter von Poeltenberg",
+      "szuletes_eve": 1814,
+      "rang": "vezérőrnagy",
+      "nemzetiseg": "osztrák",
+      "tisztseg": "A VII. hadtest parancsnoka",
+      "hivatali_ido": "1849. április – 1849 augusztus",
+      "kivegzes_modja": "Kötél által (akasztás)"
+    },
+    {
+      "sorszam": 11,
+      "tabornok": "Schweidel József Joseph Schweidel",
+      "szuletes_eve": 1796,
+      "rang": "vezérőrnagy",
+      "nemzetiseg": "német",
+      "tisztseg": "Pest városparancsnoka",
+      "hivatali_ido": "1849. május – 1849 augusztus",
+      "kivegzes_modja": "golyó által (lőtt seb)"
+    },
+    {
+      "sorszam": 12,
+      "tabornok": "nemescsói Török Ignác",
+      "szuletes_eve": 1795,
+      "rang": "vezérőrnagy",
+      "nemzetiseg": "magyar",
+      "tisztseg": "A komáromi vár parancsnoka",
+      "hivatali_ido": "1849 január – április",
+      "kivegzes_modja": "Kötél által (akasztás)"
+    },
+    {
+      "sorszam": 13,
+      "tabornok": "gróf hernádvécsei és hajnácskői Vécsey Károly",
+      "szuletes_eve": 1807,
+      "rang": "vezérőrnagy",
+      "nemzetiseg": "magyar",
+      "tisztseg": "Az V. hadtest parancsnoka",
+      "hivatali_ido": "1849 április – augusztus",
+      "kivegzes_modja": "Kötél által (akasztás)"
+    }
+  ],
+  "meta": {
+    "title": "Az aradi vértanúk és tisztségeik az 1848–49-es szabadságharcban - Free Download",
+    "description": "Az 1849. október 6-án Aradon kivégzett honvédtisztek: rang, nemzetiség, a szabadságharcban betöltött fontosabb tisztségek és hivatali idejük, valamint a kivégzés módja (tisztségenként egy sor). Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Az aradi vértanúk és tisztségeik az 1848–49-es szabadságharcban | ListBase",
+    "seo_description": "Download Az aradi vértanúk és tisztségeik az 1848–49-es szabadságharcban — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Aradi_vértanúk"
+    ]
+  }
+}

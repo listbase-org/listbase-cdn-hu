@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-10T02:15:05.892Z",
-  "total_datasets": 610,
-  "total_records": 282340,
+  "generated": "2026-12-10T02:15:14.672Z",
+  "total_datasets": 611,
+  "total_records": 282361,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "language",
@@ -10182,6 +10182,35 @@
         "xlsx": {
           "name": "hu-videki-korhazak-varmegyenkent_HU.xlsx",
           "size": 11048
+        }
+      }
+    },
+    {
+      "id": "hu-aradi-vertanuk-tisztsegei",
+      "name": "Az aradi vértanúk és tisztségeik az 1848–49-es szabadságharcban",
+      "category": "history",
+      "record_count": 21,
+      "columns": [
+        "sorszam",
+        "tabornok",
+        "szuletes_eve",
+        "rang",
+        "nemzetiseg",
+        "tisztseg",
+        "hivatali_ido",
+        "kivegzes_modja"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Aradi_vértanúk",
+      "updated": "2026-12",
+      "size": 9377,
+      "files": {
+        "csv": {
+          "name": "hu-aradi-vertanuk-tisztsegei_HU.csv",
+          "size": 3603
+        },
+        "xlsx": {
+          "name": "hu-aradi-vertanuk-tisztsegei_HU.xlsx",
+          "size": 8435
         }
       }
     },
