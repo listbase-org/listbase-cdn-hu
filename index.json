@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-10T02:15:24.494Z",
-  "total_datasets": 612,
-  "total_records": 282397,
+  "generated": "2026-12-11T02:19:53.067Z",
+  "total_datasets": 613,
+  "total_records": 282543,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "law",
@@ -10478,6 +10478,30 @@
         "xlsx": {
           "name": "hu-uralkodok-hazastarsai_HU.xlsx",
           "size": 15628
+        }
+      }
+    },
+    {
+      "id": "hu-angol-magyar-jelentesmezok",
+      "name": "Eltérően felosztott angol–magyar jelentésmezők",
+      "category": "language",
+      "record_count": 146,
+      "columns": [
+        "irany",
+        "szo",
+        "jelentesek"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Eltérően_felosztott_angol–magyar_jelentésmezők_listája",
+      "updated": "2026-12",
+      "size": 31161,
+      "files": {
+        "csv": {
+          "name": "hu-angol-magyar-jelentesmezok_HU.csv",
+          "size": 20231
+        },
+        "xlsx": {
+          "name": "hu-angol-magyar-jelentesmezok_HU.xlsx",
+          "size": 15747
         }
       }
     },
