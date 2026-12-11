@@ -1,12 +1,12 @@
 {
   "lang": "hu",
-  "generated": "2026-12-11T02:19:53.067Z",
-  "total_datasets": 613,
-  "total_records": 282543,
+  "generated": "2026-12-11T02:20:23.966Z",
+  "total_datasets": 614,
+  "total_records": 283134,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "culture",
@@ -205,6 +205,29 @@
         "xlsx": {
           "name": "hu-cukorgyarak_HU.xlsx",
           "size": 11516
+        }
+      }
+    },
+    {
+      "id": "hu-hegykozsegek-borvidekenkent",
+      "name": "Magyarország hegyközségei borvidékenként",
+      "category": "agriculture",
+      "record_count": 591,
+      "columns": [
+        "hegykozseg",
+        "borvidek"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Hegyközségek_listája",
+      "updated": "2026-12",
+      "size": 53326,
+      "files": {
+        "csv": {
+          "name": "hu-hegykozsegek-borvidekenkent_HU.csv",
+          "size": 21138
+        },
+        "xlsx": {
+          "name": "hu-hegykozsegek-borvidekenkent_HU.xlsx",
+          "size": 16942
         }
       }
     },
