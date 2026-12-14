@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-11T02:20:23.966Z",
-  "total_datasets": 614,
-  "total_records": 283134,
+  "generated": "2026-12-14T02:31:36.728Z",
+  "total_datasets": 615,
+  "total_records": 283384,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "politics",
@@ -11021,6 +11021,29 @@
         "xlsx": {
           "name": "hu-bartok-bela-muvei_HU.xlsx",
           "size": 12578
+        }
+      }
+    },
+    {
+      "id": "hu-erkel-ferenc-dijasok",
+      "name": "Erkel Ferenc-díjasok listája (1952–2026)",
+      "category": "music",
+      "record_count": 250,
+      "columns": [
+        "ev",
+        "dijazott"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Erkel_Ferenc-díj",
+      "updated": "2026-12",
+      "size": 20744,
+      "files": {
+        "csv": {
+          "name": "hu-erkel-ferenc-dijasok_HU.csv",
+          "size": 8860
+        },
+        "xlsx": {
+          "name": "hu-erkel-ferenc-dijasok_HU.xlsx",
+          "size": 12313
         }
       }
     },
