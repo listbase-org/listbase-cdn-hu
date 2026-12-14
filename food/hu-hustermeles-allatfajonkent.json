@@ -1,0 +1,212 @@
+{
+  "id": "hu-hustermeles-allatfajonkent",
+  "name": "Hústermelés Magyarországon állatfajonként (2003–2025)",
+  "title": "Hústermelés Magyarországon állatfajonként (2003–2025)",
+  "description": "Magyarország éves hústermelése vágásokból (ezer tonna vágott súly) szarvasmarha, sertés, juh és baromfi szerint (2003–2025). Forrás: Eurostat (apro_mt_pann).",
+  "category": "food",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_mt_pann/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/apro_mt_pann/default/table",
+  "updated": "2026-12",
+  "record_count": 23,
+  "columns": [
+    {
+      "key": "ev",
+      "label": "Ev",
+      "type": "number"
+    },
+    {
+      "key": "szarvasmarha_ezer_t",
+      "label": "Szarvasmarha Ezer T",
+      "type": "number"
+    },
+    {
+      "key": "sertes_ezer_t",
+      "label": "Sertes Ezer T",
+      "type": "number"
+    },
+    {
+      "key": "juh_ezer_t",
+      "label": "Juh Ezer T",
+      "type": "number"
+    },
+    {
+      "key": "baromfi_ezer_t",
+      "label": "Baromfi Ezer T",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "ev": 2003,
+      "szarvasmarha_ezer_t": 39.54,
+      "sertes_ezer_t": 510.32,
+      "juh_ezer_t": 0.95,
+      "baromfi_ezer_t": 378.83
+    },
+    {
+      "ev": 2004,
+      "szarvasmarha_ezer_t": 37.85,
+      "sertes_ezer_t": 486.54,
+      "juh_ezer_t": 1.16,
+      "baromfi_ezer_t": 383.61
+    },
+    {
+      "ev": 2005,
+      "szarvasmarha_ezer_t": 32.45,
+      "sertes_ezer_t": 453.89,
+      "juh_ezer_t": 0.86,
+      "baromfi_ezer_t": 374.61
+    },
+    {
+      "ev": 2006,
+      "szarvasmarha_ezer_t": 33.55,
+      "sertes_ezer_t": 489.13,
+      "juh_ezer_t": 0.88,
+      "baromfi_ezer_t": 385.03
+    },
+    {
+      "ev": 2007,
+      "szarvasmarha_ezer_t": 34.52,
+      "sertes_ezer_t": 499.44,
+      "juh_ezer_t": 0.67,
+      "baromfi_ezer_t": 375.96
+    },
+    {
+      "ev": 2008,
+      "szarvasmarha_ezer_t": 32.37,
+      "sertes_ezer_t": 460.41,
+      "juh_ezer_t": 0.91,
+      "baromfi_ezer_t": 387.77
+    },
+    {
+      "ev": 2009,
+      "szarvasmarha_ezer_t": 29.7,
+      "sertes_ezer_t": 388.72,
+      "juh_ezer_t": 0.17,
+      "baromfi_ezer_t": 360
+    },
+    {
+      "ev": 2010,
+      "szarvasmarha_ezer_t": 27.09,
+      "sertes_ezer_t": 416.15,
+      "juh_ezer_t": 0.2,
+      "baromfi_ezer_t": 359.99
+    },
+    {
+      "ev": 2011,
+      "szarvasmarha_ezer_t": 25.98,
+      "sertes_ezer_t": 387.3,
+      "juh_ezer_t": 0.16,
+      "baromfi_ezer_t": 383.49
+    },
+    {
+      "ev": 2012,
+      "szarvasmarha_ezer_t": 24.71,
+      "sertes_ezer_t": 345.93,
+      "juh_ezer_t": 0.23,
+      "baromfi_ezer_t": 412.2
+    },
+    {
+      "ev": 2013,
+      "szarvasmarha_ezer_t": 22.64,
+      "sertes_ezer_t": 336.73,
+      "juh_ezer_t": 0.25,
+      "baromfi_ezer_t": 394.45
+    },
+    {
+      "ev": 2014,
+      "szarvasmarha_ezer_t": 23.11,
+      "sertes_ezer_t": 368.62,
+      "juh_ezer_t": 0.34,
+      "baromfi_ezer_t": 430.09
+    },
+    {
+      "ev": 2015,
+      "szarvasmarha_ezer_t": 26.39,
+      "sertes_ezer_t": 409.3,
+      "juh_ezer_t": 0.42,
+      "baromfi_ezer_t": 478.71
+    },
+    {
+      "ev": 2016,
+      "szarvasmarha_ezer_t": 28.07,
+      "sertes_ezer_t": 431.76,
+      "juh_ezer_t": 0.57,
+      "baromfi_ezer_t": 507.94
+    },
+    {
+      "ev": 2017,
+      "szarvasmarha_ezer_t": 27.21,
+      "sertes_ezer_t": 434.57,
+      "juh_ezer_t": 0.59,
+      "baromfi_ezer_t": 485.14
+    },
+    {
+      "ev": 2018,
+      "szarvasmarha_ezer_t": 29.15,
+      "sertes_ezer_t": 435.79,
+      "juh_ezer_t": 0.8,
+      "baromfi_ezer_t": 525.23
+    },
+    {
+      "ev": 2019,
+      "szarvasmarha_ezer_t": 29.73,
+      "sertes_ezer_t": 434.89,
+      "juh_ezer_t": 0.8,
+      "baromfi_ezer_t": 533.03
+    },
+    {
+      "ev": 2020,
+      "szarvasmarha_ezer_t": 28.07,
+      "sertes_ezer_t": 448.09,
+      "juh_ezer_t": 0.68,
+      "baromfi_ezer_t": 513.78
+    },
+    {
+      "ev": 2021,
+      "szarvasmarha_ezer_t": 28.93,
+      "sertes_ezer_t": 462.74,
+      "juh_ezer_t": 0.85,
+      "baromfi_ezer_t": 549.98
+    },
+    {
+      "ev": 2022,
+      "szarvasmarha_ezer_t": 25.68,
+      "sertes_ezer_t": 427.85,
+      "juh_ezer_t": 0.73,
+      "baromfi_ezer_t": 479.88
+    },
+    {
+      "ev": 2023,
+      "szarvasmarha_ezer_t": 23.18,
+      "sertes_ezer_t": 419.97,
+      "juh_ezer_t": 0.82,
+      "baromfi_ezer_t": 514.81
+    },
+    {
+      "ev": 2024,
+      "szarvasmarha_ezer_t": 22.53,
+      "sertes_ezer_t": 453.47,
+      "juh_ezer_t": 0.79,
+      "baromfi_ezer_t": 544.52
+    },
+    {
+      "ev": 2025,
+      "szarvasmarha_ezer_t": 28.69,
+      "sertes_ezer_t": 476,
+      "juh_ezer_t": 0.74,
+      "baromfi_ezer_t": 562.43
+    }
+  ],
+  "meta": {
+    "title": "Hústermelés Magyarországon állatfajonként (2003–2025) - Free Download",
+    "description": "Magyarország éves hústermelése vágásokból (ezer tonna vágott súly) szarvasmarha, sertés, juh és baromfi szerint (2003–2025). Forrás: Eurostat (apro_mt_pann). Contains 23 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Hústermelés Magyarországon állatfajonként (2003–2025) | ListBase",
+    "seo_description": "Download Hústermelés Magyarországon állatfajonként (2003–2025) — 23 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 23 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/apro_mt_pann/default/table"
+    ]
+  }
+}

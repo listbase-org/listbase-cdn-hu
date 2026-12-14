@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-14T02:31:45.997Z",
-  "total_datasets": 616,
-  "total_records": 283939,
+  "generated": "2026-12-14T02:46:43.541Z",
+  "total_datasets": 617,
+  "total_records": 283962,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "geography",
@@ -2197,6 +2197,32 @@
         "xlsx": {
           "name": "hu-gyorsettermek_HU.xlsx",
           "size": 120005
+        }
+      }
+    },
+    {
+      "id": "hu-hustermeles-allatfajonkent",
+      "name": "Hústermelés Magyarországon állatfajonként (2003–2025)",
+      "category": "food",
+      "record_count": 23,
+      "columns": [
+        "ev",
+        "szarvasmarha_ezer_t",
+        "sertes_ezer_t",
+        "juh_ezer_t",
+        "baromfi_ezer_t"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_mt_pann/default/table",
+      "updated": "2026-12",
+      "size": 5539,
+      "files": {
+        "csv": {
+          "name": "hu-hustermeles-allatfajonkent_HU.csv",
+          "size": 982
+        },
+        "xlsx": {
+          "name": "hu-hustermeles-allatfajonkent_HU.xlsx",
+          "size": 7542
         }
       }
     },
