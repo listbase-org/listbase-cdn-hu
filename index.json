@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-14T02:31:36.728Z",
-  "total_datasets": 615,
-  "total_records": 283384,
+  "generated": "2026-12-14T02:31:45.997Z",
+  "total_datasets": 616,
+  "total_records": 283939,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "politics",
@@ -11125,6 +11125,30 @@
         "xlsx": {
           "name": "hu-komolyzenei-egyuttesek_HU.xlsx",
           "size": 11917
+        }
+      }
+    },
+    {
+      "id": "hu-liszt-ferenc-dijasok",
+      "name": "Liszt Ferenc-díjasok listája (1952–2026)",
+      "category": "music",
+      "record_count": 555,
+      "columns": [
+        "ev",
+        "dijazott",
+        "fokozat"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Liszt_Ferenc-díj",
+      "updated": "2026-12",
+      "size": 64072,
+      "files": {
+        "csv": {
+          "name": "hu-liszt-ferenc-dijasok_HU.csv",
+          "size": 29220
+        },
+        "xlsx": {
+          "name": "hu-liszt-ferenc-dijasok_HU.xlsx",
+          "size": 22558
         }
       }
     },
