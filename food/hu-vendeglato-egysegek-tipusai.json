@@ -1,0 +1,84 @@
+{
+  "id": "hu-vendeglato-egysegek-tipusai",
+  "name": "A magyar vendéglátóhelyek típusai",
+  "title": "A magyar vendéglátóhelyek típusai",
+  "description": "A magyar vendéglátás hagyományos egységtípusai (étterem, vendéglő, csárda, kávéház, cukrászda stb.) rövid leírással.",
+  "category": "food",
+  "source": "https://hu.wikipedia.org/wiki/Magyar_konyha",
+  "source_url": "https://hu.wikipedia.org/wiki/Magyar_konyha",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "vendeglato_egyseg",
+      "label": "Vendeglato Egyseg",
+      "type": "string"
+    },
+    {
+      "key": "leiras",
+      "label": "Leiras",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "vendeglato_egyseg": "Étterem",
+      "leiras": "Nagy befogadóképességű, rendezvények (esküvők, konferenciák) lebonyolítására is alkalmas vendéglátó és szórakozóhely, széles étel és italválasztékkal."
+    },
+    {
+      "vendeglato_egyseg": "Vendéglő",
+      "leiras": "Családias hangulatú vendéglátóüzem, amely hideg és meleg ételeket, italokat kínál, főként a helyi vagy környékbeli vendégeknek."
+    },
+    {
+      "vendeglato_egyseg": "Csárda",
+      "leiras": "A városon vagy falun kívüli területen, forgalmas közlekedési pontokon kialakított népies jellegű magyar fogásokat, vagy viszonylag szűk étel és italválasztékot kínáló vendéglő és mulatóhely. A hagyományos csárda az állataikat vásárra hajtó parasztok és pásztorok étkeztetésére és éjszakáztatására szolgáló létesítmény volt; kocsma és vendégfogadó egyben."
+    },
+    {
+      "vendeglato_egyseg": "Söröző",
+      "leiras": "Friss csapolt- és széles palackozott sör választékkal bíró bajor üzlettípus, amely meleg ételeket, egytálételeket, sülteket (csülök, fatányéros, sült kolbász és virsli) és sörkorcsolyákat kínál."
+    },
+    {
+      "vendeglato_egyseg": "Étkezde, kifőzde",
+      "leiras": "Kisebb, a hétköznapi főétkezéseket biztosító, egyszerű, egy- kétfogásos menüket kínáló vendéglátóhely, amely előfizetés mellett házhozszállítást is végez. Szeszes italok közül kizárólag a sör forgalmazása engedélyezett."
+    },
+    {
+      "vendeglato_egyseg": "Kávéház",
+      "leiras": "Nagy kávékínálattal rendelkező, könnyű alkoholos és alkoholmentes italokat, gyümölcsleveket kínáló hangulatos vendéglátó egység, amely meleg reggeliket, cukrász- és péksüteményeket, hidegkonyhai termékeket, szendvicseket készít. Kulturális találkahely."
+    },
+    {
+      "vendeglato_egyseg": "Gyorsétterem",
+      "leiras": "Franchise rendszerben működő állandó étel és italválasztékot kínáló automatizált vendéglátóüzem."
+    },
+    {
+      "vendeglato_egyseg": "Bár",
+      "leiras": "Rövid nyitvatartási idejű, szűk ételválasztékkal dolgozó, egyes alapanyagokra, vagy ételkészítési módra specializálódott önkiszolgáló vendéglátóhely (tejivó, lángossütő, főzelék-, grill-, palacsinta-, vegetáriánus bár)"
+    },
+    {
+      "vendeglato_egyseg": "Cukrászda",
+      "leiras": "Süteményeket, sós és édes aprósüteményeket, fagylaltokat készítő és árusító kisüzem, amely széles italválasztékkal szolgálja a vendégeket."
+    },
+    {
+      "vendeglato_egyseg": "Fagylaltozó",
+      "leiras": "Olaszos jellegű jégkrém és fagylaltüzlet."
+    },
+    {
+      "vendeglato_egyseg": "Kocsma",
+      "leiras": "Széles italválasztékot kínáló italmérés, amely szendvicseket és hidegkonyhai készítményeket is árusít."
+    },
+    {
+      "vendeglato_egyseg": "Borozó",
+      "leiras": "Kimért, elsősorban hazai bort árusító kisebb vendéglátóipari egység."
+    }
+  ],
+  "meta": {
+    "title": "A magyar vendéglátóhelyek típusai - Free Download",
+    "description": "A magyar vendéglátás hagyományos egységtípusai (étterem, vendéglő, csárda, kávéház, cukrászda stb.) rövid leírással. Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "A magyar vendéglátóhelyek típusai | ListBase",
+    "seo_description": "Download A magyar vendéglátóhelyek típusai — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Magyar_konyha"
+    ]
+  }
+}

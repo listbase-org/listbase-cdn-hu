@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-14T02:46:43.541Z",
-  "total_datasets": 617,
-  "total_records": 283962,
+  "generated": "2026-12-15T02:25:11.766Z",
+  "total_datasets": 618,
+  "total_records": 283974,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "geography",
@@ -2336,6 +2336,29 @@
         "xlsx": {
           "name": "hu-peksegek_HU.xlsx",
           "size": 59810
+        }
+      }
+    },
+    {
+      "id": "hu-vendeglato-egysegek-tipusai",
+      "name": "A magyar vendéglátóhelyek típusai",
+      "category": "food",
+      "record_count": 12,
+      "columns": [
+        "vendeglato_egyseg",
+        "leiras"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Magyar_konyha",
+      "updated": "2026-12",
+      "size": 4512,
+      "files": {
+        "csv": {
+          "name": "hu-vendeglato-egysegek-tipusai_HU.csv",
+          "size": 2438
+        },
+        "xlsx": {
+          "name": "hu-vendeglato-egysegek-tipusai_HU.xlsx",
+          "size": 8004
         }
       }
     },
