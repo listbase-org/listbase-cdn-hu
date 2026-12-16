@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-15T02:25:11.766Z",
-  "total_datasets": 618,
-  "total_records": 283974,
+  "generated": "2026-12-16T02:19:19.639Z",
+  "total_datasets": 619,
+  "total_records": 284002,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tech",
@@ -17026,6 +17026,30 @@
         "xlsx": {
           "name": "hu-kezilabda-bajnoksag-ermesei_HU.xlsx",
           "size": 12925
+        }
+      }
+    },
+    {
+      "id": "hu-magyar-aranylabda-gyoztesei",
+      "name": "A Magyar Aranylabda győztesei",
+      "category": "sports",
+      "record_count": 28,
+      "columns": [
+        "year",
+        "winner",
+        "club"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/A_Magyar_Aranylabda_győzteseinek_listája",
+      "updated": "2026-12",
+      "size": 4174,
+      "files": {
+        "csv": {
+          "name": "hu-magyar-aranylabda-gyoztesei_HU.csv",
+          "size": 1148
+        },
+        "xlsx": {
+          "name": "hu-magyar-aranylabda-gyoztesei_HU.xlsx",
+          "size": 7526
         }
       }
     },
