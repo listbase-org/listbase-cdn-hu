@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-16T02:19:19.639Z",
-  "total_datasets": 619,
-  "total_records": 284002,
+  "generated": "2026-12-16T02:24:06.915Z",
+  "total_datasets": 620,
+  "total_records": 284059,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tech",
@@ -17026,6 +17026,35 @@
         "xlsx": {
           "name": "hu-kezilabda-bajnoksag-ermesei_HU.xlsx",
           "size": 12925
+        }
+      }
+    },
+    {
+      "id": "hu-labdarugo-valogatott-szovetsegi-kapitanyai",
+      "name": "A magyar labdarúgó-válogatott szövetségi kapitányai",
+      "category": "sports",
+      "record_count": 57,
+      "columns": [
+        "number",
+        "coach",
+        "period",
+        "matches",
+        "wins",
+        "draws",
+        "losses",
+        "win_pct"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/A_magyar_labdarúgó-válogatott_szövetségi_kapitányainak_listája",
+      "updated": "2026-12",
+      "size": 13338,
+      "files": {
+        "csv": {
+          "name": "hu-labdarugo-valogatott-szovetsegi-kapitanyai_HU.csv",
+          "size": 3546
+        },
+        "xlsx": {
+          "name": "hu-labdarugo-valogatott-szovetsegi-kapitanyai_HU.xlsx",
+          "size": 9903
         }
       }
     },

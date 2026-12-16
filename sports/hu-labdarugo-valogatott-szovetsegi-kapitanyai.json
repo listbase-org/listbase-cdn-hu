@@ -1,0 +1,636 @@
+{
+  "id": "hu-labdarugo-valogatott-szovetsegi-kapitanyai",
+  "name": "A magyar labdarúgó-válogatott szövetségi kapitányai",
+  "title": "A magyar labdarúgó-válogatott szövetségi kapitányai",
+  "description": "A magyar labdarúgó-válogatott szövetségi kapitányai 1902-től: időszak, mérkőzések, győzelmek, döntetlenek, vereségek és győzelmi arány.",
+  "category": "sports",
+  "source": "https://hu.wikipedia.org/wiki/A_magyar_labdarúgó-válogatott_szövetségi_kapitányainak_listája",
+  "source_url": "https://hu.wikipedia.org/wiki/A_magyar_labdarúgó-válogatott_szövetségi_kapitányainak_listája",
+  "updated": "2026-12",
+  "record_count": 57,
+  "columns": [
+    {
+      "key": "number",
+      "label": "Number",
+      "type": "number"
+    },
+    {
+      "key": "coach",
+      "label": "Coach",
+      "type": "string"
+    },
+    {
+      "key": "period",
+      "label": "Period",
+      "type": "string"
+    },
+    {
+      "key": "matches",
+      "label": "Matches",
+      "type": "number"
+    },
+    {
+      "key": "wins",
+      "label": "Wins",
+      "type": "number"
+    },
+    {
+      "key": "draws",
+      "label": "Draws",
+      "type": "number"
+    },
+    {
+      "key": "losses",
+      "label": "Losses",
+      "type": "number"
+    },
+    {
+      "key": "win_pct",
+      "label": "Win Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "number": 1,
+      "coach": "Gillemot Ferenc",
+      "period": "1902–04",
+      "matches": 5,
+      "wins": 3,
+      "draws": 0,
+      "losses": 2,
+      "win_pct": 60
+    },
+    {
+      "number": 2,
+      "coach": "Stobbe Ferenc",
+      "period": "1904–05, 1907–08",
+      "matches": 9,
+      "wins": 3,
+      "draws": 1,
+      "losses": 5,
+      "win_pct": 33.33
+    },
+    {
+      "number": 3,
+      "coach": "Hajós Alfréd",
+      "period": "1906",
+      "matches": 3,
+      "wins": 1,
+      "draws": 2,
+      "losses": 0,
+      "win_pct": 33.33
+    },
+    {
+      "number": 4,
+      "coach": "Minder Frigyes",
+      "period": "1908–11, 1914–15, 1919, 1930",
+      "matches": 24,
+      "wins": 13,
+      "draws": 3,
+      "losses": 8,
+      "win_pct": 54.17
+    },
+    {
+      "number": 5,
+      "coach": "Herczog Ede",
+      "period": "1911–14, 1916–17",
+      "matches": 31,
+      "wins": 19,
+      "draws": 7,
+      "losses": 5,
+      "win_pct": 61.29
+    },
+    {
+      "number": 6,
+      "coach": "Fehéry Ákos",
+      "period": "1918–19",
+      "matches": 5,
+      "wins": 5,
+      "draws": 0,
+      "losses": 0,
+      "win_pct": 100
+    },
+    {
+      "number": 7,
+      "coach": "Harsády József",
+      "period": "1920",
+      "matches": 1,
+      "wins": 0,
+      "draws": 1,
+      "losses": 0,
+      "win_pct": 0
+    },
+    {
+      "number": 8,
+      "coach": "Tibor Lajos",
+      "period": "1920",
+      "matches": 2,
+      "wins": 0,
+      "draws": 0,
+      "losses": 2,
+      "win_pct": 0
+    },
+    {
+      "number": 9,
+      "coach": "Kiss Gyula",
+      "period": "1921–24, 1926–28",
+      "matches": 41,
+      "wins": 20,
+      "draws": 9,
+      "losses": 12,
+      "win_pct": 48.78
+    },
+    {
+      "number": 10,
+      "coach": "Holits Ödön",
+      "period": "1924",
+      "matches": 1,
+      "wins": 1,
+      "draws": 0,
+      "losses": 0,
+      "win_pct": 100
+    },
+    {
+      "number": 11,
+      "coach": "Máriássy Lajos",
+      "period": "1924–26, 1930–32",
+      "matches": 31,
+      "wins": 12,
+      "draws": 8,
+      "losses": 11,
+      "win_pct": 38.71
+    },
+    {
+      "number": 12,
+      "coach": "Kiss Tivadar",
+      "period": "1928",
+      "matches": 1,
+      "wins": 0,
+      "draws": 0,
+      "losses": 1,
+      "win_pct": 0
+    },
+    {
+      "number": 13,
+      "coach": "Földessy János",
+      "period": "1928–29",
+      "matches": 6,
+      "wins": 3,
+      "draws": 2,
+      "losses": 1,
+      "win_pct": 50
+    },
+    {
+      "number": 14,
+      "coach": "Pataki Mihály",
+      "period": "1930",
+      "matches": 3,
+      "wins": 0,
+      "draws": 2,
+      "losses": 1,
+      "win_pct": 0
+    },
+    {
+      "number": 15,
+      "coach": "Nádas Ödön",
+      "period": "1932–34",
+      "matches": 17,
+      "wins": 7,
+      "draws": 3,
+      "losses": 7,
+      "win_pct": 41.18
+    },
+    {
+      "number": 16,
+      "coach": "Dietz Károly",
+      "period": "1934–39",
+      "matches": 41,
+      "wins": 19,
+      "draws": 9,
+      "losses": 13,
+      "win_pct": 46.34
+    },
+    {
+      "number": 17,
+      "coach": "Ginzery Dénes",
+      "period": "1939–41",
+      "matches": 13,
+      "wins": 6,
+      "draws": 6,
+      "losses": 1,
+      "win_pct": 46.15
+    },
+    {
+      "number": 18,
+      "coach": "Fábián József",
+      "period": "1941–42",
+      "matches": 4,
+      "wins": 0,
+      "draws": 2,
+      "losses": 2,
+      "win_pct": 0
+    },
+    {
+      "number": 19,
+      "coach": "Vághy Kálmán",
+      "period": "1942–43",
+      "matches": 6,
+      "wins": 5,
+      "draws": 0,
+      "losses": 1,
+      "win_pct": 83.33
+    },
+    {
+      "number": 20,
+      "coach": "Gallowich Tibor",
+      "period": "1945–48",
+      "matches": 18,
+      "wins": 13,
+      "draws": 1,
+      "losses": 4,
+      "win_pct": 72.22
+    },
+    {
+      "number": "",
+      "coach": "Válogató bizottság Sebes Gusztáv, Kléber Gábor, Mandik Béla",
+      "period": "1948",
+      "matches": 4,
+      "wins": 3,
+      "draws": 0,
+      "losses": 1,
+      "win_pct": 75
+    },
+    {
+      "number": 21,
+      "coach": "Sebes Gusztáv",
+      "period": "1949–56",
+      "matches": 69,
+      "wins": 50,
+      "draws": 12,
+      "losses": 7,
+      "win_pct": 72.46
+    },
+    {
+      "number": 22,
+      "coach": "Bukovi Márton",
+      "period": "1956–57",
+      "matches": 8,
+      "wins": 6,
+      "draws": 1,
+      "losses": 1,
+      "win_pct": 75
+    },
+    {
+      "number": "",
+      "coach": "Válogató bizottság Baróti Lajos, Lakat Károly, Sós Károly",
+      "period": "1957",
+      "matches": 4,
+      "wins": 3,
+      "draws": 0,
+      "losses": 1,
+      "win_pct": 75
+    },
+    {
+      "number": 23,
+      "coach": "Baróti Lajos",
+      "period": "1957–66, 1975–78",
+      "matches": 117,
+      "wins": 62,
+      "draws": 27,
+      "losses": 28,
+      "win_pct": 52.99
+    },
+    {
+      "number": 24,
+      "coach": "Illovszky Rudolf",
+      "period": "1966–67, 1971–74",
+      "matches": 39,
+      "wins": 20,
+      "draws": 10,
+      "losses": 9,
+      "win_pct": 51.28
+    },
+    {
+      "number": 25,
+      "coach": "Sós Károly",
+      "period": "1968–69",
+      "matches": 10,
+      "wins": 5,
+      "draws": 1,
+      "losses": 4,
+      "win_pct": 50
+    },
+    {
+      "number": 26,
+      "coach": "Hoffer József",
+      "period": "1970–71",
+      "matches": 10,
+      "wins": 4,
+      "draws": 3,
+      "losses": 3,
+      "win_pct": 40
+    },
+    {
+      "number": 27,
+      "coach": "Bozsik József",
+      "period": "1974",
+      "matches": 1,
+      "wins": 0,
+      "draws": 0,
+      "losses": 1,
+      "win_pct": 0
+    },
+    {
+      "number": 28,
+      "coach": "Moór Ede",
+      "period": "1974–75",
+      "matches": 6,
+      "wins": 2,
+      "draws": 2,
+      "losses": 2,
+      "win_pct": 33.33
+    },
+    {
+      "number": 29,
+      "coach": "Szőcs János (megbízott)",
+      "period": "1975",
+      "matches": 1,
+      "wins": 0,
+      "draws": 0,
+      "losses": 1,
+      "win_pct": 0
+    },
+    {
+      "number": 30,
+      "coach": "Kovács Ferenc",
+      "period": "1978–79",
+      "matches": 8,
+      "wins": 2,
+      "draws": 4,
+      "losses": 2,
+      "win_pct": 25
+    },
+    {
+      "number": 31,
+      "coach": "Lakat Károly",
+      "period": "1979–80",
+      "matches": 6,
+      "wins": 3,
+      "draws": 0,
+      "losses": 3,
+      "win_pct": 50
+    },
+    {
+      "number": 32,
+      "coach": "Mészöly Kálmán",
+      "period": "1980–83, 1990–91, 1994–95",
+      "matches": 61,
+      "wins": 24,
+      "draws": 12,
+      "losses": 25,
+      "win_pct": 39.34
+    },
+    {
+      "number": 33,
+      "coach": "Mezey György",
+      "period": "1983–86, 1988",
+      "matches": 35,
+      "wins": 20,
+      "draws": 7,
+      "losses": 8,
+      "win_pct": 57.14
+    },
+    {
+      "number": 34,
+      "coach": "Komora Imre",
+      "period": "1986",
+      "matches": 3,
+      "wins": 0,
+      "draws": 1,
+      "losses": 2,
+      "win_pct": 0
+    },
+    {
+      "number": 35,
+      "coach": "Verebes József",
+      "period": "1987, 1993–94",
+      "matches": 14,
+      "wins": 3,
+      "draws": 3,
+      "losses": 8,
+      "win_pct": 21.43
+    },
+    {
+      "number": 36,
+      "coach": "Garami József",
+      "period": "1987",
+      "matches": 5,
+      "wins": 2,
+      "draws": 1,
+      "losses": 2,
+      "win_pct": 40
+    },
+    {
+      "number": 37,
+      "coach": "Bálint László (technikai igazgató titulussal)",
+      "period": "1988",
+      "matches": 6,
+      "wins": 2,
+      "draws": 2,
+      "losses": 2,
+      "win_pct": 33.33
+    },
+    {
+      "number": 38,
+      "coach": "Bicskei Bertalan",
+      "period": "1989, 1998–2001",
+      "matches": 45,
+      "wins": 15,
+      "draws": 19,
+      "losses": 11,
+      "win_pct": 33.33
+    },
+    {
+      "number": 39,
+      "coach": "Glázer Róbert (megbízott)",
+      "period": "1991",
+      "matches": 4,
+      "wins": 0,
+      "draws": 2,
+      "losses": 2,
+      "win_pct": 0
+    },
+    {
+      "number": 40,
+      "coach": "Jenei Imre",
+      "period": "1992–93",
+      "matches": 14,
+      "wins": 6,
+      "draws": 4,
+      "losses": 4,
+      "win_pct": 42.86
+    },
+    {
+      "number": 41,
+      "coach": "Puskás Ferenc",
+      "period": "1993",
+      "matches": 4,
+      "wins": 1,
+      "draws": 0,
+      "losses": 3,
+      "win_pct": 25
+    },
+    {
+      "number": 42,
+      "coach": "Csank János",
+      "period": "1996–97",
+      "matches": 19,
+      "wins": 6,
+      "draws": 3,
+      "losses": 10,
+      "win_pct": 31.58
+    },
+    {
+      "number": 43,
+      "coach": "Gellei Imre",
+      "period": "2001–03",
+      "matches": 23,
+      "wins": 7,
+      "draws": 4,
+      "losses": 12,
+      "win_pct": 30.43
+    },
+    {
+      "number": 44,
+      "coach": "Lothar Matthäus",
+      "period": "2004–06",
+      "matches": 28,
+      "wins": 11,
+      "draws": 3,
+      "losses": 14,
+      "win_pct": 39.29
+    },
+    {
+      "number": 45,
+      "coach": "Bozsik Péter",
+      "period": "2006",
+      "matches": 7,
+      "wins": 3,
+      "draws": 0,
+      "losses": 4,
+      "win_pct": 42.86
+    },
+    {
+      "number": 46,
+      "coach": "Várhidi Péter",
+      "period": "2006–08",
+      "matches": 16,
+      "wins": 7,
+      "draws": 1,
+      "losses": 8,
+      "win_pct": 43.75
+    },
+    {
+      "number": 47,
+      "coach": "Erwin Koeman",
+      "period": "2008–10",
+      "matches": 20,
+      "wins": 7,
+      "draws": 4,
+      "losses": 9,
+      "win_pct": 35
+    },
+    {
+      "number": 48,
+      "coach": "Egervári Sándor",
+      "period": "2010–13",
+      "matches": 34,
+      "wins": 17,
+      "draws": 8,
+      "losses": 9,
+      "win_pct": 50
+    },
+    {
+      "number": 49,
+      "coach": "Csábi József (megbízott)",
+      "period": "2013",
+      "matches": 1,
+      "wins": 1,
+      "draws": 0,
+      "losses": 0,
+      "win_pct": 100
+    },
+    {
+      "number": 50,
+      "coach": "Pintér Attila",
+      "period": "2013–2014",
+      "matches": 5,
+      "wins": 2,
+      "draws": 1,
+      "losses": 2,
+      "win_pct": 40
+    },
+    {
+      "number": 51,
+      "coach": "Dárdai Pál",
+      "period": "2014–2015",
+      "matches": 7,
+      "wins": 4,
+      "draws": 2,
+      "losses": 1,
+      "win_pct": 57.14
+    },
+    {
+      "number": 52,
+      "coach": "Bernd Storck",
+      "period": "2015–2017",
+      "matches": 25,
+      "wins": 8,
+      "draws": 7,
+      "losses": 10,
+      "win_pct": 32
+    },
+    {
+      "number": 53,
+      "coach": "Szélesi Zoltán (megbízott)",
+      "period": "2017",
+      "matches": 2,
+      "wins": 1,
+      "draws": 0,
+      "losses": 1,
+      "win_pct": 50
+    },
+    {
+      "number": 54,
+      "coach": "Georges Leekens",
+      "period": "2017–2018",
+      "matches": 4,
+      "wins": 0,
+      "draws": 1,
+      "losses": 3,
+      "win_pct": 0
+    },
+    {
+      "number": 55,
+      "coach": "Marco Rossi",
+      "period": "2018–",
+      "matches": 92,
+      "wins": 43,
+      "draws": 22,
+      "losses": 27,
+      "win_pct": 46.74
+    }
+  ],
+  "meta": {
+    "title": "A magyar labdarúgó-válogatott szövetségi kapitányai - Free Download",
+    "description": "A magyar labdarúgó-válogatott szövetségi kapitányai 1902-től: időszak, mérkőzések, győzelmek, döntetlenek, vereségek és győzelmi arány. Contains 57 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "A magyar labdarúgó-válogatott szövetségi kapitányai | ListBase",
+    "seo_description": "Download A magyar labdarúgó-válogatott szövetségi kapitányai — 57 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 57 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/A_magyar_labdarúgó-válogatott_szövetségi_kapitányainak_listája"
+    ]
+  }
+}
