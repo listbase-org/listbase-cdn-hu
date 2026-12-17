@@ -1,0 +1,533 @@
+{
+  "id": "hu-korosok-holtagai",
+  "name": "A Körösök magyarországi holtágai",
+  "title": "A Körösök magyarországi holtágai",
+  "description": "A Fekete-, a Kettős- és a Hármas-Körös magyarországi holtágainak listája kóddal, keletkezési idővel, hosszal (km), szélességgel (m), területtel (ha), vízmélységgel (m) és víztérfogattal (ezer m³).",
+  "category": "environment",
+  "source": "https://hu.wikipedia.org/wiki/Körösök_magyarországi_holtágainak_listája",
+  "source_url": "https://hu.wikipedia.org/wiki/Körösök_magyarországi_holtágainak_listája",
+  "updated": "2026-12",
+  "record_count": 42,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "river_section",
+      "label": "River Section",
+      "type": "string"
+    },
+    {
+      "key": "code",
+      "label": "Code",
+      "type": "number"
+    },
+    {
+      "key": "formed",
+      "label": "Formed",
+      "type": "string"
+    },
+    {
+      "key": "length_km",
+      "label": "Length Km",
+      "type": "number"
+    },
+    {
+      "key": "width_m",
+      "label": "Width M",
+      "type": "number"
+    },
+    {
+      "key": "area_ha",
+      "label": "Area Ha",
+      "type": "number"
+    },
+    {
+      "key": "depth_m",
+      "label": "Depth M",
+      "type": "number"
+    },
+    {
+      "key": "volume_1000m3",
+      "label": "Volume 1000m3",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Folyáséri Holt-Körös",
+      "river_section": "Fekete-Körös",
+      "code": "21",
+      "formed": "1856–1861",
+      "length_km": 1.7,
+      "width_m": 30,
+      "area_ha": 5,
+      "depth_m": 0.5,
+      "volume_1000m3": 25
+    },
+    {
+      "name": "Vámoszugi Holt-Körös",
+      "river_section": "Fekete-Körös",
+      "code": "22",
+      "formed": "1855–1861",
+      "length_km": 1.4,
+      "width_m": 45,
+      "area_ha": 6,
+      "depth_m": 1,
+      "volume_1000m3": 60
+    },
+    {
+      "name": "Gerzsonzugi Holt-Körös",
+      "river_section": "Fekete-Körös",
+      "code": "23",
+      "formed": "1855–1861",
+      "length_km": 1.5,
+      "width_m": 35,
+      "area_ha": 5,
+      "depth_m": 1,
+      "volume_1000m3": 50
+    },
+    {
+      "name": "Kisasszonyzugi Holt-Körös",
+      "river_section": "Fekete-Körös",
+      "code": "24",
+      "formed": "1855–1861",
+      "length_km": 0.7,
+      "width_m": 70,
+      "area_ha": 5,
+      "depth_m": 0.8,
+      "volume_1000m3": 40
+    },
+    {
+      "name": "Bakzugi Holt-Körös",
+      "river_section": "Fekete-Körös",
+      "code": "25",
+      "formed": "1855–1861",
+      "length_km": 1.5,
+      "width_m": 35,
+      "area_ha": 5,
+      "depth_m": 0.5,
+      "volume_1000m3": 25
+    },
+    {
+      "name": "Mihályzugi Holt-Körös",
+      "river_section": "Fekete-Körös",
+      "code": "26",
+      "formed": "19. század második fele",
+      "length_km": 0.9,
+      "width_m": 55,
+      "area_ha": 5,
+      "depth_m": 1,
+      "volume_1000m3": 50
+    },
+    {
+      "name": "Harcsási Holt-Körös",
+      "river_section": "Kettős-Körös",
+      "code": "31",
+      "formed": "1871–1883",
+      "length_km": 1.5,
+      "width_m": 40,
+      "area_ha": 6,
+      "depth_m": 0.4,
+      "volume_1000m3": 24
+    },
+    {
+      "name": "Paprévzugi Holt-Körös",
+      "river_section": "Kettős-Körös",
+      "code": "32",
+      "formed": "1871–1889",
+      "length_km": 2.6,
+      "width_m": 20,
+      "area_ha": 5,
+      "depth_m": 1.2,
+      "volume_1000m3": 60
+    },
+    {
+      "name": "Büngösdi Holt-Körös",
+      "river_section": "Kettős-Körös",
+      "code": "33",
+      "formed": "1874–1889",
+      "length_km": 3.1,
+      "width_m": 40,
+      "area_ha": 12,
+      "depth_m": 1,
+      "volume_1000m3": 120
+    },
+    {
+      "name": "Boldisháti Holt-Körös",
+      "river_section": "Kettős-Körös",
+      "code": "34",
+      "formed": "1880–1881",
+      "length_km": 1,
+      "width_m": 40,
+      "area_ha": 4,
+      "depth_m": 1,
+      "volume_1000m3": 40
+    },
+    {
+      "name": "Nagyzugi Holt-Körös",
+      "river_section": "Kettős-Körös",
+      "code": "35",
+      "formed": "1839",
+      "length_km": 3.7,
+      "width_m": 17,
+      "area_ha": 6,
+      "depth_m": 2.5,
+      "volume_1000m3": 90
+    },
+    {
+      "name": "Fekete Holt-Körös",
+      "river_section": "Hármas-Körös",
+      "code": "41",
+      "formed": "a folyó szabályozásakor",
+      "length_km": 0.9,
+      "width_m": 58,
+      "area_ha": 5,
+      "depth_m": 1.6,
+      "volume_1000m3": 80
+    },
+    {
+      "name": "Rázsonyi Holt-Körös",
+      "river_section": "Hármas-Körös",
+      "code": "42",
+      "formed": "a folyó szabályozásakor",
+      "length_km": 4,
+      "width_m": 80,
+      "area_ha": 32,
+      "depth_m": 0.8,
+      "volume_1000m3": 256
+    },
+    {
+      "name": "Rácz Holt-Körös",
+      "river_section": "Hármas-Körös",
+      "code": "43",
+      "formed": "a folyó szabályozásakor",
+      "length_km": 0.6,
+      "width_m": 65,
+      "area_ha": 4,
+      "depth_m": 1,
+      "volume_1000m3": 40
+    },
+    {
+      "name": "Tehenesi Holt-Körös",
+      "river_section": "Hármas-Körös",
+      "code": "45",
+      "formed": "a folyó szabályozásakor",
+      "length_km": 2.7,
+      "width_m": 90,
+      "area_ha": 24,
+      "depth_m": 2,
+      "volume_1000m3": 480
+    },
+    {
+      "name": "Iriszlói Holt-Körös",
+      "river_section": "Hármas-Körös",
+      "code": "46",
+      "formed": "a folyó szabályozásakor",
+      "length_km": 2.3,
+      "width_m": 50,
+      "area_ha": 11,
+      "depth_m": 1,
+      "volume_1000m3": 110
+    },
+    {
+      "name": "Malomzugi Holt-Körös",
+      "river_section": "Hármas-Körös",
+      "code": "47",
+      "formed": "a folyó szabályozásakor",
+      "length_km": 1.7,
+      "width_m": 50,
+      "area_ha": 8,
+      "depth_m": 1,
+      "volume_1000m3": 80
+    },
+    {
+      "name": "Brenazugi Holt-Körös",
+      "river_section": "Hármas-Körös",
+      "code": "48",
+      "formed": "a folyó szabályozásakor",
+      "length_km": 0.8,
+      "width_m": 50,
+      "area_ha": 4,
+      "depth_m": 1,
+      "volume_1000m3": 40
+    },
+    {
+      "name": "Kunszentmártoni Holt-Körös",
+      "river_section": "Hármas-Körös",
+      "code": "49",
+      "formed": "a folyó szabályozásakor",
+      "length_km": 1.3,
+      "width_m": 60,
+      "area_ha": 8,
+      "depth_m": 0.6,
+      "volume_1000m3": 48
+    },
+    {
+      "name": "Csengedi Holt-Körös (Nagyéri holtág)",
+      "river_section": "Hármas-Körös",
+      "code": "50",
+      "formed": "a folyó szabályozásakor",
+      "length_km": 2.2,
+      "width_m": 100,
+      "area_ha": 22,
+      "depth_m": 1.5,
+      "volume_1000m3": 330
+    },
+    {
+      "name": "Kerekeszugi Holt-Körös",
+      "river_section": "Hármas-Körös",
+      "code": "51",
+      "formed": "1900-as évek eleje",
+      "length_km": 1.5,
+      "width_m": 53,
+      "area_ha": 8,
+      "depth_m": 1.5,
+      "volume_1000m3": 120
+    },
+    {
+      "name": "Gyigerzugi (Kungyalui) Holt-Körös",
+      "river_section": "Hármas-Körös",
+      "code": "52",
+      "formed": "a folyó szabályozásakor",
+      "length_km": 4.8,
+      "width_m": 70,
+      "area_ha": 34,
+      "depth_m": 2.2,
+      "volume_1000m3": 748
+    },
+    {
+      "name": "Özénzugi Holt-Körös",
+      "river_section": "Hármas-Körös",
+      "code": "53",
+      "formed": "1900-as évek eleje",
+      "length_km": 3,
+      "width_m": 50,
+      "area_ha": 15,
+      "depth_m": 1,
+      "volume_1000m3": 150
+    },
+    {
+      "name": "Álomzugi Holt-Körös (Öcsödi holtág)",
+      "river_section": "Hármas-Körös",
+      "code": "54",
+      "formed": "1850-es évek",
+      "length_km": 2.8,
+      "width_m": 80,
+      "area_ha": 22,
+      "depth_m": 1.5,
+      "volume_1000m3": 330
+    },
+    {
+      "name": "Harangzugi Holt-Körös",
+      "river_section": "Hármas-Körös",
+      "code": "55",
+      "formed": "a folyó szabályozásakor",
+      "length_km": 5.6,
+      "width_m": 90,
+      "area_ha": 50,
+      "depth_m": 1.9,
+      "volume_1000m3": 950
+    },
+    {
+      "name": "Siratói Holt-Körös",
+      "river_section": "Hármas-Körös",
+      "code": "56",
+      "formed": "19. század vége",
+      "length_km": 4.9,
+      "width_m": 57,
+      "area_ha": 28,
+      "depth_m": 1.8,
+      "volume_1000m3": 504
+    },
+    {
+      "name": "Szarvas–Békésszentandrási Holt-Körös",
+      "river_section": "Hármas-Körös",
+      "code": "57",
+      "formed": "1836–1890",
+      "length_km": 29.2,
+      "width_m": 71,
+      "area_ha": 207,
+      "depth_m": 2.2,
+      "volume_1000m3": 4500
+    },
+    {
+      "name": "Aranyosi Holt-Körös",
+      "river_section": "Hármas-Körös",
+      "code": "58",
+      "formed": "1940",
+      "length_km": 1.6,
+      "width_m": 60,
+      "area_ha": 10,
+      "depth_m": 4,
+      "volume_1000m3": 400
+    },
+    {
+      "name": "Borza Holt-Körös",
+      "river_section": "Hármas-Körös",
+      "code": "59",
+      "formed": "1940-es évek",
+      "length_km": 1.3,
+      "width_m": 70,
+      "area_ha": 9,
+      "depth_m": 3,
+      "volume_1000m3": 270
+    },
+    {
+      "name": "Halásztelek–Túrtő–Harcsás Holt-Körös",
+      "river_section": "Hármas-Körös",
+      "code": "60",
+      "formed": "1895",
+      "length_km": 18.7,
+      "width_m": 90,
+      "area_ha": 168,
+      "depth_m": 2,
+      "volume_1000m3": 3400
+    },
+    {
+      "name": "Peresi Holt-Körös",
+      "river_section": "Hármas-Körös",
+      "code": "61",
+      "formed": "1872–1894",
+      "length_km": 27.6,
+      "width_m": 60,
+      "area_ha": 165,
+      "depth_m": 2.5,
+      "volume_1000m3": 4100
+    },
+    {
+      "name": "Nagyfokzugi Holt-Körös",
+      "river_section": "Hármas-Körös",
+      "code": "66",
+      "formed": "1872–1893",
+      "length_km": 2.1,
+      "width_m": 60,
+      "area_ha": 12,
+      "depth_m": 1.5,
+      "volume_1000m3": 180
+    },
+    {
+      "name": "Révzugi (Endrődi-ligeti) Holt-Körös",
+      "river_section": "Hármas-Körös",
+      "code": "68",
+      "formed": "1885",
+      "length_km": 1,
+      "width_m": 65,
+      "area_ha": 6,
+      "depth_m": 2.3,
+      "volume_1000m3": 138
+    },
+    {
+      "name": "Endrőd-középső Holt-Körös",
+      "river_section": "Hármas-Körös",
+      "code": "69",
+      "formed": "1885–1886",
+      "length_km": 1.2,
+      "width_m": 46,
+      "area_ha": 6,
+      "depth_m": 2,
+      "volume_1000m3": 120
+    },
+    {
+      "name": "Fűzfászugi Holt-Körös",
+      "river_section": "Hármas-Körös",
+      "code": "70",
+      "formed": "1872–1887",
+      "length_km": 2.3,
+      "width_m": 44,
+      "area_ha": 10,
+      "depth_m": 2,
+      "volume_1000m3": 200
+    },
+    {
+      "name": "Németzugi Holt-Körös",
+      "river_section": "Hármas-Körös",
+      "code": "71",
+      "formed": "1872–1887",
+      "length_km": 2,
+      "width_m": 60,
+      "area_ha": 12,
+      "depth_m": 2.2,
+      "volume_1000m3": 264
+    },
+    {
+      "name": "Hantoskerti Holt-Körös",
+      "river_section": "Hármas-Körös",
+      "code": "72",
+      "formed": "1871–1890",
+      "length_km": 2.3,
+      "width_m": 60,
+      "area_ha": 14,
+      "depth_m": 2.5,
+      "volume_1000m3": 350
+    },
+    {
+      "name": "Torzsási Holt-Körös",
+      "river_section": "Hármas-Körös",
+      "code": "73",
+      "formed": "1873–1889",
+      "length_km": 1.4,
+      "width_m": 65,
+      "area_ha": 9,
+      "depth_m": 2,
+      "volume_1000m3": 180
+    },
+    {
+      "name": "Gyomai Siratói Holt-Körös",
+      "river_section": "Hármas-Körös",
+      "code": "74",
+      "formed": "1872–1890",
+      "length_km": 2.7,
+      "width_m": 55,
+      "area_ha": 15,
+      "depth_m": 2,
+      "volume_1000m3": 300
+    },
+    {
+      "name": "Kecsegészugi Holt-Körös",
+      "river_section": "Hármas-Körös",
+      "code": "75",
+      "formed": "1873–1890",
+      "length_km": 1.3,
+      "width_m": 50,
+      "area_ha": 7,
+      "depth_m": 2.9,
+      "volume_1000m3": 203
+    },
+    {
+      "name": "Danzugi Holt-Körös",
+      "river_section": "Hármas-Körös",
+      "code": "76",
+      "formed": "1875–1879",
+      "length_km": 2.1,
+      "width_m": 47,
+      "area_ha": 10,
+      "depth_m": 2.3,
+      "volume_1000m3": 230
+    },
+    {
+      "name": "Félhalmi Holt-Körös",
+      "river_section": "Hármas-Körös",
+      "code": "77",
+      "formed": "1871–1889",
+      "length_km": 9,
+      "width_m": 44,
+      "area_ha": 40,
+      "depth_m": 2.5,
+      "volume_1000m3": 1000
+    }
+  ],
+  "meta": {
+    "title": "A Körösök magyarországi holtágai - Free Download",
+    "description": "A Fekete-, a Kettős- és a Hármas-Körös magyarországi holtágainak listája kóddal, keletkezési idővel, hosszal (km), szélességgel (m), területtel (ha), vízmélységgel (m) és víztérfogattal (ezer m³). Contains 42 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "A Körösök magyarországi holtágai | ListBase",
+    "seo_description": "Download A Körösök magyarországi holtágai — 42 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 42 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Körösök_magyarországi_holtágainak_listája"
+    ]
+  }
+}

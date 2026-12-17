@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-16T02:24:06.915Z",
-  "total_datasets": 620,
-  "total_records": 284059,
+  "generated": "2026-12-17T02:20:19.034Z",
+  "total_datasets": 621,
+  "total_records": 284101,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "finance",
@@ -1676,6 +1676,36 @@
         "xlsx": {
           "name": "hu-helyi-jelentosegu-vedett-teruletek_HU.xlsx",
           "size": 33188
+        }
+      }
+    },
+    {
+      "id": "hu-korosok-holtagai",
+      "name": "A Körösök magyarországi holtágai",
+      "category": "environment",
+      "record_count": 42,
+      "columns": [
+        "name",
+        "river_section",
+        "code",
+        "formed",
+        "length_km",
+        "width_m",
+        "area_ha",
+        "depth_m",
+        "volume_1000m3"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Körösök_magyarországi_holtágainak_listája",
+      "updated": "2026-12",
+      "size": 13490,
+      "files": {
+        "csv": {
+          "name": "hu-korosok-holtagai_HU.csv",
+          "size": 4122
+        },
+        "xlsx": {
+          "name": "hu-korosok-holtagai_HU.xlsx",
+          "size": 9298
         }
       }
     },
