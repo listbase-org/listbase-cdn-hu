@@ -1,0 +1,331 @@
+{
+  "id": "hu-orszaggyules-elnokei",
+  "name": "A magyar Országgyűlés elnökei (1920–)",
+  "title": "A magyar Országgyűlés elnökei (1920–)",
+  "description": "A magyar Országgyűlés házelnökeinek kronologikus listája 1920-tól napjainkig, hivatali időszakkal, párttagsággal és államformával.",
+  "category": "politics",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 30,
+  "columns": [
+    {
+      "key": "number",
+      "label": "Number",
+      "type": "number"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "lifespan",
+      "label": "Lifespan",
+      "type": "string"
+    },
+    {
+      "key": "term_start",
+      "label": "Term Start",
+      "type": "string"
+    },
+    {
+      "key": "term_end",
+      "label": "Term End",
+      "type": "string"
+    },
+    {
+      "key": "party",
+      "label": "Party",
+      "type": "string"
+    },
+    {
+      "key": "era",
+      "label": "Era",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "number": "1",
+      "name": "idősebb nagyrákói és nagyselmeci Rakovszky István",
+      "lifespan": "1858–1931",
+      "term_start": "1920. február 18.",
+      "term_end": "1921. július 30.",
+      "party": "KNEP",
+      "era": "A Nemzetgyűlés elnökei"
+    },
+    {
+      "number": "2",
+      "name": "gyulai Gaál Gaszton",
+      "lifespan": "1868–1932",
+      "term_start": "1921. július 30.",
+      "term_end": "1922. augusztus 16.",
+      "party": "OKGFP",
+      "era": "A Nemzetgyűlés elnökei"
+    },
+    {
+      "number": "3",
+      "name": "nagykéri Scitovszky Béla",
+      "lifespan": "1878–1959",
+      "term_start": "1922. augusztus 16.",
+      "term_end": "1926. október 18.",
+      "party": "EP",
+      "era": "A Nemzetgyűlés elnökei"
+    },
+    {
+      "number": "4",
+      "name": "zsitvateői Zsitvay Tibor",
+      "lifespan": "1884–1969",
+      "term_start": "1926. október 18.",
+      "term_end": "1927. január 28.",
+      "party": "EP",
+      "era": "A Nemzetgyűlés elnökei"
+    },
+    {
+      "number": "–",
+      "name": "ideiglenesen Vásáry István",
+      "lifespan": "1887–1955",
+      "term_start": "1944. december 21.",
+      "term_end": "FKGP",
+      "party": "",
+      "era": "Az Ideiglenes Nemzetgyűlés elnökei"
+    },
+    {
+      "number": "5",
+      "name": "lőcsei Zsedényi Béla",
+      "lifespan": "1894–1955",
+      "term_start": "1944. december 21.",
+      "term_end": "1945. november 29.",
+      "party": "független",
+      "era": "Az Ideiglenes Nemzetgyűlés elnökei"
+    },
+    {
+      "number": "6",
+      "name": "Nagy Ferenc",
+      "lifespan": "1903–1979",
+      "term_start": "1947. szeptember 16.",
+      "term_end": "1949. június 8.",
+      "party": "FKGP",
+      "era": "A Nemzetgyűlés elnöke (1945–1947)"
+    },
+    {
+      "number": "7",
+      "name": "Varga Béla",
+      "lifespan": "1903–1995",
+      "term_start": "1946. február 7.",
+      "term_end": "1947. július 3.",
+      "party": "FKGP",
+      "era": "A Nemzetgyűlés elnöke (1945–1947)"
+    },
+    {
+      "number": "8",
+      "name": "Szabó Árpád",
+      "lifespan": "1878–1948",
+      "term_start": "1947. július 4.",
+      "term_end": "1947. szeptember 16.",
+      "party": "FKGP",
+      "era": "A Nemzetgyűlés elnöke (1945–1947)"
+    },
+    {
+      "number": "9",
+      "name": "Nagy Imre",
+      "lifespan": "1896–1958",
+      "term_start": "1947. szeptember 16.",
+      "term_end": "1949. június 8.",
+      "party": "MKP MDP",
+      "era": "Az Országgyűlés elnöke (1947–1949)"
+    },
+    {
+      "number": "10",
+      "name": "Olt Károly",
+      "lifespan": "1904–1985",
+      "term_start": "1949. június 8.",
+      "term_end": "1949. augusztus 23.",
+      "party": "MDP",
+      "era": "Az Országgyűlés elnöke (1947–1949)"
+    },
+    {
+      "number": "11",
+      "name": "Drahos Lajos",
+      "lifespan": "1895–1983",
+      "term_start": "1949. augusztus 23.",
+      "term_end": "1951. május 18.",
+      "party": "MDP",
+      "era": "A Magyar Népköztársaság Országgyűlésének elnöke (1949–1989)"
+    },
+    {
+      "number": "12",
+      "name": "Dögei Imre",
+      "lifespan": "1912–1964",
+      "term_start": "1951. május 18.",
+      "term_end": "1952. augusztus 14.",
+      "party": "MDP",
+      "era": "A Magyar Népköztársaság Országgyűlésének elnöke (1949–1989)"
+    },
+    {
+      "number": "13",
+      "name": "Rónai Sándor",
+      "lifespan": "1892–1965",
+      "term_start": "1952. augusztus 14.",
+      "term_end": "1963. március 21.",
+      "party": "MDP MSZMP",
+      "era": "A Magyar Népköztársaság Országgyűlésének elnöke (1949–1989)"
+    },
+    {
+      "number": "14",
+      "name": "Vass Istvánné",
+      "lifespan": "1915–1980",
+      "term_start": "1963. március 21.",
+      "term_end": "1967. április 14.",
+      "party": "MSZMP",
+      "era": "A Magyar Népköztársaság Országgyűlésének elnöke (1949–1989)"
+    },
+    {
+      "number": "15",
+      "name": "Kállai Gyula",
+      "lifespan": "1910–1996",
+      "term_start": "1967. április 14.",
+      "term_end": "1971. május 12.",
+      "party": "MSZMP",
+      "era": "A Magyar Népköztársaság Országgyűlésének elnöke (1949–1989)"
+    },
+    {
+      "number": "16",
+      "name": "Apró Antal",
+      "lifespan": "1913–1994",
+      "term_start": "1971. május 12.",
+      "term_end": "1984. december 19.",
+      "party": "MSZMP",
+      "era": "A Magyar Népköztársaság Országgyűlésének elnöke (1949–1989)"
+    },
+    {
+      "number": "17",
+      "name": "Sarlós István",
+      "lifespan": "1921–2006",
+      "term_start": "1984. december 19.",
+      "term_end": "1988. június 29.",
+      "party": "MSZMP",
+      "era": "A Magyar Népköztársaság Országgyűlésének elnöke (1949–1989)"
+    },
+    {
+      "number": "18",
+      "name": "Stadinger István",
+      "lifespan": "1927–2018",
+      "term_start": "1988. június 29.",
+      "term_end": "1989. március 10.",
+      "party": "MSZMP",
+      "era": "A Magyar Népköztársaság Országgyűlésének elnöke (1949–1989)"
+    },
+    {
+      "number": "19",
+      "name": "Szűrös Mátyás",
+      "lifespan": "1933–",
+      "term_start": "1989. március 10.",
+      "term_end": "1989. október 23.",
+      "party": "MSZMP MSZP",
+      "era": "A Magyar Népköztársaság Országgyűlésének elnöke (1949–1989)"
+    },
+    {
+      "number": "–",
+      "name": "ideiglenesen Fodor István",
+      "lifespan": "1945–",
+      "term_start": "1989. október 23.",
+      "term_end": "1990. május 2.",
+      "party": "független",
+      "era": "Az Országgyűlés elnöke (1989–)"
+    },
+    {
+      "number": "20",
+      "name": "Göncz Árpád",
+      "lifespan": "1922–2015",
+      "term_start": "1990. május 2.",
+      "term_end": "1990. augusztus 2.",
+      "party": "SZDSZ",
+      "era": "Az Országgyűlés elnöke (1989–)"
+    },
+    {
+      "number": "21",
+      "name": "Szabad György",
+      "lifespan": "1924–2015",
+      "term_start": "1990. augusztus 2.",
+      "term_end": "1994. június 27.",
+      "party": "MDF",
+      "era": "Az Országgyűlés elnöke (1989–)"
+    },
+    {
+      "number": "22",
+      "name": "Gál Zoltán",
+      "lifespan": "1940–",
+      "term_start": "1994. június 27.",
+      "term_end": "1998. június 17.",
+      "party": "MSZP",
+      "era": "Az Országgyűlés elnöke (1989–)"
+    },
+    {
+      "number": "23",
+      "name": "Áder János",
+      "lifespan": "1959–",
+      "term_start": "1998. június 18.",
+      "term_end": "2002. május 14.",
+      "party": "Fidesz",
+      "era": "Az Országgyűlés elnöke (1989–)"
+    },
+    {
+      "number": "24",
+      "name": "Szili Katalin",
+      "lifespan": "1956–",
+      "term_start": "2002. május 15.",
+      "term_end": "2009. szeptember 14.",
+      "party": "MSZP",
+      "era": "Az Országgyűlés elnöke (1989–)"
+    },
+    {
+      "number": "25",
+      "name": "Katona Béla",
+      "lifespan": "1944–",
+      "term_start": "2009. szeptember 15.",
+      "term_end": "2010. május 13.",
+      "party": "MSZP",
+      "era": "Az Országgyűlés elnöke (1989–)"
+    },
+    {
+      "number": "26",
+      "name": "Schmitt Pál",
+      "lifespan": "1942–",
+      "term_start": "2010. május 14.",
+      "term_end": "2010. augusztus 5.",
+      "party": "Fidesz",
+      "era": "Az Országgyűlés elnöke (1989–)"
+    },
+    {
+      "number": "27",
+      "name": "Kövér László",
+      "lifespan": "1959–",
+      "term_start": "2010. augusztus 5.",
+      "term_end": "2026. május 9.",
+      "party": "Fidesz",
+      "era": "Az Országgyűlés elnöke (1989–)"
+    },
+    {
+      "number": "28",
+      "name": "Forsthoffer Ágnes",
+      "lifespan": "1980–",
+      "term_start": "2026. május 9.",
+      "term_end": "hivatalban",
+      "party": "TISZA",
+      "era": "Az Országgyűlés elnöke (1989–)"
+    }
+  ],
+  "meta": {
+    "title": "A magyar Országgyűlés elnökei (1920–) - Free Download",
+    "description": "A magyar Országgyűlés házelnökeinek kronologikus listája 1920-tól napjainkig, hivatali időszakkal, párttagsággal és államformával. Contains 30 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "A magyar Országgyűlés elnökei (1920–) | ListBase",
+    "seo_description": "Download A magyar Országgyűlés elnökei (1920–) — 30 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 30 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

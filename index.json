@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-17T02:20:19.034Z",
-  "total_datasets": 621,
-  "total_records": 284101,
+  "generated": "2026-12-18T02:15:59.576Z",
+  "total_datasets": 622,
+  "total_records": 284131,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "reference",
@@ -11460,6 +11460,34 @@
         "xlsx": {
           "name": "hu-miniszterelnokok_HU.xlsx",
           "size": 11962
+        }
+      }
+    },
+    {
+      "id": "hu-orszaggyules-elnokei",
+      "name": "A magyar Országgyűlés elnökei (1920–)",
+      "category": "politics",
+      "record_count": 30,
+      "columns": [
+        "number",
+        "name",
+        "lifespan",
+        "term_start",
+        "term_end",
+        "party",
+        "era"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 9756,
+      "files": {
+        "csv": {
+          "name": "hu-orszaggyules-elnokei_HU.csv",
+          "size": 4083
+        },
+        "xlsx": {
+          "name": "hu-orszaggyules-elnokei_HU.xlsx",
+          "size": 8809
         }
       }
     },
