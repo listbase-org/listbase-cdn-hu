@@ -1,0 +1,236 @@
+{
+  "id": "hu-nepszavazasok",
+  "name": "Magyarországi országos népszavazások (1989–2022)",
+  "title": "Magyarországi országos népszavazások (1989–2022)",
+  "description": "A Magyarországon 1989 óta tartott országos népszavazások témái, érvényessége, érvényes szavazatai, valamint az igen és nem szavazatok száma és aránya.",
+  "category": "law",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "topic",
+      "label": "Topic",
+      "type": "string"
+    },
+    {
+      "key": "valid",
+      "label": "Valid",
+      "type": "string"
+    },
+    {
+      "key": "valid_votes",
+      "label": "Valid Votes",
+      "type": "number"
+    },
+    {
+      "key": "yes_votes",
+      "label": "Yes Votes",
+      "type": "number"
+    },
+    {
+      "key": "yes_percent",
+      "label": "Yes Percent",
+      "type": "number"
+    },
+    {
+      "key": "no_votes",
+      "label": "No Votes",
+      "type": "number"
+    },
+    {
+      "key": "no_percent",
+      "label": "No Percent",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1989,
+      "topic": "a közt. elnök későbbi megválasztása",
+      "valid": "✓ igen",
+      "valid_votes": 4297751,
+      "yes_votes": 2151926,
+      "yes_percent": 50.07,
+      "no_votes": 2145825,
+      "no_percent": 49.93
+    },
+    {
+      "year": 1989,
+      "topic": "munkahelyi pártszervezetek megszüntetése",
+      "valid": "✓ igen",
+      "valid_votes": 4310999,
+      "yes_votes": 4101958,
+      "yes_percent": 95.15,
+      "no_votes": 209041,
+      "no_percent": 4.85
+    },
+    {
+      "year": 1989,
+      "topic": "MSZMP elszámoltatása",
+      "valid": "✓ igen",
+      "valid_votes": 4314550,
+      "yes_votes": 4114994,
+      "yes_percent": 95.37,
+      "no_votes": 199556,
+      "no_percent": 4.63
+    },
+    {
+      "year": 1989,
+      "topic": "munkásőrség feloszlatása",
+      "valid": "✓ igen",
+      "valid_votes": 4285604,
+      "yes_votes": 4068420,
+      "yes_percent": 94.94,
+      "no_votes": 217184,
+      "no_percent": 5.07
+    },
+    {
+      "year": 1990,
+      "topic": "a közt. elnök közvetlen megválasztása",
+      "valid": "✗ nem",
+      "valid_votes": 1078899,
+      "yes_votes": 926823,
+      "yes_percent": 85.9,
+      "no_votes": 152076,
+      "no_percent": 14.1
+    },
+    {
+      "year": 1997,
+      "topic": "Magyarország NATO-csatlakozása",
+      "valid": "✓ igen",
+      "valid_votes": 3919114,
+      "yes_votes": 3344131,
+      "yes_percent": 85.33,
+      "no_votes": 574983,
+      "no_percent": 14.67
+    },
+    {
+      "year": 2003,
+      "topic": "Magyarország EU-tagsága",
+      "valid": "✓ igen",
+      "valid_votes": 3648717,
+      "yes_votes": 3056027,
+      "yes_percent": 83.76,
+      "no_votes": 592690,
+      "no_percent": 16.24
+    },
+    {
+      "year": 2004,
+      "topic": "a kórházprivatizáció visszavonása",
+      "valid": "✗ nem",
+      "valid_votes": 2957320,
+      "yes_votes": 1922680,
+      "yes_percent": 65.01,
+      "no_votes": 1034640,
+      "no_percent": 34.99
+    },
+    {
+      "year": 2004,
+      "topic": "kettős állampolgárság",
+      "valid": "✗ nem",
+      "valid_votes": 2949849,
+      "yes_votes": 1521271,
+      "yes_percent": 51.57,
+      "no_votes": 1428578,
+      "no_percent": 48.43
+    },
+    {
+      "year": 2008,
+      "topic": "a kórházi napidíj megszüntetése",
+      "valid": "✓ igen",
+      "valid_votes": 4026917,
+      "yes_votes": 3385981,
+      "yes_percent": 84.08,
+      "no_votes": 640936,
+      "no_percent": 15.92
+    },
+    {
+      "year": 2008,
+      "topic": "a vizitdíj megszüntetése",
+      "valid": "✓ igen",
+      "valid_votes": 4029596,
+      "yes_votes": 3321313,
+      "yes_percent": 82.42,
+      "no_votes": 708283,
+      "no_percent": 17.58
+    },
+    {
+      "year": 2008,
+      "topic": "a felsőoktatási tandíj megszüntetése",
+      "valid": "✓ igen",
+      "valid_votes": 4025258,
+      "yes_votes": 3309616,
+      "yes_percent": 82.22,
+      "no_votes": 715642,
+      "no_percent": 17.78
+    },
+    {
+      "year": 2016,
+      "topic": "kötelező betelepítés",
+      "valid": "✗ nem",
+      "valid_votes": 3338481,
+      "yes_votes": 55758,
+      "yes_percent": 1.67,
+      "no_votes": 3282723,
+      "no_percent": 98.33
+    },
+    {
+      "year": 2022,
+      "topic": "szexuális irányultságú iskolai foglalkozások engedélyezése a szülő hozzájárulása nélkül",
+      "valid": "✗ nem",
+      "valid_votes": 3910398,
+      "yes_votes": 300410,
+      "yes_percent": 7.68,
+      "no_votes": 3609988,
+      "no_percent": 92.32
+    },
+    {
+      "year": 2022,
+      "topic": "nemi átalakító műtétek kiskorúak számára történő népszerűsítésének engedélyezése",
+      "valid": "✗ nem",
+      "valid_votes": 3880381,
+      "yes_votes": 158447,
+      "yes_percent": 4.08,
+      "no_votes": 3721934,
+      "no_percent": 95.92
+    },
+    {
+      "year": 2022,
+      "topic": "szexuális tematikájú médiatartalmak kiskorúak számára történő bemutatásának engedélyezése",
+      "valid": "✗ nem",
+      "valid_votes": 3872236,
+      "yes_votes": 180802,
+      "yes_percent": 4.67,
+      "no_votes": 3691434,
+      "no_percent": 95.33
+    },
+    {
+      "year": 2022,
+      "topic": "nemváltoztatási tematikájú médiatartalmak kiskorúak számára történő bemutatásának engedélyezése",
+      "valid": "✗ nem",
+      "valid_votes": 3870100,
+      "yes_votes": 187006,
+      "yes_percent": 4.83,
+      "no_votes": 3683094,
+      "no_percent": 95.17
+    }
+  ],
+  "meta": {
+    "title": "Magyarországi országos népszavazások (1989–2022) - Free Download",
+    "description": "A Magyarországon 1989 óta tartott országos népszavazások témái, érvényessége, érvényes szavazatai, valamint az igen és nem szavazatok száma és aránya. Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Magyarországi országos népszavazások (1989–2022) | ListBase",
+    "seo_description": "Download Magyarországi országos népszavazások (1989–2022) — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

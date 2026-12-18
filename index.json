@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-18T02:15:59.576Z",
-  "total_datasets": 622,
-  "total_records": 284131,
+  "generated": "2026-12-18T02:16:08.356Z",
+  "total_datasets": 623,
+  "total_records": 284148,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "music",
@@ -11050,6 +11050,35 @@
         "xlsx": {
           "name": "hu-legfobb-ugyeszek_HU.xlsx",
           "size": 7571
+        }
+      }
+    },
+    {
+      "id": "hu-nepszavazasok",
+      "name": "Magyarországi országos népszavazások (1989–2022)",
+      "category": "law",
+      "record_count": 17,
+      "columns": [
+        "year",
+        "topic",
+        "valid",
+        "valid_votes",
+        "yes_votes",
+        "yes_percent",
+        "no_votes",
+        "no_percent"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 6457,
+      "files": {
+        "csv": {
+          "name": "hu-nepszavazasok_HU.csv",
+          "size": 2030
+        },
+        "xlsx": {
+          "name": "hu-nepszavazasok_HU.xlsx",
+          "size": 8096
         }
       }
     },
