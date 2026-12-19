@@ -1,0 +1,3891 @@
+{
+  "id": "hu-kastelyok-es-kuriak-varmegyenkent",
+  "name": "Magyarországi kastélyok és kúriák listája vármegyénként",
+  "title": "Magyarországi kastélyok és kúriák listája vármegyénként",
+  "description": "Magyarország kastélyainak és kúriáinak listája vármegyénként, a település és az épület nevének megadásával.",
+  "category": "tourism",
+  "source": "https://hu.wikipedia.org/wiki/Magyarországi_kastélyok_listája",
+  "source_url": "https://hu.wikipedia.org/wiki/Magyarországi_kastélyok_listája",
+  "updated": "2026-12",
+  "record_count": 770,
+  "columns": [
+    {
+      "key": "county",
+      "label": "County",
+      "type": "string"
+    },
+    {
+      "key": "settlement",
+      "label": "Settlement",
+      "type": "string"
+    },
+    {
+      "key": "castle_or_manor",
+      "label": "Castle Or Manor",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "county": "Bács-Kiskun vármegye",
+      "settlement": "Bácsborsód",
+      "castle_or_manor": "Latinovits-Pucher-Schumacher-Sauerborn-kastély"
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "settlement": "Baja",
+      "castle_or_manor": "Grassalkovich-kastély"
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "settlement": "Dunapataj",
+      "castle_or_manor": "Bencze-kastély"
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "settlement": "Hajós",
+      "castle_or_manor": "Érseki kastély"
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "settlement": "Hercegszántó",
+      "castle_or_manor": "Karapancsai vadászkastély"
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "settlement": "Hercegszántó",
+      "castle_or_manor": "Kiskastély"
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "settlement": "Jánoshalma",
+      "castle_or_manor": "Orczy-kastély"
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "settlement": "Kisszállás",
+      "castle_or_manor": "Boncompagni-kastély"
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "settlement": "Kunbaracs",
+      "castle_or_manor": "Vörös-kastély"
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "settlement": "Lakitelek (Tőserdő)",
+      "castle_or_manor": "Tőserdői kastély"
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "settlement": "Pálmonostora",
+      "castle_or_manor": "Orczy-kastély"
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "settlement": "Solt",
+      "castle_or_manor": "Vécsey-kastély"
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "settlement": "Szabadszállás",
+      "castle_or_manor": "Geréby-kastély"
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "settlement": "Tompa",
+      "castle_or_manor": "Redl-kastély"
+    },
+    {
+      "county": "Baranya vármegye",
+      "settlement": "Bakóca",
+      "castle_or_manor": "Majláth-kastély"
+    },
+    {
+      "county": "Baranya vármegye",
+      "settlement": "Bár",
+      "castle_or_manor": "Fehér kastély"
+    },
+    {
+      "county": "Baranya vármegye",
+      "settlement": "Bár",
+      "castle_or_manor": "Sárga kastély"
+    },
+    {
+      "county": "Baranya vármegye",
+      "settlement": "Bikal",
+      "castle_or_manor": "Puchner-kastély"
+    },
+    {
+      "county": "Baranya vármegye",
+      "settlement": "Boldogasszonyfa",
+      "castle_or_manor": "Igmándy-kúria"
+    },
+    {
+      "county": "Baranya vármegye",
+      "settlement": "Bóly",
+      "castle_or_manor": "Batthyány-kastély"
+    },
+    {
+      "county": "Baranya vármegye",
+      "settlement": "Bükkösd",
+      "castle_or_manor": "Petrovszky-kastély"
+    },
+    {
+      "county": "Baranya vármegye",
+      "settlement": "Bükkösd - Megyefa",
+      "castle_or_manor": "Jeszenszky-kastély"
+    },
+    {
+      "county": "Baranya vármegye",
+      "settlement": "Csertő",
+      "castle_or_manor": "Festetics-kastély"
+    },
+    {
+      "county": "Baranya vármegye",
+      "settlement": "Görcsöny",
+      "castle_or_manor": "Benyovszky-kastély"
+    },
+    {
+      "county": "Baranya vármegye",
+      "settlement": "Hosszúhetény - Püspökszentlászló",
+      "castle_or_manor": "Püspöki kastély"
+    },
+    {
+      "county": "Baranya vármegye",
+      "settlement": "Mecseknádasd",
+      "castle_or_manor": "Püspöki kastély"
+    },
+    {
+      "county": "Baranya vármegye",
+      "settlement": "Mozsgó",
+      "castle_or_manor": "Biedermann-kastély"
+    },
+    {
+      "county": "Baranya vármegye",
+      "settlement": "Pécs - Üszögpuszta",
+      "castle_or_manor": "Batthyány-kastély"
+    },
+    {
+      "county": "Baranya vármegye",
+      "settlement": "Pellérd",
+      "castle_or_manor": "Brázay-kastély"
+    },
+    {
+      "county": "Baranya vármegye",
+      "settlement": "Rózsafa",
+      "castle_or_manor": "Perczel-kastély"
+    },
+    {
+      "county": "Baranya vármegye",
+      "settlement": "Sellye",
+      "castle_or_manor": "Draskovich-kastély"
+    },
+    {
+      "county": "Baranya vármegye",
+      "settlement": "Somberek",
+      "castle_or_manor": "Sauska-kastély"
+    },
+    {
+      "county": "Baranya vármegye",
+      "settlement": "Szentegát",
+      "castle_or_manor": "Biedermann-kastély"
+    },
+    {
+      "county": "Baranya vármegye",
+      "settlement": "Szentlőrinc",
+      "castle_or_manor": "Esterházy-kastély"
+    },
+    {
+      "county": "Baranya vármegye",
+      "settlement": "Szigetvár",
+      "castle_or_manor": "Szigetvári kastély"
+    },
+    {
+      "county": "Baranya vármegye",
+      "settlement": "Szigetvár , Turbékpuszta",
+      "castle_or_manor": "Vermes-kúria"
+    },
+    {
+      "county": "Baranya vármegye",
+      "settlement": "Szigetvár - Zsibót , Domolospuszta",
+      "castle_or_manor": "Polák-kastély"
+    },
+    {
+      "county": "Békés vármegye",
+      "settlement": "Ajtós",
+      "castle_or_manor": "Wenckheim-kastély"
+    },
+    {
+      "county": "Békés vármegye",
+      "settlement": "Békés",
+      "castle_or_manor": "Wenckheim-kastély"
+    },
+    {
+      "county": "Békés vármegye",
+      "settlement": "Békéscsaba - Gerla",
+      "castle_or_manor": "Wenckheim-kastély"
+    },
+    {
+      "county": "Békés vármegye",
+      "settlement": "Békéscsaba - Póstelek",
+      "castle_or_manor": "Wenckheim-kastély (Póstelek)"
+    },
+    {
+      "county": "Békés vármegye",
+      "settlement": "Békésszentandrás",
+      "castle_or_manor": "Léderer-kastély"
+    },
+    {
+      "county": "Békés vármegye",
+      "settlement": "Bélmegyer",
+      "castle_or_manor": "Kárász-vadászkastély"
+    },
+    {
+      "county": "Békés vármegye",
+      "settlement": "Bélmegyer",
+      "castle_or_manor": "Wenckheim-vadászkastély"
+    },
+    {
+      "county": "Békés vármegye",
+      "settlement": "Csabaszabadi",
+      "castle_or_manor": "Beliczey-kastély"
+    },
+    {
+      "county": "Békés vármegye",
+      "settlement": "Csorvás",
+      "castle_or_manor": "Wenckheim Rudolf kastélya"
+    },
+    {
+      "county": "Békés vármegye",
+      "settlement": "Csorvás",
+      "castle_or_manor": "Wenckheim Sándor kastélya (1977-ben felrobbantották, csak a kiskastély látható)"
+    },
+    {
+      "county": "Békés vármegye",
+      "settlement": "Doboz",
+      "castle_or_manor": "Wenckheim-kastély"
+    },
+    {
+      "county": "Békés vármegye",
+      "settlement": "Füzesgyarmat",
+      "castle_or_manor": "Wenckheim-kastély – Ma Kastélyparkfürdő"
+    },
+    {
+      "county": "Békés vármegye",
+      "settlement": "Geszt",
+      "castle_or_manor": "Tisza-kastély"
+    },
+    {
+      "county": "Békés vármegye",
+      "settlement": "Gyula",
+      "castle_or_manor": "Gyulai várkastély"
+    },
+    {
+      "county": "Békés vármegye",
+      "settlement": "Gyulavári",
+      "castle_or_manor": "Almásy-kastély = Harruckern–Wenckheim–Almásy-kastély"
+    },
+    {
+      "county": "Békés vármegye",
+      "settlement": "Kaszaper -Pusztaszőlős",
+      "castle_or_manor": "Wenckheim-kúria"
+    },
+    {
+      "county": "Békés vármegye",
+      "settlement": "Kétegyháza",
+      "castle_or_manor": "Andrássy–Almásy-kastély"
+    },
+    {
+      "county": "Békés vármegye",
+      "settlement": "Kondoros",
+      "castle_or_manor": "Batthyány–Geist-kastély"
+    },
+    {
+      "county": "Békés vármegye",
+      "settlement": "Körösladány",
+      "castle_or_manor": "Wenckheim–Merán-kastély"
+    },
+    {
+      "county": "Békés vármegye",
+      "settlement": "Lőkösháza",
+      "castle_or_manor": "Vásárhelyi–Bréda-kastély"
+    },
+    {
+      "county": "Békés vármegye",
+      "settlement": "Mezőberény",
+      "castle_or_manor": "Wenckheim–Fejérváry-kastély"
+    },
+    {
+      "county": "Békés vármegye",
+      "settlement": "Orosháza",
+      "castle_or_manor": "Geist-kastély"
+    },
+    {
+      "county": "Békés vármegye",
+      "settlement": "Sarkad",
+      "castle_or_manor": "Almásy-kastély"
+    },
+    {
+      "county": "Békés vármegye",
+      "settlement": "Szabadkígyós",
+      "castle_or_manor": "Wenckheim-kastély"
+    },
+    {
+      "county": "Békés vármegye",
+      "settlement": "Szarvas",
+      "castle_or_manor": "Bolza-kastély"
+    },
+    {
+      "county": "Békés vármegye",
+      "settlement": "Szarvas",
+      "castle_or_manor": "Csáky-kastély"
+    },
+    {
+      "county": "Békés vármegye",
+      "settlement": "Szarvas",
+      "castle_or_manor": "Mitrovszky-kastély"
+    },
+    {
+      "county": "Békés vármegye",
+      "settlement": "Szeghalom",
+      "castle_or_manor": "Kárász-kastély"
+    },
+    {
+      "county": "Békés vármegye",
+      "settlement": "Szeghalom",
+      "castle_or_manor": "Wenckheim–D’Orsay-kastély"
+    },
+    {
+      "county": "Békés vármegye",
+      "settlement": "Tarhos",
+      "castle_or_manor": "Wenckheim-kastély"
+    },
+    {
+      "county": "Békés vármegye",
+      "settlement": "Zsadány",
+      "castle_or_manor": "Fried-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Abaújalpár",
+      "castle_or_manor": "Darvas-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Abaújalpár",
+      "castle_or_manor": "Kapy-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Abaújdevecser (ma Encs városrésze)",
+      "castle_or_manor": "Csoma-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Abaújkér",
+      "castle_or_manor": "Bárczay-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Abaújszántó",
+      "castle_or_manor": "Patay-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Abaújvár",
+      "castle_or_manor": "Csáky-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Alsóregmec",
+      "castle_or_manor": "Kazinczy-udvarház"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Alsóregmec",
+      "castle_or_manor": "Keczer-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Alsózsolca",
+      "castle_or_manor": "Haller-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Alsózsolca",
+      "castle_or_manor": "Vay-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Baktakék",
+      "castle_or_manor": "Szentimrey-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Baktakék",
+      "castle_or_manor": "Ruzsiczky-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Bánhorváti",
+      "castle_or_manor": "Platthy-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Bánréve",
+      "castle_or_manor": "Vay-Serényi-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Berente",
+      "castle_or_manor": "Szepessy-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Beret",
+      "castle_or_manor": "Szalay-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Berzék",
+      "castle_or_manor": "Potoczky-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Berzék",
+      "castle_or_manor": "Perczel-Potoczky-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Bodrogkeresztúr",
+      "castle_or_manor": "Rákóczi-ház"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Bodrogkeresztúr",
+      "castle_or_manor": "Máriássy-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Bodrogkeresztúr",
+      "castle_or_manor": "Széchenyi-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Bodrogkeresztúr",
+      "castle_or_manor": "Eötvös-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Bodrogolaszi",
+      "castle_or_manor": "Lónyay-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Bódvalenke",
+      "castle_or_manor": "Lenkey-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Bódvaszilas",
+      "castle_or_manor": "Eszterházy-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Boldogkőváralja",
+      "castle_or_manor": "Péchy–Zichy-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Boldva",
+      "castle_or_manor": "Szepessy-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Boldva",
+      "castle_or_manor": "Szatmáry-Király-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Borsodbóta",
+      "castle_or_manor": "Bata-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Borsodivánka",
+      "castle_or_manor": "Orczy-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Bózsva",
+      "castle_or_manor": "Bombelles-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Cserépváralja",
+      "castle_or_manor": "L'Hullier-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Csernely",
+      "castle_or_manor": "Sturmann-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Csobád",
+      "castle_or_manor": "Fáy-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Dédestapolcsány",
+      "castle_or_manor": "Serényi-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Dubicsány",
+      "castle_or_manor": "Vay-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Edelény",
+      "castle_or_manor": "L’Huillier–Coburg-kastély más néven Eszterházy-Forgách-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Edelény",
+      "castle_or_manor": "Hosszúfalusy-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Emőd",
+      "castle_or_manor": "Rhédey-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Erdőbénye",
+      "castle_or_manor": "Szirmay-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Erdőbénye",
+      "castle_or_manor": "Budaházy-Fekete-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Fáj",
+      "castle_or_manor": "Fáy-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Fancsal",
+      "castle_or_manor": "Joób-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Fancsal",
+      "castle_or_manor": "Bornemissza-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Felsőgagy",
+      "castle_or_manor": "Huszár-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Felsővadász",
+      "castle_or_manor": "Rákóczi-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Felsőzsolca",
+      "castle_or_manor": "Bárczay-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Fony",
+      "castle_or_manor": "Babocsay-udvarház"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Füzér",
+      "castle_or_manor": "László-tanya; Károlyi-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Füzérradvány",
+      "castle_or_manor": "Károlyi-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Gagybátor",
+      "castle_or_manor": "Fuló-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Gagybátor",
+      "castle_or_manor": "Jakabfalvy-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Gagyvendégi",
+      "castle_or_manor": "Vendéghy-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Galvács",
+      "castle_or_manor": "Törley-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Gesztely",
+      "castle_or_manor": "Szepessy-kúria; Orosz-kúria; Kóczián-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Gibárt",
+      "castle_or_manor": "Szentimrey-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Girincs",
+      "castle_or_manor": "Dőry-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Golop",
+      "castle_or_manor": "Vay-kastély (régi)"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Golop",
+      "castle_or_manor": "Vay-kastély (új)"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Gönc",
+      "castle_or_manor": "Pálffy-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Göncruszka",
+      "castle_or_manor": "Kazinczy-kúria; Krajnyik-kúria; Patay-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Györgytarló",
+      "castle_or_manor": "Györgytarlói kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Halmaj",
+      "castle_or_manor": "Szuhay Mátyás kúriája"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Hejce",
+      "castle_or_manor": "Hejcei kastély vagy más néven Eszterházy-Püspöki kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Hernádkak",
+      "castle_or_manor": "Sisáry-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Hernádkércs",
+      "castle_or_manor": "Fáy-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Hernádnémeti",
+      "castle_or_manor": "Munk-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Hernádvécse",
+      "castle_or_manor": "Sardagna-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Hidvégardó",
+      "castle_or_manor": "Gedeon-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Hidvégardó",
+      "castle_or_manor": "Papp-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Kázsmárk",
+      "castle_or_manor": "Péchy-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Kéked",
+      "castle_or_manor": "Melczer-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Kelemér",
+      "castle_or_manor": "Putnoky-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Kisbózsva",
+      "castle_or_manor": "Bombelles-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Kisrozvány",
+      "castle_or_manor": "Bártfay-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Komját",
+      "castle_or_manor": "Fáy-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Komját",
+      "castle_or_manor": "Komjáthy-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Korlát",
+      "castle_or_manor": "Domokos-Meczner-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Korlát",
+      "castle_or_manor": "Domokos-Téglássy-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Krasznokvajda",
+      "castle_or_manor": "Szentimrey-kastély , Scholtz-Albin-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Kupa",
+      "castle_or_manor": "Makra-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Kurityán",
+      "castle_or_manor": "Pallavicini-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Legyesbénye",
+      "castle_or_manor": "Zalay-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Léh",
+      "castle_or_manor": "Hegyi-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Mád",
+      "castle_or_manor": "Kéler-kúria; Pulszky-kúria; Bukovszky-kúria; Schmidt-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Makkoshotyka",
+      "castle_or_manor": "Meczner-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Megyaszó",
+      "castle_or_manor": "Graefl-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Méra",
+      "castle_or_manor": "Mór-kúria; Fáy-kúria; Répássy-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Mezőcsát",
+      "castle_or_manor": "Dobozy-kastély , Márk-kastély , Édes-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Mezőkeresztes",
+      "castle_or_manor": "Röck-kúria, Tóth-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Miskolc",
+      "castle_or_manor": "Bárczay-kastély ; Bükk-kúria, Heller-kúria; Kondor Kis Mihály kúriája; Hevesi-Dőry-kúria; Kormossy-Eperjesi-kúria; Sérafi-kúria; Báji-Patay-kúria; Almássy-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Monok",
+      "castle_or_manor": "Andrássy-kastély ; Monoky-várkastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Nagyrozvágy",
+      "castle_or_manor": "Zuthy-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Olaszliszka",
+      "castle_or_manor": "Bónis-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Onga",
+      "castle_or_manor": "Szepessy-kúria; Darvas-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Ónod",
+      "castle_or_manor": "Török-kastély ; Zákány-kúria; Lóczy-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Ózd-Susa",
+      "castle_or_manor": "Bronts-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Pácin",
+      "castle_or_manor": "Pácini várkastély ; Mágóchy-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Pere",
+      "castle_or_manor": "Bárczay-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Perkupa",
+      "castle_or_manor": "Aszalay-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Prügy",
+      "castle_or_manor": "Pataky-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Pusztaradvány",
+      "castle_or_manor": "Pallavicini-kastély (eladó)"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Putnok",
+      "castle_or_manor": "Serényi-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Ragály",
+      "castle_or_manor": "Balassa-kastély; Fehér-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Rásonysápberencs",
+      "castle_or_manor": "Csoma-Fark-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Sajókaza",
+      "castle_or_manor": "Radvánszky-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Sajólád",
+      "castle_or_manor": "Erdődy-vadászkastély (eladó)"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Sajóörös",
+      "castle_or_manor": "Melczer-kúria; Bethlen-kúria; Mándy-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Sajósenye",
+      "castle_or_manor": "Máriássy-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Sajószentpéter",
+      "castle_or_manor": "Gedeon-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Sajószöget",
+      "castle_or_manor": "Beniczky-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Sajóvámos",
+      "castle_or_manor": "Edelsheim-kastély; Szőke-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Sály",
+      "castle_or_manor": "Eötvös-Gorove-kastély ; Fáy-kastély; Seckendorf-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Sárospatak",
+      "castle_or_manor": "Pálóczi-várkastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Sáta",
+      "castle_or_manor": "Fáy-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Sátoraljaújhely",
+      "castle_or_manor": "Waldbott-kastély , Szirmay-kastély (Sátoraljaújhely) ; Kazinczy-udvarház; Domoky-kúria; Senyey-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Selyeb",
+      "castle_or_manor": "Rákóczi-kúria; Péchy-kúria; Tiszta-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Szakáld",
+      "castle_or_manor": "Mocsáry-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Szalaszend",
+      "castle_or_manor": "Hönig-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Szalonna",
+      "castle_or_manor": "Bónis-Gedeon-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Szemere",
+      "castle_or_manor": "Szemere-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Szendrő",
+      "castle_or_manor": "Csáky-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Szendrőlád",
+      "castle_or_manor": "Polonkay-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Széphalom",
+      "castle_or_manor": "Kazinczy-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Szerencs",
+      "castle_or_manor": "Rákóczi-várkastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Szikszó",
+      "castle_or_manor": "Csáky–Hunyady-kastély ; Perényi-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Szirmabesenyő",
+      "castle_or_manor": "Szirmay-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Taktabáj",
+      "castle_or_manor": "Patay-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Taktakenéz",
+      "castle_or_manor": "Drevenyák-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Taktaszada",
+      "castle_or_manor": "Abramszky-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Tarcal",
+      "castle_or_manor": "Andrássy-kastély ; Degenfeld-kastély; Andrássy-kúria; Nagy (Rákóczi) kúria; Szirmay-kúria; Kishomoki-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Tállya",
+      "castle_or_manor": "Maillot-kastély ; Balogh-kúria; Rákóczi-kúria; Szirmay-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Telkibánya",
+      "castle_or_manor": "Károlyi-vadászkastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Tibolddaróc",
+      "castle_or_manor": "Bottlik-kastély ; Majtényi-kúria; Gencsy-kúria; Halasi-kúria; Kerekes-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Tiszaladány",
+      "castle_or_manor": "Szirmay-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Tiszatardos",
+      "castle_or_manor": "Reviczky-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Tokaj",
+      "castle_or_manor": "Rákóczi–Dessewffy-kastély ; Kubinyi-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Tolcsva",
+      "castle_or_manor": "Kurucz-kastély , Stépán-kúria ; Dessewffy-kastély; Szirmay-kastély ; Király-udvarház"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Tomor",
+      "castle_or_manor": "Puky-kúria, Búza-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Tornanádaska",
+      "castle_or_manor": "Hadik-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Tornyosnémeti",
+      "castle_or_manor": "Csáky-Pallavicini-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Vatta",
+      "castle_or_manor": "Odescalchi-kastély"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Vizsoly",
+      "castle_or_manor": "Kátay-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Zádorfalva",
+      "castle_or_manor": "Szakáll-kúria"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "settlement": "Zsujta",
+      "castle_or_manor": "Nagy-Bolyárszky-kúria; Schwarz-kúria"
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "settlement": "Árpádhalom",
+      "castle_or_manor": "Károlyi–Berchtold-kastély"
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "settlement": "Derekegyház",
+      "castle_or_manor": "Károlyi-kastély"
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "settlement": "Deszk",
+      "castle_or_manor": "Gerliczy-kastély"
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "settlement": "Kiszombor",
+      "castle_or_manor": "Rónay-kastély , Rónay-kúria"
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "settlement": "Hódmezővásárhely",
+      "castle_or_manor": "Károlyi-ház"
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "settlement": "Nagymágocs",
+      "castle_or_manor": "Károlyi-kastély"
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "settlement": "Óföldeák",
+      "castle_or_manor": "Návay-kastély"
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "settlement": "Ópusztaszer",
+      "castle_or_manor": "Pallavicini-kastély"
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "settlement": "Sándorfalva",
+      "castle_or_manor": "Pallavicini-kastély"
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "settlement": "Szegvár",
+      "castle_or_manor": "Károlyi-kastély"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Aba",
+      "castle_or_manor": "Kiskastély"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Aba",
+      "castle_or_manor": "Nagykastély"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Aba",
+      "castle_or_manor": "Zichy-kastély"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Aba - Belsőbáránd",
+      "castle_or_manor": "Holcer-Jászay-Janiga-Spingler-kastély"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Alcsútdoboz",
+      "castle_or_manor": "Habsburg-kastély"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Alsószentiván",
+      "castle_or_manor": "Szluha-kastély"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Bicske",
+      "castle_or_manor": "Batthyány-kastély"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Bodajk",
+      "castle_or_manor": "Hochburg–Lamberg-kastély"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Csákberény",
+      "castle_or_manor": "Lamberg-kastély"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Csákvár",
+      "castle_or_manor": "Esterházy-kastély (1781)"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Dég",
+      "castle_or_manor": "Festetics-kastély (1815-1819)"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Előszállás",
+      "castle_or_manor": "Ciszterci rend kastélya"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Enying",
+      "castle_or_manor": "Batthyány–Draskovich–Csekonics-kastély"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Fehérvárcsurgó",
+      "castle_or_manor": "Károlyi-kastély"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Hantos",
+      "castle_or_manor": "Batthyány-Zichy-Sennyei-kastély"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Hantos",
+      "castle_or_manor": "Fiáth-Nagy-kúria"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Igar -Vámpuszta",
+      "castle_or_manor": "Strasszer-kastély"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Iszkaszentgyörgy",
+      "castle_or_manor": "Amadé–Bajzáth–Pappenheim-kastély"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Kápolnásnyék",
+      "castle_or_manor": "Halász-kastély"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Lovasberény",
+      "castle_or_manor": "Cziráky-kastély"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Martonvásár",
+      "castle_or_manor": "Brunszvik-kastély"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Mátyásdomb",
+      "castle_or_manor": "Lonkai-kastély"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Mór",
+      "castle_or_manor": "Lamberg-kastély"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Mór",
+      "castle_or_manor": "Láncos-kastély"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Nádasdladány",
+      "castle_or_manor": "Nádasdy-kastély (1876)"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Pusztaszabolcs",
+      "castle_or_manor": "Fould-Springer–Wooster-kastély"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Seregélyes",
+      "castle_or_manor": "Zichy–Hadik-kastély (1821)"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Soponya - Nagyláng",
+      "castle_or_manor": "Zichy-kastély"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Székesfehérvár",
+      "castle_or_manor": "Bory-vár"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Székesfehérvár - Csala",
+      "castle_or_manor": "Kégl-kastély"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Székesfehérvár - Kisfalud",
+      "castle_or_manor": "Simay–Holczer-kastély"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Tordas",
+      "castle_or_manor": "Sajnovics-kastély"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Vajta",
+      "castle_or_manor": "Zichy-kastély"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Vál",
+      "castle_or_manor": "Ürményi-kastély"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Velence",
+      "castle_or_manor": "Hauszmann–Gschwindt-kastély"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Velence",
+      "castle_or_manor": "Meszleny-kastély"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Velence",
+      "castle_or_manor": "Meszleny–Wenckheim-kastély"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Velence",
+      "castle_or_manor": "Beck-kastély"
+    },
+    {
+      "county": "Fejér vármegye",
+      "settlement": "Zichyújfalu",
+      "castle_or_manor": "Zichy-kastély"
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "settlement": "Dénesfa",
+      "castle_or_manor": "Cziráky-kastély"
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "settlement": "Dunakiliti",
+      "castle_or_manor": "Csebi-Pogány-kastély"
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "settlement": "Dunakiliti",
+      "castle_or_manor": "Batthyány-Pálffy-kastély"
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "settlement": "Egyed",
+      "castle_or_manor": "Festetics-kastély"
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "settlement": "Egyházasfalu",
+      "castle_or_manor": "Ebergényi-kastély"
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "settlement": "Fertőd",
+      "castle_or_manor": "Esterházy-kastély"
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "settlement": "Fertőrákos",
+      "castle_or_manor": "Püspöki kastély"
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "settlement": "Fertőszéplak",
+      "castle_or_manor": "Széchenyi-kastély"
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "settlement": "Hédervár",
+      "castle_or_manor": "Khuen-Héderváry-Viczay-kastély"
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "settlement": "Ikrény",
+      "castle_or_manor": "Merán-kastély"
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "settlement": "Iván",
+      "castle_or_manor": "Széchenyi-kastély"
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "settlement": "Kapuvár",
+      "castle_or_manor": "Esterházy-kastély"
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "settlement": "Magyarkeresztúr",
+      "castle_or_manor": "Baditz-kastély"
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "settlement": "Mihályi",
+      "castle_or_manor": "Dőry-kastély"
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "settlement": "Nagycenk",
+      "castle_or_manor": "Széchenyi-kastély"
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "settlement": "Nagylózs",
+      "castle_or_manor": "Viczay-kastély , régebben Solymosi-kastély"
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "settlement": "Rábasebes",
+      "castle_or_manor": "Széchenyi-kastély"
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "settlement": "Rajka",
+      "castle_or_manor": "Zichy-kastély"
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "settlement": "Röjtökmuzsaj",
+      "castle_or_manor": "Felsőbüki Nagy-Ürményi-Verseg-kastély"
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "settlement": "Sopronhorpács",
+      "castle_or_manor": "Széchenyi-kastély"
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "settlement": "Sopronnémeti",
+      "castle_or_manor": "Sághy-kastély"
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "settlement": "Szany",
+      "castle_or_manor": "Püspöki kastély"
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "settlement": "Szilsárkány",
+      "castle_or_manor": "Baditz-kastély"
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "settlement": "Tét",
+      "castle_or_manor": "Pokváry-kastély"
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "settlement": "Zsira",
+      "castle_or_manor": "Rimanóczy-kastély , régebben Gyülevizy-Pejacsevich-kastély"
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "settlement": "Álmosd",
+      "castle_or_manor": "Kölcsey-kúria (emlékház)"
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "settlement": "Ártánd",
+      "castle_or_manor": "Hodossy-kastély"
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "settlement": "Ártánd",
+      "castle_or_manor": "Platthy-kúria"
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "settlement": "Bakonszeg",
+      "castle_or_manor": "Bessenyei-kúria (emlékház)"
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "settlement": "Bakonszeg",
+      "castle_or_manor": "Nadányi-Miskolczy-kúria"
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "settlement": "Debrecen -Pac",
+      "castle_or_manor": "Lenz-kastély"
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "settlement": "Esztár",
+      "castle_or_manor": "Erdődy-Szunyogh-kúria"
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "settlement": "Egyek",
+      "castle_or_manor": "Gödény-kastély"
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "settlement": "Füstpuszta (Nagyrábé)",
+      "castle_or_manor": "Füsti-kastély"
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "settlement": "Hosszúpályi",
+      "castle_or_manor": "Zichy-kastély"
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "settlement": "Komádi-Dobaipuszta",
+      "castle_or_manor": "Vécsey-kastély"
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "settlement": "Létavértes",
+      "castle_or_manor": "Lédig-kúria"
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "settlement": "Létavértes",
+      "castle_or_manor": "Mendel-kúria"
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "settlement": "Létavértes",
+      "castle_or_manor": "Móricz-kastély"
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "settlement": "Nagykereki",
+      "castle_or_manor": "Bocskai-várkastély"
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "settlement": "Nagyrábé",
+      "castle_or_manor": "Des Echerolles-kastély"
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "settlement": "Nyírábrány",
+      "castle_or_manor": "Eördögh-kastély"
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "settlement": "Nyíracsád",
+      "castle_or_manor": "Vécsey-kúria"
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "settlement": "Szerep",
+      "castle_or_manor": "Kornis-kastély"
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "settlement": "Téglás",
+      "castle_or_manor": "Degenfeld-kastély"
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "settlement": "Tépe",
+      "castle_or_manor": "Préposti-kastély"
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "settlement": "Tetétlen",
+      "castle_or_manor": "Zichy-kastély"
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "settlement": "Tiszacsege",
+      "castle_or_manor": "Nagymajori kastély vagy Vay-kastély (eladó)"
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "settlement": "Zsáka",
+      "castle_or_manor": "Rhédey-kastély"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Andornaktálya",
+      "castle_or_manor": "Mocsáry-kastély"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Boconád",
+      "castle_or_manor": "Szeleczky-kastély"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Csány",
+      "castle_or_manor": "Szigeti-kastély"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Detk",
+      "castle_or_manor": "Tarródy-Gosztonyi-kastély"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Egercsehi",
+      "castle_or_manor": "Beniczky-kúria"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Erdőtelek",
+      "castle_or_manor": "Butler-Kovács-kastély"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Feldebrő",
+      "castle_or_manor": "Károlyi-kúria"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Gyöngyös",
+      "castle_or_manor": "Orczy-kastély"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Gyöngyös",
+      "castle_or_manor": "Haller-Berényi-Orczy-kastély"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Gyöngyöstarján",
+      "castle_or_manor": "Bory-kastély vagy Borhy-kastély"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Hatvan",
+      "castle_or_manor": "Grassalkovich-kastély"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Heves",
+      "castle_or_manor": "Básty-Újfalussy-kastély"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Heves",
+      "castle_or_manor": "Remenyik-kastély"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Heves",
+      "castle_or_manor": "Halász-kastély"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Hevesvezekény",
+      "castle_or_manor": "Szalgháry-kastély"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Hevesvezekény",
+      "castle_or_manor": "Szinay-Vratarics-kúria"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Ivád",
+      "castle_or_manor": "Ivády-kastély"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Karácsond",
+      "castle_or_manor": "Csiszár-kastély"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Kompolt",
+      "castle_or_manor": "Grassalkovich-kastély , majd Károlyi-kastély"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Lőrinci-Selyp",
+      "castle_or_manor": "Schossberger-kastély"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Mezőtárkány",
+      "castle_or_manor": "Mocsáry-kastély"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Nagyréde",
+      "castle_or_manor": "Izsák (Isaak)-kastély"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Nagyréde",
+      "castle_or_manor": "Brezovay-kastély"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Nagyréde",
+      "castle_or_manor": "Fáy-kúria"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Noszvaj",
+      "castle_or_manor": "De la Motte-kastély (Almásy)"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Noszvaj",
+      "castle_or_manor": "Galassy-kastély"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Parád - Parádfürdő",
+      "castle_or_manor": "Károlyi-kastély"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Parádsasvár",
+      "castle_or_manor": "Károlyi-kastély"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Pétervására",
+      "castle_or_manor": "Keglevich-kastély"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Poroszló",
+      "castle_or_manor": "Graefl-kastély"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Poroszló-Kétútköz",
+      "castle_or_manor": "Graefl-kastély"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Recsk",
+      "castle_or_manor": "Beniczky-kastély"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Szilvásvárad",
+      "castle_or_manor": "Erdődy-Pallavicini-kastély"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Szilvásvárad",
+      "castle_or_manor": "Wessely-kastély"
+    },
+    {
+      "county": "Heves vármegye",
+      "settlement": "Tarnaméra",
+      "castle_or_manor": "Almásy-kastély"
+    },
+    {
+      "county": "Jász-Nagykun-Szolnok vármegye",
+      "settlement": "Fegyvernek",
+      "castle_or_manor": "Bíró-kastély"
+    },
+    {
+      "county": "Jász-Nagykun-Szolnok vármegye",
+      "settlement": "Fegyvernek",
+      "castle_or_manor": "Szapáry-Schwarz-kastély"
+    },
+    {
+      "county": "Jász-Nagykun-Szolnok vármegye",
+      "settlement": "Kenderes",
+      "castle_or_manor": "Halasy–Horthy-kastély"
+    },
+    {
+      "county": "Jász-Nagykun-Szolnok vármegye",
+      "settlement": "Kétpó",
+      "castle_or_manor": "Almásy-kastély"
+    },
+    {
+      "county": "Jász-Nagykun-Szolnok vármegye",
+      "settlement": "Mezőtúr",
+      "castle_or_manor": "Albrecht-kastély"
+    },
+    {
+      "county": "Jász-Nagykun-Szolnok vármegye",
+      "settlement": "Tiszaroff",
+      "castle_or_manor": "Borbély-kúria"
+    },
+    {
+      "county": "Jász-Nagykun-Szolnok vármegye",
+      "settlement": "Tomajmonostora",
+      "castle_or_manor": "Magyari-kastély"
+    },
+    {
+      "county": "Jász-Nagykun-Szolnok vármegye",
+      "settlement": "Törökszentmiklós",
+      "castle_or_manor": "Almásy-kastély"
+    },
+    {
+      "county": "Jász-Nagykun-Szolnok vármegye",
+      "settlement": "Újszász",
+      "castle_or_manor": "Orczy-kastély"
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "settlement": "Ács",
+      "castle_or_manor": "Degenfeld-Schonburg-kastély , Esterházy–Liechtenstein–Zichy-kastély , Solymossy-kúria"
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "settlement": "Bábolna",
+      "castle_or_manor": "Szapáry-kastély , Hunkár-kastély"
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "settlement": "Bajna",
+      "castle_or_manor": "Sándor–Metternich-kastély"
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "settlement": "Bakonybánk",
+      "castle_or_manor": "Bezerédy-kúria , Hunkár-kúria , Stróbel-kastély"
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "settlement": "Bakonysárkány",
+      "castle_or_manor": "Vértessy-kastély"
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "settlement": "Bakonyszombathely",
+      "castle_or_manor": "Esterházy-kastély"
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "settlement": "Bársonyos",
+      "castle_or_manor": "Jékey-kastély"
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "settlement": "Csép",
+      "castle_or_manor": "Balogh-kúria , Csapó-kúria , Micsky-kúria , Thaly-kúria"
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "settlement": "Dad",
+      "castle_or_manor": "Esterházy-kastély"
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "settlement": "Dorog",
+      "castle_or_manor": "Schmidt-villa"
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "settlement": "Gyermely",
+      "castle_or_manor": "Sándor-Metternich-vadászkastély"
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "settlement": "Esztergom",
+      "castle_or_manor": "Sándor-palota , Bottyán-palota , Prímási palota , Török-generálisház"
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "settlement": "Kerékteleki",
+      "castle_or_manor": "Hunkár-kastély , Madarász-kúria , Rakovszky-kúria"
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "settlement": "Kisbér",
+      "castle_or_manor": "Batthyány-kastély , Török-kúria"
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "settlement": "Komárom",
+      "castle_or_manor": "Gyürky-kastély , Gyürky-kúria , Liptay-kúria"
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "settlement": "Kömlőd",
+      "castle_or_manor": "Hugonnay-kastély , Perczel-kúria , Virágh-kúria"
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "settlement": "Környe",
+      "castle_or_manor": "Konkoly-Thege-kastély , Konkoly-Thege-kúria , Posztóczky-kúria , Szokoly-kúria"
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "settlement": "Lábatlan",
+      "castle_or_manor": "Reviczky-kúria"
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "settlement": "Máriahalom",
+      "castle_or_manor": "Darányi-kúria"
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "settlement": "Mocsa",
+      "castle_or_manor": "Vaszary Kolos-kúria"
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "settlement": "Mogyorósbánya",
+      "castle_or_manor": "Brzarar-kastély"
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "settlement": "Nagyigmánd",
+      "castle_or_manor": "Ghyczy-kastély , Melkovics-kúria , Thaly-kúria , Bóday-kúria"
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "settlement": "Naszály",
+      "castle_or_manor": "Balogh–Esterházy-kastély"
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "settlement": "Oroszlány",
+      "castle_or_manor": "Esterházy-vadászkastély"
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "settlement": "Pilismarót",
+      "castle_or_manor": "Heckenast-kastély"
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "settlement": "Réde",
+      "castle_or_manor": "Esterházy-kastély"
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "settlement": "Süttő",
+      "castle_or_manor": "Reviczky-kastély , Demény-kúria"
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "settlement": "Szomor",
+      "castle_or_manor": "Vásárhelyi-kúria"
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "settlement": "Tarján",
+      "castle_or_manor": "Hohenlóhe-kastély"
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "settlement": "Tata",
+      "castle_or_manor": "Esterházy-kastély"
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "settlement": "Tát",
+      "castle_or_manor": "Eggenhoffer-kúria"
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "settlement": "Úny",
+      "castle_or_manor": "Bozay-kúria , Chlebovits-kúria , Valovits-kúria"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Alsópetény",
+      "castle_or_manor": "Prónay-kastély"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Alsópetény",
+      "castle_or_manor": "Andreanszky-kastély"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Bátonyterenye - Kisterenye",
+      "castle_or_manor": "Gyürky–Solymossy-kastély"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Bercel",
+      "castle_or_manor": "Balog–Schönaigner-kastély"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Bercel",
+      "castle_or_manor": "Bene–Teichmann-kastély"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Bercel",
+      "castle_or_manor": "Kállay-kastély"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Cserhátsurány",
+      "castle_or_manor": "Jánossy-kastély"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Cserhátsurány",
+      "castle_or_manor": "Simonyi-kastély"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Csesztve",
+      "castle_or_manor": "Majthényi-kastély"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Csécse",
+      "castle_or_manor": "Keglevich-kastély"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Csitár",
+      "castle_or_manor": "Majláth-kastély"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Erdőkürt",
+      "castle_or_manor": "Wilczek-kastély"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Erdőtarcsa",
+      "castle_or_manor": "Szentmiklóssy–Kubinyi-kastély (1750-1770)"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Erdőtarcsa",
+      "castle_or_manor": "Végh-kúria"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Erdőtarcsa",
+      "castle_or_manor": "Kubinyi-Márkus-kúria"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Felsőpetény",
+      "castle_or_manor": "Almássy-kastély"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Horpács",
+      "castle_or_manor": "Mikszáth-kúria"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Horpács",
+      "castle_or_manor": "Szontágh-kúria"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Karancsság",
+      "castle_or_manor": "Kubinyi-Prónay-kastély"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Keszeg",
+      "castle_or_manor": "Huszár-Purgly-kastély"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Legénd",
+      "castle_or_manor": "Káldy-kastély"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Legénd",
+      "castle_or_manor": "Nyáry-kastély"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Magyarnándor",
+      "castle_or_manor": "Buttler-kastély"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Mohora",
+      "castle_or_manor": "Zichy-Vay-kastély"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Mohora",
+      "castle_or_manor": "Mauks-kúria"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Nézsa",
+      "castle_or_manor": "Reviczky-kastély"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Nagyoroszi",
+      "castle_or_manor": "Wenckheim-vadászkastély"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Nagyoroszi",
+      "castle_or_manor": "Stahrenberg-Berchtold-kastély"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Patvarc",
+      "castle_or_manor": "Majláth-kastély"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Romhány",
+      "castle_or_manor": "Laszkári-kúria"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Romhány",
+      "castle_or_manor": "Prónay-kastély"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Ságújfalu",
+      "castle_or_manor": "Kubinyi-Prónay-kastély"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Szécsény",
+      "castle_or_manor": "Benczúr-kastély"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Szécsény",
+      "castle_or_manor": "Forgách-kastély (1737-1753)"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Szirák",
+      "castle_or_manor": "Teleki-Degenfeld-kastély (1748)"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Szügy",
+      "castle_or_manor": "Simonyi-kastély"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Tereske",
+      "castle_or_manor": "Huszár-kastély"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Tereske",
+      "castle_or_manor": "Frideczky-kúria"
+    },
+    {
+      "county": "Nógrád vármegye",
+      "settlement": "Tolmács",
+      "castle_or_manor": "Szentiványi-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Abony",
+      "castle_or_manor": "Régi Vigyázó-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Abony",
+      "castle_or_manor": "Harkányi-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Abony",
+      "castle_or_manor": "Kostyán-kúria , Lavatka-kúria , Szapáry-kúria , Kisvigyázó-kastély , Vigyázó-kúria , Ajtay-kúria , Sivó-kúria , Teszáry-kúria"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Acsa",
+      "castle_or_manor": "Prónay-kastély (eladó) (1775)"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Acsaújlak",
+      "castle_or_manor": "Újlaki kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Albertirsa",
+      "castle_or_manor": "Szeleczky-Szapáry-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Aszód",
+      "castle_or_manor": "Podmaniczky-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Aszód",
+      "castle_or_manor": "Podmaniczky-Széchenyi-kastély (eladó)"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Bernecebaráti",
+      "castle_or_manor": "Huszár-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Bernecebaráti",
+      "castle_or_manor": "Szokoly-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Biatorbágy",
+      "castle_or_manor": "Sándor-Metternich-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Biatorbágy",
+      "castle_or_manor": "Szily-kastély , majd Fáy-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Bugyi",
+      "castle_or_manor": "Forster-kastély (Vadászkastély)"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Bugyi",
+      "castle_or_manor": "Beleznay-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Csobánka",
+      "castle_or_manor": "Margitligeti kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Érd",
+      "castle_or_manor": "Kutyavár (Vadászkastély)"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Érd",
+      "castle_or_manor": "Sina-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Fót",
+      "castle_or_manor": "Károlyi-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Galgagyörk",
+      "castle_or_manor": "Ibrányi-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Galgagyörk",
+      "castle_or_manor": "Kálnoky-Bedő-kúria"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Galgagyörk",
+      "castle_or_manor": "Tahy-kúria"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Gomba",
+      "castle_or_manor": "Bárczay-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Gomba",
+      "castle_or_manor": "Patay-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Gomba",
+      "castle_or_manor": "Perczel-kúria"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Gomba",
+      "castle_or_manor": "Scitovszky-kúria"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Gödöllő",
+      "castle_or_manor": "Grassalkovich-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Gödöllő",
+      "castle_or_manor": "Hamvay-kúria"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Gyömrő",
+      "castle_or_manor": "Teleki-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Halásztelek",
+      "castle_or_manor": "Malonyai-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Inárcs",
+      "castle_or_manor": "Bodrogi-kúria"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Maglód",
+      "castle_or_manor": "Wodianer-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Nagykáta",
+      "castle_or_manor": "Keglevich-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Nagykovácsi",
+      "castle_or_manor": "Teleki–Tisza-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Ócsa",
+      "castle_or_manor": "Dedinszky-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Örkény",
+      "castle_or_manor": "Pálóczy–Horváth-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Páty",
+      "castle_or_manor": "Várady-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Pécel",
+      "castle_or_manor": "Ráday-kastély (1722-1730)"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Pécel",
+      "castle_or_manor": "Fáy-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Pilis",
+      "castle_or_manor": "Beleznay–Gubányi-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Pilis",
+      "castle_or_manor": "Beleznay–Nyáry-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Pilisszántó",
+      "castle_or_manor": "Orosdy-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Pomáz",
+      "castle_or_manor": "Teleki–Wattay-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Pusztazámor",
+      "castle_or_manor": "Barcza-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Ráckeve",
+      "castle_or_manor": "Savoyai-kastély (1722)"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Rád",
+      "castle_or_manor": "Muslay-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Sülysáp",
+      "castle_or_manor": "Grassalkovich-vadászlak"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Sülysáp",
+      "castle_or_manor": "Sőtér-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Szentmártonkáta",
+      "castle_or_manor": "Prónay–Dessewfy-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Szob",
+      "castle_or_manor": "Luczenbacher-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Szob",
+      "castle_or_manor": "Gregersen-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Tésa",
+      "castle_or_manor": "Foglár-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Tóalmás",
+      "castle_or_manor": "Andrássy-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Törökbálint",
+      "castle_or_manor": "Majláth-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Törökbálint",
+      "castle_or_manor": "Walla-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Tura",
+      "castle_or_manor": "Schossberger-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Váchartyán",
+      "castle_or_manor": "Gosztonyi-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Váchartyán",
+      "castle_or_manor": "Rudnay-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Vácrátót",
+      "castle_or_manor": "Vigyázó-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Vámosmikola",
+      "castle_or_manor": "Huszár-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Verőce",
+      "castle_or_manor": "Migazzi-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Verseg",
+      "castle_or_manor": "Podmaniczky-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Visegrád",
+      "castle_or_manor": "Pálfy-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Zebegény",
+      "castle_or_manor": "Dőry-kastély"
+    },
+    {
+      "county": "Pest vármegye",
+      "settlement": "Zsámbék",
+      "castle_or_manor": "Zsámbéki várkastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Alsóbogát",
+      "castle_or_manor": "Festetics-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Alsóbogát",
+      "castle_or_manor": "Festetics–Inkey-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Ádánd",
+      "castle_or_manor": "Csapody-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Babócsa",
+      "castle_or_manor": "Somssich-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Balatonkeresztúr",
+      "castle_or_manor": "Festetics-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Balatonszemes",
+      "castle_or_manor": "Hunyady-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Baté",
+      "castle_or_manor": "Gaál-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Bárdudvarnok",
+      "castle_or_manor": "Goszthony-kúria"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Berzence",
+      "castle_or_manor": "Festetics-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Balatonboglár",
+      "castle_or_manor": "Bárány-kúria"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Balatonboglár",
+      "castle_or_manor": "Ágoston-Madách-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Balatonlelle",
+      "castle_or_manor": "Szalay-kúria"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Balatonlelle",
+      "castle_or_manor": "Jankovics-kúria"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Barcs - Somogytarnóca",
+      "castle_or_manor": "Széchenyi-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Bolhás",
+      "castle_or_manor": "Tallián-kúria"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Böhönye",
+      "castle_or_manor": "Festetics-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Büssü",
+      "castle_or_manor": "Pongrácz-kúria"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Csokonyavisonta",
+      "castle_or_manor": "Széchenyi-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Csombárd",
+      "castle_or_manor": "Pongrácz-kúria , Blaskovits-kúria"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Csurgó",
+      "castle_or_manor": "Meller-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Felsőmocsolád",
+      "castle_or_manor": "Pongrácz-kúria"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Felsőmocsolád",
+      "castle_or_manor": "Kacskovics–Bánó-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Fonó",
+      "castle_or_manor": "Festetics-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Fonyód",
+      "castle_or_manor": "Boros-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Gálosfa",
+      "castle_or_manor": "Festetics-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Görgeteg (Rinyatamási)",
+      "castle_or_manor": "Széchenyi-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Gyugy",
+      "castle_or_manor": "Kacskovics-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Hencse",
+      "castle_or_manor": "Márffy-kúria"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Hetes",
+      "castle_or_manor": "Somssich-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Homokszentgyörgy",
+      "castle_or_manor": "Széchenyi-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Iharosberény",
+      "castle_or_manor": "Inkey-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Inke",
+      "castle_or_manor": "Inkei kúria"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Kadarkút -Vótapuszta",
+      "castle_or_manor": "Vótapusztai kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Kaposújlak -Szarkavár",
+      "castle_or_manor": "Somssich-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Kaposvár - Toponár",
+      "castle_or_manor": "Festetics-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Kastélyosdombó",
+      "castle_or_manor": "Dráva-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Kercseliget",
+      "castle_or_manor": "Maár-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Kéthely",
+      "castle_or_manor": "Hunyady-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Kisasszond",
+      "castle_or_manor": "Sárközy-kúria"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Kisgyalán",
+      "castle_or_manor": "Festetics-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Kötcse",
+      "castle_or_manor": "Bíró-kúria , Kazay-kúria , Keserű-kúria , Antall-kúria , Csepinszky-kúria"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Kőröshegy",
+      "castle_or_manor": "Széchenyi-kúria"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Kutas – Kozmapuszta",
+      "castle_or_manor": "Hertelendy-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Lad",
+      "castle_or_manor": "Hoyos-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Lengyeltóti",
+      "castle_or_manor": "Zichy-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Magyaratád -Tátompuszta",
+      "castle_or_manor": "Kacskovics-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Marcali",
+      "castle_or_manor": "Széchenyi-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Mike",
+      "castle_or_manor": "Somssich-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Mosdós",
+      "castle_or_manor": "Pallavicini-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Mernye",
+      "castle_or_manor": "Piarista jószágkormányzósági kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Nágocs",
+      "castle_or_manor": "Zichy-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Nagyatád",
+      "castle_or_manor": "Mándy-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Nagybajom",
+      "castle_or_manor": "Sárközy-kúria"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Nagyberki",
+      "castle_or_manor": "Vigyázó-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Nikla",
+      "castle_or_manor": "Berzsenyi-kúria"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Osztopán",
+      "castle_or_manor": "Tallián-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Öreglak",
+      "castle_or_manor": "Jankovics-kúria"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Ötvöskónyi",
+      "castle_or_manor": "Czindery-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Patalom",
+      "castle_or_manor": "Gyulai Gaál-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Pusztakovácsi",
+      "castle_or_manor": "Márffy-kúria"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Pusztakovácsi",
+      "castle_or_manor": "Bogyay-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Pusztakovácsi",
+      "castle_or_manor": "Maár-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Segesd",
+      "castle_or_manor": "Széchenyi-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Somogybabod",
+      "castle_or_manor": "Inkey-kastély (Somogybabod)"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Somogygeszti",
+      "castle_or_manor": "Jankovics-kúria más néven: Jankovich–Bésán-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Somogyfajsz",
+      "castle_or_manor": "Kund-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Somogysárd",
+      "castle_or_manor": "Somssich-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Somogytúr",
+      "castle_or_manor": "Bosnyák-kúria , Inkey-kúria"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Somogyvár",
+      "castle_or_manor": "Széchenyi-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Somogyzsitfa -Szőcsénypuszta",
+      "castle_or_manor": "Véssey-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Szabás",
+      "castle_or_manor": "Fekete-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Szabás",
+      "castle_or_manor": "Tallián-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Szabás",
+      "castle_or_manor": "Tallián-kúria"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Szentgáloskér",
+      "castle_or_manor": "Kladnigg-kúria"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Szőlősgyörök",
+      "castle_or_manor": "Jankovics-kúria"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Szőlőskislak",
+      "castle_or_manor": "Gaál-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Tab",
+      "castle_or_manor": "Welsersheim-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Varászló",
+      "castle_or_manor": "Boronkay-kúria"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Várda",
+      "castle_or_manor": "Somssich-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Vése",
+      "castle_or_manor": "Hencz-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Visz",
+      "castle_or_manor": "Jankovics-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Vízvár",
+      "castle_or_manor": "Festetics-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Vörs",
+      "castle_or_manor": "Festetics-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Zákányfalu",
+      "castle_or_manor": "Zichy-kastély"
+    },
+    {
+      "county": "Somogy vármegye",
+      "settlement": "Zala",
+      "castle_or_manor": "Zichy-kúria"
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "settlement": "Aranyosapáti",
+      "castle_or_manor": "Újhelyi-kastély"
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "settlement": "Baktalórántháza",
+      "castle_or_manor": "Degenfeld-kastély"
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "settlement": "Balkány",
+      "castle_or_manor": "Gencsy-kastély"
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "settlement": "Beregsurány",
+      "castle_or_manor": "Bay-kastély"
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "settlement": "Beregsurány",
+      "castle_or_manor": "Károlyi-kastély"
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "settlement": "Berkesz",
+      "castle_or_manor": "Vay-kastély"
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "settlement": "Biri",
+      "castle_or_manor": "Kállay-kastély"
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "settlement": "Cégénydányád",
+      "castle_or_manor": "Kende-kastély"
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "settlement": "Gávavencsellő",
+      "castle_or_manor": "Dessewffy-kastély"
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "settlement": "Jánkmajtis",
+      "castle_or_manor": "Válly-kastély"
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "settlement": "Kállósemjén",
+      "castle_or_manor": "Kállay-kúria"
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "settlement": "Kocsord",
+      "castle_or_manor": "Tisza-kastély"
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "settlement": "Komlódtótfalu",
+      "castle_or_manor": "Becsky-kúria"
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "settlement": "Kölcse",
+      "castle_or_manor": "Medve-kastély"
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "settlement": "Mándok",
+      "castle_or_manor": "Forgách-kastély"
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "settlement": "Nagyar",
+      "castle_or_manor": "Luby-kastély"
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "settlement": "Nagydobos",
+      "castle_or_manor": "Perényi-kastély"
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "settlement": "Nyíribrony",
+      "castle_or_manor": "Jármy-Jordán-kastély"
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "settlement": "Nyírtelek",
+      "castle_or_manor": "Dessewffy-kastély"
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "settlement": "Szamosangyalos",
+      "castle_or_manor": "Domahidy-kastély"
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "settlement": "Székely",
+      "castle_or_manor": "Orosz-kastély"
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "settlement": "Tiszadada",
+      "castle_or_manor": "Patay-kastély"
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "settlement": "Tiszadada",
+      "castle_or_manor": "Zathureczky-kastély"
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "settlement": "Tiszadob",
+      "castle_or_manor": "Andrássy Aladár-kastély ( Ókenézi-kastély , vadászkastély)"
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "settlement": "Tiszadob",
+      "castle_or_manor": "Andrássy-kastély"
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "settlement": "Tiszadob",
+      "castle_or_manor": "Boldogfai Farkas–Lenz-kúria"
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "settlement": "Tiszavasvári",
+      "castle_or_manor": "Dessewffy-kastély"
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "settlement": "Tiszavasvári",
+      "castle_or_manor": "Kornis-kastély (Dogály-kúria)"
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "settlement": "Tuzsér",
+      "castle_or_manor": "Lónyay-kastély"
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "settlement": "Vaja",
+      "castle_or_manor": "Vay-kastély"
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "settlement": "Vásárosnamény",
+      "castle_or_manor": "Tomcsányi-kastély"
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "settlement": "Vásárosnamény",
+      "castle_or_manor": "Eötvös-kúria"
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "settlement": "Záhony",
+      "castle_or_manor": "Odescalchi-kastély"
+    },
+    {
+      "county": "Tolna vármegye",
+      "settlement": "Bonyhád",
+      "castle_or_manor": "Gencsy-kastély (Perczel-kastély)"
+    },
+    {
+      "county": "Tolna vármegye",
+      "settlement": "Bölcske",
+      "castle_or_manor": "Szakáts-kastély"
+    },
+    {
+      "county": "Tolna vármegye",
+      "settlement": "Bölcske",
+      "castle_or_manor": "Hanzely-kastély"
+    },
+    {
+      "county": "Tolna vármegye",
+      "settlement": "Fácánkert",
+      "castle_or_manor": "Kunffy-kastély"
+    },
+    {
+      "county": "Tolna vármegye",
+      "settlement": "Hőgyész",
+      "castle_or_manor": "Apponyi-kastély"
+    },
+    {
+      "county": "Tolna vármegye",
+      "settlement": "Hőgyész",
+      "castle_or_manor": "Lichtenstein-kastély"
+    },
+    {
+      "county": "Tolna vármegye",
+      "settlement": "Iregszemcse",
+      "castle_or_manor": "Viczay-Kornfeld-kastély"
+    },
+    {
+      "county": "Tolna vármegye",
+      "settlement": "Kajdacs",
+      "castle_or_manor": "Sztankovánszky-kastély"
+    },
+    {
+      "county": "Tolna vármegye",
+      "settlement": "Kisdorog",
+      "castle_or_manor": "Dőry-kastély"
+    },
+    {
+      "county": "Tolna vármegye",
+      "settlement": "Kölesd",
+      "castle_or_manor": "Jeszenszky-kastély"
+    },
+    {
+      "county": "Tolna vármegye",
+      "settlement": "Kölesd - Felsőhídvég",
+      "castle_or_manor": "Bárány-kastély"
+    },
+    {
+      "county": "Tolna vármegye",
+      "settlement": "Lengyel",
+      "castle_or_manor": "Apponyi-kastély"
+    },
+    {
+      "county": "Tolna vármegye",
+      "settlement": "Medina",
+      "castle_or_manor": "Apponyi-kastély"
+    },
+    {
+      "county": "Tolna vármegye",
+      "settlement": "Nagydorog",
+      "castle_or_manor": "Széchenyi-kastély"
+    },
+    {
+      "county": "Tolna vármegye",
+      "settlement": "Pálfa - Felsőrácegres",
+      "castle_or_manor": "Apponyi-kastély"
+    },
+    {
+      "county": "Tolna vármegye",
+      "settlement": "Pusztahencse - Gőzsypuszta",
+      "castle_or_manor": "Gőzsy-kastély"
+    },
+    {
+      "county": "Tolna vármegye",
+      "settlement": "Simontornya",
+      "castle_or_manor": "Fried-kastély"
+    },
+    {
+      "county": "Tolna vármegye",
+      "settlement": "Szedres",
+      "castle_or_manor": "Balogh-kastély"
+    },
+    {
+      "county": "Tolna vármegye",
+      "settlement": "Szedres",
+      "castle_or_manor": "Bezerédj-kastély"
+    },
+    {
+      "county": "Tolna vármegye",
+      "settlement": "Tamási",
+      "castle_or_manor": "Esterházy-vadászkastély"
+    },
+    {
+      "county": "Tolna vármegye",
+      "settlement": "Tengelic",
+      "castle_or_manor": "Jeszenszky-kastély"
+    },
+    {
+      "county": "Tolna vármegye",
+      "settlement": "Tengelic",
+      "castle_or_manor": "Gindly-Benyovszky-kastély"
+    },
+    {
+      "county": "Tolna vármegye",
+      "settlement": "Tengelic",
+      "castle_or_manor": "Schell-kastély"
+    },
+    {
+      "county": "Tolna vármegye",
+      "settlement": "Tengelic",
+      "castle_or_manor": "Bernrieder-kastély"
+    },
+    {
+      "county": "Tolna vármegye",
+      "settlement": "Tengelic",
+      "castle_or_manor": "Csapó-kúria"
+    },
+    {
+      "county": "Tolna vármegye",
+      "settlement": "Tolna",
+      "castle_or_manor": "Festetics-kastély"
+    },
+    {
+      "county": "Tolna vármegye",
+      "settlement": "Zomba",
+      "castle_or_manor": "Spitzer-kastély"
+    },
+    {
+      "county": "Tolna vármegye",
+      "settlement": "Zomba-Szentgál-szőlőhegy",
+      "castle_or_manor": "Szent Gaál-kastély"
+    },
+    {
+      "county": "Tolna vármegye",
+      "settlement": "Zomba-Paradicsompuszta",
+      "castle_or_manor": "Dőry-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Acsád",
+      "castle_or_manor": "Szegedy-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Balogunyom",
+      "castle_or_manor": "Borsics-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Balogunyom",
+      "castle_or_manor": "Sényi-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Balogunyom",
+      "castle_or_manor": "Gotthard-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Bozsok",
+      "castle_or_manor": "Sibrik-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Bozsok",
+      "castle_or_manor": "Batthyány-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Bögöte",
+      "castle_or_manor": "Horváth-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Bük",
+      "castle_or_manor": "Szapáry-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Csákánydoroszló",
+      "castle_or_manor": "Batthyány-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Csehimindszent",
+      "castle_or_manor": "Mesterházy-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Csempeszkopács",
+      "castle_or_manor": "Balogh-kiskastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Csepreg",
+      "castle_or_manor": "Rottermann-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Csepreg",
+      "castle_or_manor": "Schöller-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Egyházashetye",
+      "castle_or_manor": "Gotthárd-Felsőbüki Nagy-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Gasztony",
+      "castle_or_manor": "Pázmándy-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Gencsapáti",
+      "castle_or_manor": "Széchenyi-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Gór",
+      "castle_or_manor": "Guary-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Hegyfalu",
+      "castle_or_manor": "Széchenyi-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Ikervár",
+      "castle_or_manor": "Batthyány-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Ivánc",
+      "castle_or_manor": "Sigray-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Jánosháza",
+      "castle_or_manor": "Erdődy-Choron-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Káld",
+      "castle_or_manor": "Maróthy-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Káld",
+      "castle_or_manor": "Káldy-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Kemenespálfa",
+      "castle_or_manor": "Révay-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Kemenesmihályfa",
+      "castle_or_manor": "Vidos-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Kemenesmihályfa",
+      "castle_or_manor": "Vidos-kúria"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Kemenesmihályfa",
+      "castle_or_manor": "Minnich-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Kemenessömjén",
+      "castle_or_manor": "Radó-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Kemenessömjén",
+      "castle_or_manor": "Berzsenyi-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Körmend",
+      "castle_or_manor": "Batthyány-Strattmann-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Kőszegpaty",
+      "castle_or_manor": "Patthy-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Magyarszecsőd",
+      "castle_or_manor": "Batthyány-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Meggyeskovácsi",
+      "castle_or_manor": "Bejczy-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Meggyeskovácsi",
+      "castle_or_manor": "Batthyány-Arz-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Mesterháza",
+      "castle_or_manor": "Jekelfalussy-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Mesteri",
+      "castle_or_manor": "Felsőmesteri-Batthyány-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Mikosszéplak",
+      "castle_or_manor": "Mikosd-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Mikosdpuszta",
+      "castle_or_manor": "Mikos-Zierer-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Nemeskolta",
+      "castle_or_manor": "Vidos-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Ostffyasszonyfa",
+      "castle_or_manor": "Vörös-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Ostffyasszonyfa",
+      "castle_or_manor": "Ostffy-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Peresznye",
+      "castle_or_manor": "Széchenyi-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Rábahídvég",
+      "castle_or_manor": "Seebach-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Rábahídvég",
+      "castle_or_manor": "Bertha-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Rábapaty",
+      "castle_or_manor": "Felsőbüki Nagy-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Rátót",
+      "castle_or_manor": "Széll-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Répcelak",
+      "castle_or_manor": "Radó-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Répceszentgyörgy",
+      "castle_or_manor": "Szentgyörgyi-Horváth-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Rum",
+      "castle_or_manor": "Széchenyi-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Rum",
+      "castle_or_manor": "Bezerédy-kiskastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Sárvár",
+      "castle_or_manor": "Nádasdy-várkastély , Hatvany-Deutsch-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Simaság",
+      "castle_or_manor": "Festetics-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Sitke",
+      "castle_or_manor": "Felsőbüki Nagy-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Sorkifalud",
+      "castle_or_manor": "Nádasdy-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Sorokpolány",
+      "castle_or_manor": "Szapáry-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Szeleste",
+      "castle_or_manor": "Szentgyörgyi-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Szeleste",
+      "castle_or_manor": "Festetics-Szentgyörgyi-Horváth-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Szombathely",
+      "castle_or_manor": "Bogáti-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Szombathely",
+      "castle_or_manor": "Erdődy-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Szombathely",
+      "castle_or_manor": "Ernuszt-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Szombathely",
+      "castle_or_manor": "Gothard-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Szombathely",
+      "castle_or_manor": "Reissig-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Szombathely",
+      "castle_or_manor": "Saághy-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Szombathely",
+      "castle_or_manor": "Szegedy-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Tanakajd",
+      "castle_or_manor": "Ambrózy-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Táplánszentkereszt",
+      "castle_or_manor": "Széchenyi-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Táplánszentkereszt",
+      "castle_or_manor": "Erdődy-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Tömörd",
+      "castle_or_manor": "Chernel-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Uraiújfalu",
+      "castle_or_manor": "Bezerédy-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Vasegerszeg",
+      "castle_or_manor": "Markusovszky-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Vassurány",
+      "castle_or_manor": "Schilson-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Vasszécseny",
+      "castle_or_manor": "Új-Ebergényi-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Vasszécseny",
+      "castle_or_manor": "Ó-Ebergényi-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Vasszilvágy",
+      "castle_or_manor": "Bezerédy-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Vép",
+      "castle_or_manor": "Erdődy-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Vönöck",
+      "castle_or_manor": "Karácsony-kastély"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Zsédeny",
+      "castle_or_manor": "Maróthy kastély-kúria"
+    },
+    {
+      "county": "Vas vármegye",
+      "settlement": "Zsennye",
+      "castle_or_manor": "Bezerédy-kastély"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "settlement": "Bakonyoszlop",
+      "castle_or_manor": "Esterházy-kastély"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "settlement": "Balatonakali",
+      "castle_or_manor": "Pántlika kastély"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "settlement": "Balatonederics",
+      "castle_or_manor": "Fekete-kastély"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "settlement": "Balatonfüred",
+      "castle_or_manor": "Esterházy-kastély"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "settlement": "Balatonszepezd",
+      "castle_or_manor": "Sir-David-kastély"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "settlement": "Csabrendek",
+      "castle_or_manor": "Fekete-kastély"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "settlement": "Csabrendek",
+      "castle_or_manor": "Bogyay-kúria"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "settlement": "Csabrendek",
+      "castle_or_manor": "Osztenhuber-kúria"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "settlement": "Csetény",
+      "castle_or_manor": "Holitscher-kastély"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "settlement": "Csopak",
+      "castle_or_manor": "Ranolder-kastély"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "settlement": "Dabronc",
+      "castle_or_manor": "Szegedy-kastély"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "settlement": "Dáka",
+      "castle_or_manor": "Festetics–Batthyány-kastély"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "settlement": "Devecser",
+      "castle_or_manor": "Esterházy-kastély"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "settlement": "Doba",
+      "castle_or_manor": "Erdődy-kastély"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "settlement": "Gógánfa",
+      "castle_or_manor": "Gyömörey-kastély"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "settlement": "Külsővat",
+      "castle_or_manor": "Schmidt-kastély"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "settlement": "Lesencetomaj",
+      "castle_or_manor": "Nedeczky-kastély"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "settlement": "Lovászpatona",
+      "castle_or_manor": "Somogyi-kastély"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "settlement": "Magyargencs",
+      "castle_or_manor": "Széll-kastély"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "settlement": "Nagyvázsony",
+      "castle_or_manor": "Zichy-kastély"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "settlement": "Nemesgulács",
+      "castle_or_manor": "Nemesgulácsi kastély"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "settlement": "Paloznak",
+      "castle_or_manor": "Pongrácz-kastély"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "settlement": "Pápa",
+      "castle_or_manor": "Esterházy-kastély"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "settlement": "Pápakovácsi",
+      "castle_or_manor": "Somogyi-kastély"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "settlement": "Somlószőlős",
+      "castle_or_manor": "Zichy-kastély"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "settlement": "Sümeg",
+      "castle_or_manor": "Tarányi-kastély"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "settlement": "Szentkirályszabadja",
+      "castle_or_manor": "Talián-Horváth-kastély"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "settlement": "Szigliget",
+      "castle_or_manor": "Esterházy-kastély (Szigliget)"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "settlement": "Szőc",
+      "castle_or_manor": "Hertelendy-kastélyrom"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "settlement": "Ukk",
+      "castle_or_manor": "Gyömörey-kastély"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "settlement": "Úrkút",
+      "castle_or_manor": "Zichy-Schaller-kúria"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "settlement": "Várpalota",
+      "castle_or_manor": "Zichy-kastély"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "settlement": "Zalahaláp",
+      "castle_or_manor": "Prónay-kastély"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "settlement": "Zirc",
+      "castle_or_manor": "Cisztercita kastély"
+    },
+    {
+      "county": "Zala vármegye",
+      "settlement": "Balatongyörök",
+      "castle_or_manor": "Volt belügyi üdülő"
+    },
+    {
+      "county": "Zala vármegye",
+      "settlement": "Bókaháza",
+      "castle_or_manor": "Botka-kastély"
+    },
+    {
+      "county": "Zala vármegye",
+      "settlement": "Egervár",
+      "castle_or_manor": "Várkastély"
+    },
+    {
+      "county": "Zala vármegye",
+      "settlement": "Kehidakustány",
+      "castle_or_manor": "Deák-kúria"
+    },
+    {
+      "county": "Zala vármegye",
+      "settlement": "Keszthely",
+      "castle_or_manor": "Festetics-kastély"
+    },
+    {
+      "county": "Zala vármegye",
+      "settlement": "Keszthely-Fenékpuszta",
+      "castle_or_manor": "Festetics-kiskastély"
+    },
+    {
+      "county": "Zala vármegye",
+      "settlement": "Kisgörbő",
+      "castle_or_manor": "Bezerédy-kastély"
+    },
+    {
+      "county": "Zala vármegye",
+      "settlement": "Letenye",
+      "castle_or_manor": "Andrássy-kastély"
+    },
+    {
+      "county": "Zala vármegye",
+      "settlement": "Letenye",
+      "castle_or_manor": "Szapáry-kastély"
+    },
+    {
+      "county": "Zala vármegye",
+      "settlement": "Misefa",
+      "castle_or_manor": "Fábiánics-kastély"
+    },
+    {
+      "county": "Zala vármegye",
+      "settlement": "Resznek",
+      "castle_or_manor": "Tauber-kastély"
+    },
+    {
+      "county": "Zala vármegye",
+      "settlement": "Söjtör",
+      "castle_or_manor": "Festetics-kastély"
+    },
+    {
+      "county": "Zala vármegye",
+      "settlement": "Söjtör",
+      "castle_or_manor": "Deák-kastély"
+    },
+    {
+      "county": "Zala vármegye",
+      "settlement": "Szécsisziget",
+      "castle_or_manor": "Andrássy-kastély"
+    },
+    {
+      "county": "Zala vármegye",
+      "settlement": "Zalaapáti",
+      "castle_or_manor": "Szentkirályi-kúria"
+    },
+    {
+      "county": "Zala vármegye",
+      "settlement": "Zalacsány",
+      "castle_or_manor": "Batthyány-kastély"
+    },
+    {
+      "county": "Zala vármegye",
+      "settlement": "Zalacsány",
+      "castle_or_manor": "Batthyány-kúria"
+    },
+    {
+      "county": "Zala vármegye",
+      "settlement": "Zalaegerszeg",
+      "castle_or_manor": "Hűvös-Erdődy-kastély"
+    },
+    {
+      "county": "Zala vármegye",
+      "settlement": "Zalaegerszeg - Andráshida",
+      "castle_or_manor": "Viosz-kastély"
+    },
+    {
+      "county": "Zala vármegye",
+      "settlement": "Zalaszentgrót",
+      "castle_or_manor": "Batthyány-kastély"
+    },
+    {
+      "county": "Zala vármegye",
+      "settlement": "Zalaszentgrót",
+      "castle_or_manor": "Zalaszentgróti kiskastély"
+    }
+  ],
+  "meta": {
+    "title": "Magyarországi kastélyok és kúriák listája vármegyénként - Free Download",
+    "description": "Magyarország kastélyainak és kúriáinak listája vármegyénként, a település és az épület nevének megadásával. Contains 770 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Magyarországi kastélyok és kúriák listája vármegyénként | ListBase",
+    "seo_description": "Download Magyarországi kastélyok és kúriák listája vármegyénként — 770 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 770 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Magyarországi_kastélyok_listája"
+    ]
+  }
+}

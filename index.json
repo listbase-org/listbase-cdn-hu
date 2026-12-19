@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-19T02:25:52.589Z",
-  "total_datasets": 624,
-  "total_records": 284782,
+  "generated": "2026-12-19T02:26:04.033Z",
+  "total_datasets": 625,
+  "total_records": 285552,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "transport",
@@ -17792,6 +17792,30 @@
         "xlsx": {
           "name": "hu-unnepnapok-tobbnyelvu_HU.xlsx",
           "size": 17162
+        }
+      }
+    },
+    {
+      "id": "hu-kastelyok-es-kuriak-varmegyenkent",
+      "name": "Magyarországi kastélyok és kúriák listája vármegyénként",
+      "category": "tourism",
+      "record_count": 770,
+      "columns": [
+        "county",
+        "settlement",
+        "castle_or_manor"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Magyarországi_kastélyok_listája",
+      "updated": "2026-12",
+      "size": 107387,
+      "files": {
+        "csv": {
+          "name": "hu-kastelyok-es-kuriak-varmegyenkent_HU.csv",
+          "size": 47207
+        },
+        "xlsx": {
+          "name": "hu-kastelyok-es-kuriak-varmegyenkent_HU.xlsx",
+          "size": 27132
         }
       }
     },
