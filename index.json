@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-19T02:26:04.033Z",
-  "total_datasets": 625,
-  "total_records": 285552,
+  "generated": "2026-12-19T02:26:14.720Z",
+  "total_datasets": 626,
+  "total_records": 285569,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "sports",
@@ -16845,6 +16845,38 @@
         "xlsx": {
           "name": "hu-nemzetisegek-nepszamlalas_HU.xlsx",
           "size": 7217
+        }
+      }
+    },
+    {
+      "id": "hu-nemzetisegek-vallasi-megoszlasa",
+      "name": "Magyarországi nemzetiségek vallási megoszlása",
+      "category": "society",
+      "record_count": 17,
+      "columns": [
+        "nationality",
+        "catholic",
+        "reformed",
+        "orthodox",
+        "other_christian",
+        "muslim",
+        "buddhist",
+        "jewish",
+        "no_denomination",
+        "atheist",
+        "no_answer"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Magyarország_nemzetiségei",
+      "updated": "2026-12",
+      "size": 7389,
+      "files": {
+        "csv": {
+          "name": "hu-nemzetisegek-vallasi-megoszlasa_HU.csv",
+          "size": 1126
+        },
+        "xlsx": {
+          "name": "hu-nemzetisegek-vallasi-megoszlasa_HU.xlsx",
+          "size": 7831
         }
       }
     },

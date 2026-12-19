@@ -1,0 +1,302 @@
+{
+  "id": "hu-nemzetisegek-vallasi-megoszlasa",
+  "name": "Magyarországi nemzetiségek vallási megoszlása",
+  "title": "Magyarországi nemzetiségek vallási megoszlása",
+  "description": "A magyarországi nemzetiségek vallási megoszlása felekezetek szerint (katolikus, református, ortodox, egyéb keresztény, muszlim, buddhista, zsidó, felekezeten kívüli).",
+  "category": "society",
+  "source": "https://hu.wikipedia.org/wiki/Magyarország_nemzetiségei",
+  "source_url": "https://hu.wikipedia.org/wiki/Magyarország_nemzetiségei",
+  "updated": "2026-12",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "nationality",
+      "label": "Nationality",
+      "type": "string"
+    },
+    {
+      "key": "catholic",
+      "label": "Catholic",
+      "type": "string"
+    },
+    {
+      "key": "reformed",
+      "label": "Reformed",
+      "type": "string"
+    },
+    {
+      "key": "orthodox",
+      "label": "Orthodox",
+      "type": "string"
+    },
+    {
+      "key": "other_christian",
+      "label": "Other Christian",
+      "type": "string"
+    },
+    {
+      "key": "muslim",
+      "label": "Muslim",
+      "type": "string"
+    },
+    {
+      "key": "buddhist",
+      "label": "Buddhist",
+      "type": "string"
+    },
+    {
+      "key": "jewish",
+      "label": "Jewish",
+      "type": "string"
+    },
+    {
+      "key": "no_denomination",
+      "label": "No Denomination",
+      "type": "string"
+    },
+    {
+      "key": "atheist",
+      "label": "Atheist",
+      "type": "string"
+    },
+    {
+      "key": "no_answer",
+      "label": "No Answer",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nationality": "bolgár",
+      "catholic": "26%",
+      "reformed": "7%",
+      "orthodox": "16%",
+      "other_christian": "3%",
+      "muslim": "",
+      "buddhist": "",
+      "jewish": "",
+      "no_denomination": "21%",
+      "atheist": "4%",
+      "no_answer": "21%"
+    },
+    {
+      "nationality": "cigány",
+      "catholic": "45%",
+      "reformed": "6%",
+      "orthodox": "",
+      "other_christian": "8%",
+      "muslim": "",
+      "buddhist": "",
+      "jewish": "",
+      "no_denomination": "23%",
+      "atheist": "1%",
+      "no_answer": "16%"
+    },
+    {
+      "nationality": "görög",
+      "catholic": "17%",
+      "reformed": "2%",
+      "orthodox": "19%",
+      "other_christian": "2%",
+      "muslim": "",
+      "buddhist": "",
+      "jewish": "",
+      "no_denomination": "24%",
+      "atheist": "7%",
+      "no_answer": "25%"
+    },
+    {
+      "nationality": "horvát",
+      "catholic": "59%",
+      "reformed": "4%",
+      "orthodox": "1%",
+      "other_christian": "2%",
+      "muslim": "",
+      "buddhist": "",
+      "jewish": "",
+      "no_denomination": "12%",
+      "atheist": "5%",
+      "no_answer": "15%"
+    },
+    {
+      "nationality": "lengyel",
+      "catholic": "56%",
+      "reformed": "4%",
+      "orthodox": "",
+      "other_christian": "3%",
+      "muslim": "",
+      "buddhist": "",
+      "jewish": "",
+      "no_denomination": "13%",
+      "atheist": "4%",
+      "no_answer": "17%"
+    },
+    {
+      "nationality": "német",
+      "catholic": "56%",
+      "reformed": "6%",
+      "orthodox": "",
+      "other_christian": "7%",
+      "muslim": "",
+      "buddhist": "",
+      "jewish": "",
+      "no_denomination": "13%",
+      "atheist": "3%",
+      "no_answer": "15%"
+    },
+    {
+      "nationality": "örmény",
+      "catholic": "43%",
+      "reformed": "9%",
+      "orthodox": "1%",
+      "other_christian": "9%",
+      "muslim": "",
+      "buddhist": "1%",
+      "jewish": "",
+      "no_denomination": "13%",
+      "atheist": "4%",
+      "no_answer": "16%"
+    },
+    {
+      "nationality": "románok",
+      "catholic": "34%",
+      "reformed": "29%",
+      "orthodox": "6%",
+      "other_christian": "7%",
+      "muslim": "",
+      "buddhist": "",
+      "jewish": "",
+      "no_denomination": "9%",
+      "atheist": "1%",
+      "no_answer": "14%"
+    },
+    {
+      "nationality": "ruszinok",
+      "catholic": "50%",
+      "reformed": "5%",
+      "orthodox": "2%",
+      "other_christian": "4%",
+      "muslim": "",
+      "buddhist": "",
+      "jewish": "2%",
+      "no_denomination": "13%",
+      "atheist": "4%",
+      "no_answer": "18%"
+    },
+    {
+      "nationality": "szerbek",
+      "catholic": "28%",
+      "reformed": "5%",
+      "orthodox": "29%",
+      "other_christian": "2%",
+      "muslim": "",
+      "buddhist": "",
+      "jewish": "",
+      "no_denomination": "13%",
+      "atheist": "4%",
+      "no_answer": "16%"
+    },
+    {
+      "nationality": "szlovákok",
+      "catholic": "53%",
+      "reformed": "4%",
+      "orthodox": "",
+      "other_christian": "21%",
+      "muslim": "",
+      "buddhist": "",
+      "jewish": "",
+      "no_denomination": "9%",
+      "atheist": "3%",
+      "no_answer": "11%"
+    },
+    {
+      "nationality": "szlovének",
+      "catholic": "42%",
+      "reformed": "4%",
+      "orthodox": "1%",
+      "other_christian": "7%",
+      "muslim": "",
+      "buddhist": "2%",
+      "jewish": "",
+      "no_denomination": "13%",
+      "atheist": "7%",
+      "no_answer": "18%"
+    },
+    {
+      "nationality": "ukránok",
+      "catholic": "29%",
+      "reformed": "11%",
+      "orthodox": "8%",
+      "other_christian": "2%",
+      "muslim": "",
+      "buddhist": "",
+      "jewish": "",
+      "no_denomination": "12%",
+      "atheist": "2%",
+      "no_answer": "16%"
+    },
+    {
+      "nationality": "arabok",
+      "catholic": "7%",
+      "reformed": "1%",
+      "orthodox": "2%",
+      "other_christian": "3%",
+      "muslim": "44%",
+      "buddhist": "",
+      "jewish": "1%",
+      "no_denomination": "14%",
+      "atheist": "3%",
+      "no_answer": "24%"
+    },
+    {
+      "nationality": "kínaiak",
+      "catholic": "3%",
+      "reformed": "2%",
+      "orthodox": "",
+      "other_christian": "2%",
+      "muslim": "",
+      "buddhist": "6%",
+      "jewish": "",
+      "no_denomination": "36%",
+      "atheist": "5%",
+      "no_answer": "44%"
+    },
+    {
+      "nationality": "oroszok",
+      "catholic": "16%",
+      "reformed": "4%",
+      "orthodox": "16%",
+      "other_christian": "3%",
+      "muslim": "",
+      "buddhist": "",
+      "jewish": "1%",
+      "no_denomination": "25%",
+      "atheist": "8%",
+      "no_answer": "23%"
+    },
+    {
+      "nationality": "vietnámiak",
+      "catholic": "3%",
+      "reformed": "1%",
+      "orthodox": "",
+      "other_christian": "2%",
+      "muslim": "",
+      "buddhist": "12%",
+      "jewish": "",
+      "no_denomination": "43%",
+      "atheist": "3%",
+      "no_answer": "35%"
+    }
+  ],
+  "meta": {
+    "title": "Magyarországi nemzetiségek vallási megoszlása - Free Download",
+    "description": "A magyarországi nemzetiségek vallási megoszlása felekezetek szerint (katolikus, református, ortodox, egyéb keresztény, muszlim, buddhista, zsidó, felekezeten kívüli). Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Magyarországi nemzetiségek vallási megoszlása | ListBase",
+    "seo_description": "Download Magyarországi nemzetiségek vallási megoszlása — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 11 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Magyarország_nemzetiségei"
+    ]
+  }
+}
