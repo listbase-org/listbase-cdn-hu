@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-18T02:16:08.356Z",
-  "total_datasets": 623,
-  "total_records": 284148,
+  "generated": "2026-12-19T02:25:52.589Z",
+  "total_datasets": 624,
+  "total_records": 284782,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "education",
@@ -767,6 +767,34 @@
         "xlsx": {
           "name": "hu-gdp-varmegyenkent-2019-2024_HU.xlsx",
           "size": 10542
+        }
+      }
+    },
+    {
+      "id": "hu-gyarak-teruleti-bontasban",
+      "name": "Magyarországi gyárak listája területi bontásban",
+      "category": "economy",
+      "record_count": 634,
+      "columns": [
+        "county",
+        "section",
+        "name",
+        "settlement",
+        "founded",
+        "closed",
+        "note"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Magyarországi_gyárak_listája_területi_bontásban",
+      "updated": "2026-12",
+      "size": 154228,
+      "files": {
+        "csv": {
+          "name": "hu-gyarak-teruleti-bontasban_HU.csv",
+          "size": 67925
+        },
+        "xlsx": {
+          "name": "hu-gyarak-teruleti-bontasban_HU.xlsx",
+          "size": 34543
         }
       }
     },

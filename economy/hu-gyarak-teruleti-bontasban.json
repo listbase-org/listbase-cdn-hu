@@ -1,0 +1,5767 @@
+{
+  "id": "hu-gyarak-teruleti-bontasban",
+  "name": "Magyarországi gyárak listája területi bontásban",
+  "title": "Magyarországi gyárak listája területi bontásban",
+  "description": "Magyarországi gyárak és ipari üzemek listája vármegyénként és településenként, ahol elérhető, az alapítás és megszűnés évével.",
+  "category": "economy",
+  "source": "https://hu.wikipedia.org/wiki/Magyarországi_gyárak_listája_területi_bontásban",
+  "source_url": "https://hu.wikipedia.org/wiki/Magyarországi_gyárak_listája_területi_bontásban",
+  "updated": "2026-12",
+  "record_count": 634,
+  "columns": [
+    {
+      "key": "county",
+      "label": "County",
+      "type": "string"
+    },
+    {
+      "key": "section",
+      "label": "Section",
+      "type": "string"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "settlement",
+      "label": "Settlement",
+      "type": "string"
+    },
+    {
+      "key": "founded",
+      "label": "Founded",
+      "type": "string"
+    },
+    {
+      "key": "closed",
+      "label": "Closed",
+      "type": "string"
+    },
+    {
+      "key": "note",
+      "label": "Note",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "county": "Baranya vármegye",
+      "section": "Pécs",
+      "name": "Baranya Megyei Baromfifeldolgozó Vállalat",
+      "settlement": "Pécs, Hunyadi János u. 19, 7625",
+      "founded": "1970-es évek",
+      "closed": "2016 előtt",
+      "note": ""
+    },
+    {
+      "county": "Baranya vármegye",
+      "section": "Pécs",
+      "name": "Sopiana Gépgyár és Vasöntöde Rt.",
+      "settlement": "Pécs, Bajcsy-Zsilinszky u. 7622",
+      "founded": "1925",
+      "closed": "2004 előtt",
+      "note": "Árkád üzletház nyílt a helyén."
+    },
+    {
+      "county": "Baranya vármegye",
+      "section": "Pécs",
+      "name": "Hüttner Keresztély Pécsi Papírgyára",
+      "settlement": "Pécs",
+      "founded": "1839",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Baranya vármegye",
+      "section": "Pécs",
+      "name": "Pécsi Tejüzem (Baranya Megyei Tejipari Vállalat)",
+      "settlement": "Pécs, Rákóczi út",
+      "founded": "1886",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Baranya vármegye",
+      "section": "Pécs",
+      "name": "új Pécsi Tejüzem (Baranyatej Rt.)",
+      "settlement": "Pécs, Tűzér utca",
+      "founded": "1965",
+      "closed": "2000-es évek",
+      "note": ""
+    },
+    {
+      "county": "Baranya vármegye",
+      "section": "Pécs",
+      "name": "Neumann Sándor Tejgazdasági Vállalata",
+      "settlement": "Pécs, Fehérváry u. 9.",
+      "founded": "1917",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Baranya vármegye",
+      "section": "Pécs",
+      "name": "Leher Testvérek pogácsasajt (kvargel) gyára",
+      "settlement": "Pécs, Árpádi út 3.",
+      "founded": "1920-as évek",
+      "closed": "1940-es évek",
+      "note": ""
+    },
+    {
+      "county": "Baranya vármegye",
+      "section": "Pécs",
+      "name": "Pécsi Orgonaépítő Manufaktúra Kft.",
+      "settlement": "Pécs, Iparsziget u. 3, 7630",
+      "founded": "1992",
+      "closed": "működik",
+      "note": ""
+    },
+    {
+      "county": "Baranya vármegye",
+      "section": "Pécs",
+      "name": "Pécsi Kesztyűgyár",
+      "settlement": "Pécs, Vince utca",
+      "founded": "1861",
+      "closed": "1999",
+      "note": "1950-ig Hamerli J. Kesztyűgyár, 1982-től Hunor Pécsi Kesztyű"
+    },
+    {
+      "county": "Baranya vármegye",
+      "section": "Pécs",
+      "name": "Pécsi Bőrgyár",
+      "settlement": "Pécs, Siklósi út 22. 7622",
+      "founded": "1762",
+      "closed": "2009",
+      "note": "1948-ig Első Pécsi Bőrgyár."
+    },
+    {
+      "county": "Baranya vármegye",
+      "section": "Pécs",
+      "name": "Pécsi Gázgyár",
+      "settlement": "Pécs, Mohácsi út",
+      "founded": "1870",
+      "closed": "1985",
+      "note": ""
+    },
+    {
+      "county": "Baranya vármegye",
+      "section": "Pécs",
+      "name": "Pécsi Dohánygyár",
+      "settlement": "Pécs, Dohány u. 2, 7622",
+      "founded": "1912",
+      "closed": "működik",
+      "note": ""
+    },
+    {
+      "county": "Baranya vármegye",
+      "section": "Pécs",
+      "name": "Pécsi Sörfőzde",
+      "settlement": "Pécs, Alkotmány utca 94. 7624",
+      "founded": "1848",
+      "closed": "működik",
+      "note": ""
+    },
+    {
+      "county": "Baranya vármegye",
+      "section": "Pécs",
+      "name": "SEMLER Kft.",
+      "settlement": "Pécs, Siklósi út 22., 7622",
+      "founded": "1990-es évek",
+      "closed": "működik",
+      "note": "Cipőgyár. 2021-ben a Pécsi Bőrgyár területére költözött."
+    },
+    {
+      "county": "Baranya vármegye",
+      "section": "Pécs",
+      "name": "Zsolnay porcelángyár",
+      "settlement": "Pécs, Zsolnay Vilmos utca 37., 7630",
+      "founded": "1853",
+      "closed": "működik",
+      "note": "1999-tól 3 részvállalat keretében működik."
+    },
+    {
+      "county": "Baranya vármegye",
+      "section": "Egyéb települések",
+      "name": "Agrokémia Sellye Zrt.",
+      "settlement": "7960 Sellye, Sósvertikei út",
+      "founded": "1964",
+      "closed": "működik",
+      "note": ""
+    },
+    {
+      "county": "Baranya vármegye",
+      "section": "Egyéb települések",
+      "name": "Le Bélier Mohács Formaöntöde és Fémárugyártó Kft.",
+      "settlement": "7700 Mohács, Középmező u.",
+      "founded": "2011",
+      "closed": "működik",
+      "note": ""
+    },
+    {
+      "county": "Baranya vármegye",
+      "section": "Egyéb települések",
+      "name": "MCS Vágóhíd Zrt.",
+      "settlement": "7700 Mohács, Pick Márk út 1.",
+      "founded": "2013",
+      "closed": "működik",
+      "note": ""
+    },
+    {
+      "county": "Baranya vármegye",
+      "section": "Egyéb települések",
+      "name": "Mohácsi Selyemszövőgyár",
+      "settlement": "Mohács",
+      "founded": "1905",
+      "closed": "megszűnt",
+      "note": ""
+    },
+    {
+      "county": "Baranya vármegye",
+      "section": "Egyéb települések",
+      "name": "Mohácsi Farostlemezgyár (KRONOSPAN-MOFA Hungary Farostlemezgyártó Kft. / MOFA)",
+      "settlement": "7700 Mohács, Budapesti országút 72.",
+      "founded": "1954",
+      "closed": "működik",
+      "note": ""
+    },
+    {
+      "county": "Baranya vármegye",
+      "section": "Egyéb települések",
+      "name": "Alsómocsoládi Téglagyár",
+      "settlement": "Alsómocsolád",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Baranya vármegye",
+      "section": "Egyéb települések",
+      "name": "Bóly Csillagszóró Üzeme",
+      "settlement": "7754 Bóly, Ybl Miklós u.",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Baranya vármegye",
+      "section": "Egyéb települések",
+      "name": "Mázai Téglagyár",
+      "settlement": "7351 Máza, Téglagyár út 5.",
+      "founded": "1900 k.",
+      "closed": "működik",
+      "note": ""
+    },
+    {
+      "county": "Baranya vármegye",
+      "section": "Egyéb települések",
+      "name": "Hidasi Téglagyár",
+      "settlement": "Hidas",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Baranya vármegye",
+      "section": "Egyéb települések",
+      "name": "Beremendi Cementgyár",
+      "settlement": "7827 Beremend, hrsz. 064/2",
+      "founded": "1910",
+      "closed": "működik",
+      "note": ""
+    },
+    {
+      "county": "Baranya vármegye",
+      "section": "Egyéb települések",
+      "name": "Szigetvári Konzervgyár",
+      "settlement": "Szigetvár",
+      "founded": "1937",
+      "closed": "2023",
+      "note": ""
+    },
+    {
+      "county": "Baranya vármegye",
+      "section": "Egyéb települések",
+      "name": "Szentlőrinci Cipőüzem (Szigetvári Cipőgyár szentlőrinci telephelye)",
+      "settlement": "Szentlőrinc",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Baranya vármegye",
+      "section": "Egyéb települések",
+      "name": "Cserkúti Mezőgazdasági és Élelmiszeripari Gépgyártó és Szolgáltató Vállalat (Cserkúti MEZŐGÉP)",
+      "settlement": "Cserkút",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Kecskemét",
+      "name": "Alumíniumszerkezetek Gyára (Metalconstruct Alumíniumszerkezetek Gyára Zrt.)",
+      "settlement": "6000 Kecskemét, Fűzfás köz 3.",
+      "founded": "1951",
+      "closed": "működik",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Kecskemét",
+      "name": "Szerszám- és Gépelemgyár",
+      "settlement": "Kecskemét, Szegedi út",
+      "founded": "1962",
+      "closed": "működik",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Kecskemét",
+      "name": "Reszelőgyár (Kecskeméti Kéziszerszámgyár, Kaiser Reszelő Gyártó- és Forgalmazó Kft.)",
+      "settlement": "6000 Kecskemét, Kiskőrösi út 18.",
+      "founded": "működik",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Kecskemét",
+      "name": "Magnetofongyár (Budapesti Rádiótechnikai Gyár Kecskeméti Gyáregysége)",
+      "settlement": "6000 Kecskemét, Szolnoki út. 16.",
+      "founded": "1961",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Kecskemét",
+      "name": "Fémmunkás Vállalat Kecskeméti Gyára (KÉSZ Ipari Park)",
+      "settlement": "6000 Kecskemét, Izsáki út 6.",
+      "founded": "1962",
+      "closed": "működik",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Kecskemét",
+      "name": "Épületasztalos- és Faipari Vállalat",
+      "settlement": "Kecskemét",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Kecskemét",
+      "name": "Szék- és Kárpitosipari Vállalat",
+      "settlement": "Kecskemét",
+      "founded": "1960",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Kecskemét",
+      "name": "Petőfi Nyomda",
+      "settlement": "6000 Kecskemét, Külső-Szegedi út 6.",
+      "founded": "1841",
+      "closed": "működik",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Kecskemét",
+      "name": "Kecskeméti Baromfifeldolgozó Vállalat",
+      "settlement": "Kecskemét",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Kecskemét",
+      "name": "Kecskeméti Csokoládégyár",
+      "settlement": "Kecskemét",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Kecskemét",
+      "name": "Alföldi Cipőgyár",
+      "settlement": "Kecskemét",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Kecskemét",
+      "name": "Fornetti",
+      "settlement": "6000 Kecskemét, Városföld 92.",
+      "founded": "1997",
+      "closed": "működik",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Kecskemét",
+      "name": "Irodagépipari és Finommechanikai Vállalat Sokszorosítógép Gyára",
+      "settlement": "6000 Kecskemét, Matkói út 2.",
+      "founded": "1969",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Kecskemét",
+      "name": "Habselyem Kötöttárugyár III. sz. gyára",
+      "settlement": "6000 Kecskemét, Ótemető utca 2.",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Kecskemét",
+      "name": "Mercedes-Benz Manufacturing Hungary Kft.",
+      "settlement": "6000 Kecskemét, Mercedes út 1.",
+      "founded": "2008",
+      "closed": "működik",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Kecskemét",
+      "name": "Kecskeméti Házépítő Kombinát",
+      "settlement": "Kecskemét",
+      "founded": "1976",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Kecskemét",
+      "name": "Kecskeméti Mezőgazdasági és Élelmiszeripari Gépgyártó Vállalat (Kecskeméti Mezőgép, AGRIKON KAM Kft.)",
+      "settlement": "Kecskemét",
+      "founded": "1968",
+      "closed": "működik",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Kecskemét",
+      "name": "Kecskeméti Gazdasági Gőzmalom",
+      "settlement": "6000 Kecskemét, Csányi János körút",
+      "founded": "1870",
+      "closed": "2003",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Kecskemét",
+      "name": "Zwack Kecskeméti Pálinka Manufaktúra",
+      "settlement": "6000 Kecskemét, Matkói út 2.",
+      "founded": "",
+      "closed": "működik",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Kecskemét",
+      "name": "Kecskeméti konzervgyár",
+      "settlement": "6000 Kecskemét, Szolnoki út 35.",
+      "founded": "1899",
+      "closed": "működik",
+      "note": "Részben az Univer cégcsoport használja."
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Kecskemét",
+      "name": "Első Kecskeméti Gyufagyár Rt.",
+      "settlement": "Kecskemét",
+      "founded": "1909",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Kecskemét",
+      "name": "Kecskeméti Cipőgyár",
+      "settlement": "Kecskemét",
+      "founded": "1911",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Baja",
+      "name": "Magyar Hűtőipar Bajai Gyára Bajai Hűtőipari Vállalat (SUGO FOOD Kft.)",
+      "settlement": "Baja, Nagy István u. 36, 6500",
+      "founded": "1960-as évek",
+      "closed": "működik",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Baja",
+      "name": "Finomposztó Vállalat",
+      "settlement": "Baja",
+      "founded": "1917",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Baja",
+      "name": "Bajai Gázgyár",
+      "settlement": "Baja, Sugovica mellett",
+      "founded": "1886",
+      "closed": "1980",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Baja",
+      "name": "Bajai Vas és Fémipari Szövetkezet",
+      "settlement": "Baja",
+      "founded": "1951",
+      "closed": "megszűnt",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Baja",
+      "name": "Bajai Épületasztalosipari és Faipari Vállalat",
+      "settlement": "Baja",
+      "founded": "1911",
+      "closed": "2001",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Baja",
+      "name": "Bajai Kenyérgyár Községi Vállalat",
+      "settlement": "Baja",
+      "founded": "1950 (gyár: 1975)",
+      "closed": "",
+      "note": "Bár a vállalatot már 1950-ben létrehozták, a gyár csak 1975-től épült fel."
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Baja",
+      "name": "Bajai Villamossági Gyár (EVIG Bajai részleg)",
+      "settlement": "Baja, Szegedi út",
+      "founded": "1963",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Baja",
+      "name": "Ganz Villamossági Művek Bajai Készülékgyár (GTKB Ganz Transelektro Közlekedési Berendezéseket Gyártó Kft.)",
+      "settlement": "Baja, Kölcsey Ferenc u. 31, 6500",
+      "founded": "1959",
+      "closed": "működik",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Baja",
+      "name": "Kismotor és Gépgyár (KMG)",
+      "settlement": "Baja",
+      "founded": "1959",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Baja",
+      "name": "Bácskai Vágó és Húsfeldolgozó Társulás",
+      "settlement": "Baja",
+      "founded": "1975",
+      "closed": "1990-es évek",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Kiskunhalas",
+      "name": "Kiskunhalasi Baromfifeldolgozó Zrt.",
+      "settlement": "6400 Kiskunhalas, Vasút u. 21.",
+      "founded": "1909",
+      "closed": "működik",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Kiskunhalas",
+      "name": "Kiskunhalasi Téglagyár",
+      "settlement": "6400 Kiskunhalas, Gyöngyvirág u. 9.",
+      "founded": "",
+      "closed": "működik",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Kiskunhalas",
+      "name": "GANZ-MÁVAG Kiskunhalasi Gépgyár",
+      "settlement": "Kiskunhalas, Szénás u. 15., 6400",
+      "founded": "1967",
+      "closed": "működik",
+      "note": "A kompresszorgyártó és a vízgépgyártó részleg ma már külön működik."
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Kiskunhalas",
+      "name": "Kiskunhalasi Papírgyár (Halaspack Dobozgyártó Kft.)",
+      "settlement": "6400 Kiskunhalas, Szegedi út 8.",
+      "founded": "1965",
+      "closed": "működik",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Kiskunhalas",
+      "name": "Halasi Kötöttárugyár",
+      "settlement": "Kiskunhalas",
+      "founded": "1973",
+      "closed": "2009",
+      "note": "A Budapesti Finomkötöttárugyár részlege. Kiskunhalasi Levi's farmergyár néven működik: 1988 / 1991"
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Kiskunhalas",
+      "name": "Kiskunhalasi Likőrüzem",
+      "settlement": "Kiskunhalas",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Egyéb települések",
+      "name": "Bácsbokodi Tejüzem",
+      "settlement": "Bácsbokod",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Egyéb települések",
+      "name": "Agrikon Kerekegyházi Fémipari Leányvállalat (Agrikon Fémipari Rt.)",
+      "settlement": "Kerekegyház",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Egyéb települések",
+      "name": "AGRIKON Konzervipari Gépgyártó Üzletág Kecskemét, Tiszakécskei Gyár",
+      "settlement": "Tiszakécske",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Egyéb települések",
+      "name": "Vegyiműveket Építő és Szerelő Vállalat Tiszakécskei Gyár (VEGYÉPSZER)",
+      "settlement": "Tiszakécske",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Egyéb települések",
+      "name": "Lajosmizsei Vasipari Közös Vállalat",
+      "settlement": "Lajosmizse",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Egyéb települések",
+      "name": "JBG-Hungary Kft.",
+      "settlement": "Lajosmizse",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Egyéb települések",
+      "name": "Bácsalmási Ruhaüzem",
+      "settlement": "Bácsalmás",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Egyéb települések",
+      "name": "Bácsalmási Posztógyár",
+      "settlement": "Bácsalmás",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Egyéb települések",
+      "name": "KÄHNY Gépgyártó Kft.",
+      "settlement": "Bácsalmás",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Egyéb települések",
+      "name": "Jánoshalmi és Bugaci Raklapüzemek (KEFAG Zrt.)",
+      "settlement": "Jánoshalma",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Egyéb települések",
+      "name": "Műszaki Gumigyártó Kft.",
+      "settlement": "Kiskunmajsa",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Egyéb települések",
+      "name": "Dunavecsei Konfekciógyár",
+      "settlement": "Dunavecse",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Egyéb települések",
+      "name": "Villamosszigetelő és Műanyaggyár II. sz. Kiskunfélegyházi Gyára",
+      "settlement": "Kiskunfélegyháza",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Egyéb települések",
+      "name": "Habselyem Kötöttárugyár V. sz. gyára",
+      "settlement": "Kiskunfélegyháza",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Egyéb települések",
+      "name": "Fornetti",
+      "settlement": "Kiskunfélegyháza",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Egyéb települések",
+      "name": "Április 4. Gépipari Művek",
+      "settlement": "Kiskunfélegyháza",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Egyéb települések",
+      "name": "Irodagépipari és Finommechanikai Vállalat",
+      "settlement": "Kiskőrös",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Egyéb települések",
+      "name": "Kunság-Szesz Zrt.",
+      "settlement": "Kiskőrös",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Egyéb települések",
+      "name": "KALOplasztik Műanyag- és Gumiipari Kft.",
+      "settlement": "Kalocsa",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Egyéb települések",
+      "name": "Kalocsai Paprika- és Konzervipari Vállalat",
+      "settlement": "Kalocsa",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Egyéb települések",
+      "name": "Kalocsai Tésztagyár",
+      "settlement": "Kalocsa",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Egyéb települések",
+      "name": "Kalocsai Porcelán Manufaktúra",
+      "settlement": "Kalocsa",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Egyéb települések",
+      "name": "Viterra Növényolajgyártó Kft. Foktői Növényolajgyár",
+      "settlement": "Foktő",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Egyéb települések",
+      "name": "HAJÓSVIN Kft.",
+      "settlement": "Érsekhalma-Hildpuszta",
+      "founded": "",
+      "closed": "",
+      "note": "Borgazdaság."
+    },
+    {
+      "county": "Bács-Kiskun vármegye",
+      "section": "Egyéb települések",
+      "name": "Hosszúhegyi Mezőgazdasági Kombinát Borászati Üzeme",
+      "settlement": "Sükösd",
+      "founded": "",
+      "closed": "",
+      "note": "Borgazdaság."
+    },
+    {
+      "county": "Békés vármegye",
+      "section": "Békéscsaba",
+      "name": "Békéscsabai Tejüzem",
+      "settlement": "Békéscsaba",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Békés vármegye",
+      "section": "Békéscsaba",
+      "name": "Pósteleki konzervgyár",
+      "settlement": "Békéscsaba",
+      "founded": "",
+      "closed": "",
+      "note": "Az egykori Pósteleki konzervgyárat (Savanyító üzemet) (Békéscsaba és Gyula között a 44-es úton, a Pósteleki leágazásnál) egy magánszemély vette meg a 2000-es években és lovasfarmot alakított ki a helyén"
+    },
+    {
+      "county": "Békés vármegye",
+      "section": "Békéscsaba",
+      "name": "Csabai Konzervgyár Rt.",
+      "settlement": "Békéscsaba",
+      "founded": "",
+      "closed": "",
+      "note": "A konzervgyár 1962-2002 között üzemelt, majd csőd, felszámolás, eladták banki tulajdonba, konzorcium tulajdonába került, megvette a Globus, majd eladták és a Bonduelle vette meg."
+    },
+    {
+      "county": "Békés vármegye",
+      "section": "Békéscsaba",
+      "name": "Békéscsabai Hűtőház",
+      "settlement": "Békéscsaba",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Békés vármegye",
+      "section": "Békéscsaba",
+      "name": "Békéscsabai tégla- és cserépgyár (Jamina-Tondach)",
+      "settlement": "Békéscsaba",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Békés vármegye",
+      "section": "Békéscsaba",
+      "name": "Frühwald Beton és Építőanyaggyártó Kft.",
+      "settlement": "Békéscsaba",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Békés vármegye",
+      "section": "Békéscsaba",
+      "name": "Hirschmann Car Communication Kft.",
+      "settlement": "Békéscsaba",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Békés vármegye",
+      "section": "Békéscsaba",
+      "name": "Békéscsabai Tésztagyár",
+      "settlement": "Békéscsaba",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Békés vármegye",
+      "section": "Békéscsaba",
+      "name": "István malom (Első Békéscsabai Gőzmalom)",
+      "settlement": "Békéscsaba",
+      "founded": "",
+      "closed": "",
+      "note": "2005-ben végleg bezárt, utána egy jó darabig lisztlerakó / lisztértékesítő helyként működött, majd 2019 május 19-én 17.00 körül vélhetően, elektromos zárlat miatt kigyulladt és leégett az épület (a külseje többé-kevésbé épségben megmaradt.)"
+    },
+    {
+      "county": "Békés vármegye",
+      "section": "Békéscsaba",
+      "name": "Linamar Hungária",
+      "settlement": "Békéscsaba",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Békés vármegye",
+      "section": "Békéscsaba",
+      "name": "Csabahús Kft.",
+      "settlement": "Békéscsaba",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Békés vármegye",
+      "section": "Békéscsaba",
+      "name": "Békéscsabai Baromfifeldolgozó Kft. (Barnevál)",
+      "settlement": "Békéscsaba",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Békés vármegye",
+      "section": "Békéscsaba",
+      "name": "Mondi Consumer Flexibles",
+      "settlement": "Békéscsaba",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Békés vármegye",
+      "section": "Békéscsaba",
+      "name": "Békéscsabai Szeszgyár",
+      "settlement": "Békéscsaba",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Békés vármegye",
+      "section": "Békéscsaba",
+      "name": "Békéscsabai MEZŐGÉP",
+      "settlement": "Békéscsaba",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Békés vármegye",
+      "section": "Békéscsaba",
+      "name": "Békéscsabai Kötöttárugyár",
+      "settlement": "Békéscsaba",
+      "founded": "",
+      "closed": "",
+      "note": "A 2000-es évek elején megszűnt, majd épületét 2012-ben lebontották, évekig üresen állt az épület helye, majd 2021-22-ben új üzletet építettek a helyére amely 2024. március 21-én Aldiként nyílt meg."
+    },
+    {
+      "county": "Békés vármegye",
+      "section": "Orosháza",
+      "name": "Orosházai Faipari Vállalat",
+      "settlement": "Orosháza",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Békés vármegye",
+      "section": "Orosháza",
+      "name": "Új Élet Mgtsz Öntödéje",
+      "settlement": "Orosháza",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Békés vármegye",
+      "section": "Orosháza",
+      "name": "Alföldi Kőolajipari és Gázipari Gépgyár (AKG)",
+      "settlement": "Orosháza",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Békés vármegye",
+      "section": "Orosháza",
+      "name": "Orosházi Üveggyár",
+      "settlement": "Orosháza",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Békés vármegye",
+      "section": "Egyéb települések",
+      "name": "Baranya Galván Kft.",
+      "settlement": "Békéscsaba",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Békés vármegye",
+      "section": "Egyéb települések",
+      "name": "Békési Gőzmalom",
+      "settlement": "Békés",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Békés vármegye",
+      "section": "Egyéb települések",
+      "name": "Gyopárosi Tejüzem",
+      "settlement": "Gyopáros",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Békés vármegye",
+      "section": "Egyéb települések",
+      "name": "Füzesgyarmati Hengermalom",
+      "settlement": "Füzesgyarmat",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Békés vármegye",
+      "section": "Egyéb települések",
+      "name": "Sarkadi cukorgyár",
+      "settlement": "Sarkad",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Békés vármegye",
+      "section": "Egyéb települések",
+      "name": "Mezőhegyesi cukorgyár",
+      "settlement": "Mezőhegyes",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Békés vármegye",
+      "section": "Egyéb települések",
+      "name": "Szarvasi Vas-Fémipari Zrt.",
+      "settlement": "Szarvas",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Békés vármegye",
+      "section": "Egyéb települések",
+      "name": "Mezőberényi Tejüzem",
+      "settlement": "Mezőberény",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Békés vármegye",
+      "section": "Egyéb települések",
+      "name": "Mezőberényi Téglagyár",
+      "settlement": "Mezőberény",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Békés vármegye",
+      "section": "Egyéb települések",
+      "name": "Gyulai Húskombinát",
+      "settlement": "Gyula",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Békés vármegye",
+      "section": "Egyéb települések",
+      "name": "Gyulai Szeszgyár",
+      "settlement": "Gyula",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Békés vármegye",
+      "section": "Egyéb települések",
+      "name": "Gyulai Tejporgyár",
+      "settlement": "Gyula",
+      "founded": "",
+      "closed": "",
+      "note": "1936-tól működött a régi gyár, 1970-tól az új"
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Miskolc",
+      "name": "Miskolci Húskombinát / Miskolci Vágóhíd",
+      "settlement": "Miskolc",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Miskolc",
+      "name": "Miskolci Gőztéglagyár",
+      "settlement": "Miskolc",
+      "founded": "",
+      "closed": "",
+      "note": "1877-ben jött létre a Vasgyár közelében, három kisebb gyár egyesüléséből. A II. világháború során károsodott, később teljesen megszűnt."
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Miskolc",
+      "name": "Miskolci Üveggyár Rt.",
+      "settlement": "Miskolc",
+      "founded": "",
+      "closed": "",
+      "note": "1925-ben jött létre Diósgyőrben, 1998-ban szűnt meg."
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Miskolc",
+      "name": "Miskolci Házépítő Kombinát",
+      "settlement": "Miskolc",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Miskolc",
+      "name": "Miskolci Műanyaggyár (Star-Plus Műanyagipari Kft.)",
+      "settlement": "Miskolc",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Miskolc",
+      "name": "Miskolci Textilipari Rt.",
+      "settlement": "Miskolc",
+      "founded": "",
+      "closed": "",
+      "note": "1911-ben jött létre a Vasgyár közelében, 1931-ben szűnt meg."
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Miskolc",
+      "name": "Diósgyőri Acélművek",
+      "settlement": "Miskolc",
+      "founded": "",
+      "closed": "",
+      "note": "Az 1770-ben alapított Fazola-féle vasmű utódjaként jött létre 1868-ban Diósgyőr akkori külterületén, a mai Vasgyár városrészben. Kulcsszerepe volt Miskolc 20. századi nehézipari központtá fejlődésében, a város legnagyobb munkaadója volt. 2009-ben szűnt meg."
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Miskolc",
+      "name": "Diósgyőri Papírgyár",
+      "settlement": "Miskolc",
+      "founded": "",
+      "closed": "",
+      "note": "Diósgyőrben működik, az ország egyetlen, biztonsági papírt gyártó gyára."
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Miskolc",
+      "name": "Miskolci konzervgyár",
+      "settlement": "Miskolc",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Miskolc",
+      "name": "December 4. Drótművek",
+      "settlement": "Miskolc",
+      "founded": "",
+      "closed": "",
+      "note": "Deichsel Adolf alapította 1912-ben, 1952-től állami tulajdon. Jelenlegi neve D&D Drótáru Zrt."
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Miskolc",
+      "name": "Miskolci Tejüzem",
+      "settlement": "Miskolc",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Miskolc",
+      "name": "Miskolci Likőrgyár Zrt.",
+      "settlement": "Miskolc",
+      "founded": "",
+      "closed": "",
+      "note": "1917-ben alapították, jelenleg (2024 december) felszámolás alatt áll."
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Miskolc",
+      "name": "Diósgyőri Csokoládégyár",
+      "settlement": "Miskolc",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Miskolc",
+      "name": "Miskolci Gázgyár",
+      "settlement": "Miskolc",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Miskolc",
+      "name": "Miskolci Hűtőház",
+      "settlement": "Miskolc",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Miskolc",
+      "name": "Diósgyőri Gépgyár",
+      "settlement": "Miskolc",
+      "founded": "",
+      "closed": "",
+      "note": "1915-ben vált ki a Diósgyőri Vas- és Acélgyárból, eleinte fegyvergyárként működött, később egyre bővült a profilja. A rendszerváltás után csődbe ment, területén ma ipari park működik."
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Miskolc",
+      "name": "Hercz Jenő gépgyára és vasöntödéje",
+      "settlement": "Miskolc",
+      "founded": "",
+      "closed": "",
+      "note": "1879-ben alapították a Zsolcai kapui ipari övezetben. 1949-ben államosították, a Diósgyőri Gépgyárhoz csatolták, 1963-ban a termelés fizikailag is átkerült oda."
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Miskolc",
+      "name": "Fried-féle Gépgyár és Vasöntöde",
+      "settlement": "Miskolc",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Miskolc",
+      "name": "Szilágyi és Diskant motor- és gépgyár",
+      "settlement": "Miskolc",
+      "founded": "",
+      "closed": "",
+      "note": "1896-ban alapították a Zsolcai kapui ipartelepen, Leszih Miksa 1863-ban alapított cége utódjaként. 1949-ben államosították, 1959-ben a Diósgyőri Gépgyárhoz csatolták."
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Miskolc",
+      "name": "Hejőcsabai cementgyár",
+      "settlement": "Miskolc",
+      "founded": "",
+      "closed": "",
+      "note": "Weiskopf Adolf 1890-ben alapított kőbányájának jogutódja. 1948-ban államosították, jelenleg a Hejőcsabai Cement- és Mészipari Kft. tulajdona."
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Miskolc",
+      "name": "István malom",
+      "settlement": "Miskolc",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Sátoraljaújhely",
+      "name": "Tisza Bútoripari Vállalat gyáregység",
+      "settlement": "Sátoraljaújhely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Sátoraljaújhely",
+      "name": "Sátoraljaújhelyi Gépgyár",
+      "settlement": "Sátoraljaújhely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Sátoraljaújhely",
+      "name": "Sátoraljaújhelyi Dohánygyár",
+      "settlement": "Sátoraljaújhely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Sátoraljaújhely",
+      "name": "Elzett Fémipari Művek sátoraljaújhelyi gyára (Certa Szerszámkészítő és Alkatrészgyártó Kft.)",
+      "settlement": "Sátoraljaújhely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Sátoraljaújhely",
+      "name": "HERUKON Konfekcióipari Rt.",
+      "settlement": "Sátoraljaújhely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Sátoraljaújhely",
+      "name": "B-A-Z Megyei Tejipari Vállalat Sátoraljaújhelyi telephelye",
+      "settlement": "Sátoraljaújhely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Sátoraljaújhely",
+      "name": "Vasipari KTSZ.",
+      "settlement": "Sátoraljaújhely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Sátoraljaújhely",
+      "name": "Tisza Bútoripari Vállalat",
+      "settlement": "Sátoraljaújhely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Sátoraljaújhely",
+      "name": "Tokaj-hegyaljai Állami Gazdasági Borkombinát (Grand Tokaj Zrt.)",
+      "settlement": "Sátoraljaújhely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Sátoraljaújhely",
+      "name": "Zemplén-Hús Kft.",
+      "settlement": "Sátoraljaújhely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Sátoraljaújhely",
+      "name": "Continental Dohányipari Zrt.",
+      "settlement": "Sátoraljaújhely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Sátoraljaújhely",
+      "name": "PREC-CAST Öntödei Kft.",
+      "settlement": "Sátoraljaújhely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Sátoraljaújhely",
+      "name": "CERTA Kft.",
+      "settlement": "Sátoraljaújhely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Sátoraljaújhely",
+      "name": "Euroseal Bt.",
+      "settlement": "Sátoraljaújhely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Sátoraljaújhely",
+      "name": "Heiche Hungary Bt. Felületkezelő Üzeme",
+      "settlement": "Sátoraljaújhely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Sátoraljaújhely",
+      "name": "Refratechnik Hungária Tűzállóanyag Gyártó Kft.",
+      "settlement": "Sátoraljaújhely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Sátoraljaújhely",
+      "name": "NORPAN Sátoraljaújhelyi Sütőipari Kft.",
+      "settlement": "Sátoraljaújhely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Egyéb települések",
+      "name": "Ongai Csavargyár",
+      "settlement": "Onga",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Egyéb települések",
+      "name": "Hell Energy Magyarország Kft.",
+      "settlement": "Szikszó",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Egyéb települések",
+      "name": "Pataki Kerámia Manufaktura Kft.",
+      "settlement": "Sárospatak",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Egyéb települések",
+      "name": "Stefány Testvérek Motor- és Gépműhelye",
+      "settlement": "Mezőcsát",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Egyéb települések",
+      "name": "Agroép-Bau Kft.",
+      "settlement": "Járdánháza",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Egyéb települések",
+      "name": "MOL Petrolkémia Zrt. (korábban Tiszai Vegyi Kombinát)",
+      "settlement": "Tiszaújváros",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Egyéb települések",
+      "name": "BorsodChem (korábban Borsodi Vegyi Kombinát )",
+      "settlement": "Kazincbarcika",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Egyéb települések",
+      "name": "Habselyem Kötöttárugyár IV. sz. gyára",
+      "settlement": "Kazincbarcika",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Egyéb települések",
+      "name": "Ózdi Ruhagyár",
+      "settlement": "Ózd",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Egyéb települések",
+      "name": "Ózdi Kohászati Üzemek",
+      "settlement": "Ózd",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Egyéb települések",
+      "name": "Encsi bútorgyár",
+      "settlement": "Encs",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Egyéb települések",
+      "name": "Borsodnádasdi Lemezgyár",
+      "settlement": "Borsodnádasd",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Egyéb települések",
+      "name": "Borsodi Ércelőkészítő Mű",
+      "settlement": "Sajókeresztúr",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Egyéb települések",
+      "name": "Ongai Csavargyár",
+      "settlement": "Onga",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Egyéb települések",
+      "name": "Kismotor és Gépgyár",
+      "settlement": "Mezőkövesd",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Egyéb települések",
+      "name": "Kovács Vegyesipari Kereskedelmi és Szolgáltató Kft.",
+      "settlement": "Mezőkövesd",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Egyéb települések",
+      "name": "Sajószentpéteri Üveggyár",
+      "settlement": "Sajószentpéter",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Egyéb települések",
+      "name": "Északmagyar Téglaipari Kft.",
+      "settlement": "Serényfalva",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Egyéb települések",
+      "name": "Mályi Téglagyár",
+      "settlement": "Mályi",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Egyéb települések",
+      "name": "Hollóházi Porcelánmanufaktúra",
+      "settlement": "Hollóháza",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Egyéb települések",
+      "name": "Szerencsi cukorgyár",
+      "settlement": "Szerencs",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Egyéb települések",
+      "name": "Szerencsi Csokoládégyár",
+      "settlement": "Szerencs",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Egyéb települések",
+      "name": "Észak-Magyarországi Vegyiművek",
+      "settlement": "Sajóbábony",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Egyéb települések",
+      "name": "Borsodi Sörgyár Kft.",
+      "settlement": "Bőcs",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Egyéb települések",
+      "name": "Minőségi Cipőgyár",
+      "settlement": "Tiszakeszi",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "section": "Egyéb települések",
+      "name": "Putnoki Pamutfonó Gyár",
+      "settlement": "Putnok",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "section": "Szeged",
+      "name": "Szegedi Paprikamörlő és Fűszermalom ( Kotányi )",
+      "settlement": "",
+      "founded": "",
+      "closed": "",
+      "note": "Szeged"
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "section": "Szeged",
+      "name": "Kiskundorozsmai Gőzmalom",
+      "settlement": "Szeged",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "section": "Szeged",
+      "name": "Pálfi Testvérek Gépgyára",
+      "settlement": "Szeged",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "section": "Szeged",
+      "name": "Kenderfonó- és Szövőipari Vállalat Szegedi Kenderfonógyára",
+      "settlement": "Szeged",
+      "founded": "",
+      "closed": "",
+      "note": "1867-től"
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "section": "Szeged",
+      "name": "Kenderfonó- és Szövőipari Vállalat Újszegedi Szövőgyára",
+      "settlement": "Szeged",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "section": "Szeged",
+      "name": "Szegedi Textilművek",
+      "settlement": "Szeged",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "section": "Szeged",
+      "name": "Szegedi Ruhagyár",
+      "settlement": "Szeged",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "section": "Szeged",
+      "name": "Heavytex Újszegedi Szövő Rt.",
+      "settlement": "Szeged",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "section": "Szeged",
+      "name": "Sole-Mizo Zrt. (Csongrád Megyei Tejipari Vállalat)",
+      "settlement": "Szeged",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "section": "Szeged",
+      "name": "Szegedi Kábelgyár",
+      "settlement": "Szeged",
+      "founded": "",
+      "closed": "",
+      "note": "1959-"
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "section": "Szeged",
+      "name": "Pick Szeged Zrt.",
+      "settlement": "Szeged",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "section": "Szeged",
+      "name": "Szegedi Házépítő Kombinát",
+      "settlement": "Szeged",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "section": "Szeged",
+      "name": "Szegedi Paprika Zrt.",
+      "settlement": "Szeged",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "section": "Szeged",
+      "name": "Szegedi Dohánygyár",
+      "settlement": "Szeged",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "section": "Szeged",
+      "name": "Szegedi Tésztagyár",
+      "settlement": "Szeged",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "section": "Szeged",
+      "name": "Szegedi Gázgyár",
+      "settlement": "Szeged",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "section": "Szeged",
+      "name": "Szegedi Gyufagyár",
+      "settlement": "Szeged",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "section": "Egyéb települések",
+      "name": "Tisza Bútoripari Vállalat",
+      "settlement": "Csongrád",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "section": "Egyéb települések",
+      "name": "MAKÓI HAGYMA Mezőgazdasági, Termelő, Feldolgozó és Kereskedelmi Kft.",
+      "settlement": "Makó",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "section": "Egyéb települések",
+      "name": "Makói Tejüzem",
+      "settlement": "Makó",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "section": "Egyéb települések",
+      "name": "Makói Mezőgazdasági Gépgyár (VGM Makói Gépgyár Kft.)",
+      "settlement": "Makó",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "section": "Egyéb települések",
+      "name": "FÉG makói gyáregység",
+      "settlement": "Makó",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "section": "Egyéb települések",
+      "name": "METRIPOND Mérleggyár",
+      "settlement": "Hódmezővásárhely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "section": "Egyéb települések",
+      "name": "Hódmezővásárhelyi Mezőgazdasági Gépgyártó és Szolgáltató Vállalat (HÓDGÉP)",
+      "settlement": "Hódmezővásárhely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "section": "Egyéb települések",
+      "name": "Hódmezővásárhelyi Divat Kötöttárugyár (HÓDIKÖT)",
+      "settlement": "Hódmezővásárhely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "section": "Egyéb települések",
+      "name": "Hungerit Zrt.",
+      "settlement": "Szentes",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "section": "Egyéb települések",
+      "name": "Kisteleki Kábelgyár",
+      "settlement": "Kistelek",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Csongrád-Csanád vármegye",
+      "section": "Egyéb települések",
+      "name": "Kisteleki Tejüzem",
+      "settlement": "Kistelek",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Fejér vármegye",
+      "section": "Székesfehérvár",
+      "name": "Székesfehérvár Könnyűipari Szerszámgépgyár (KSZG) később Szerszámgépipari Művek (SZIM) székesfehérvári köszörűgépgyára",
+      "settlement": "Székesfehérvár",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Fejér vármegye",
+      "section": "Székesfehérvár",
+      "name": "Videoton Holding Zrt.",
+      "settlement": "Székesfehérvár",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Fejér vármegye",
+      "section": "Székesfehérvár",
+      "name": "Székesfehérvári Papírgyár",
+      "settlement": "Székesfehérvár",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Fejér vármegye",
+      "section": "Székesfehérvár",
+      "name": "Székesfehérvári Könnyűfémmű (Köfém)",
+      "settlement": "Székesfehérvár",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Fejér vármegye",
+      "section": "Székesfehérvár",
+      "name": "Székesfehérvári Hűtőház",
+      "settlement": "Székesfehérvár",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Fejér vármegye",
+      "section": "Székesfehérvár",
+      "name": "Győri Keksz Kft.",
+      "settlement": "Székesfehérvár",
+      "founded": "",
+      "closed": "",
+      "note": "2000 előtt Győrben működött."
+    },
+    {
+      "county": "Fejér vármegye",
+      "section": "Székesfehérvár",
+      "name": "Székesfehérvári Nehézfémöntöde",
+      "settlement": "Székesfehérvár",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Fejér vármegye",
+      "section": "Székesfehérvár",
+      "name": "Ikarus Karosszéria- és Járműgyár",
+      "settlement": "Székesfehérvár",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Fejér vármegye",
+      "section": "Székesfehérvár",
+      "name": "Székesfehérvári Gázgyár",
+      "settlement": "Székesfehérvár",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Fejér vármegye",
+      "section": "Székesfehérvár",
+      "name": "Székesfehérvári Sütőipari Vállalat",
+      "settlement": "Székesfehérvár",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Fejér vármegye",
+      "section": "Dunaújváros",
+      "name": "Dunaújvárosi Tejüzem",
+      "settlement": "Dunaújváros",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Fejér vármegye",
+      "section": "Dunaújváros",
+      "name": "Dunaújvárosi Cellulózgyár Kft.",
+      "settlement": "Dunaújváros",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Fejér vármegye",
+      "section": "Dunaújváros",
+      "name": "Dunapack ZRt. Hullámtermékgyár",
+      "settlement": "Dunaújváros",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Fejér vármegye",
+      "section": "Dunaújváros",
+      "name": "Hamburger Hungária Zrt. (Dunaújvárosi Papírgyár)",
+      "settlement": "Dunaújváros",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Fejér vármegye",
+      "section": "Dunaújváros",
+      "name": "Dunaújvárosi malátagyár",
+      "settlement": "Dunaújváros",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Fejér vármegye",
+      "section": "Dunaújváros",
+      "name": "Dunai Vasmű",
+      "settlement": "Dunaújváros",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Fejér vármegye",
+      "section": "Egyéb települések",
+      "name": "Zichyújfalui Takarmánygyár",
+      "settlement": "Zichyújfalu",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Fejér vármegye",
+      "section": "Egyéb települések",
+      "name": "Agrokémia Kft.",
+      "settlement": "Aba",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Fejér vármegye",
+      "section": "Egyéb települések",
+      "name": "Hankook Tire Magyarország Kft.",
+      "settlement": "Rácalmás",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Fejér vármegye",
+      "section": "Egyéb települések",
+      "name": "Pusztavám-Sikárosi Fűrészüzem (Vérteserdő Zrt.)",
+      "settlement": "Pusztavám",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Fejér vármegye",
+      "section": "Egyéb települések",
+      "name": "Ercsi cukorgyár",
+      "settlement": "Ercsi",
+      "founded": "",
+      "closed": "",
+      "note": "1910-1988"
+    },
+    {
+      "county": "Fejér vármegye",
+      "section": "Egyéb települések",
+      "name": "Ikarus Móri Alkatrészgyár Leányvállalat",
+      "settlement": "Mór",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Fejér vármegye",
+      "section": "Egyéb települések",
+      "name": "Enyingi Műtrágya Üzem",
+      "settlement": "Enying",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Fejér vármegye",
+      "section": "Egyéb települések",
+      "name": "Enyingi Szeszgyár",
+      "settlement": "Enying",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Fejér vármegye",
+      "section": "Egyéb települések",
+      "name": "Szabadegyházai Szeszgyár",
+      "settlement": "Szabadegyháza",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Fejér vármegye",
+      "section": "Egyéb települések",
+      "name": "Hungrana Keményítő- és Izocukorgyártó és Forgalmazó Kft.",
+      "settlement": "Szabadegyháza",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Fejér vármegye",
+      "section": "Egyéb települések",
+      "name": "Hungarovin Rt.",
+      "settlement": "Etyek",
+      "founded": "",
+      "closed": "",
+      "note": "Borgazdaság."
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Győr",
+      "name": "Győri Tejüzem",
+      "settlement": "Győr",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Győr",
+      "name": "Győri Kötöttkesztyűgyár (Glovita Kesztyű Zrt.)",
+      "settlement": "Győr",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Győr",
+      "name": "Graboplast Győri Pamutszövő- és Textilgyár (Grab M. Fiai Bőrvászon-, Viaszosvászon- és Linóleumpadlógyár)",
+      "settlement": "Győr",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Győr",
+      "name": "Richards Győri Finomposztógyár Rt.",
+      "settlement": "Győr",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Győr",
+      "name": "Győri Kötöttkesztyűgyár ( Glovita Kesztyű Zrt. )",
+      "settlement": "Győr",
+      "founded": "",
+      "closed": "",
+      "note": "Működik"
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Győr",
+      "name": "Győri Csokoládégyár",
+      "settlement": "Győr",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Győr",
+      "name": "Audi Hungaria Zrt.",
+      "settlement": "Győr",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Győr",
+      "name": "Rába Járműipari Holding",
+      "settlement": "Győr",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Győr",
+      "name": "Győri konzervgyár",
+      "settlement": "Győr",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Győr",
+      "name": "Győri Házépítő Kombinát",
+      "settlement": "Győr",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Győr",
+      "name": "Győri Likőrgyár",
+      "settlement": "Győr",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Győr",
+      "name": "Győri Tésztagyár",
+      "settlement": "Győr",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Győr",
+      "name": "Magyar Ágyúgyár Rt.",
+      "settlement": "Győr",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Győr",
+      "name": "Győri Szeszgyár és Finomító Rt.",
+      "settlement": "Győr",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Győr",
+      "name": "Győrszigeti Olajgyár (Győri Növényolajgyár)",
+      "settlement": "Győr",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Győr",
+      "name": "Győri Gázgyár",
+      "settlement": "Győr",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Győr",
+      "name": "Győri Hűtőipari Vállalat",
+      "settlement": "Győr",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Győr",
+      "name": "Győri Hőszolgáltató Kft.",
+      "settlement": "Győr",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Győr",
+      "name": "Széchenyi Nyomda",
+      "settlement": "Győr",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Győr",
+      "name": "Győri Lenfonó és Szövőipari Vállalat (Linum-Taussig Sámuel és Fiai Lenfonó- és Szövőipari Rt.)",
+      "settlement": "Győr",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Győr",
+      "name": "Győri Tejüzem",
+      "settlement": "Győr",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Győr",
+      "name": "Győri Húsgyár (ÁHV)",
+      "settlement": "Győr",
+      "founded": "",
+      "closed": "",
+      "note": "<"
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Győr",
+      "name": "Rábatext Textilipari Vállalat (Magyar Mechanikai Pamut- és Gyapjúszövet Gyár)",
+      "settlement": "Győr",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Győr",
+      "name": "Magyar Vagon és Gépgyár Vasszerkezeti Gyáregysége",
+      "settlement": "Győr",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Sopron",
+      "name": "Soproni Fűrészüzem (TAEG Zrt.)",
+      "settlement": "Sopron",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Sopron",
+      "name": "Soproni Ruhagyár",
+      "settlement": "Sopron",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Sopron",
+      "name": "Soproni Szőnyeggyár",
+      "settlement": "Sopron",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Sopron",
+      "name": "Soproni Szövőgyár",
+      "settlement": "Sopron",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Sopron",
+      "name": "Soproni Téglagyár",
+      "settlement": "Sopron",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Sopron",
+      "name": "Elzett Fémipari Művek soproni gyára (Elzett Sopron Felületkezelő Kft.)",
+      "settlement": "Sopron",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Sopron",
+      "name": "Heineken Hungária Sörgyárak Zrt. (Soproni Sörgyár)",
+      "settlement": "Sopron",
+      "founded": "",
+      "closed": "",
+      "note": "<"
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Sopron",
+      "name": "Soproni Vasöntöde",
+      "settlement": "Sopron",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Sopron",
+      "name": "Soproni Gázgyár",
+      "settlement": "Sopron",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Mosonmagyaróvár",
+      "name": "Kühne Mezőgazdasági Gépgyár Zrt.",
+      "settlement": "Mosonmagyaróvár",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Mosonmagyaróvár",
+      "name": "Mosonmagyaróvári Lengyár",
+      "settlement": "Mosonmagyaróvár",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Mosonmagyaróvár",
+      "name": "Magyaróvári Konzervgyár",
+      "settlement": "Mosonmagyaróvár",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Mosonmagyaróvár",
+      "name": "MOFÉM Rt. (Hirtenbergi Töltény-, Gyutacs- és Fémárugyár)",
+      "settlement": "Mosonmagyaróvár",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Mosonmagyaróvár",
+      "name": "Mosonmagyaróvári Timföld- és Műkorundgyár (MOTIM Rt.)",
+      "settlement": "Mosonmagyaróvár",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Mosonmagyaróvár",
+      "name": "Műanyag-feldolgozó és Kefeipari Vállalat",
+      "settlement": "Mosonmagyaróvár",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Mosonmagyaróvár",
+      "name": "Mosonmagyaróvári Fémszerelvénygyár",
+      "settlement": "Mosonmagyaróvár",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Mosonmagyaróvár",
+      "name": "Magyaróvári Műselyemgyár",
+      "settlement": "Mosonmagyaróvár",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Mosonmagyaróvár",
+      "name": "Magyaróvári Kötöttárugyár",
+      "settlement": "Mosonmagyaróvár",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Mosonmagyaróvár",
+      "name": "VOGEL & NOOT Hőtechnikai Kft.",
+      "settlement": "Mosonmagyaróvár",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Egyéb települések",
+      "name": "Pannonhalmi Téglagyár",
+      "settlement": "Bakonyszentlászló",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Egyéb települések",
+      "name": "Bakonyszentlászlói Téglagyár",
+      "settlement": "Bakonyszentlászló",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Egyéb települések",
+      "name": "Szanyi Mezőgépipari Szövetkezeti Közös Vállalat (Mezőgépipari Kft.)",
+      "settlement": "Szany",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Egyéb települések",
+      "name": "Szénsavtermelő Vállalat",
+      "settlement": "Mihályi",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Egyéb települések",
+      "name": "Petőházi cukorgyár",
+      "settlement": "Petőháza",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Egyéb települések",
+      "name": "Nagycenki Cukorgyár",
+      "settlement": "Nagycenk",
+      "founded": "",
+      "closed": "",
+      "note": "1854-1936"
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Egyéb települések",
+      "name": "Jánossomorjai Csokoládégyár",
+      "settlement": "Jánossomorja",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Egyéb települések",
+      "name": "Franck és Fiai Rt. cikóriafeldolgozó üzem",
+      "settlement": "Jánossomorja",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Egyéb települések",
+      "name": "Kapuvári Kendergyár",
+      "settlement": "Kapuvár",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Egyéb települések",
+      "name": "Kapuvári és Győrszemerei Fűrészüzemek (KAEG Zrt.)",
+      "settlement": "Kapuvár, Győrszemere",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Győr-Moson-Sopron vármegye",
+      "section": "Egyéb települések",
+      "name": "Győr-Sopron megyei Állatforgalmi és Húsipari Vállalat",
+      "settlement": "Kapuvár",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Debrecen",
+      "name": "Franz Kaminski Waggonbau Hungária Kft.",
+      "settlement": "Debrecen",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Debrecen",
+      "name": "Eurings Kft.",
+      "settlement": "Debrecen",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Debrecen",
+      "name": "BMW",
+      "settlement": "Debrecen",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Debrecen",
+      "name": "DTG Cement Kft.",
+      "settlement": "Debrecen",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Debrecen",
+      "name": "Debreceni Erőmű",
+      "settlement": "Debrecen",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Debrecen",
+      "name": "Debreceni Finommechanikai Vállalat",
+      "settlement": "Debrecen",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Debrecen",
+      "name": "Hajdúsági Sütődék Zrt.",
+      "settlement": "Debrecen",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Debrecen",
+      "name": "Alföldi Nyomda",
+      "settlement": "Debrecen",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Debrecen",
+      "name": "ATEV Fehérjefeldolgozó Zrt. (Állatifehérje Takarmányokat Előállító Vállalat)",
+      "settlement": "Debrecen",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Debrecen",
+      "name": "MEDICOR Művek Debreceni Orvosi Műszergyára",
+      "settlement": "Debrecen",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Debrecen",
+      "name": "Grampet Debreceni Vagongyár Kft.",
+      "settlement": "Debrecen",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Debrecen",
+      "name": "István Gőzmalom",
+      "settlement": "Debrecen",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Debrecen",
+      "name": "Debreceni Mechanikai Kefegyár",
+      "settlement": "Debrecen",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Debrecen",
+      "name": "AGRODATA MÉMMI Műszaki Fejlesztő Számítástechnikai Leányvállalat",
+      "settlement": "Debrecen",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Debrecen",
+      "name": "Debreceni Bőrgyár",
+      "settlement": "Debrecen",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Debrecen",
+      "name": "Szék- és Kárpitosipari Vállalat",
+      "settlement": "Debrecen",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Debrecen",
+      "name": "Debreceni Téglagyár",
+      "settlement": "Debrecen",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Debrecen",
+      "name": "Texor Műanyagipari Kft",
+      "settlement": "Debrecen",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Debrecen",
+      "name": "Schaeffler Debrecen FAG Magyarország Ipari Kft.",
+      "settlement": "Debrecen",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Debrecen",
+      "name": "Debreceni Hajlítottbútorgyár és Fakereskedelmi Rt. (Debreceni Bútorgyár, Sellaton Design Bútoripari Kft.)",
+      "settlement": "Debrecen",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Debrecen",
+      "name": "Globus Konzervipari Zrt. (Debreceni Tartósítóipari Kombinát, Debreceni Konzervgyár)",
+      "settlement": "Debrecen",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Debrecen",
+      "name": "Debreceni Tejüzem",
+      "settlement": "Debrecen",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Debrecen",
+      "name": "Magyar Gördülőcsapágy Művek",
+      "settlement": "Debrecen",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Debrecen",
+      "name": "Debreceni Dohánygyár",
+      "settlement": "Debrecen",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Debrecen",
+      "name": "Debreceni Házépítő Kombinát",
+      "settlement": "Debrecen",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Debrecen",
+      "name": "Debreceni Húskombinát",
+      "settlement": "Debrecen",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Debrecen",
+      "name": "Debreceni Tésztagyár",
+      "settlement": "Debrecen",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Debrecen",
+      "name": "Debreceni Gázgyár",
+      "settlement": "Debrecen",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Debrecen",
+      "name": "Biogal Gyógyszergyár",
+      "settlement": "Debrecen",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Debrecen",
+      "name": "Debreceni Kötöttárugyár",
+      "settlement": "Debrecen",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Debrecen",
+      "name": "Debreceni Ruhagyár",
+      "settlement": "Debrecen",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Debrecen",
+      "name": "Prométheus Tüzeléstechnikai Vállalat",
+      "settlement": "Debrecen",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Egyéb települések",
+      "name": "Parmen Konzervipari Zrt. (Nyírmeggyes konzervgyár)",
+      "settlement": "Nyírmeggyes",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Egyéb települések",
+      "name": "Szalag és Zsinórgyár",
+      "settlement": "Hajdúböszörmény",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Egyéb települések",
+      "name": "Berettyóújfalui Tejüzem",
+      "settlement": "Berettyóújfalu",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Egyéb települések",
+      "name": "Berettyóújfalui Tejporgyár",
+      "settlement": "Berettyóújfalu",
+      "founded": "",
+      "closed": "",
+      "note": "1954-től"
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Egyéb települések",
+      "name": "Komádi Kendergyár",
+      "settlement": "Komád",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Egyéb települések",
+      "name": "Kabai cukorgyár",
+      "settlement": "Kaba",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Egyéb települések",
+      "name": "MGM Balmazújvárosi Gyára",
+      "settlement": "Balmazújváros",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Hajdú-Bihar vármegye",
+      "section": "Egyéb települések",
+      "name": "Hajdúsági Gépgyártó Vállalat",
+      "settlement": "Téglás",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Heves vármegye",
+      "section": "Eger",
+      "name": "Egri Dohánygyár",
+      "settlement": "Eger",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Heves vármegye",
+      "section": "Eger",
+      "name": "Felnémeti fűrészüzem",
+      "settlement": "Eger",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Heves vármegye",
+      "section": "Eger",
+      "name": "Egri Tejüzem",
+      "settlement": "Eger",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Heves vármegye",
+      "section": "Eger",
+      "name": "Egri bútorgyár",
+      "settlement": "Eger",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Heves vármegye",
+      "section": "Eger",
+      "name": "Egri Gépgyár",
+      "settlement": "Eger",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Heves vármegye",
+      "section": "Eger",
+      "name": "Eger Mátravidéki Borgazdasági Kombinát",
+      "settlement": "Eger",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Heves vármegye",
+      "section": "Eger",
+      "name": "Egervin Rt.",
+      "settlement": "Eger",
+      "founded": "",
+      "closed": "",
+      "note": "Borgazdaság."
+    },
+    {
+      "county": "Heves vármegye",
+      "section": "Eger",
+      "name": "ZF Hungária Kft.",
+      "settlement": "Eger",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Heves vármegye",
+      "section": "Eger",
+      "name": "Egri Téglagyár",
+      "settlement": "Eger",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Heves vármegye",
+      "section": "Eger",
+      "name": "Egri Házépítő Kombinát",
+      "settlement": "Eger",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Heves vármegye",
+      "section": "Eger",
+      "name": "Egri Vasöntöde",
+      "settlement": "Eger",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Heves vármegye",
+      "section": "Gyöngyös",
+      "name": "Agromechanika Szövetkezet",
+      "settlement": "Gyöngyös",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Heves vármegye",
+      "section": "Gyöngyös",
+      "name": "EIVRT Gyöngyösi Félvezető és Gépgyára",
+      "settlement": "Gyöngyös",
+      "founded": "",
+      "closed": "",
+      "note": "Később a Mikroelektronikai Vállalat része."
+    },
+    {
+      "county": "Heves vármegye",
+      "section": "Gyöngyös",
+      "name": "ISG Gyöngyös Öntöde és Gépgyár",
+      "settlement": "Gyöngyös",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Heves vármegye",
+      "section": "Gyöngyös",
+      "name": "Gyöngyösi fűrészüzem (Gyöngyösi Parkettagyár és Fagyártmány Üzem, Egererdő Zrt.)",
+      "settlement": "Gyöngyös",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Heves vármegye",
+      "section": "Gyöngyös",
+      "name": "VAMAV Vasúti Berendezések Kft. (Kitérőgyár)",
+      "settlement": "Gyöngyös",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Heves vármegye",
+      "section": "Gyöngyös",
+      "name": "Gyöngyösi Téglagyár",
+      "settlement": "Gyöngyös",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Heves vármegye",
+      "section": "Hatvan",
+      "name": "Hatvani konzervgyár",
+      "settlement": "Hatvan",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Heves vármegye",
+      "section": "Hatvan",
+      "name": "Hatvani cukorgyár",
+      "settlement": "Hatvan",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Heves vármegye",
+      "section": "Hatvan",
+      "name": "Hatvani Gőzmalom",
+      "settlement": "Hatvan",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Heves vármegye",
+      "section": "Hatvan",
+      "name": "Hatvani Téglagyár",
+      "settlement": "Hatvan",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Heves vármegye",
+      "section": "Egyéb települések",
+      "name": "FÉG verpeléti gyáregység",
+      "settlement": "Verpelét",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Heves vármegye",
+      "section": "Egyéb települések",
+      "name": "Csányi Tejüzem",
+      "settlement": "Csány",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Heves vármegye",
+      "section": "Egyéb települések",
+      "name": "Besenyőteleki Gőzmalom",
+      "settlement": "Besenyőtelek",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Heves vármegye",
+      "section": "Egyéb települések",
+      "name": "QUALITAL Könnyűfémöntöde Vállalat (Fémthermia)",
+      "settlement": "Apc",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Heves vármegye",
+      "section": "Egyéb települések",
+      "name": "FRAM-CORR Fémrakó és Megmunkáló Kereskedelmi és Szolgáltató Kft.",
+      "settlement": "Felsőtárkány",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Heves vármegye",
+      "section": "Egyéb települések",
+      "name": "Használt Akkumulátor-Feldolgozó Üzem (HAF)",
+      "settlement": "Gyöngyösoroszi",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Heves vármegye",
+      "section": "Egyéb települések",
+      "name": "Gyöngyösoroszi Ércelőkészítő Üzem",
+      "settlement": "Gyöngyösoroszi",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Heves vármegye",
+      "section": "Egyéb települések",
+      "name": "Selypi cukorgyár",
+      "settlement": "Lőrinci",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Heves vármegye",
+      "section": "Egyéb települések",
+      "name": "Mátraderecskei Téglagyár",
+      "settlement": "Mátraderecske",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Heves vármegye",
+      "section": "Egyéb települések",
+      "name": "MFS 2000 Zrt. (Mátravidéki Fémművek, RUAG)",
+      "settlement": "Sirok",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Heves vármegye",
+      "section": "Egyéb települések",
+      "name": "Parádsasvári Üveggyár",
+      "settlement": "Parádsasvár",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Heves vármegye",
+      "section": "Egyéb települések",
+      "name": "Bélapátfalvi Cementgyár",
+      "settlement": "Bélapátfalva",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Heves vármegye",
+      "section": "Egyéb települések",
+      "name": "Selypi Cementgyár",
+      "settlement": "Lőrinci",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Jász-Nagykun-Szolnok vármegye",
+      "section": "Szolnok",
+      "name": "Szolnoki Tejüzem",
+      "settlement": "Szolnok",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Jász-Nagykun-Szolnok vármegye",
+      "section": "Szolnok",
+      "name": "Szolnoki Porfestékgyár",
+      "settlement": "Szolnok",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Jász-Nagykun-Szolnok vármegye",
+      "section": "Szolnok",
+      "name": "Tisza Bútoripari Vállalat gyáregység",
+      "settlement": "Szolnok",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Jász-Nagykun-Szolnok vármegye",
+      "section": "Szolnok",
+      "name": "Alföldi Szilikátipari Vállalat",
+      "settlement": "Szolnok",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Jász-Nagykun-Szolnok vármegye",
+      "section": "Szolnok",
+      "name": "Tiszamenti Vegyiművek",
+      "settlement": "Szolnok",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Jász-Nagykun-Szolnok vármegye",
+      "section": "Szolnok",
+      "name": "Szolnoki Papíripar Rt. (Szolnoki Papírgyár)",
+      "settlement": "Szolnok",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Jász-Nagykun-Szolnok vármegye",
+      "section": "Szolnok",
+      "name": "Stadler Szolnok Vasúti Járműgyártó Kft.",
+      "settlement": "Szolnok",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Jász-Nagykun-Szolnok vármegye",
+      "section": "Szolnok",
+      "name": "Szolnoki cukorgyár",
+      "settlement": "Szolnok",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Jász-Nagykun-Szolnok vármegye",
+      "section": "Szolnok",
+      "name": "Szolnoki Mezőgazdasági Gépgyártó és Szolgáltató (Mezőgép) Rt.",
+      "settlement": "Szolnok",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Jász-Nagykun-Szolnok vármegye",
+      "section": "Egyéb települések",
+      "name": "Mezőgazdasági Gépjavító Állomás",
+      "settlement": "Jászkisér",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Jász-Nagykun-Szolnok vármegye",
+      "section": "Egyéb települések",
+      "name": "Karcagi Üveggyár",
+      "settlement": "Karcag",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Jász-Nagykun-Szolnok vármegye",
+      "section": "Egyéb települések",
+      "name": "Jászberényi Hűtőgépgyár",
+      "settlement": "Jászberény",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Jász-Nagykun-Szolnok vármegye",
+      "section": "Egyéb települések",
+      "name": "Jászberényi Aprítógépgyár",
+      "settlement": "Jászberény",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Jász-Nagykun-Szolnok vármegye",
+      "section": "Egyéb települések",
+      "name": "Mezőtúri Cirokseprűgyár",
+      "settlement": "Mezőtúr",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Jász-Nagykun-Szolnok vármegye",
+      "section": "Egyéb települések",
+      "name": "Mezőtúri Szőnyeggyár",
+      "settlement": "Mezőtúr",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Jász-Nagykun-Szolnok vármegye",
+      "section": "Egyéb települések",
+      "name": "Mezőtúri Téglagyár",
+      "settlement": "Mezőtúr",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Jász-Nagykun-Szolnok vármegye",
+      "section": "Egyéb települések",
+      "name": "Kisújszállási Téglagyár",
+      "settlement": "Kisújszállás",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Jász-Nagykun-Szolnok vármegye",
+      "section": "Egyéb települések",
+      "name": "Radar Holding Zrt.",
+      "settlement": "Törökszentmiklós",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Jász-Nagykun-Szolnok vármegye",
+      "section": "Egyéb települések",
+      "name": "Baromfifeldolgozó Vállalat",
+      "settlement": "Törökszentmiklós",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Jász-Nagykun-Szolnok vármegye",
+      "section": "Egyéb települések",
+      "name": "Lábassy-féle Gépgyár",
+      "settlement": "Törökszentmiklós",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Jász-Nagykun-Szolnok vármegye",
+      "section": "Egyéb települések",
+      "name": "Martfűi Sörgyár",
+      "settlement": "Martfű",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Jász-Nagykun-Szolnok vármegye",
+      "section": "Egyéb települések",
+      "name": "Martfűi Növényolajgyár",
+      "settlement": "Martfű",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Esztergom",
+      "name": "Magyar Suzuki Zrt.",
+      "settlement": "Esztergom",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Esztergom",
+      "name": "Esztergomi Műszeripari Művek (Elektromos Készülékek és Mérőműszerek Gyára)",
+      "settlement": "Esztergom",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Esztergom",
+      "name": "GRANTE Antenna Fejlesztő és Gyártó Zrt.",
+      "settlement": "Esztergom",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Esztergom",
+      "name": "Esztergomi Szemüvegkeret Gyár (Látszerészeti Eszközök Gyára, Granvisus)",
+      "settlement": "Esztergom",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Esztergom",
+      "name": "Esztergomi Kályhagyár",
+      "settlement": "Esztergom",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Esztergom",
+      "name": "Esztergomi Szerszámgépgyár (Szerszámgépipari Művek Esztergomi Marógépgyára)",
+      "settlement": "Esztergom",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Esztergom",
+      "name": "Esztergomi Sütőipari Vállalat",
+      "settlement": "Esztergom",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Esztergom",
+      "name": "Esztergomi Fémszerelványgyár",
+      "settlement": "Esztergom",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Esztergom",
+      "name": "Esztergomi Fémtömegcikkipari Vállalat",
+      "settlement": "Esztergom",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Esztergom",
+      "name": "Esztergomi Finommechanikai Gyár",
+      "settlement": "Esztergom",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Esztergom",
+      "name": "Esztergomi Repülőgépgyár",
+      "settlement": "Esztergom",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Tatabánya",
+      "name": "Felsőgallai Cementgyár (1911)",
+      "settlement": "Tatabánya",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Tatabánya",
+      "name": "Tatabányai Brikettgyár (1901)",
+      "settlement": "Tatabánya",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Tatabánya",
+      "name": "Tatabányai Gőztéglagyár (1909)",
+      "settlement": "Tatabánya",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Tatabánya",
+      "name": "Tatabányai Karbidgyár (1921)",
+      "settlement": "Tatabánya",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Tatabánya",
+      "name": "Tatabányai Kokszbrikettgyár (1931)",
+      "settlement": "Tatabánya",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Tatabánya",
+      "name": "Tatabányai Ferroszilíciumgyár (1938)",
+      "settlement": "Tatabánya",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Tatabánya",
+      "name": "Tatabányai Szénlepárlóüzem (1931)",
+      "settlement": "Tatabánya",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Tatabánya",
+      "name": "Tatabányai Mészüzem (1903)",
+      "settlement": "Tatabánya",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Tatabánya",
+      "name": "Tatabányai Alumíniumkohó (1940)",
+      "settlement": "Tatabánya",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Egyéb települések",
+      "name": "Ászári Keményítőgyár",
+      "settlement": "Ászár",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Egyéb települések",
+      "name": "Komáromi Lenfonógyár (1904)",
+      "settlement": "Komárom",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Egyéb települések",
+      "name": "DBK-Brikettgyár Kft.",
+      "settlement": "Tokodaltáró",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Egyéb települések",
+      "name": "Vértesi Állami Erdő- és Fafeldolgozó Gazdaság",
+      "settlement": "Kisbér",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Egyéb települések",
+      "name": "Dorogi hanglemezgyár",
+      "settlement": "Dorog",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Egyéb települések",
+      "name": "Dorogi kenyérgyár",
+      "settlement": "Dorog",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Egyéb települések",
+      "name": "Ácsi cukorgyár",
+      "settlement": "Ács",
+      "founded": "",
+      "closed": "",
+      "note": "1871-2001"
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Egyéb települések",
+      "name": "Almásfüzitői Timföldgyár",
+      "settlement": "Almásfüzitő",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Egyéb települések",
+      "name": "Beton- és Vasbetonipari Művek Lábatlani Gyára",
+      "settlement": "Lábatlan",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Egyéb települések",
+      "name": "EVIG",
+      "settlement": "Tokod",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Egyéb települések",
+      "name": "Lábatlani Papírgyár",
+      "settlement": "Lábatlan",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Egyéb települések",
+      "name": "Lábatlani Cementgyár",
+      "settlement": "Lábatlan",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Egyéb települések",
+      "name": "Magyar Viscosa Rt. (Zoltek Rt.)",
+      "settlement": "Nyergesújfalu",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Egyéb települések",
+      "name": "Eternit Azbesztcementipari Vállalat",
+      "settlement": "Nyergesújfalu",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Egyéb települések",
+      "name": "Bábolna Húsfeldolgozó-Hűtőház Kft.",
+      "settlement": "Bábolna",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Egyéb települések",
+      "name": "Gróf Esterházy Ferenc uradalmi pezsgőgyára",
+      "settlement": "Tata",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Egyéb települések",
+      "name": "Szőnyi Szeszgyár",
+      "settlement": "Komárom",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Komárom-Esztergom vármegye",
+      "section": "Egyéb települések",
+      "name": "Gyermelyi Tésztagyár",
+      "settlement": "Gyermely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Nógrád vármegye",
+      "section": "Salgótarján",
+      "name": "Salgótarjáni Ruhagyár",
+      "settlement": "Salgótarján",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Nógrád vármegye",
+      "section": "Salgótarján",
+      "name": "Salgótarjáni Öblösüveggyár",
+      "settlement": "Salgótarján",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Nógrád vármegye",
+      "section": "Salgótarján",
+      "name": "Salgótarjáni Kohászati Üzemek",
+      "settlement": "Salgótarján",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Nógrád vármegye",
+      "section": "Egyéb települések",
+      "name": "Romhányi Építési Kerámiagyár",
+      "settlement": "Romhány",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Nógrád vármegye",
+      "section": "Egyéb települések",
+      "name": "Balassagyarmati Vágóhíd és Jéggyár",
+      "settlement": "Balassagyarmat",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Nógrád vármegye",
+      "section": "Egyéb települések",
+      "name": "Balassagyarmati Kábelgyár",
+      "settlement": "Balassagyarmat",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Nógrád vármegye",
+      "section": "Egyéb települések",
+      "name": "Szécsényi Tejüzem",
+      "settlement": "Szécsény",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Nógrád vármegye",
+      "section": "Egyéb települések",
+      "name": "Szécsényi Gépgyár",
+      "settlement": "Szécsény",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Nógrád vármegye",
+      "section": "Egyéb települések",
+      "name": "Bátony-Steel Acélipari és Kereskedelmi Kft.",
+      "settlement": "Bátonyterenye",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Nógrád vármegye",
+      "section": "Egyéb települések",
+      "name": "Jobbágyi Fegyvergyár",
+      "settlement": "Jobbágyi",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Nógrád vármegye",
+      "section": "Egyéb települések",
+      "name": "Nagybátonyi Gépgyár",
+      "settlement": "Bátonyterenye",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Vác",
+      "name": "Tungsram Operations Kft.",
+      "settlement": "Vác",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Vác",
+      "name": "Senior Váci Kötöttárugyár",
+      "settlement": "Vác",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Vác",
+      "name": "Váci Bélésszövetgyár",
+      "settlement": "Vác",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Vác",
+      "name": "Duna-Dráva Cement Kft.",
+      "settlement": "Vác",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Vác",
+      "name": "Dunai Hajógyár",
+      "settlement": "Vác",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Vác",
+      "name": "TAURUS Vác Gumigyártó Leányvállalat",
+      "settlement": "Vác",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Vác",
+      "name": "General Electric Hungary",
+      "settlement": "Vác",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Vác",
+      "name": "Ibm Storage Products Kft.",
+      "settlement": "Vác",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Vác",
+      "name": "Forte Fotokémiai Ipar (Forte Filmgyár)",
+      "settlement": "Vác",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Vác",
+      "name": "Váci gőzmalom",
+      "settlement": "Vác",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Vác",
+      "name": "Váci konzervgyár",
+      "settlement": "Vác",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Vác",
+      "name": "Váci Házgyár",
+      "settlement": "Vác",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Vác",
+      "name": "Váci húsüzem",
+      "settlement": "Vác",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Vác",
+      "name": "ZOLLNER Elektronik Gyártó és Szolgáltató Kft.",
+      "settlement": "Vác",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Vác",
+      "name": "Logarléc és Mérőszalag Üzem",
+      "settlement": "Vác",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Gödöllő",
+      "name": "Gödöllői Sütőipari Vállalat",
+      "settlement": "Gödöllő",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Gödöllő",
+      "name": "Gödöllői Gépgyár",
+      "settlement": "Gödöllő",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Gödöllő",
+      "name": "Ganz Árammérőgyár",
+      "settlement": "Gödöllő",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Szentendre",
+      "name": "Szentendrei Papírgyár",
+      "settlement": "Szentendre",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Szentendre",
+      "name": "Szentendrei Cementgyár",
+      "settlement": "Szentendre",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Dunakeszi",
+      "name": "Alagi Állami Tangazdaság ALAG-ÚT Mélyépítő Üzemigazgatóság",
+      "settlement": "Dunakeszi",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Dunakeszi",
+      "name": "Dunakeszi házgyár",
+      "settlement": "Dunakeszi",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Dunakeszi",
+      "name": "Dunakeszi Tésztagyár",
+      "settlement": "Dunakeszi",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Dunakeszi",
+      "name": "Dunakeszi konzervgyár",
+      "settlement": "Dunakeszi",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Dunakeszi",
+      "name": "Dunakeszi Járműjavító Kft.",
+      "settlement": "Dunakeszi",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Egyéb települések",
+      "name": "Ganz Transzformátor- és Villamos Forgógépgyártó Zrt.",
+      "settlement": "Tápiószele",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Egyéb települések",
+      "name": "Vetőmag Vállalat",
+      "settlement": "Tápiószele",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Egyéb települések",
+      "name": "Samsung SDI Magyarország Gyártó és Értékesítő Zrt.",
+      "settlement": "Göd",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Egyéb települések",
+      "name": "Anna-malom",
+      "settlement": "Veresegyház",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Egyéb települések",
+      "name": "Ipari szerelvény és gépgyár (ISG-gyár)",
+      "settlement": "Budakeszi",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Egyéb települések",
+      "name": "Gentherm Hungary Kft.",
+      "settlement": "Pilisszentiván",
+      "founded": "",
+      "closed": "",
+      "note": "korábban: W.E.T. Automotive Systems Magyarország Kft. / WET Kft."
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Egyéb települések",
+      "name": "Monori Mezőgép Vállalat",
+      "settlement": "Monor",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Egyéb települések",
+      "name": "Gépipari Szolgáltató Elektrokémiai Tervező és Kivitelező Vállalat (GÉPSZEV)",
+      "settlement": "Felsőpakony",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Egyéb települések",
+      "name": "Pestvidéki Gépgyár",
+      "settlement": "Szigethalom",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Egyéb települések",
+      "name": "Gép- és Vasútfelszerelési Gyár Rt. (Kistarcsai Gép- és Vasútfelszerelési Gyár)",
+      "settlement": "Kistarcsa",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Egyéb települések",
+      "name": "Agroplast Kft.",
+      "settlement": "Gyál",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Egyéb települések",
+      "name": "Nagév Cink Kft.",
+      "settlement": "Ócsa",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Egyéb települések",
+      "name": "Sza-Sa Galván Kft.",
+      "settlement": "Péteri",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Egyéb települések",
+      "name": "Nagymarosi Galvánüzem",
+      "settlement": "Nagymaros",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Egyéb települések",
+      "name": "Mikebudai Fűrészüzem (NEFAG Zrt.)",
+      "settlement": "Mikebuda",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Egyéb települések",
+      "name": "Csepel Autógyár",
+      "settlement": "Szigetszentmiklós",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Egyéb települések",
+      "name": "Dunai Finomító",
+      "settlement": "Százhalombatta",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Egyéb települések",
+      "name": "PEMŰ Műanyagipari Zrt. (Pest Megyei Műanyagipari Vállalat)",
+      "settlement": "Solymár",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Egyéb települések",
+      "name": "Pomázi Posztógyár",
+      "settlement": "Pomáz",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Egyéb települések",
+      "name": "Hazai Fésüsfonó- és Szövőgyár nagyvállalat Pomázi Gyáregysége",
+      "settlement": "Pomáz",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Egyéb települések",
+      "name": "Temaforg Rt.",
+      "settlement": "Budakalász",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Egyéb települések",
+      "name": "Budaflax – Lenfonó és Szövőipari Vállalat (Budakalászi Textilművek Klinger Henrik Rt., Budakalászi Szövőgyár)",
+      "settlement": "Budakalász",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Egyéb települések",
+      "name": "Aszódi Cukorgyár",
+      "settlement": "Aszód",
+      "founded": "",
+      "closed": "",
+      "note": "Megszűnése után az Aszódi Királyi Javító Intézet költözött a területre."
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Egyéb települések",
+      "name": "Kálmán Gőzmalom",
+      "settlement": "Aszód",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Egyéb települések",
+      "name": "Magyar Lloyd Repülőgép- és Motorgyár",
+      "settlement": "Aszód",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Egyéb települések",
+      "name": "MGM Diósdi Gyára",
+      "settlement": "Diósd",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Egyéb települések",
+      "name": "Ceglédi Villamosipari Gyár",
+      "settlement": "Cegléd",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Egyéb települések",
+      "name": "Ceglédi húsüzem",
+      "settlement": "Cegléd",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Egyéb települések",
+      "name": "Pilisborosjenői Téglagyár",
+      "settlement": "Pilisborosjenő",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Egyéb települések",
+      "name": "Őrbottyáni Téglagyár",
+      "settlement": "Őrbottyán",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Egyéb települések",
+      "name": "Coca-Cola HBC Magyarország Kft.",
+      "settlement": "Dunaharaszti",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Egyéb települések",
+      "name": "Nagykörösi konzervgyár",
+      "settlement": "Nagykörös",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Egyéb települések",
+      "name": "Verőcei parkettagyár",
+      "settlement": "Verőce",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Pest vármegye",
+      "section": "Egyéb települések",
+      "name": "Ikladi Ipari Műszergyár",
+      "settlement": "Iklad",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Somogy vármegye",
+      "section": "Kaposvár",
+      "name": "Déldunántúli Vízügyi Építő Vállalat",
+      "settlement": "Kaposvár",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Somogy vármegye",
+      "section": "Kaposvár",
+      "name": "Kaposvári Húskombinát (Kaposvári Baromfifeldolgozó Vállalat, Kometa 99 Zrt.)",
+      "settlement": "Kaposvár",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Somogy vármegye",
+      "section": "Kaposvár",
+      "name": "Kaposvári cukorgyár",
+      "settlement": "Kaposvár",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Somogy vármegye",
+      "section": "Kaposvár",
+      "name": "Kaposvári Tejüzem",
+      "settlement": "Kaposvár",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Somogy vármegye",
+      "section": "Kaposvár",
+      "name": "Kaposvári Téglagyár",
+      "settlement": "Kaposvár",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Somogy vármegye",
+      "section": "Kaposvár",
+      "name": "Kaposvári konzervgyár",
+      "settlement": "Kaposvár",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Somogy vármegye",
+      "section": "Kaposvár",
+      "name": "Finommechanikai és Elektronikai Kft.",
+      "settlement": "Kaposvár",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Somogy vármegye",
+      "section": "Egyéb települések",
+      "name": "Első Barcsi Hengermalom (Union malom)",
+      "settlement": "Barcs",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Somogy vármegye",
+      "section": "Egyéb települések",
+      "name": "Kőolajvezeték Építő Vállalat",
+      "settlement": "Siófok",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Somogy vármegye",
+      "section": "Egyéb települések",
+      "name": "AKKU-GÉP Ipari Kisszövetkezet",
+      "settlement": "Marcali",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Somogy vármegye",
+      "section": "Egyéb települések",
+      "name": "Kaszópusztai Fűrészüzem (Kaszó Zrt.)",
+      "settlement": "Kaszó",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Somogy vármegye",
+      "section": "Egyéb települések",
+      "name": "Csurgói Fűrészüzem (SEFAG Zrt.)",
+      "settlement": "Csurgó",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Somogy vármegye",
+      "section": "Egyéb települések",
+      "name": "Nonnenmacher-féle Tejüzem",
+      "settlement": "Csurgó",
+      "founded": "",
+      "closed": "",
+      "note": "1902 és az 1940-es évek között működött."
+    },
+    {
+      "county": "Somogy vármegye",
+      "section": "Egyéb települések",
+      "name": "Ládi Fűrészüzem (Északerdő Zrt.)",
+      "settlement": "Lád",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Somogy vármegye",
+      "section": "Egyéb települések",
+      "name": "Nagyatádi Cérnagyár",
+      "settlement": "Nagyatád",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Somogy vármegye",
+      "section": "Egyéb települések",
+      "name": "Nagyatádi Konzervgyár",
+      "settlement": "Nagyatád",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Somogy vármegye",
+      "section": "Egyéb települések",
+      "name": "Somogyudvarhelyi Mezőgazdasági Szeszgyár",
+      "settlement": "Somogyudvarhely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "section": "Nyíregyháza",
+      "name": "Nyíregyházi Tejüzem és Tejporgyár",
+      "settlement": "Nyíregyháza",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "section": "Nyíregyháza",
+      "name": "Szabolcs–Szatmár Megyei Állatforgalmi és Húsipari Vállalat",
+      "settlement": "Nyíregyháza",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "section": "Nyíregyháza",
+      "name": "AKKUVILL Ipari Szolgáltató Kisszövetkezet",
+      "settlement": "Nyíregyháza",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "section": "Nyíregyháza",
+      "name": "TAURUS Gumigyár nyíregyházi gyáregység",
+      "settlement": "Nyíregyháza",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "section": "Nyíregyháza",
+      "name": "Nyírkémia Vállalat",
+      "settlement": "Nyíregyháza",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "section": "Nyíregyháza",
+      "name": "Nyíregyházai Konzervgyár",
+      "settlement": "Nyíregyháza",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "section": "Nyíregyháza",
+      "name": "Nyíregyházi Papírgyár",
+      "settlement": "Nyíregyháza",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "section": "Nyíregyháza",
+      "name": "Nyíregyházi Dohányfermentáló Vállalat",
+      "settlement": "Nyíregyháza",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "section": "Vásárosnamény",
+      "name": "Vásárosnaményi Forgácslapgyár",
+      "settlement": "Vásárosnamény",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "section": "Vásárosnamény",
+      "name": "Vásárosnaményi Ládagyár",
+      "settlement": "Vásárosnamény",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "section": "Vásárosnamény",
+      "name": "Vásárosnaményi Üveggyár",
+      "settlement": "Vásárosnamény",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "section": "Vásárosnamény",
+      "name": "Vásárosnaményi Ruhagyár",
+      "settlement": "Vásárosnamény",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "section": "Vásárosnamény",
+      "name": "Vásárosnaményi Szeszgyár",
+      "settlement": "Vásárosnamény",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "section": "Egyéb települések",
+      "name": "Mátészalkai Tejüzem",
+      "settlement": "Mátészalka",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "section": "Egyéb települések",
+      "name": "Mátészalkai Sütőipari Vállalat",
+      "settlement": "Mátészalka",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "section": "Egyéb települések",
+      "name": "Mátészalkai Vágóhíd",
+      "settlement": "Mátészalka",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "section": "Egyéb települések",
+      "name": "Szatmár Bútorgyár",
+      "settlement": "Mátészalka",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "section": "Egyéb települések",
+      "name": "Alkaloida Vegyészeti Gyár",
+      "settlement": "Tiszavasvári",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "section": "Egyéb települések",
+      "name": "Kisvárdai Szeszgyár",
+      "settlement": "Kisvárda",
+      "founded": "",
+      "closed": "",
+      "note": "1971-"
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "section": "Egyéb települések",
+      "name": "Csepel Művek Szerszám Gépgyár Nyírbátori Fúrógépgyára",
+      "settlement": "Nyírbátor",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "section": "Egyéb települések",
+      "name": "Nyírbátori Növényolajgyár",
+      "settlement": "Nyírbátor",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "section": "Egyéb települések",
+      "name": "Nyírbátori Fűrészüzem (Nyírerdő Zrt.)",
+      "settlement": "Nyírbátor",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "section": "Egyéb települések",
+      "name": "Újfehértói Fűrészüzem (Nyírerdő Zrt.)",
+      "settlement": "Újfehértó",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Szabolcs-Szatmár-Bereg vármegye",
+      "section": "Egyéb települések",
+      "name": "Újfehértói Gyapjúszövőgyár",
+      "settlement": "Újfehértó",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Tolna vármegye",
+      "section": "Szekszárd",
+      "name": "AGRAM Gépipari Vállalat",
+      "settlement": "Szekszárd",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Tolna vármegye",
+      "section": "Szekszárd",
+      "name": "Tolnatej Zrt. (Szekszárdi Tejipari Vállalat, Szekszárdi Tejüzem, Tolle)",
+      "settlement": "Szekszárd",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Tolna vármegye",
+      "section": "Szekszárd",
+      "name": "Samsonite-Hungária Bőrönd Kft.",
+      "settlement": "Szekszárd",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Tolna vármegye",
+      "section": "Szekszárd",
+      "name": "MMG műszergyár",
+      "settlement": "Szekszárd",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Tolna vármegye",
+      "section": "Szekszárd",
+      "name": "Tolna-Hús Zrt.",
+      "settlement": "Szekszárd",
+      "founded": "",
+      "closed": "",
+      "note": "bezárt"
+    },
+    {
+      "county": "Tolna vármegye",
+      "section": "Egyéb települések",
+      "name": "Tolnai Fonógyár",
+      "settlement": "Tolna",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Tolna vármegye",
+      "section": "Egyéb települések",
+      "name": "EMA-LION Bonyhádi Zománcárugyár Kft.",
+      "settlement": "Bonyhád",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Tolna vármegye",
+      "section": "Egyéb települések",
+      "name": "Pörbölyi Fűrészüzem (Gemenc Zrt.)",
+      "settlement": "Pörböly",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Tolna vármegye",
+      "section": "Egyéb települések",
+      "name": "Simontornyai Bőrgyár",
+      "settlement": "Simontornya",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Tolna vármegye",
+      "section": "Egyéb települések",
+      "name": "SIMOVILL",
+      "settlement": "Simontornya",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Tolna vármegye",
+      "section": "Egyéb települések",
+      "name": "Teveli Téglagyár",
+      "settlement": "Tevel",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Tolna vármegye",
+      "section": "Egyéb települések",
+      "name": "Bátaszéki Téglagyár",
+      "settlement": "Bátaszék",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Tolna vármegye",
+      "section": "Egyéb települések",
+      "name": "MVM Paksi Atomerőmű",
+      "settlement": "Paks",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Tolna vármegye",
+      "section": "Egyéb települések",
+      "name": "Paksi Téglagyár",
+      "settlement": "Paks",
+      "founded": "",
+      "closed": "",
+      "note": "bezárt"
+    },
+    {
+      "county": "Tolna vármegye",
+      "section": "Egyéb települések",
+      "name": "Paksi Konzervgyár",
+      "settlement": "Paks",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Tolna vármegye",
+      "section": "Egyéb települések",
+      "name": "Nagydorogi Mezőgazdasági Szeszgyár",
+      "settlement": "Nagydorog",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Vas vármegye",
+      "section": "Szombathely",
+      "name": "Magyar Motor és Gépgyár Rt. (Mayer-féle Gépgyár)",
+      "settlement": "Szombathely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Vas vármegye",
+      "section": "Szombathely",
+      "name": "Tisza Bútoripari Vállalat gyáregység",
+      "settlement": "Szombathely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Vas vármegye",
+      "section": "Szombathely",
+      "name": "REMIX Rádiótechnikai Vállalat gyáregység",
+      "settlement": "Szombathely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Vas vármegye",
+      "section": "Szombathely",
+      "name": "Pohl E. és Fiai Gépgyár és Vasöntöde",
+      "settlement": "Szombathely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Vas vármegye",
+      "section": "Szombathely",
+      "name": "Vas Megyei Gabonaforgalmi és Malomipari Vállalat",
+      "settlement": "Szombathely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Vas vármegye",
+      "section": "Szombathely",
+      "name": "Vas Megyei Állatforgalmi és Húsipari Vállalat",
+      "settlement": "Szombathely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Vas vármegye",
+      "section": "Szombathely",
+      "name": "Vas Megyei Építőipari Vállalat (VASÉP)",
+      "settlement": "Szombathely",
+      "founded": "",
+      "closed": "",
+      "note": "1955-"
+    },
+    {
+      "county": "Vas vármegye",
+      "section": "Szombathely",
+      "name": "AFIT XII. Autójavító Vállalat",
+      "settlement": "Szombathely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Vas vármegye",
+      "section": "Szombathely",
+      "name": "Szombathelyi Gázgyár",
+      "settlement": "Szombathely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Vas vármegye",
+      "section": "Szombathely",
+      "name": "Lakástextil Vállalat (LATEX)",
+      "settlement": "Szombathely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Vas vármegye",
+      "section": "Szombathely",
+      "name": "Szombathelyi Tejüzem",
+      "settlement": "Szombathely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Vas vármegye",
+      "section": "Szombathely",
+      "name": "STYL Ruhagyár",
+      "settlement": "Szombathely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Vas vármegye",
+      "section": "Szombathely",
+      "name": "Sabaria Cipőgyár",
+      "settlement": "Szombathely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Vas vármegye",
+      "section": "Szombathely",
+      "name": "Herényi hengermalom",
+      "settlement": "Szombathely",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Vas vármegye",
+      "section": "Egyéb települések",
+      "name": "Répcelaki Sajtgyár",
+      "settlement": "Répcelak",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Vas vármegye",
+      "section": "Egyéb települések",
+      "name": "Szénsavtermelő Vállalat",
+      "settlement": "Répcelak",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Vas vármegye",
+      "section": "Egyéb települések",
+      "name": "Magyarszombatfai Kerámia Vállalat",
+      "settlement": "Magyarszombatfa",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Vas vármegye",
+      "section": "Egyéb települések",
+      "name": "Szentgotthárdi Szövőgyár",
+      "settlement": "Szentgotthárd",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Vas vármegye",
+      "section": "Egyéb települések",
+      "name": "Szentgotthárdi Dohánygyár",
+      "settlement": "Szentgotthárd",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Vas vármegye",
+      "section": "Egyéb települések",
+      "name": "Magyar Királyi Kard és Kaszagyár",
+      "settlement": "Szentgotthárd",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Vas vármegye",
+      "section": "Egyéb települések",
+      "name": "LACTA Tápszergyár",
+      "settlement": "Körmend",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Vas vármegye",
+      "section": "Egyéb települések",
+      "name": "Műszaki Ipari Szövetkezet",
+      "settlement": "Körmend",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Vas vármegye",
+      "section": "Egyéb települések",
+      "name": "Körmendi Cipőgyár",
+      "settlement": "Körmend",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Vas vármegye",
+      "section": "Egyéb települések",
+      "name": "Sárvári Kenyérgyár",
+      "settlement": "Sárvár",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Vas vármegye",
+      "section": "Egyéb települések",
+      "name": "Erdei Termék Vállalat Sárvári Gyáregység",
+      "settlement": "Sárvár",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Vas vármegye",
+      "section": "Egyéb települések",
+      "name": "Celldömölki Kesztyűgyár",
+      "settlement": "Celldömölk",
+      "founded": "",
+      "closed": "",
+      "note": "1963-"
+    },
+    {
+      "county": "Veszprém vármegye",
+      "section": "Veszprém",
+      "name": "Veszprém Tejüzem",
+      "settlement": "Veszprém",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Veszprém vármegye",
+      "section": "Veszprém",
+      "name": "Bakony Autóalkatrész Gyártó Művek Rt. (Bakony Művek Rt.)",
+      "settlement": "Veszprém",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Veszprém vármegye",
+      "section": "Veszprém",
+      "name": "Veszprémi Házépítő Kombinát",
+      "settlement": "Veszprém",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Veszprém vármegye",
+      "section": "Veszprém",
+      "name": "Agrár- és Élelmiszeripari Tervező, Beruházási Közös Vállalat",
+      "settlement": "Veszprém",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Veszprém vármegye",
+      "section": "Pápa",
+      "name": "Pápai Dohánygyár",
+      "settlement": "Pápa",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Veszprém vármegye",
+      "section": "Pápa",
+      "name": "Pápai Textilgyár",
+      "settlement": "Pápa",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Veszprém vármegye",
+      "section": "Pápa",
+      "name": "Pápai Fehérneműgyár",
+      "settlement": "Pápa",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Veszprém vármegye",
+      "section": "Pápa",
+      "name": "Pápai Húskombinát",
+      "settlement": "Pápa",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Veszprém vármegye",
+      "section": "Pápa",
+      "name": "Elekthermax Fűtéstechnikai Tervező, Gyártó És Szerelő Értékesítő Kft.",
+      "settlement": "Pápa",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Veszprém vármegye",
+      "section": "Egyéb települések",
+      "name": "Vasvári Tejüzem",
+      "settlement": "Vasvár",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Veszprém vármegye",
+      "section": "Egyéb települések",
+      "name": "Balatonfüredi Hajógyár Kft.",
+      "settlement": "Balatonfüred",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Veszprém vármegye",
+      "section": "Egyéb települések",
+      "name": "Peremartoni Vegyipari Vállalat (Fertilizers Műtrágyagyártó Kft.)",
+      "settlement": "Berhida",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Veszprém vármegye",
+      "section": "Egyéb települések",
+      "name": "Cholorchémia",
+      "settlement": "Papkeszi",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Veszprém vármegye",
+      "section": "Egyéb települések",
+      "name": "Péti Nitrogénművek",
+      "settlement": "Pétfürdő",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Veszprém vármegye",
+      "section": "Egyéb települések",
+      "name": "Balatonfűzfői Nitrokémia",
+      "settlement": "Balatonfűzfő",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Veszprém vármegye",
+      "section": "Egyéb települések",
+      "name": "Fűzfői Papírgyár",
+      "settlement": "Balatonfűzfő",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Veszprém vármegye",
+      "section": "Egyéb települések",
+      "name": "Franciavágási Fűrészáru Gyár (Bakonyerdő Zrt.)",
+      "settlement": "Ugod (?)",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Veszprém vármegye",
+      "section": "Egyéb települések",
+      "name": "Pápateszéri Téglagyár",
+      "settlement": "Pápateszér",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Veszprém vármegye",
+      "section": "Egyéb települések",
+      "name": "Herendi Porcelánmanufaktúra Zrt.",
+      "settlement": "Herend",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Veszprém vármegye",
+      "section": "Egyéb települések",
+      "name": "Ajkai Timföldgyár (Tósokberéndi Timföldgyár)",
+      "settlement": "Ajka",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Zala vármegye",
+      "section": "Zalaegerszeg",
+      "name": "Zalabaromfi Zrt. (Baromfifeldolgozó Vállalat)",
+      "settlement": "Zalaegerszeg",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Zala vármegye",
+      "section": "Zalaegerszeg",
+      "name": "Alumíniumipari Gépgyár (volt Szállítógépgyár)",
+      "settlement": "Zalaegerszeg",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Zala vármegye",
+      "section": "Zalaegerszeg",
+      "name": "Zalaegerszegi ruhagyár",
+      "settlement": "Zalaegerszeg",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Zala vármegye",
+      "section": "Zalaegerszeg",
+      "name": "Zala Megyei Tejipari Vállalat (Zalaegerszegi Tejüzem)",
+      "settlement": "Zalaegerszeg",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Zala vármegye",
+      "section": "Zalaegerszeg",
+      "name": "Zalaegerszegi Sajt-és Vajgyár",
+      "settlement": "Zalaegerszeg",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Zala vármegye",
+      "section": "Zalaegerszeg",
+      "name": "Zalai Aszfaltgyár (később Zalai Kőolajipari Vállalat)",
+      "settlement": "Zalaegerszeg",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Zala vármegye",
+      "section": "Zalaegerszeg",
+      "name": "Zalaegerszegi Cserépkályhagyártó Vállalat (Zalakerámia)",
+      "settlement": "Zalaegerszeg",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Zala vármegye",
+      "section": "Zalaegerszeg",
+      "name": "Zalaegerszegi Kenyérgyár (Zalaco)",
+      "settlement": "Zalaegerszeg",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Zala vármegye",
+      "section": "Zalaegerszeg",
+      "name": "GANZ-MÁVAG zalaegerszegi gyára",
+      "settlement": "Zalaegerszeg",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Zala vármegye",
+      "section": "Zalaegerszeg",
+      "name": "Szállítógépgyár",
+      "settlement": "Zalaegerszeg",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Zala vármegye",
+      "section": "Zalaegerszeg",
+      "name": "Szikvíz- és Üdítőitalgyártó Üzem",
+      "settlement": "Zalaegerszeg",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Zala vármegye",
+      "section": "Zalaegerszeg",
+      "name": "VERTESZ zalaegerszegi gyáregysége",
+      "settlement": "Zalaegerszeg",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Zala vármegye",
+      "section": "Zalaegerszeg",
+      "name": "EIV Rt. Zalaegerszegi Alkatrészgyára",
+      "settlement": "Zalaegerszeg",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Zala vármegye",
+      "section": "Zalaegerszeg",
+      "name": "Zalaegerszegi Vágó- és Húsipari Vállalat",
+      "settlement": "Zalaegerszeg",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Zala vármegye",
+      "section": "Zalaegerszeg",
+      "name": "Zalaegerszegi Hűtőház (Goldsun Rt.)",
+      "settlement": "Zalaegerszeg",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Zala vármegye",
+      "section": "Zalaegerszeg",
+      "name": "PEZA Bútortechnológiai Vállalat (Zala Bútor)",
+      "settlement": "Zalaegerszeg",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Zala vármegye",
+      "section": "Zalaegerszeg",
+      "name": "Caola",
+      "settlement": "Zalaegerszeg",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Zala vármegye",
+      "section": "Zalaegerszeg",
+      "name": "Flextronics International Ltd.",
+      "settlement": "Zalaegerszeg",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Zala vármegye",
+      "section": "Nagykanizsa",
+      "name": "General Electric Hungary",
+      "settlement": "Nagykanizsa",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Zala vármegye",
+      "section": "Nagykanizsa",
+      "name": "Dunántúli Kőolajipari Gépgyár",
+      "settlement": "Nagykanizsa",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Zala vármegye",
+      "section": "Nagykanizsa",
+      "name": "Nagykanizsai Üveggyár",
+      "settlement": "Nagykanizsa",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Zala vármegye",
+      "section": "Nagykanizsa",
+      "name": "Nagykanizsai Sörgyár Rt.",
+      "settlement": "Nagykanizsa",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Zala vármegye",
+      "section": "Nagykanizsa",
+      "name": "Tungsram Rt. Nagykanizsai Fényforrásgyára",
+      "settlement": "Nagykanizsa",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Zala vármegye",
+      "section": "Nagykanizsa",
+      "name": "„Kanizsa” Bútorgyár",
+      "settlement": "Nagykanizsa",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Zala vármegye",
+      "section": "Nagykanizsa",
+      "name": "Nagykanizsai Szeszgyár",
+      "settlement": "Nagykanizsa",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Zala vármegye",
+      "section": "Nagykanizsa",
+      "name": "Nagykanizsai Sütő- és Édesipari Vállalat",
+      "settlement": "Nagykanizsa",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Zala vármegye",
+      "section": "Egyéb települések",
+      "name": "Csömödéri Fafeldolgozó",
+      "settlement": "Csömödér",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Zala vármegye",
+      "section": "Egyéb települések",
+      "name": "Lenti Fafeldolgozó Üzem (Lenti Fűrészüzem, Zalaerdő Zrt.)",
+      "settlement": "Lenti",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Zala vármegye",
+      "section": "Egyéb települések",
+      "name": "Befag Parkettagyár (Zalahalápi Parkettagyár, Bakonyerdő Zrt.)",
+      "settlement": "Zalahaláp",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Zala vármegye",
+      "section": "Egyéb települések",
+      "name": "Zalaszentgróti Építőipari Vállalat (téglagyár)",
+      "settlement": "Zalaszentgrót",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    },
+    {
+      "county": "Zala vármegye",
+      "section": "Egyéb települések",
+      "name": "Grót Sajt Tejfeldolgozó és Kereskedelmi Kft.",
+      "settlement": "Zalaszentgrót",
+      "founded": "",
+      "closed": "",
+      "note": ""
+    }
+  ],
+  "meta": {
+    "title": "Magyarországi gyárak listája területi bontásban - Free Download",
+    "description": "Magyarországi gyárak és ipari üzemek listája vármegyénként és településenként, ahol elérhető, az alapítás és megszűnés évével. Contains 634 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Magyarországi gyárak listája területi bontásban | ListBase",
+    "seo_description": "Download Magyarországi gyárak listája területi bontásban — 634 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 634 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Magyarországi_gyárak_listája_területi_bontásban"
+    ]
+  }
+}
