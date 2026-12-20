@@ -1,0 +1,232 @@
+{
+  "id": "hu-beaufort-skala",
+  "name": "Beaufort-skála: szélerősségi fokozatok, szélsebesség és hatások",
+  "title": "Beaufort-skála: szélerősségi fokozatok, szélsebesség és hatások",
+  "description": "A Beaufort-skála 0–12 fokozata a szélsebességgel (csomó, km/h, m/s), a hullámmagassággal és a szél vízen és szárazföldön megfigyelhető hatásaival.",
+  "category": "units",
+  "source": "https://hu.wikipedia.org/wiki/Beaufort-sk%C3%A1la",
+  "source_url": "https://hu.wikipedia.org/wiki/Beaufort-sk%C3%A1la",
+  "updated": "2026-12",
+  "record_count": 13,
+  "columns": [
+    {
+      "key": "beaufort_degree",
+      "label": "Beaufort Degree",
+      "type": "number"
+    },
+    {
+      "key": "wind_knots",
+      "label": "Wind Knots",
+      "type": "number"
+    },
+    {
+      "key": "wind_kmh",
+      "label": "Wind Kmh",
+      "type": "string"
+    },
+    {
+      "key": "wind_ms",
+      "label": "Wind Ms",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    },
+    {
+      "key": "storm_warning",
+      "label": "Storm Warning",
+      "type": "string"
+    },
+    {
+      "key": "wave_height_m",
+      "label": "Wave Height M",
+      "type": "number"
+    },
+    {
+      "key": "wave_height_ft",
+      "label": "Wave Height Ft",
+      "type": "number"
+    },
+    {
+      "key": "effect_on_water",
+      "label": "Effect On Water",
+      "type": "string"
+    },
+    {
+      "key": "effect_on_land",
+      "label": "Effect On Land",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "beaufort_degree": "0",
+      "wind_knots": "0",
+      "wind_kmh": "0-1",
+      "wind_ms": "0-0,3",
+      "description": "Szélcsend",
+      "storm_warning": "ALAPFOK",
+      "wave_height_m": "0",
+      "wave_height_ft": "0",
+      "effect_on_water": "Tükörsima vízfelület.",
+      "effect_on_land": "A füst egyenesen száll felfelé."
+    },
+    {
+      "beaufort_degree": "1",
+      "wind_knots": "1-3",
+      "wind_kmh": "2-6",
+      "wind_ms": "0,4-1,7",
+      "description": "Gyenge szellő, fuvallat",
+      "storm_warning": "",
+      "wave_height_m": "0,1",
+      "wave_height_ft": "0,33",
+      "effect_on_water": "A vízen apró fodrok láthatók.",
+      "effect_on_land": "A felszálló füst gyengén ingadozik, a szél alig érezhető."
+    },
+    {
+      "beaufort_degree": "2",
+      "wind_knots": "4-6",
+      "wind_kmh": "7-11",
+      "wind_ms": "1,8-3,1",
+      "description": "Enyhe szél",
+      "storm_warning": "",
+      "wave_height_m": "0,2",
+      "wave_height_ft": "0,66",
+      "effect_on_water": "Kis hullámok, de a vízfelület még sima.",
+      "effect_on_land": "A fák levelei zizegnek, az arcon érezhető a légmozgás."
+    },
+    {
+      "beaufort_degree": "3",
+      "wind_knots": "7-10",
+      "wind_kmh": "12-19",
+      "wind_ms": "3,2-5,3",
+      "description": "Gyenge szél",
+      "storm_warning": "",
+      "wave_height_m": "0,6",
+      "wave_height_ft": "2",
+      "effect_on_water": "Barázdált vízfelület, határozott hullámvonalakkal.",
+      "effect_on_land": "A szél a fák leveleit, vékony hajtásait mozgatja."
+    },
+    {
+      "beaufort_degree": "4",
+      "wind_knots": "11-15",
+      "wind_kmh": "20-29",
+      "wind_ms": "5,4-8,1",
+      "description": "Mérsékelt szél",
+      "storm_warning": "",
+      "wave_height_m": "1",
+      "wave_height_ft": "3,3",
+      "effect_on_water": "Hosszú, alacsony hullámok, fehér tarajjal.",
+      "effect_on_land": "A szél a fák gallyait, kisebb ágait állandóan mozgatja."
+    },
+    {
+      "beaufort_degree": "5",
+      "wind_knots": "16-21",
+      "wind_kmh": "30-39",
+      "wind_ms": "8,2-10,9",
+      "description": "Élénk szél",
+      "storm_warning": "",
+      "wave_height_m": "2",
+      "wave_height_ft": "6,6",
+      "effect_on_water": "Közepesen magas hullámok fehér tarajjal.",
+      "effect_on_land": "A nagyobb faágak is mozognak, a levegő mozgása jól hallható."
+    },
+    {
+      "beaufort_degree": "6",
+      "wind_knots": "22-26",
+      "wind_kmh": "40-49",
+      "wind_ms": "11,0-13,3",
+      "description": "Erős szél",
+      "storm_warning": "ELSŐFOK Jelzés: percenként 45 felvillanással működő sárga villogó fény",
+      "wave_height_m": "3",
+      "wave_height_ft": "9,9",
+      "effect_on_water": "Nagy hullámok néhol átbukó tarajjal. Csónak illetve vitorlás vízi sporteszköz csak a parttól számított 500 illetve 200 méter távolságon belül közlekedhet.",
+      "effect_on_land": "Már a legvastagabb ágakat is mozgatja; a drótkötelek, villanyvezetékek zúgnak."
+    },
+    {
+      "beaufort_degree": "7",
+      "wind_knots": "27-32",
+      "wind_kmh": "50-60",
+      "wind_ms": "13,8-16,9",
+      "description": "Viharos szél",
+      "storm_warning": "",
+      "wave_height_m": "4",
+      "wave_height_ft": "13,1",
+      "effect_on_water": "A tarajakon összefüggő fehér hab jelenik meg. A hullámok nagyok.",
+      "effect_on_land": "A kisebb fák törzsei erősen hajladoznak, vékonyabb gallyak letörnek. A széllel szemben nehéz a gyaloglás."
+    },
+    {
+      "beaufort_degree": "8",
+      "wind_knots": "33-39",
+      "wind_kmh": "61-72",
+      "wind_ms": "17,0-20,0",
+      "description": "Élénk viharos szél, vihar",
+      "storm_warning": "MÁSODFOK Jelzés: percenként 90 felvillanással működő sárga villogó fény",
+      "wave_height_m": "5,5",
+      "wave_height_ft": "18",
+      "effect_on_water": "Hosszú hullámhegyek, sűrű, fodros hullámokkal. A habok a szélirányhoz igazodva csíkokba rendeződnek. Csónak és vitorlás vízi sporteszköz nem közlekedhet.",
+      "effect_on_land": "A szél a fákról ágakat tör le, a nagyobb fák törzsei is erősen hajladoznak."
+    },
+    {
+      "beaufort_degree": "9",
+      "wind_knots": "40-46",
+      "wind_kmh": "73-85",
+      "wind_ms": "20,1-23,7",
+      "description": "Heves vihar",
+      "storm_warning": "",
+      "wave_height_m": "7",
+      "wave_height_ft": "23",
+      "effect_on_water": "Magas hullámhegyek, az egész vízfelület porzik, evezni széllel szemben már nem lehet.",
+      "effect_on_land": "A vihar a gyengébb fákat kidönti, a vastagabb ágakat letöri. Kisebb épületek megrongálódnak, a tetőcserepek lesodródnak."
+    },
+    {
+      "beaufort_degree": "10",
+      "wind_knots": "47-55",
+      "wind_kmh": "86-100",
+      "wind_ms": "23,8-27,9",
+      "description": "Dühöngő vihar, szélvész",
+      "storm_warning": "",
+      "wave_height_m": "9",
+      "wave_height_ft": "29,5",
+      "effect_on_water": "A vízfelület fehéren porzik, hosszú, átbukó tarajokkal, magas hullámokkal.",
+      "effect_on_land": "A vihar gyökerestül forgatja ki a fákat, az épületekben jelentős károk keletkeznek."
+    },
+    {
+      "beaufort_degree": "11",
+      "wind_knots": "55-62",
+      "wind_kmh": "101-115",
+      "wind_ms": "28,0-31,9",
+      "description": "Heves szélvész",
+      "storm_warning": "",
+      "wave_height_m": "11,5",
+      "wave_height_ft": "37,7",
+      "effect_on_water": "Háborgó tenger különösen nagy hullámokkal. A vizet vízszintesen fújja a szél, a látótávolság nagyon lecsökken.",
+      "effect_on_land": "Súlyos anyagi károk, a téglaépítésű házak is megsérülnek."
+    },
+    {
+      "beaufort_degree": "12",
+      "wind_knots": "63-65",
+      "wind_kmh": "115-120",
+      "wind_ms": "32,0-33,3",
+      "description": "Orkán",
+      "storm_warning": "",
+      "wave_height_m": ">14",
+      "wave_height_ft": ">46",
+      "effect_on_water": "Az egész vízfelület fehéren porzik. A szél letépi és elfújja a hullámtarajokat. A látótávolság gyakorlatilag megszűnik.",
+      "effect_on_land": "A szél épületeket, tetőket rombol, súlyos pusztítást végez."
+    }
+  ],
+  "meta": {
+    "title": "Beaufort-skála: szélerősségi fokozatok, szélsebesség és hatások - Free Download",
+    "description": "A Beaufort-skála 0–12 fokozata a szélsebességgel (csomó, km/h, m/s), a hullámmagassággal és a szél vízen és szárazföldön megfigyelhető hatásaival. Contains 13 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Beaufort-skála: szélerősségi fokozatok, szélsebesség és hatások | ListBase",
+    "seo_description": "Download Beaufort-skála: szélerősségi fokozatok, szélsebesség és hatások — 13 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 13 records / 10 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Beaufort-sk%C3%A1la"
+    ]
+  }
+}

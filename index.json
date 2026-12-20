@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-19T02:26:14.720Z",
-  "total_datasets": 626,
-  "total_records": 285569,
+  "generated": "2026-12-20T02:18:27.752Z",
+  "total_datasets": 627,
+  "total_records": 285582,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 7
+      "dataset_count": 8
     }
   ],
   "datasets": [
@@ -19009,6 +19009,37 @@
         "xlsx": {
           "name": "hu-zala-repuloterek_HU.xlsx",
           "size": 7121
+        }
+      }
+    },
+    {
+      "id": "hu-beaufort-skala",
+      "name": "Beaufort-skála: szélerősségi fokozatok, szélsebesség és hatások",
+      "category": "units",
+      "record_count": 13,
+      "columns": [
+        "beaufort_degree",
+        "wind_knots",
+        "wind_kmh",
+        "wind_ms",
+        "description",
+        "storm_warning",
+        "wave_height_m",
+        "wave_height_ft",
+        "effect_on_water",
+        "effect_on_land"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Beaufort-sk%C3%A1la",
+      "updated": "2026-12",
+      "size": 8688,
+      "files": {
+        "csv": {
+          "name": "hu-beaufort-skala_HU.csv",
+          "size": 3266
+        },
+        "xlsx": {
+          "name": "hu-beaufort-skala_HU.xlsx",
+          "size": 8967
         }
       }
     },
