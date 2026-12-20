@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-20T02:18:38.708Z",
-  "total_datasets": 628,
-  "total_records": 285593,
+  "generated": "2026-12-20T02:18:50.014Z",
+  "total_datasets": 629,
+  "total_records": 285607,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "tourism",
@@ -17824,6 +17824,31 @@
         "xlsx": {
           "name": "hu-unnepnapok-tobbnyelvu_HU.xlsx",
           "size": 17162
+        }
+      }
+    },
+    {
+      "id": "hu-zsido-naptar-honapjai",
+      "name": "A zsidó naptár hónapjai",
+      "category": "time",
+      "record_count": 14,
+      "columns": [
+        "hebrew_name",
+        "hungarian_name",
+        "days",
+        "note"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Zsid%C3%B3_napt%C3%A1r",
+      "updated": "2026-12",
+      "size": 3430,
+      "files": {
+        "csv": {
+          "name": "hu-zsido-naptar-honapjai_HU.csv",
+          "size": 740
+        },
+        "xlsx": {
+          "name": "hu-zsido-naptar-honapjai_HU.xlsx",
+          "size": 7366
         }
       }
     },

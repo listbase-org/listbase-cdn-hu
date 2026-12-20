@@ -1,0 +1,130 @@
+{
+  "id": "hu-zsido-naptar-honapjai",
+  "name": "A zsidó naptár hónapjai",
+  "title": "A zsidó naptár hónapjai",
+  "description": "A zsidó (héber) naptár hónapjai héber és magyar névvel, a napok számával és megjegyzésekkel.",
+  "category": "time",
+  "source": "https://hu.wikipedia.org/wiki/Zsid%C3%B3_napt%C3%A1r",
+  "source_url": "https://hu.wikipedia.org/wiki/Zsid%C3%B3_napt%C3%A1r",
+  "updated": "2026-12",
+  "record_count": 14,
+  "columns": [
+    {
+      "key": "hebrew_name",
+      "label": "Hebrew Name",
+      "type": "string"
+    },
+    {
+      "key": "hungarian_name",
+      "label": "Hungarian Name",
+      "type": "string"
+    },
+    {
+      "key": "days",
+      "label": "Days",
+      "type": "number"
+    },
+    {
+      "key": "note",
+      "label": "Note",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "hebrew_name": "ניסן",
+      "hungarian_name": "niszán (níszán)",
+      "days": "30",
+      "note": ""
+    },
+    {
+      "hebrew_name": "אייר",
+      "hungarian_name": "ijjár",
+      "days": "29",
+      "note": ""
+    },
+    {
+      "hebrew_name": "סיון",
+      "hungarian_name": "sziván (szíván)",
+      "days": "30",
+      "note": ""
+    },
+    {
+      "hebrew_name": "תמוז",
+      "hungarian_name": "tammuz (tammúz)",
+      "days": "29",
+      "note": ""
+    },
+    {
+      "hebrew_name": "אב",
+      "hungarian_name": "áv",
+      "days": "30",
+      "note": ""
+    },
+    {
+      "hebrew_name": "אלול",
+      "hungarian_name": "elúl",
+      "days": "29",
+      "note": ""
+    },
+    {
+      "hebrew_name": "תשרי",
+      "hungarian_name": "tisrí",
+      "days": "30",
+      "note": ""
+    },
+    {
+      "hebrew_name": "חשון",
+      "hungarian_name": "(mar) hesván",
+      "days": "29/30",
+      "note": "marhesvánnak (keserű Hesván) is nevezik, (מרחשון), mert ebben a hónapban nincs zsidó ünnep"
+    },
+    {
+      "hebrew_name": "כסלו",
+      "hungarian_name": "kiszlév",
+      "days": "29/30",
+      "note": ""
+    },
+    {
+      "hebrew_name": "טבת",
+      "hungarian_name": "tévét",
+      "days": "29",
+      "note": ""
+    },
+    {
+      "hebrew_name": "שבט",
+      "hungarian_name": "svát (sevát)",
+      "days": "30",
+      "note": ""
+    },
+    {
+      "hebrew_name": "אדר ראשון",
+      "hungarian_name": "ádár risón (adár r.)",
+      "days": "30",
+      "note": "első ádár, csak szökőévben"
+    },
+    {
+      "hebrew_name": "אדר",
+      "hungarian_name": "ádár (adár)",
+      "days": "29",
+      "note": "ádár neve rendes évben"
+    },
+    {
+      "hebrew_name": "אדר שני",
+      "hungarian_name": "ádár séni (adár s)",
+      "days": "29",
+      "note": "második ádár, ádár neve szökőévben"
+    }
+  ],
+  "meta": {
+    "title": "A zsidó naptár hónapjai - Free Download",
+    "description": "A zsidó (héber) naptár hónapjai héber és magyar névvel, a napok számával és megjegyzésekkel. Contains 14 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "A zsidó naptár hónapjai | ListBase",
+    "seo_description": "Download A zsidó naptár hónapjai — 14 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 14 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Zsid%C3%B3_napt%C3%A1r"
+    ]
+  }
+}
