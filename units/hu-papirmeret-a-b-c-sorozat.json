@@ -1,0 +1,208 @@
+{
+  "id": "hu-papirmeret-a-b-c-sorozat",
+  "name": "Papírméretek: A, B és C sorozat (ISO 216)",
+  "title": "Papírméretek: A, B és C sorozat (ISO 216)",
+  "description": "Az ISO 216 szabvány szerinti A, B és C papírméretek milliméterben, hüvelykben és pixelben (72 dpi).",
+  "category": "units",
+  "source": "https://hu.wikipedia.org/wiki/Pap%C3%ADrm%C3%A9ret",
+  "source_url": "https://hu.wikipedia.org/wiki/Pap%C3%ADrm%C3%A9ret",
+  "updated": "2026-12",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "size",
+      "label": "Size",
+      "type": "number"
+    },
+    {
+      "key": "a_mm",
+      "label": "A Mm",
+      "type": "string"
+    },
+    {
+      "key": "a_inch",
+      "label": "A Inch",
+      "type": "string"
+    },
+    {
+      "key": "a_pixel_72dpi",
+      "label": "A Pixel 72dpi",
+      "type": "string"
+    },
+    {
+      "key": "b_mm",
+      "label": "B Mm",
+      "type": "string"
+    },
+    {
+      "key": "b_inch",
+      "label": "B Inch",
+      "type": "string"
+    },
+    {
+      "key": "b_pixel_72dpi",
+      "label": "B Pixel 72dpi",
+      "type": "string"
+    },
+    {
+      "key": "c_mm",
+      "label": "C Mm",
+      "type": "string"
+    },
+    {
+      "key": "c_inch",
+      "label": "C Inch",
+      "type": "string"
+    },
+    {
+      "key": "c_pixel_72dpi",
+      "label": "C Pixel 72dpi",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "size": "0",
+      "a_mm": "841 x 1189",
+      "a_inch": "33 x 46.81",
+      "a_pixel_72dpi": "2384 x 3370",
+      "b_mm": "1000 x 1414",
+      "b_inch": "33.37 x 55.67",
+      "b_pixel_72dpi": "2836 x 4008",
+      "c_mm": "917 × 1297",
+      "c_inch": "36.1 × 51.1",
+      "c_pixel_72dpi": "3466 x 4902"
+    },
+    {
+      "size": "1",
+      "a_mm": "594 x 841",
+      "a_inch": "23.39 x 33",
+      "a_pixel_72dpi": "1684 x 2384",
+      "b_mm": "707 x 1000",
+      "b_inch": "27.84 x 39.37",
+      "b_pixel_72dpi": "2004 x 2835",
+      "c_mm": "648 × 917",
+      "c_inch": "25.5 × 36.1",
+      "c_pixel_72dpi": "2449 x3466"
+    },
+    {
+      "size": "2",
+      "a_mm": "420 x 594",
+      "a_inch": "16.54 x 23.36",
+      "a_pixel_72dpi": "1191 x 1684",
+      "b_mm": "500 x 707",
+      "b_inch": "19.69 x 27.84",
+      "b_pixel_72dpi": "1417 x 2004",
+      "c_mm": "458 × 648",
+      "c_inch": "18.0 × 25.5",
+      "c_pixel_72dpi": "1731 x 2449"
+    },
+    {
+      "size": "3",
+      "a_mm": "297 x 420",
+      "a_inch": "11.69 x 16.54",
+      "a_pixel_72dpi": "842 x 1191",
+      "b_mm": "353 x 500",
+      "b_inch": "13.9 x 19.69",
+      "b_pixel_72dpi": "1001 x 1417",
+      "c_mm": "324 × 458",
+      "c_inch": "12.8 × 18.0",
+      "c_pixel_72dpi": "1225 x 1731"
+    },
+    {
+      "size": "4",
+      "a_mm": "210 x 297",
+      "a_inch": "8.27 x 11.69",
+      "a_pixel_72dpi": "595 x 842",
+      "b_mm": "250 x 352",
+      "b_inch": "9.84 x 13.9",
+      "b_pixel_72dpi": "709 x 1001",
+      "c_mm": "229 × 324",
+      "c_inch": "9.0 × 12.8",
+      "c_pixel_72dpi": "866 x 1225"
+    },
+    {
+      "size": "5",
+      "a_mm": "148 x 210",
+      "a_inch": "5.83 x 8.27",
+      "a_pixel_72dpi": "420 x 595",
+      "b_mm": "176 x 250",
+      "b_inch": "6.93 x 9.84",
+      "b_pixel_72dpi": "499 x 709",
+      "c_mm": "162 × 229",
+      "c_inch": "6.4 × 9.0",
+      "c_pixel_72dpi": "612 x 866"
+    },
+    {
+      "size": "6",
+      "a_mm": "105 x 148",
+      "a_inch": "4.13 x 5.83",
+      "a_pixel_72dpi": "298 x 420",
+      "b_mm": "125 x 176",
+      "b_inch": "4.92 x 6.93",
+      "b_pixel_72dpi": "354 x 499",
+      "c_mm": "114 × 162",
+      "c_inch": "4.5 × 6.4",
+      "c_pixel_72dpi": "431 x 612"
+    },
+    {
+      "size": "7",
+      "a_mm": "74 x 105",
+      "a_inch": "2.91 x 4.13",
+      "a_pixel_72dpi": "210 x 298",
+      "b_mm": "88 x 125",
+      "b_inch": "3.47 x 4.92",
+      "b_pixel_72dpi": "249 x 354",
+      "c_mm": "81 × 114",
+      "c_inch": "3.2 × 4.5",
+      "c_pixel_72dpi": "306 x 431"
+    },
+    {
+      "size": "8",
+      "a_mm": "52 x 74",
+      "a_inch": "2.05 x 2.91",
+      "a_pixel_72dpi": "147 x 210",
+      "b_mm": "62 x 88",
+      "b_inch": "2.44 x 3.47",
+      "b_pixel_72dpi": "176 x 249",
+      "c_mm": "57 × 81",
+      "c_inch": "2.2 × 3.2",
+      "c_pixel_72dpi": "215 x 306"
+    },
+    {
+      "size": "9",
+      "a_mm": "37 x 52",
+      "a_inch": "1.46 x 2.05",
+      "a_pixel_72dpi": "105 x 147",
+      "b_mm": "44 x 62",
+      "b_inch": "1.73 x 2.44",
+      "b_pixel_72dpi": "125 x 176",
+      "c_mm": "40 × 57",
+      "c_inch": "1.6 × 2.2",
+      "c_pixel_72dpi": "151 x 215"
+    },
+    {
+      "size": "10",
+      "a_mm": "26 x 37",
+      "a_inch": "1.02 x 1.46",
+      "a_pixel_72dpi": "74 x 105",
+      "b_mm": "31 x 44",
+      "b_inch": "1.22 x 1.73",
+      "b_pixel_72dpi": "88 x 125",
+      "c_mm": "28 × 40",
+      "c_inch": "1.1 × 1.6",
+      "c_pixel_72dpi": "106 x 151"
+    }
+  ],
+  "meta": {
+    "title": "Papírméretek: A, B és C sorozat (ISO 216) - Free Download",
+    "description": "Az ISO 216 szabvány szerinti A, B és C papírméretek milliméterben, hüvelykben és pixelben (72 dpi). Contains 11 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Papírméretek: A, B és C sorozat (ISO 216) | ListBase",
+    "seo_description": "Download Papírméretek: A, B és C sorozat (ISO 216) — 11 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 11 records / 10 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Pap%C3%ADrm%C3%A9ret"
+    ]
+  }
+}
