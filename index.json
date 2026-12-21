@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-20T02:18:50.014Z",
-  "total_datasets": 629,
-  "total_records": 285607,
+  "generated": "2026-12-21T02:19:10.506Z",
+  "total_datasets": 630,
+  "total_records": 285933,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "environment",
@@ -1547,6 +1547,29 @@
         "xlsx": {
           "name": "hu-oscar-nevezett-magyar-filmek_HU.xlsx",
           "size": 9433
+        }
+      }
+    },
+    {
+      "id": "hu-szinhazak",
+      "name": "Magyarországi színházak listája típus szerint",
+      "category": "entertainment",
+      "record_count": 326,
+      "columns": [
+        "name",
+        "type"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Magyarországi_színházak_listája",
+      "updated": "2026-12",
+      "size": 38169,
+      "files": {
+        "csv": {
+          "name": "hu-szinhazak_HU.csv",
+          "size": 22832
+        },
+        "xlsx": {
+          "name": "hu-szinhazak_HU.xlsx",
+          "size": 15218
         }
       }
     },
