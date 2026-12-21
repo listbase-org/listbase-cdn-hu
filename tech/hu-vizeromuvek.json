@@ -1,0 +1,104 @@
+{
+  "id": "hu-vizeromuvek",
+  "name": "Magyarországi vízerőművek és beépített teljesítményük",
+  "title": "Magyarországi vízerőművek és beépített teljesítményük",
+  "description": "Magyarországi vízerőművek listája a beépített teljesítménnyel (MW vagy kW).",
+  "category": "tech",
+  "source": "https://hu.wikipedia.org/wiki/Vízenergia_Magyarországon",
+  "source_url": "https://hu.wikipedia.org/wiki/Vízenergia_Magyarországon",
+  "updated": "2026-12",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "capacity",
+      "label": "Capacity",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Kiskörei vízerőmű",
+      "capacity": "28 MW"
+    },
+    {
+      "name": "Tiszalöki vízerőmű",
+      "capacity": "12,9 MW"
+    },
+    {
+      "name": "Kesznyéteni vízerőmű",
+      "capacity": "4,4 MW"
+    },
+    {
+      "name": "Ikervári vízerőmű",
+      "capacity": "2,28 MW"
+    },
+    {
+      "name": "Békésszentandrási duzzasztó",
+      "capacity": "2 MW"
+    },
+    {
+      "name": "Kenyeri vízerőmű",
+      "capacity": "1,54 MW"
+    },
+    {
+      "name": "Gibárti vízerőmű",
+      "capacity": "1 MW"
+    },
+    {
+      "name": "Felsődobszai vízerőmű",
+      "capacity": "940 kW"
+    },
+    {
+      "name": "Csörötneki vízerőmű",
+      "capacity": "485 kW"
+    },
+    {
+      "name": "Körmendi vízerőmű",
+      "capacity": "240 kW"
+    },
+    {
+      "name": "Alsószölnöki vízerőmű",
+      "capacity": "200 kW"
+    },
+    {
+      "name": "Pornóapáti vízerőmű",
+      "capacity": "113 kW"
+    },
+    {
+      "name": "Szentpéterfai vízerőmű",
+      "capacity": "50 kW"
+    },
+    {
+      "name": "Kvassay szivattyútelep és vízerőmű",
+      "capacity": "csupán időszakosan termel áramot"
+    },
+    {
+      "name": "Tassi-zsilip",
+      "capacity": "csupán időszakosan termel áramot"
+    },
+    {
+      "name": "Sió torkolati zsilip ( Sió-Árvízkapu ) Keselyűs",
+      "capacity": ""
+    },
+    {
+      "name": "Szentgotthárd vízerőmű",
+      "capacity": ""
+    }
+  ],
+  "meta": {
+    "title": "Magyarországi vízerőművek és beépített teljesítményük - Free Download",
+    "description": "Magyarországi vízerőművek listája a beépített teljesítménnyel (MW vagy kW). Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Magyarországi vízerőművek és beépített teljesítményük | ListBase",
+    "seo_description": "Download Magyarországi vízerőművek és beépített teljesítményük — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Vízenergia_Magyarországon"
+    ]
+  }
+}

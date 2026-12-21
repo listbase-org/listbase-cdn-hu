@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-21T02:19:20.174Z",
-  "total_datasets": 631,
-  "total_records": 285972,
+  "generated": "2026-12-21T02:19:28.192Z",
+  "total_datasets": 632,
+  "total_records": 285989,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "time",
@@ -17639,6 +17639,29 @@
         "xlsx": {
           "name": "hu-virtualis-mobilszolgaltatok_HU.xlsx",
           "size": 7475
+        }
+      }
+    },
+    {
+      "id": "hu-vizeromuvek",
+      "name": "Magyarországi vízerőművek és beépített teljesítményük",
+      "category": "tech",
+      "record_count": 17,
+      "columns": [
+        "name",
+        "capacity"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Vízenergia_Magyarországon",
+      "updated": "2026-12",
+      "size": 2920,
+      "files": {
+        "csv": {
+          "name": "hu-vizeromuvek_HU.csv",
+          "size": 701
+        },
+        "xlsx": {
+          "name": "hu-vizeromuvek_HU.xlsx",
+          "size": 7199
         }
       }
     },
