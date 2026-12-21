@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-21T02:19:10.506Z",
-  "total_datasets": 630,
-  "total_records": 285933,
+  "generated": "2026-12-21T02:19:20.174Z",
+  "total_datasets": 631,
+  "total_records": 285972,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "food",
@@ -1941,6 +1941,29 @@
         "xlsx": {
           "name": "hu-bankautomatak_HU.xlsx",
           "size": 28469
+        }
+      }
+    },
+    {
+      "id": "hu-bankok-tipus-szerint",
+      "name": "Magyarországi bankok és hitelintézetek típus szerint",
+      "category": "finance",
+      "record_count": 39,
+      "columns": [
+        "name",
+        "type"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Magyarországi_bankok_listája",
+      "updated": "2026-12",
+      "size": 5305,
+      "files": {
+        "csv": {
+          "name": "hu-bankok-tipus-szerint_HU.csv",
+          "size": 2080
+        },
+        "xlsx": {
+          "name": "hu-bankok-tipus-szerint_HU.xlsx",
+          "size": 7705
         }
       }
     },

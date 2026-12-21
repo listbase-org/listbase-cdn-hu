@@ -1,0 +1,192 @@
+{
+  "id": "hu-bankok-tipus-szerint",
+  "name": "Magyarországi bankok és hitelintézetek típus szerint",
+  "title": "Magyarországi bankok és hitelintézetek típus szerint",
+  "description": "A magyarországi bankok, jelzálog- és lakástakarék-pénztárak, hitelintézeti fióktelepek és állami pénzintézetek listája típus szerinti csoportosításban.",
+  "category": "finance",
+  "source": "https://hu.wikipedia.org/wiki/Magyarországi_bankok_listája",
+  "source_url": "https://hu.wikipedia.org/wiki/Magyarországi_bankok_listája",
+  "updated": "2026-12",
+  "record_count": 39,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Magyar Nemzeti Bank",
+      "type": "Jegybank"
+    },
+    {
+      "name": "Agrár-Vállalkozási Hitelgarancia Alapítvány",
+      "type": "Állami"
+    },
+    {
+      "name": "Garantiqa Hitelgarancia Zrt.",
+      "type": "Állami"
+    },
+    {
+      "name": "KELER Központi Értéktár Zrt.",
+      "type": "Állami"
+    },
+    {
+      "name": "Magyar Export-Import Bank Zrt.",
+      "type": "Állami"
+    },
+    {
+      "name": "MFB Magyar Fejlesztési Bank Zrt.",
+      "type": "Állami"
+    },
+    {
+      "name": "Bank of China (Hungária) Hitelintézet Zrt.",
+      "type": "Kereskedelmi"
+    },
+    {
+      "name": "CIB Bank Zrt.",
+      "type": "Kereskedelmi"
+    },
+    {
+      "name": "Erste Bank Hungary Zrt.",
+      "type": "Kereskedelmi"
+    },
+    {
+      "name": "Gránit Bank Nyrt.",
+      "type": "Kereskedelmi"
+    },
+    {
+      "name": "KDB Bank Európa Zrt.",
+      "type": "Kereskedelmi"
+    },
+    {
+      "name": "Kereskedelmi és Hitelbank Zrt.",
+      "type": "Kereskedelmi"
+    },
+    {
+      "name": "MagNet Magyar Közösségi Bank Zrt.",
+      "type": "Kereskedelmi"
+    },
+    {
+      "name": "Magyar Cofidis Bank Zrt.",
+      "type": "Kereskedelmi"
+    },
+    {
+      "name": "MBH Bank Nyrt.",
+      "type": "Kereskedelmi"
+    },
+    {
+      "name": "MBH Befektetési Bank Zrt.",
+      "type": "Kereskedelmi"
+    },
+    {
+      "name": "MBH Duna Bank Zrt.",
+      "type": "Kereskedelmi"
+    },
+    {
+      "name": "Merkantil Váltó és Vagyonbefektető Bank Zrt.",
+      "type": "Kereskedelmi"
+    },
+    {
+      "name": "OTP Bank Nyrt.",
+      "type": "Kereskedelmi"
+    },
+    {
+      "name": "Raiffeisen Bank Zrt.",
+      "type": "Kereskedelmi"
+    },
+    {
+      "name": "UniCredit Bank Hungary Zrt.",
+      "type": "Kereskedelmi"
+    },
+    {
+      "name": "Erste Jelzálogbank Zrt.",
+      "type": "Jelzálog"
+    },
+    {
+      "name": "K&H Jelzálogbank Zrt.",
+      "type": "Jelzálog"
+    },
+    {
+      "name": "MBH Jelzálogbank Nyrt.",
+      "type": "Jelzálog"
+    },
+    {
+      "name": "OTP Jelzálogbank Zrt.",
+      "type": "Jelzálog"
+    },
+    {
+      "name": "UniCredit Jelzálogbank Zrt.",
+      "type": "Jelzálog"
+    },
+    {
+      "name": "Erste Lakástakarékpénztár Zrt.",
+      "type": "Lakástakarék"
+    },
+    {
+      "name": "Fundamenta-Lakáskassza Lakás-takarékpénztár Zrt.",
+      "type": "Lakástakarék"
+    },
+    {
+      "name": "OTP Lakástakarékpénztár Zrt.",
+      "type": "Lakástakarék"
+    },
+    {
+      "name": "Bank of China Limited Magyarországi Fióktelepe",
+      "type": "Hitelintézeti fióktelepek"
+    },
+    {
+      "name": "BNP PARIBAS Magyarországi Fióktelepe",
+      "type": "Hitelintézeti fióktelepek"
+    },
+    {
+      "name": "China Construction Bank (Europe) S.A. Magyarországi Fióktelepe",
+      "type": "Hitelintézeti fióktelepek"
+    },
+    {
+      "name": "Citibank Europe plc. Magyarországi Fióktelepe",
+      "type": "Hitelintézeti fióktelepek"
+    },
+    {
+      "name": "Cofidis Magyarországi Fióktelepe",
+      "type": "Hitelintézeti fióktelepek"
+    },
+    {
+      "name": "Deutsche Bank AG Magyarországi Fióktelepe",
+      "type": "Hitelintézeti fióktelepek"
+    },
+    {
+      "name": "HYPO-Bank Burgenland AG Magyarországi Fióktelepe",
+      "type": "Hitelintézeti fióktelepek"
+    },
+    {
+      "name": "ING Bank N.V. Magyarországi Fióktelepe",
+      "type": "Hitelintézeti fióktelepek"
+    },
+    {
+      "name": "Oberbank AG Magyarországi Fióktelepe",
+      "type": "Hitelintézeti fióktelepek"
+    },
+    {
+      "name": "Revolut Bank UAB Magyarországi Fióktelepe",
+      "type": "Hitelintézeti fióktelepek"
+    }
+  ],
+  "meta": {
+    "title": "Magyarországi bankok és hitelintézetek típus szerint - Free Download",
+    "description": "A magyarországi bankok, jelzálog- és lakástakarék-pénztárak, hitelintézeti fióktelepek és állami pénzintézetek listája típus szerinti csoportosításban. Contains 39 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Magyarországi bankok és hitelintézetek típus szerint | ListBase",
+    "seo_description": "Download Magyarországi bankok és hitelintézetek típus szerint — 39 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 39 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Magyarországi_bankok_listája"
+    ]
+  }
+}
