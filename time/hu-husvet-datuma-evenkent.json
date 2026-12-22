@@ -1,0 +1,101 @@
+{
+  "id": "hu-husvet-datuma-evenkent",
+  "name": "A húsvét dátuma évenként (2020–2035)",
+  "title": "A húsvét dátuma évenként (2020–2035)",
+  "description": "A nyugati (keresztény) és a keleti (ortodox) húsvétvasárnap dátuma évenként, 2020 és 2035 között.",
+  "category": "time",
+  "source": "https://hu.wikipedia.org/wiki/Húsvét",
+  "source_url": "https://hu.wikipedia.org/wiki/Húsvét",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "western_easter",
+      "label": "Western Easter",
+      "type": "string"
+    },
+    {
+      "key": "eastern_easter",
+      "label": "Eastern Easter",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": "2020",
+      "western_easter": "április 12.",
+      "eastern_easter": "április 19."
+    },
+    {
+      "year": "2021",
+      "western_easter": "április 4.",
+      "eastern_easter": "május 2."
+    },
+    {
+      "year": "2022",
+      "western_easter": "április 17.",
+      "eastern_easter": "április 24."
+    },
+    {
+      "year": "2023",
+      "western_easter": "április 9.",
+      "eastern_easter": "április 16."
+    },
+    {
+      "year": "2024",
+      "western_easter": "március 31.",
+      "eastern_easter": "május 5."
+    },
+    {
+      "year": "2026",
+      "western_easter": "április 5.",
+      "eastern_easter": "április 12."
+    },
+    {
+      "year": "2027",
+      "western_easter": "március 28.",
+      "eastern_easter": "május 2."
+    },
+    {
+      "year": "2029",
+      "western_easter": "április 1.",
+      "eastern_easter": "április 8."
+    },
+    {
+      "year": "2030",
+      "western_easter": "április 21.",
+      "eastern_easter": "április 28."
+    },
+    {
+      "year": "2032",
+      "western_easter": "március 28.",
+      "eastern_easter": "május 2."
+    },
+    {
+      "year": "2033",
+      "western_easter": "április 17.",
+      "eastern_easter": "április 24."
+    },
+    {
+      "year": "2035",
+      "western_easter": "március 25.",
+      "eastern_easter": "április 29."
+    }
+  ],
+  "meta": {
+    "title": "A húsvét dátuma évenként (2020–2035) - Free Download",
+    "description": "A nyugati (keresztény) és a keleti (ortodox) húsvétvasárnap dátuma évenként, 2020 és 2035 között. Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "A húsvét dátuma évenként (2020–2035) | ListBase",
+    "seo_description": "Download A húsvét dátuma évenként (2020–2035) — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Húsvét"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-21T02:19:28.192Z",
-  "total_datasets": 632,
-  "total_records": 285989,
+  "generated": "2026-12-22T02:18:23.401Z",
+  "total_datasets": 633,
+  "total_records": 286001,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "tourism",
@@ -17686,6 +17686,30 @@
         "xlsx": {
           "name": "hu-emleknapok_HU.xlsx",
           "size": 12484
+        }
+      }
+    },
+    {
+      "id": "hu-husvet-datuma-evenkent",
+      "name": "A húsvét dátuma évenként (2020–2035)",
+      "category": "time",
+      "record_count": 12,
+      "columns": [
+        "year",
+        "western_easter",
+        "eastern_easter"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Húsvét",
+      "updated": "2026-12",
+      "size": 2822,
+      "files": {
+        "csv": {
+          "name": "hu-husvet-datuma-evenkent_HU.csv",
+          "size": 470
+        },
+        "xlsx": {
+          "name": "hu-husvet-datuma-evenkent_HU.xlsx",
+          "size": 7015
         }
       }
     },
