@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-22T02:18:27.410Z",
-  "total_datasets": 634,
-  "total_records": 286010,
+  "generated": "2026-12-22T02:18:30.758Z",
+  "total_datasets": 635,
+  "total_records": 286023,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "entertainment",
@@ -1286,6 +1286,30 @@
         "xlsx": {
           "name": "hu-ovodak_HU.xlsx",
           "size": 66838
+        }
+      }
+    },
+    {
+      "id": "hu-tanitokepzo-tanarkepzo-foiskolak",
+      "name": "Tanító- és tanárképző főiskolák Magyarországon (1975–1990)",
+      "category": "education",
+      "record_count": 13,
+      "columns": [
+        "city",
+        "college",
+        "years"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/1975_és_1990_között_Magyarországon_működött_tanítóképző_és_tanárképző_főiskolák_listája",
+      "updated": "2026-12",
+      "size": 3588,
+      "files": {
+        "csv": {
+          "name": "hu-tanitokepzo-tanarkepzo-foiskolak_HU.csv",
+          "size": 869
+        },
+        "xlsx": {
+          "name": "hu-tanitokepzo-tanarkepzo-foiskolak_HU.xlsx",
+          "size": 7240
         }
       }
     },
