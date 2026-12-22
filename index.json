@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-22T02:18:23.401Z",
-  "total_datasets": 633,
-  "total_records": 286001,
+  "generated": "2026-12-22T02:18:27.410Z",
+  "total_datasets": 634,
+  "total_records": 286010,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "law",
@@ -10890,6 +10890,29 @@
         "xlsx": {
           "name": "hu-magyar-lexikonok_HU.xlsx",
           "size": 60862
+        }
+      }
+    },
+    {
+      "id": "hu-magyar-nyelvjarasok",
+      "name": "A magyar nyelv nyelvjárásai",
+      "category": "language",
+      "record_count": 9,
+      "columns": [
+        "dialect",
+        "other_names"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Magyar_nyelvjárások",
+      "updated": "2026-12",
+      "size": 2297,
+      "files": {
+        "csv": {
+          "name": "hu-magyar-nyelvjarasok_HU.csv",
+          "size": 558
+        },
+        "xlsx": {
+          "name": "hu-magyar-nyelvjarasok_HU.xlsx",
+          "size": 7007
         }
       }
     },

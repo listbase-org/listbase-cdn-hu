@@ -1,0 +1,72 @@
+{
+  "id": "hu-magyar-nyelvjarasok",
+  "name": "A magyar nyelv nyelvjárásai",
+  "title": "A magyar nyelv nyelvjárásai",
+  "description": "A magyar nyelv fő nyelvjárási régióinak listája, egyéb megnevezéseikkel együtt.",
+  "category": "language",
+  "source": "https://hu.wikipedia.org/wiki/Magyar_nyelvjárások",
+  "source_url": "https://hu.wikipedia.org/wiki/Magyar_nyelvjárások",
+  "updated": "2026-12",
+  "record_count": 9,
+  "columns": [
+    {
+      "key": "dialect",
+      "label": "Dialect",
+      "type": "string"
+    },
+    {
+      "key": "other_names",
+      "label": "Other Names",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "dialect": "Nyugat-dunántúli nyelvjárás",
+      "other_names": "korábban nyugati nyelvjárás"
+    },
+    {
+      "dialect": "Közép-dunántúli–kisalföldi és dél-dunántúli nyelvjárás",
+      "other_names": "korábban egységesen dunántúli"
+    },
+    {
+      "dialect": "Dél-alföldi nyelvjárás",
+      "other_names": "más néven: déli"
+    },
+    {
+      "dialect": "Palóc nyelvjárás",
+      "other_names": "más néven: északnyugati"
+    },
+    {
+      "dialect": "Tisza–Körös-vidéki nyelvjárás",
+      "other_names": "más néven: keleti, korábban: tiszai nyelvjárás"
+    },
+    {
+      "dialect": "Északkeleti nyelvjárás",
+      "other_names": ""
+    },
+    {
+      "dialect": "Mezőségi nyelvjárás",
+      "other_names": "más néven: Királyhágón túli"
+    },
+    {
+      "dialect": "Székely nyelvjárás",
+      "other_names": ""
+    },
+    {
+      "dialect": "Moldvai nyelvjárás",
+      "other_names": "korábban: csángó"
+    }
+  ],
+  "meta": {
+    "title": "A magyar nyelv nyelvjárásai - Free Download",
+    "description": "A magyar nyelv fő nyelvjárási régióinak listája, egyéb megnevezéseikkel együtt. Contains 9 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "A magyar nyelv nyelvjárásai | ListBase",
+    "seo_description": "Download A magyar nyelv nyelvjárásai — 9 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 9 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Magyar_nyelvjárások"
+    ]
+  }
+}
