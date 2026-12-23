@@ -1,0 +1,142 @@
+{
+  "id": "hu-magyarorszag-miniszteriumai",
+  "name": "Magyarország minisztériumai",
+  "title": "Magyarország minisztériumai",
+  "description": "Magyarország jelenleg működő minisztériumai: székhely, vezető és főbb feladatok.",
+  "category": "politics",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "Minisztérium",
+      "label": "MinisztéRium",
+      "type": "string"
+    },
+    {
+      "key": "Székhelye",
+      "label": "SzéKhelye",
+      "type": "string"
+    },
+    {
+      "key": "Vezetője",
+      "label": "VezetőJe",
+      "type": "string"
+    },
+    {
+      "key": "Főbb feladatai",
+      "label": "FőBb Feladatai",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "Minisztérium": "Egészségügyi Minisztérium",
+      "Székhelye": "1011 Budapest , Fő utca 44-50.",
+      "Vezetője": "Hegedűs Zsolt (Egészségügyi miniszter)",
+      "Főbb feladatai": "Egészségügyi szakpolitika és irányítás Kórházak és szakellátás működtetése Háziorvosi és alapellátás fejlesztése Finanszírozás és költségvetési menedzsment Gyógyszerellátás és szabályozás Közegészségügy és járványügy"
+    },
+    {
+      "Minisztérium": "Igazságügyi Minisztérium",
+      "Székhelye": "1051 Budapest Nádor utca 22.",
+      "Vezetője": "Görög Márta (Igazságügyi miniszter)",
+      "Főbb feladatai": "Jogszabály-előkészítés és alkotmányossági felügyelet Jogállamiság és a megrendült közbizalom helyreállítása Végrehajtási rendszer teljes körű átalakítása és reformja Áldozatsegítés és az emberi jogok védelme Nemzetközi és uniós jogi kapcsolatok koordinálása"
+    },
+    {
+      "Minisztérium": "Oktatási és Gyermekügyi Minisztérium",
+      "Székhelye": "1055 Budapest Szalay utca 10-14.",
+      "Vezetője": "Lannert Judit (Oktatási és gyermekügyi miniszter)",
+      "Főbb feladatai": "Köznevelés és iskolarendszer irányítása Gyermekvédelem és gyermekjóléti ellátás Felsőoktatás és egyetemi ügyek Szakképzés és felnőttképzés Pedagógus-életpálya és bérszabályozás Esélyegyenlőség és felzárkóztatás"
+    },
+    {
+      "Minisztérium": "Pénzügyminisztérium",
+      "Székhelye": "1051 Budapest József nádor tér 2-4.",
+      "Vezetője": "Kármán András (Pénzügyminiszter)",
+      "Főbb feladatai": "Költségvetés és adópolitika kialakítása Államháztartás és államadósság kezelése Adó- és vámigazgatás (NAV) felügyelete Nemzetközi pénzügyi kapcsolatok koordinálása Gazdaságstatisztika és pénzügyi elemzések Európai uniós források pénzügyi menedzsmentje"
+    },
+    {
+      "Minisztérium": "Agrár- és Élelmiszergazdaságért Felelős Minisztérium",
+      "Székhelye": "1055 Budapest Kossuth Lajos tér 2-4.",
+      "Vezetője": "Bóna Szabolcs (Agrár- és Élelmiszergazdaságért Felelős miniszter)",
+      "Főbb feladatai": "Agrárpolitika és mezőgazdasági stratégia Élelmiszerlánc-biztonság és minőségellenőrzés Vidékfejlesztés és támogatások elosztása Erdőgazdálkodás és vadászati ügyek Földügyek és ingatlan-nyilvántartás Környezet- és természetvédelem"
+    },
+    {
+      "Minisztérium": "Belügyminisztérium",
+      "Székhelye": "1014 Budapest Szentháromság tér 6",
+      "Vezetője": "Pósfai Gábor (Belügyminiszter)",
+      "Főbb feladatai": "Közrend és belső biztonság fenntartása Rendőrség és határrendészet irányítása Katasztrófavédelem és tűzoltóság felügyelete Helyi önkormányzatok törvényességi felügyelete Büntetés-végrehajtás igazgatása Idegenrendészet és menekültügy kezelése"
+    },
+    {
+      "Minisztérium": "Élő Környezetért Felelős Minisztérium",
+      "Székhelye": "1146 Budapest Hermina út 49.",
+      "Vezetője": "Gajdos László (Élő Környezetért Felelős miniszter)",
+      "Főbb feladatai": "Környezetvédelem és klímapolitika Természetvédelem és nemzeti parkok irányítása Vízgazdálkodás és árvízvédelem Hulladékgazdálkodás és körforgásos gazdaság Levegőtisztaság-védelem és zajszint-szabályozás Biodiverzitás és az ökoszisztémák megőrzése"
+    },
+    {
+      "Minisztérium": "Gazdasági és Energetikai Minisztérium",
+      "Székhelye": "1055 Budapest Kossuth Lajos tér 2-4.",
+      "Vezetője": "Kapitány István (Gazdasági és Energetikai miniszter)",
+      "Főbb feladatai": "Gazdaságpolitika és iparfejlesztés Energetika és energiabiztonság Kereskedelem és belső piac szabályozása Zöld átállás és megújuló energiaforrások Közműszolgáltatások és infrastruktúra felügyelete Állami vagyon és állami vállalatok kezelése"
+    },
+    {
+      "Minisztérium": "Honvédelmi Minisztérium",
+      "Székhelye": "1055 Budapest Balaton utca 7–11.",
+      "Vezetője": "Ruszin-Szendi Romulusz (Honvédelmi miniszter)",
+      "Főbb feladatai": "Honvédelem és katonai stratégia Magyar Honvédség irányítása és vezetése Védelmi ipar és haditechnikai fejlesztések Katonai igazgatás és hadkiegészítés Nemzetközi védelmi kapcsolatok és NATO-együttműködés Katonai katasztrófavédelem és különleges jogrendi feladatok"
+    },
+    {
+      "Minisztérium": "Közlekedési és Beruházási Minisztérium",
+      "Székhelye": "1117 Budapest Október huszonharmadika utca 18.",
+      "Vezetője": "Vitézy Dávid (Közlekedési és Beruházási miniszter)",
+      "Főbb feladatai": "Közúti, vasúti, légi és vízi közlekedés működtetése Közlekedésfejlesztési és infrastruktúra-beruházások Állami magasépítési beruházások tervezése és koordinálása Közösségi közlekedés szervezése és tarifarendszere Építésügyi szabályozás és területfejlesztés Logisztika és árufuvarozás támogatása"
+    },
+    {
+      "Minisztérium": "Külügyminisztérium",
+      "Székhelye": "1027 Budapest Bem rakpart 47.",
+      "Vezetője": "Orbán Anita (Külügyminiszter)",
+      "Főbb feladatai": "Külpolitika és nemzetközi kapcsolatok alakítása Diplomáciai kapcsolatok és nagykövetségek irányítása Európai uniós ügyek és érdekérvényesítés Külgazdaság és exportfejlesztés támogatása Konzuli védelem és külföldi magyarok segítése Nemzetközi szerződések előkészítése és gondozása"
+    },
+    {
+      "Minisztérium": "Miniszterelnökség",
+      "Székhelye": "1054 Budapest Alkotmány utca 5.",
+      "Vezetője": "Ruff Bálint (Miniszterelnökséget vezető miniszter)",
+      "Főbb feladatai": "Kormányzati munka összehangolása és koordinációja Kormányzati döntés-előkészítés és stratégiák felügyelete Területi közigazgatás és a kormányhivatalok irányítása Kormányzati kommunikáció és társadalmi kapcsolatok Modernizációs programok és közigazgatási reformok vezetése Központi humánerőforrás-gazdálkodás a közigazgatásban"
+    },
+    {
+      "Minisztérium": "Szociális és Családügyi Minisztérium",
+      "Székhelye": "1014 Budapest Dísz tér 1-2.",
+      "Vezetője": "Kátai-Németh Vilmos (Szociális és Családügyi miniszter)",
+      "Főbb feladatai": "Családtámogatások és családi pótlékrendszer működtetése Idősügyi politika és nyugdíjasok támogatása Szociális ellátások és rászorultsági támogatások Fogyatékosságügy és megváltozott munkaképességűek segítése Szociális intézményrendszer és idősotthonok felügyelete Társadalmi felzárkóztatás és szegénység elleni küzdelem"
+    },
+    {
+      "Minisztérium": "Társadalmi Kapcsolatokért és Kultúráért Felelős Minisztérium",
+      "Székhelye": "1055 Budapest Szemere utca 6.",
+      "Vezetője": "Tarr Zoltán (Társadalmi Kapcsolatokért és Kultúráért Felelős miniszter)",
+      "Főbb feladatai": "Kulturális örökség védelme és múzeumok irányítása Művészetek, színházak és zenei intézmények támogatása Közművelődés és könyvtári hálózat működtetése Civil szervezetek és társadalmi párbeszéd koordinálása Egyházi kapcsolatok és vallásügyek kezelése Nemzetiségi ügyek és kisebbségi jogok védelme"
+    },
+    {
+      "Minisztérium": "Tudományos és Technológiai Minisztérium",
+      "Székhelye": "1011 Budapest Vám utca 5-7.",
+      "Vezetője": "Tanács Zoltán (Tudományos és Technológiai miniszter)",
+      "Főbb feladatai": "Tudománypolitika és kutatás-fejlesztési (K+F) stratégia Innováció és technológiai transzfer ösztönzése Digitalizáció és a mesterséges intelligencia alkalmazása Kutatóintézetek és tudományos hálózatok felügyelete Startup ökoszisztéma és high-tech iparágak támogatása Nemzetközi tudományos együttműködések koordinálása"
+    },
+    {
+      "Minisztérium": "Vidék- és Településfejlesztési Minisztérium",
+      "Székhelye": "1054 Budapest Akadémia utca 3.",
+      "Vezetője": "Lőrincz Viktória (Vidék- és Településfejlesztési miniszter)",
+      "Főbb feladatai": "Vidékfejlesztés és a kistelepülések gazdasági megerősítése Területfejlesztés és a regionális különbségek csökkentése Településrendezés és helyi építésügyi szabályozás Okos települések (Smart City/Village) programok irányítása Közösségi terek és helyi infrastruktúra fejlesztése Hazai és EU-s fejlesztési források területi elosztása"
+    }
+  ],
+  "meta": {
+    "title": "Magyarország minisztériumai - Free Download",
+    "description": "Magyarország jelenleg működő minisztériumai: székhely, vezető és főbb feladatok. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Magyarország minisztériumai | ListBase",
+    "seo_description": "Download Magyarország minisztériumai — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
