@@ -1,0 +1,622 @@
+{
+  "id": "hu-magyarorszag-nagykovetei",
+  "name": "Magyarország nagykövetei",
+  "title": "Magyarország nagykövetei",
+  "description": "Magyarország jelenlegi nagykövetei a fogadó országok szerint, a nagykövetség székhelyével és megjegyzésekkel.",
+  "category": "politics",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 96,
+  "columns": [
+    {
+      "key": "Fogadó ország",
+      "label": "Fogadó OrszáG",
+      "type": "string"
+    },
+    {
+      "key": "A nagykövet neve",
+      "label": "A NagyköVet Neve",
+      "type": "string"
+    },
+    {
+      "key": "Nagykövetség székhelye",
+      "label": "NagyköVetséG SzéKhelye",
+      "type": "string"
+    },
+    {
+      "key": "Megjegyzés",
+      "label": "MegjegyzéS",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "Fogadó ország": "Algéria",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "Algír",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: Mali"
+    },
+    {
+      "Fogadó ország": "Angola",
+      "A nagykövet neve": "Fazekas András",
+      "Nagykövetség székhelye": "Luanda",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: Mozambik, Kongói Demokratikus Köztársaság (2020-tól)"
+    },
+    {
+      "Fogadó ország": "Dél-afrikai Köztársaság",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "Pretoria",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: Botswana, Lesotho, Madagaszkár, Malawi, Mauritius, Namíbia, Szváziföld, Zambia, Zimbabwe"
+    },
+    {
+      "Fogadó ország": "Egyiptom",
+      "A nagykövet neve": "Herencsár Rita, dr.",
+      "Nagykövetség székhelye": "Kairó",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: Csád, Dél-Szudán, Eritrea, Szudán"
+    },
+    {
+      "Fogadó ország": "Ghána",
+      "A nagykövet neve": "Fehér Tamás",
+      "Nagykövetség székhelye": "Accra",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: Burkina Faso, Elefántcsontpart, Gambia, Guinea, Libéria, Sierra Leone, Szenegál, Togo"
+    },
+    {
+      "Fogadó ország": "Kenya",
+      "A nagykövet neve": "Nyirati Katalin",
+      "Nagykövetség székhelye": "Nairobi",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: Burundi, Comore-szigetek, Kongói Demokratikus Köztársaság, Ruanda, Tanzánia, Uganda, Seychelle-szigetek, Szomália"
+    },
+    {
+      "Fogadó ország": "Líbia",
+      "A nagykövet neve": "Fábián-Seremetyev Zoltán",
+      "Nagykövetség székhelye": "Tripoli",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: Niger"
+    },
+    {
+      "Fogadó ország": "Marokkó",
+      "A nagykövet neve": "Tromler Miklós",
+      "Nagykövetség székhelye": "Rabat",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: Mauritánia"
+    },
+    {
+      "Fogadó ország": "Nigéria",
+      "A nagykövet neve": "Endreffy Lóránd",
+      "Nagykövetség székhelye": "Abuja",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: Benin, Gabon, Kamerun, Közép-afrikai Köztársaság"
+    },
+    {
+      "Fogadó ország": "Tunézia",
+      "A nagykövet neve": "Mile Lajos",
+      "Nagykövetség székhelye": "Tunisz",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "USA",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "Washington",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Argentína",
+      "A nagykövet neve": "Hlinka Péter",
+      "Nagykövetség székhelye": "Buenos Aires",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: Paraguay, Uruguay"
+    },
+    {
+      "Fogadó ország": "Brazília",
+      "A nagykövet neve": "Halmai Miklós, dr.",
+      "Nagykövetség székhelye": "Brazíliaváros",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Chile",
+      "A nagykövet neve": "Bucsi Szabó Edit",
+      "Nagykövetség székhelye": "Santiago de Chile",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Ecuador",
+      "A nagykövet neve": "Szécsi Dániel",
+      "Nagykövetség székhelye": "Quito",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: Panama"
+    },
+    {
+      "Fogadó ország": "ENSZ állandó képviselet",
+      "A nagykövet neve": "Horváth Zsuzsanna",
+      "Nagykövetség székhelye": "New York",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Kanada",
+      "A nagykövet neve": "Lengyel Miklós",
+      "Nagykövetség székhelye": "Ottawa",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Kolumbia",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "Bogota",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: Panama"
+    },
+    {
+      "Fogadó ország": "Kuba",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "Havanna",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: Dominikai Köztársaság, Jamaica"
+    },
+    {
+      "Fogadó ország": "Mexikó",
+      "A nagykövet neve": "Németh Zoltán",
+      "Nagykövetség székhelye": "Mexikóváros",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: Costa Rica, Guatemala, Honduras, Salvador"
+    },
+    {
+      "Fogadó ország": "Peru",
+      "A nagykövet neve": "Tóth Katalin",
+      "Nagykövetség székhelye": "Lima",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: Bolívia"
+    },
+    {
+      "Fogadó ország": "Ausztrália",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "Canberra",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: Pápua Új-Guinea, Salamon-szigetek, 2021-től: Vanuatu"
+    },
+    {
+      "Fogadó ország": "Új-Zéland",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "Wellington",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: Fidzsi-szigetek, Szamoa, Tonga, Tuvalu, Kiribati"
+    },
+    {
+      "Fogadó ország": "Egyesült Arab Emírségek",
+      "A nagykövet neve": "Benes Károly",
+      "Nagykövetség székhelye": "Abu Dhabi",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Fülöp-szigetek",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "Manila",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: Palau, Marshall-szigetek, 2021-től: Nauru, Mikronézia"
+    },
+    {
+      "Fogadó ország": "India",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "Újdelhi",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: Banglades, Maldív-szigetek, Nepál, Srí Lanka"
+    },
+    {
+      "Fogadó ország": "Indonézia",
+      "A nagykövet neve": "Karsay Lilla",
+      "Nagykövetség székhelye": "Jakarta",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: Kelet-Timor, ASEAN"
+    },
+    {
+      "Fogadó ország": "Irak",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "Bagdad",
+      "Megjegyzés": "A nagykövetségen konzulátus nincsen."
+    },
+    {
+      "Fogadó ország": "Irán",
+      "A nagykövet neve": "Pethő Gyula",
+      "Nagykövetség székhelye": "Teherán",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Izrael",
+      "A nagykövet neve": "Szentgyörgyi Zoltán",
+      "Nagykövetség székhelye": "Tel-Aviv",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Japán",
+      "A nagykövet neve": "Aulner-Bálint Anna",
+      "Nagykövetség székhelye": "Tokió",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Jordánia",
+      "A nagykövet neve": "Czibere Csaba",
+      "Nagykövetség székhelye": "Ammán",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Katar",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "Doha",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Kazahsztán",
+      "A nagykövet neve": "Róna Ottó Iván",
+      "Nagykövetség székhelye": "Asztana",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: Tádzsikisztán"
+    },
+    {
+      "Fogadó ország": "Kína",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "Peking",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Kirgizisztán",
+      "A nagykövet neve": "Dorogi Sándor",
+      "Nagykövetség székhelye": "Biskek",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Dél-Korea",
+      "A nagykövet neve": "Szerdahelyi István",
+      "Nagykövetség székhelye": "Szöul",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: Koreai Népi Demokratikus Köztársaság"
+    },
+    {
+      "Fogadó ország": "Kuvait",
+      "A nagykövet neve": "Szabó András",
+      "Nagykövetség székhelye": "Kuvaitváros",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Libanon",
+      "A nagykövet neve": "Csillag Ferenc László",
+      "Nagykövetség székhelye": "Bejrút",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Malajzia",
+      "A nagykövet neve": "Sipos Sándor, dr.",
+      "Nagykövetség székhelye": "Kuala Lumpur",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Mongólia",
+      "A nagykövet neve": "Obrusánszky Borbála",
+      "Nagykövetség székhelye": "Ulánbátor",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Pakisztán",
+      "A nagykövet neve": "Varga Zoltán",
+      "Nagykövetség székhelye": "Iszlámábád",
+      "Megjegyzés": "akkreditálva Afganisztánba"
+    },
+    {
+      "Fogadó ország": "Palesztina",
+      "A nagykövet neve": "Diczházi Gábor",
+      "Nagykövetség székhelye": "Rámalláh",
+      "Megjegyzés": "képviseleti iroda"
+    },
+    {
+      "Fogadó ország": "Szaúd-Arábia",
+      "A nagykövet neve": "Tar Attila",
+      "Nagykövetség székhelye": "Rijád",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: Bahrein, Jemen, Omán"
+    },
+    {
+      "Fogadó ország": "Szingapúr",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "Szingapúr",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: Brunei"
+    },
+    {
+      "Fogadó ország": "Szíria",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "-",
+      "Megjegyzés": "működését felfüggesztette 2012. december 5-én"
+    },
+    {
+      "Fogadó ország": "Thaiföld",
+      "A nagykövet neve": "Szalóki Szilvia, dr.",
+      "Nagykövetség székhelye": "Bangkok",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: Mianmar (Burma) és Laosz."
+    },
+    {
+      "Fogadó ország": "Üzbegisztán",
+      "A nagykövet neve": "Rózsa József",
+      "Nagykövetség székhelye": "Taskent",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: Türkmenisztán"
+    },
+    {
+      "Fogadó ország": "Vietnám",
+      "A nagykövet neve": "Baloghdi Tibor",
+      "Nagykövetség székhelye": "Hanoi",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: Kambodzsa"
+    },
+    {
+      "Fogadó ország": "Albánia",
+      "A nagykövet neve": "Balla Lóránt",
+      "Nagykövetség székhelye": "Tirana",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Ausztria",
+      "A nagykövet neve": "Szilágyiné Bátorfi Edit",
+      "Nagykövetség székhelye": "Bécs",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Azerbajdzsán",
+      "A nagykövet neve": "Torma Tamás",
+      "Nagykövetség székhelye": "Baku",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Belgium",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "Brüsszel",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: Luxemburg"
+    },
+    {
+      "Fogadó ország": "Bosznia-Hercegovina",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "Szarajevó",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Bulgária",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "Szófia",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Csehország",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "Prága",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Ciprus",
+      "A nagykövet neve": "Lakos Krisztina, dr.",
+      "Nagykövetség székhelye": "Nicosia",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Dánia",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "Koppenhága",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "ENSZ bécsi állandó képviselete",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "bécsi ENSZ képviselet",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "EBESZ állandó képviselet",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "bécsi EBESZ képviselet",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "ENSZ genfi állandó képviselete",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "genfi ENSZ képviselet",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Észak-Macedónia",
+      "A nagykövet neve": "Klein András",
+      "Nagykövetség székhelye": "Szkopje",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Európa Tanács állandó képviselet",
+      "A nagykövet neve": "Rusz Alex Harry",
+      "Nagykövetség székhelye": "strasbourgi ET képviselet",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Európai Unió állandó képviselet",
+      "A nagykövet neve": "Ódor Bálint , dr.",
+      "Nagykövetség székhelye": "brüsszeli EU képviselet",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Észtország",
+      "A nagykövet neve": "Medveczky Iván",
+      "Nagykövetség székhelye": "Tallinn",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Fehéroroszország",
+      "A nagykövet neve": "Bencsik Zita Ilona, dr.",
+      "Nagykövetség székhelye": "Minszk",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Finnország",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "Helsinki",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Franciaország",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "Párizs",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Görögország",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "Athén",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: Ciprus"
+    },
+    {
+      "Fogadó ország": "Grúzia",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "Tbiliszi",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Hollandia",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "Hága",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Horvátország",
+      "A nagykövet neve": "Demcsák Csaba, dr.",
+      "Nagykövetség székhelye": "Zágráb",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Írország",
+      "A nagykövet neve": "Bánhegyi Gergely, dr.",
+      "Nagykövetség székhelye": "Dublin",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Koszovó",
+      "A nagykövet neve": "Dux László, dr.",
+      "Nagykövetség székhelye": "Pristina",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Lengyelország",
+      "A nagykövet neve": "Mitrovits Miklós",
+      "Nagykövetség székhelye": "Varsó",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Lettország",
+      "A nagykövet neve": "Urkuti György, dr.",
+      "Nagykövetség székhelye": "Riga",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Litvánia",
+      "A nagykövet neve": "Béres János, dr.",
+      "Nagykövetség székhelye": "Vilnius",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Moldova",
+      "A nagykövet neve": "Szabó Sándor",
+      "Nagykövetség székhelye": "Kisinyov",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Montenegró",
+      "A nagykövet neve": "Hetei Péter",
+      "Nagykövetség székhelye": "Podgorica",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Egyesült Királyság",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "London",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "NATO állandó képviselet",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "Brüsszel",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Németország",
+      "A nagykövet neve": "Györkös Péter",
+      "Nagykövetség székhelye": "Berlin",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Norvégia",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "Oslo",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: Izland"
+    },
+    {
+      "Fogadó ország": "Olaszország",
+      "A nagykövet neve": "Dávid Andor Ferenc",
+      "Nagykövetség székhelye": "Róma",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: San Marino, Málta"
+    },
+    {
+      "Fogadó ország": "Oroszország",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "Moszkva",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Portugália",
+      "A nagykövet neve": "Fábián Emília",
+      "Nagykövetség székhelye": "Lisszabon",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: Guinea-Bissau, Sao Tomé és Principe, Zöld-foki Köztársaság"
+    },
+    {
+      "Fogadó ország": "Románia",
+      "A nagykövet neve": "Kissné Hlatki Katalin",
+      "Nagykövetség székhelye": "Bukarest",
+      "Megjegyzés": "Ideiglenes ügyvivő."
+    },
+    {
+      "Fogadó ország": "Spanyolország",
+      "A nagykövet neve": "Habsburg-Lothringen Pál György",
+      "Nagykövetség székhelye": "Madrid",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: Andorra"
+    },
+    {
+      "Fogadó ország": "Svájc",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "Bern",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: Liechtenstein"
+    },
+    {
+      "Fogadó ország": "Svédország",
+      "A nagykövet neve": "Palóczi Péter, dr.",
+      "Nagykövetség székhelye": "Stockholm",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Szerbia",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "Belgrád",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Szlovákia",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "Pozsony",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Szlovénia",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "Ljubljana",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Törökország",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "Ankara",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Ukrajna",
+      "A nagykövet neve": "",
+      "Nagykövetség székhelye": "Kijev",
+      "Megjegyzés": ""
+    },
+    {
+      "Fogadó ország": "Vatikán",
+      "A nagykövet neve": "Kveck Péter",
+      "Nagykövetség székhelye": "Szentszék",
+      "Megjegyzés": "A misszióvezető akkreditálva van még: Szuverén Máltai Lovagrend"
+    }
+  ],
+  "meta": {
+    "title": "Magyarország nagykövetei - Free Download",
+    "description": "Magyarország jelenlegi nagykövetei a fogadó országok szerint, a nagykövetség székhelyével és megjegyzésekkel. Contains 96 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Magyarország nagykövetei | ListBase",
+    "seo_description": "Download Magyarország nagykövetei — 96 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 96 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

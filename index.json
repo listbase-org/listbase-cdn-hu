@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-23T02:26:37.752Z",
-  "total_datasets": 636,
-  "total_records": 286085,
+  "generated": "2026-12-23T02:26:47.671Z",
+  "total_datasets": 637,
+  "total_records": 286181,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "reference",
@@ -11608,6 +11608,31 @@
         "xlsx": {
           "name": "hu-kulugyminiszterek_HU.xlsx",
           "size": 11482
+        }
+      }
+    },
+    {
+      "id": "hu-magyarorszag-nagykovetei",
+      "name": "Magyarország nagykövetei",
+      "category": "politics",
+      "record_count": 96,
+      "columns": [
+        "Fogadó ország",
+        "A nagykövet neve",
+        "Nagykövetség székhelye",
+        "Megjegyzés"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 20083,
+      "files": {
+        "csv": {
+          "name": "hu-magyarorszag-nagykovetei_HU.csv",
+          "size": 6808
+        },
+        "xlsx": {
+          "name": "hu-magyarorszag-nagykovetei_HU.xlsx",
+          "size": 11389
         }
       }
     },
