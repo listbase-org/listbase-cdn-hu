@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-22T02:18:30.758Z",
-  "total_datasets": 635,
-  "total_records": 286023,
+  "generated": "2026-12-23T02:26:37.752Z",
+  "total_datasets": 636,
+  "total_records": 286085,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "language",
@@ -10574,6 +10574,30 @@
         "xlsx": {
           "name": "hu-kepviselohaz-elnokei_HU.xlsx",
           "size": 8719
+        }
+      }
+    },
+    {
+      "id": "hu-magyar-kiralysag-kincstartoi",
+      "name": "A Magyar Királyság kincstartói",
+      "category": "history",
+      "record_count": 62,
+      "columns": [
+        "Hivatali idő",
+        "Név",
+        "Megjegyzések"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 8740,
+      "files": {
+        "csv": {
+          "name": "hu-magyar-kiralysag-kincstartoi_HU.csv",
+          "size": 2836
+        },
+        "xlsx": {
+          "name": "hu-magyar-kiralysag-kincstartoi_HU.xlsx",
+          "size": 8774
         }
       }
     },
