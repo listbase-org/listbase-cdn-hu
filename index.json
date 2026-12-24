@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-24T02:20:17.377Z",
-  "total_datasets": 639,
-  "total_records": 286220,
+  "generated": "2026-12-24T02:20:26.989Z",
+  "total_datasets": 640,
+  "total_records": 286228,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "history",
@@ -10178,6 +10178,30 @@
         "xlsx": {
           "name": "hu-bejelentett-fertozo-megbetegedesek_HU.xlsx",
           "size": 8311
+        }
+      }
+    },
+    {
+      "id": "hu-budapesti-gyogyfurdok-gyogyvizei",
+      "name": "Budapesti gyógyfürdők gyógyvizeinek jellemzői és alkalmazásuk",
+      "category": "health",
+      "record_count": 8,
+      "columns": [
+        "gyogyfurdo",
+        "gyogyviz_jellemzoje",
+        "alkalmazas"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Budapest_gyógyfürdői",
+      "updated": "2026-12",
+      "size": 3954,
+      "files": {
+        "csv": {
+          "name": "hu-budapesti-gyogyfurdok-gyogyvizei_HU.csv",
+          "size": 1625
+        },
+        "xlsx": {
+          "name": "hu-budapesti-gyogyfurdok-gyogyvizei_HU.xlsx",
+          "size": 7292
         }
       }
     },

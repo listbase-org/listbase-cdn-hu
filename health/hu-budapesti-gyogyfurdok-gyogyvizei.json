@@ -1,0 +1,81 @@
+{
+  "id": "hu-budapesti-gyogyfurdok-gyogyvizei",
+  "name": "Budapesti gyógyfürdők gyógyvizeinek jellemzői és alkalmazásuk",
+  "title": "Budapesti gyógyfürdők gyógyvizeinek jellemzői és alkalmazásuk",
+  "description": "Budapest gyógyfürdői, gyógyvizük ásványi jellemzői és azok a panaszok, betegségek, amelyekre a gyógyvizet alkalmazzák.",
+  "category": "health",
+  "source": "https://hu.wikipedia.org/wiki/Budapest_gyógyfürdői",
+  "source_url": "https://hu.wikipedia.org/wiki/Budapest_gyógyfürdői",
+  "updated": "2026-12",
+  "record_count": 8,
+  "columns": [
+    {
+      "key": "gyogyfurdo",
+      "label": "Gyogyfurdo",
+      "type": "string"
+    },
+    {
+      "key": "gyogyviz_jellemzoje",
+      "label": "Gyogyviz Jellemzoje",
+      "type": "string"
+    },
+    {
+      "key": "alkalmazas",
+      "label": "Alkalmazas",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "gyogyfurdo": "Dagály fürdő",
+      "gyogyviz_jellemzoje": "Kalcium- magnézium- hidrogén-karbonát- szulfátos- klorid- fluorid",
+      "alkalmazas": "Mozgásszervi, ízületi panaszok"
+    },
+    {
+      "gyogyfurdo": "Dandár fürdő",
+      "gyogyviz_jellemzoje": "Kalcium- magnézium- hidrogén-karbonát- vas",
+      "alkalmazas": "Ízület, gerinc, idegrendszer, mozgásrendszer megbetegedései; nőgyógyászati, anyagcsere, emésztőrendszer panaszai"
+    },
+    {
+      "gyogyfurdo": "Gellért gyógyfürdő",
+      "gyogyviz_jellemzoje": "Kalcium- magnézium- hidrogén-karbonát- szulfátos- klorid- fluorid",
+      "alkalmazas": "Ízületek és gerinc megbetegedései, ideggyógyászati, szív és érrendszeri panaszok, légzőszervi megbetegedések"
+    },
+    {
+      "gyogyfurdo": "Király gyógyfürdő",
+      "gyogyviz_jellemzoje": "brómos- kénes- szulfát- klorid- kalcium- magnézium- hidrogén-karbonát",
+      "alkalmazas": "Ízületek, gerinc és csontrendszer megbetegedései, mozgásszervi panaszok"
+    },
+    {
+      "gyogyfurdo": "Lukács Gyógyfürdő",
+      "gyogyviz_jellemzoje": "Nátrium- kalcium- magnézium- hidrogén-karbonát- szulfát- klorid",
+      "alkalmazas": "Ízületi, mozgásszervi panaszok, csontrendszer, gerinc megbetegedései, légzőszervi panaszok, idegrendszer, emésztőrendszer, anyagcsere megbetegedései"
+    },
+    {
+      "gyogyfurdo": "Pesterzsébeti gyógyfürdő",
+      "gyogyviz_jellemzoje": "sós, jódos, brómos",
+      "alkalmazas": "Mozgásszervi, nőgyógyászati panaszok"
+    },
+    {
+      "gyogyfurdo": "Rudas gyógyfürdő",
+      "gyogyviz_jellemzoje": "Nátrium- kalcium- magnézium- hidrogén-karbonátos- szulfátos- radioaktív",
+      "alkalmazas": "Ízületi, csontrendszeri, gerinc panaszok, anyagcsere, emésztőrendszer, idegrendszer megbetegedései, légzőszervi panaszok"
+    },
+    {
+      "gyogyfurdo": "Széchenyi gyógyfürdő",
+      "gyogyviz_jellemzoje": "Kalcium- magnézium- hidrogén-karbonát- szulfát- klorid- metabórsav",
+      "alkalmazas": "Ízületi, mozgásszervi panaszok, anyagcsere, emésztőrendszer megbetegedései, bőrbetegségek, légzőszervi, nőgyógyászati panaszok, idegrendszer megbetegedései"
+    }
+  ],
+  "meta": {
+    "title": "Budapesti gyógyfürdők gyógyvizeinek jellemzői és alkalmazásuk - Free Download",
+    "description": "Budapest gyógyfürdői, gyógyvizük ásványi jellemzői és azok a panaszok, betegségek, amelyekre a gyógyvizet alkalmazzák. Contains 8 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Budapesti gyógyfürdők gyógyvizeinek jellemzői és alkalmazásuk | ListBase",
+    "seo_description": "Download Budapesti gyógyfürdők gyógyvizeinek jellemzői és alkalmazásuk — 8 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 8 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Budapest_gyógyfürdői"
+    ]
+  }
+}
