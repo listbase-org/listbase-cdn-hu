@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-24T02:20:26.989Z",
-  "total_datasets": 640,
-  "total_records": 286228,
+  "generated": "2026-12-24T02:20:35.414Z",
+  "total_datasets": 641,
+  "total_records": 286265,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "music",
@@ -11112,6 +11112,29 @@
         "xlsx": {
           "name": "hu-belugyminiszterek_HU.xlsx",
           "size": 14188
+        }
+      }
+    },
+    {
+      "id": "hu-buntetes-vegrehajtasi-intezetek",
+      "name": "Magyarországi büntetés-végrehajtási intézetek",
+      "category": "law",
+      "record_count": 37,
+      "columns": [
+        "intezet",
+        "tipus"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Büntetés-végrehajtási_szervezet",
+      "updated": "2026-12",
+      "size": 6418,
+      "files": {
+        "csv": {
+          "name": "hu-buntetes-vegrehajtasi-intezetek_HU.csv",
+          "size": 3208
+        },
+        "xlsx": {
+          "name": "hu-buntetes-vegrehajtasi-intezetek_HU.xlsx",
+          "size": 7590
         }
       }
     },
