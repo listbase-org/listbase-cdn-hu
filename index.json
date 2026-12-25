@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-25T02:30:58.423Z",
-  "total_datasets": 642,
-  "total_records": 286284,
+  "generated": "2026-12-25T02:31:07.896Z",
+  "total_datasets": 643,
+  "total_records": 286471,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "transport",
@@ -18307,6 +18307,33 @@
         "xlsx": {
           "name": "hu-szallodak_HU.xlsx",
           "size": 57989
+        }
+      }
+    },
+    {
+      "id": "hu-templomromok",
+      "name": "Magyarország templomromjai és kolostorromjai",
+      "category": "tourism",
+      "record_count": 187,
+      "columns": [
+        "settlement",
+        "county",
+        "name",
+        "style",
+        "built",
+        "destroyed"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Magyarország_templomromjai,_kolostorromjai",
+      "updated": "2026-12",
+      "size": 42024,
+      "files": {
+        "csv": {
+          "name": "hu-templomromok_HU.csv",
+          "size": 18374
+        },
+        "xlsx": {
+          "name": "hu-templomromok_HU.xlsx",
+          "size": 16151
         }
       }
     },

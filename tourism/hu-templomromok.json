@@ -1,0 +1,1552 @@
+{
+  "id": "hu-templomromok",
+  "name": "Magyarország templomromjai és kolostorromjai",
+  "title": "Magyarország templomromjai és kolostorromjai",
+  "description": "Magyarországi templom- és kolostorromok település, vármegye, név, stílus, építés és pusztulás szerint.",
+  "category": "tourism",
+  "source": "https://hu.wikipedia.org/wiki/Magyarország_templomromjai,_kolostorromjai",
+  "source_url": "https://hu.wikipedia.org/wiki/Magyarország_templomromjai,_kolostorromjai",
+  "updated": "2026-12",
+  "record_count": 187,
+  "columns": [
+    {
+      "key": "settlement",
+      "label": "Settlement",
+      "type": "string"
+    },
+    {
+      "key": "county",
+      "label": "County",
+      "type": "string"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "style",
+      "label": "Style",
+      "type": "string"
+    },
+    {
+      "key": "built",
+      "label": "Built",
+      "type": "string"
+    },
+    {
+      "key": "destroyed",
+      "label": "Destroyed",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "settlement": "Abasár",
+      "county": "Heves vármegye",
+      "name": "Abasári templom- és kolostorrom",
+      "style": "román és gótikus",
+      "built": "11. századtól, többször átépítve",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Ádánd",
+      "county": "Somogy vármegye",
+      "name": "Hetyei templomrom",
+      "style": "román",
+      "built": "13. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Apostag",
+      "county": "Bács-Kiskun megye",
+      "name": "rotunda",
+      "style": "bizánci",
+      "built": "",
+      "destroyed": "1805-ben lebontották"
+    },
+    {
+      "settlement": "Aszófő",
+      "county": "Veszprém vármegye",
+      "name": "kövesdi templomrom",
+      "style": "román",
+      "built": "13. század eleje",
+      "destroyed": "1552 után"
+    },
+    {
+      "settlement": "Babócsa",
+      "county": "Somogy vármegye",
+      "name": "Szent Egyed-templomrom",
+      "style": "",
+      "built": "",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Baj",
+      "county": "Komárom-Esztergom vármegye",
+      "name": "Kovács-hegyi templomrom",
+      "style": "román",
+      "built": "13. század",
+      "destroyed": "török hódoltság"
+    },
+    {
+      "settlement": "Balatonboglár",
+      "county": "Somogy vármegye",
+      "name": "boglári templomrom",
+      "style": "",
+      "built": "13. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Balatoncsicsó",
+      "county": "Veszprém vármegye",
+      "name": "ároktői templomrom",
+      "style": "",
+      "built": "13. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Balatonfüred",
+      "county": "Veszprém vármegye",
+      "name": "papsokai (Szent Mihály) templomrom",
+      "style": "román",
+      "built": "11-12. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Balatonfüred",
+      "county": "Veszprém vármegye",
+      "name": "Szent Margit-templom",
+      "style": "",
+      "built": "13. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Balatonfűzfő",
+      "county": "Veszprém vármegye",
+      "name": "mámai (Szent László) templomrom",
+      "style": "román",
+      "built": "13. század vége",
+      "destroyed": "18. század második fele"
+    },
+    {
+      "settlement": "Balatonlelle",
+      "county": "Somogy vármegye",
+      "name": "rádpusztai templomrom",
+      "style": "román",
+      "built": "13. század első fele",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Bátaszék",
+      "county": "Tolna vármegye",
+      "name": "cikádori ciszterci apátság",
+      "style": "",
+      "built": "12. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Bátonyterenye - Nagybátony",
+      "county": "Nógrád vármegye",
+      "name": "felsőlengyendi templomrom",
+      "style": "",
+      "built": "",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Bélapátfalva",
+      "county": "Heves vármegye",
+      "name": "bélapátfalvai ciszterci kolostor",
+      "style": "",
+      "built": "",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Berettyóújfalu",
+      "county": "Hajdú-Bihar megye",
+      "name": "herpályi Csonkatorony",
+      "style": "román",
+      "built": "12. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Biatorbágy",
+      "county": "Pest vármegye",
+      "name": "Biatorbágyi Szent Kereszt-templomrom",
+      "style": "késő román",
+      "built": "13. század vége",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Bicske",
+      "county": "Fejér vármegye",
+      "name": "templomrom",
+      "style": "román",
+      "built": "12-13. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Bonyhád",
+      "county": "Tolna vármegye",
+      "name": "útépítés miatt elfedett templomrom",
+      "style": "gótikus",
+      "built": "12-13. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Budapest",
+      "county": "",
+      "name": "Zsigmond-templom",
+      "style": "",
+      "built": "1410",
+      "destroyed": "1686 / 1767 után lebontották"
+    },
+    {
+      "settlement": "Budapest",
+      "county": "",
+      "name": "kánai templomrom",
+      "style": "román",
+      "built": "12. század",
+      "destroyed": "14. század"
+    },
+    {
+      "settlement": "Budapest",
+      "county": "",
+      "name": "kánai bencés kolostor és templom romja",
+      "style": "román",
+      "built": "12. század",
+      "destroyed": "14. század"
+    },
+    {
+      "settlement": "Budapest",
+      "county": "",
+      "name": "Ferences kolostor (Margit-sziget)",
+      "style": "gótikus",
+      "built": "14. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Budapest",
+      "county": "",
+      "name": "Domonkos kolostor (Margit-sziget)",
+      "style": "román",
+      "built": "13. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Budapest",
+      "county": "",
+      "name": "gercsei templomrom",
+      "style": "",
+      "built": "13. század",
+      "destroyed": "19. század eleje"
+    },
+    {
+      "settlement": "Budapest",
+      "county": "",
+      "name": "budai Mária Magdolna-templom",
+      "style": "gótikus",
+      "built": "13. század",
+      "destroyed": "az 1950-es években lerombolták"
+    },
+    {
+      "settlement": "Budapest, Óbuda",
+      "county": "",
+      "name": "Cella Trichora, ókeresztény sírkápolna",
+      "style": "",
+      "built": "kb. 3. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Budapest",
+      "county": "",
+      "name": "budaszentlőrinci pálos kolostor- és templomrom",
+      "style": "",
+      "built": "",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Budapest, Óbuda, Fő tér",
+      "county": "",
+      "name": "Szent Péter, majd a helyén a Szűz Mária templom",
+      "style": "román, majd gótikus",
+      "built": "11, majd 14. század",
+      "destroyed": "Az első templom a tartárjárás után, a második a török hódoltság alatt elpusztult, a maradványokat a kastély építésekor lebontották. A romok a Fő tér és a Zichy kastély alatt vannak, a kastély pincéjében kis részben megtekinthetők."
+    },
+    {
+      "settlement": "Budakeszi",
+      "county": "Pest vármegye",
+      "name": "Szent György templom",
+      "style": "román",
+      "built": "12. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Bugac",
+      "county": "Bács-Kiskun Vármegye",
+      "name": "Pétermonostora romja",
+      "style": "román",
+      "built": "11. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Bugyi",
+      "county": "Pest vármegye",
+      "name": "Borzaspusztai kápolnarom",
+      "style": "",
+      "built": "20. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Bükkszék",
+      "county": "Heves vármegye",
+      "name": "Pósváralja templomromja",
+      "style": "",
+      "built": "",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Celldömölk",
+      "county": "Vas vármegye",
+      "name": "dömölki apátság",
+      "style": "román-gótikus",
+      "built": "12. század",
+      "destroyed": "török hódoltság"
+    },
+    {
+      "settlement": "Cikó",
+      "county": "Tolna vármegye",
+      "name": "máriaszéplaki templomrom",
+      "style": "román",
+      "built": "II. Géza",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Cikó",
+      "county": "Tolna vármegye",
+      "name": "eszterpusztai templomrom",
+      "style": "gótikus",
+      "built": "15. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Csabdi",
+      "county": "Fejér vármegye",
+      "name": "templomrom",
+      "style": "román",
+      "built": "11. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Csabrendek",
+      "county": "Veszprém vármegye",
+      "name": "alcsabi templomrom",
+      "style": "",
+      "built": "13. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Csabrendek",
+      "county": "Veszprém vármegye",
+      "name": "Szentistváncsabi templomrom",
+      "style": "",
+      "built": "13. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Csengele",
+      "county": "Csongrád-Csanád megye",
+      "name": "alsócsengelei (Bogárháti) templomrom",
+      "style": "román",
+      "built": "",
+      "destroyed": "1241-42"
+    },
+    {
+      "settlement": "Csengele",
+      "county": "Csongrád-Csanád vármegye",
+      "name": "felsőcsengelei templomrom",
+      "style": "",
+      "built": "",
+      "destroyed": "16. század közepe"
+    },
+    {
+      "settlement": "Csévharaszt",
+      "county": "Pest vármegye",
+      "name": "templomrom",
+      "style": "",
+      "built": "13. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Csopak",
+      "county": "Veszprém vármegye",
+      "name": "Szent István templomrom (Csonkatorony)",
+      "style": "román",
+      "built": "",
+      "destroyed": "1880-as években a torony kivételével elbontották"
+    },
+    {
+      "settlement": "Csopak-Balatonkövesd",
+      "county": "Veszprém vármegye",
+      "name": "Szent Miklós-templomrom (kövesdi)",
+      "style": "román",
+      "built": "13-14. század",
+      "destroyed": "török hódoltság"
+    },
+    {
+      "settlement": "Debrecen",
+      "county": "Hajdú-Bihar megye",
+      "name": "Szent András-templomrom",
+      "style": "",
+      "built": "1297–1311",
+      "destroyed": "1564-ben leégett"
+    },
+    {
+      "settlement": "Debrecen- Bánk",
+      "county": "Hajdú-Bihar vármegye",
+      "name": "fancsikai templomrom",
+      "style": "román",
+      "built": "12. század",
+      "destroyed": "1574-ben a törökök elpusztították"
+    },
+    {
+      "settlement": "Debrecen- Józsa",
+      "county": "Hajdú-Bihar vármegye",
+      "name": "szentgyörgyi templomrom",
+      "style": "",
+      "built": "13. század eleje",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Debrecen- Pallag",
+      "county": "Hajdú-Bihar vármegye",
+      "name": "parlagi templomrom",
+      "style": "gótikus",
+      "built": "15. század",
+      "destroyed": "1348 vagy 1410 földrengés"
+    },
+    {
+      "settlement": "Dömös",
+      "county": "Komárom-Esztergom vármegye",
+      "name": "prépostsági romok",
+      "style": "román",
+      "built": "12. század",
+      "destroyed": "14. század"
+    },
+    {
+      "settlement": "Dörgicse",
+      "county": "Veszprém vármegye",
+      "name": "Boldogasszony-templomrom (alsódörgicsei)",
+      "style": "román",
+      "built": "13. század",
+      "destroyed": "19. század eleje"
+    },
+    {
+      "settlement": "Dörgicse",
+      "county": "Veszprém vármegye",
+      "name": "kisdörgicsei templom (Szent Miklós)",
+      "style": "román",
+      "built": "13. század",
+      "destroyed": "török hódoltság, romokból újraépítve 2023-ra"
+    },
+    {
+      "settlement": "Dörgicse",
+      "county": "Veszprém vármegye",
+      "name": "Szent Péter-templomrom (felsődörgicsei)",
+      "style": "román",
+      "built": "12. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Drávacsehi",
+      "county": "Baranya vármegye",
+      "name": "református templomrom",
+      "style": "",
+      "built": "",
+      "destroyed": "1944-ben lebombázták"
+    },
+    {
+      "settlement": "Drávapalkonya",
+      "county": "Baranya vármegye",
+      "name": "református templomrom",
+      "style": "",
+      "built": "1836",
+      "destroyed": "második világháború"
+    },
+    {
+      "settlement": "Dunakeszi - Alagi major",
+      "county": "Pest vármegye",
+      "name": "alagi körtemplomrom",
+      "style": "román",
+      "built": "13. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Eger",
+      "county": "Heves vármegye",
+      "name": "Szent János székesegyház az egri várban",
+      "style": "",
+      "built": "14. század",
+      "destroyed": "16. század"
+    },
+    {
+      "settlement": "Etyek - Botpuszta",
+      "county": "Fejér vármegye",
+      "name": "botpusztai templomrom",
+      "style": "",
+      "built": "13. század vége",
+      "destroyed": "15. század"
+    },
+    {
+      "settlement": "Esztergom",
+      "county": "Komárom-Esztergom vármegye",
+      "name": "az egykori Kovácsi falu temploma",
+      "style": "",
+      "built": "Szent István korabeli",
+      "destroyed": "1543"
+    },
+    {
+      "settlement": "Esztergom- Pilisszentlélek",
+      "county": "Komárom-Esztergom vármegye",
+      "name": "a pálos kolostor romja",
+      "style": "",
+      "built": "1280",
+      "destroyed": "1526"
+    },
+    {
+      "settlement": "Fábiánsebestyén",
+      "county": "Csongrád-Csanád vármegye",
+      "name": "Pusztatorony",
+      "style": "gótikus",
+      "built": "14–15. század",
+      "destroyed": "török hódoltság"
+    },
+    {
+      "settlement": "Fegyvernek",
+      "county": "Jász-Nagykun-Szolnok vármegye",
+      "name": "Pusztatorony / Csonkatorony",
+      "style": "gótikus",
+      "built": "1480 k.",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Felsőtárkány",
+      "county": "Heves vármegye",
+      "name": "Barát-völgyi kolostorrom",
+      "style": "",
+      "built": "",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Folyás",
+      "county": "Hajdú-Bihar vármegye",
+      "name": "templomrom",
+      "style": "",
+      "built": "1892",
+      "destroyed": "1944. október 9. tankcsata"
+    },
+    {
+      "settlement": "Fót",
+      "county": "Pest vármegye",
+      "name": "Szent Márton templomrom",
+      "style": "",
+      "built": "",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Füzesabony - Pusztaszikszó",
+      "county": "Heves vármegye",
+      "name": "Szent Vendel-kápolna",
+      "style": "román",
+      "built": "",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Gyepükaján",
+      "county": "Veszprém vármegye",
+      "name": "nagykeszi templomrom",
+      "style": "román",
+      "built": "",
+      "destroyed": "török hódoltság"
+    },
+    {
+      "settlement": "Győr",
+      "county": "Győr-Moson-Sopron megye",
+      "name": "Szent Lázár-plébániatemplom",
+      "style": "",
+      "built": "",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Gyula",
+      "county": "Békés vármegye",
+      "name": "törökzugi templomrom",
+      "style": "román",
+      "built": "",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Gyula",
+      "county": "Békés vármegye",
+      "name": "Ferences rendi romkert",
+      "style": "gótikus",
+      "built": "15. század",
+      "destroyed": "1566-ban Gyula török ostromakor magára hagyták"
+    },
+    {
+      "settlement": "Gyulafirátót",
+      "county": "Veszprém vármegye",
+      "name": "pálos kolostor romja",
+      "style": "gótikus",
+      "built": "14. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Gyulakeszi",
+      "county": "Veszprém vármegye",
+      "name": "csobáncszögi templomrom (rossztemplom)",
+      "style": "",
+      "built": "13. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Hács",
+      "county": "Somogy vármegye",
+      "name": "templomrom",
+      "style": "román",
+      "built": "",
+      "destroyed": "a törökök felgyújtották"
+    },
+    {
+      "settlement": "Hács",
+      "county": "Somogy vármegye",
+      "name": "újkori templomrom",
+      "style": "",
+      "built": "1857",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Hajdúböszörmény - Bodaszőlő",
+      "county": "Hajdú-Bihar megye",
+      "name": "Bodaszőlő-Zelemér, Csonkatorony",
+      "style": "gótikus",
+      "built": "14. század eleje / 15. század vége",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Herencsény",
+      "county": "Nógrád vármegye",
+      "name": "haraszti templomrom",
+      "style": "gótikus",
+      "built": "14. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Hódmezővásárhely",
+      "county": "Csongrád-Csanád megye",
+      "name": "csomorkányi templomrom",
+      "style": "",
+      "built": "13-14. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Kaposvár",
+      "county": "Somogy vármegye",
+      "name": "Kaposszentjakabi bencés apátság",
+      "style": "román és gótikus",
+      "built": "",
+      "destroyed": "11. és 14. század"
+    },
+    {
+      "settlement": "Káptalantóti",
+      "county": "Veszprém vármegye",
+      "name": "Sabar-hegyi templomrom",
+      "style": "román-gót",
+      "built": "13. század",
+      "destroyed": "1600 után"
+    },
+    {
+      "settlement": "Karmacs",
+      "county": "Zala vármegye",
+      "name": "templomrom",
+      "style": "gótikus",
+      "built": "",
+      "destroyed": "1895-ben lebontották"
+    },
+    {
+      "settlement": "Kehidakustány",
+      "county": "Zala vármegye",
+      "name": "egyházaskustányi templomrom",
+      "style": "",
+      "built": "11. század",
+      "destroyed": "a Zala áradásai miatt elhagyták"
+    },
+    {
+      "settlement": "Kemence",
+      "county": "Pest vármegye",
+      "name": "templomrom",
+      "style": "",
+      "built": "",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Keszthely",
+      "county": "Zala vármegye",
+      "name": "várkerti templomrom",
+      "style": "",
+      "built": "11-12. század",
+      "destroyed": "1385 előtt lebontották"
+    },
+    {
+      "settlement": "Keszthely- Fenékpuszta",
+      "county": "Zala vármegye",
+      "name": "római bazilika",
+      "style": "",
+      "built": "4. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Kesztölc",
+      "county": "Komárom-Esztergom vármegye",
+      "name": "klastrompusztai templomrom",
+      "style": "román-gótikus",
+      "built": "1250 körül",
+      "destroyed": "1526"
+    },
+    {
+      "settlement": "Kiskunfélegyháza",
+      "county": "Bács-Kiskun megye",
+      "name": "templomrom",
+      "style": "kora gótikus",
+      "built": "13-14. század",
+      "destroyed": "1526"
+    },
+    {
+      "settlement": "Kiskunhalas",
+      "county": "Bács-Kiskun megye",
+      "name": "középkori templom alapjai a katolikus temetőben",
+      "style": "",
+      "built": "14-15. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Kisnémedi",
+      "county": "Pest vármegye",
+      "name": "Cseke-hegyi kápolnarom",
+      "style": "",
+      "built": "18. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Kocsér",
+      "county": "Pest vármegye",
+      "name": "templomrom",
+      "style": "gótikus",
+      "built": "14. század",
+      "destroyed": "17. század után"
+    },
+    {
+      "settlement": "Komló",
+      "county": "Baranya vármegye",
+      "name": "hasmányi templomrom",
+      "style": "kora gótikus",
+      "built": "13. század",
+      "destroyed": "török hódoltság"
+    },
+    {
+      "settlement": "Kővágóörs",
+      "county": "Veszprém vármegye",
+      "name": "kisörsi templomrom",
+      "style": "",
+      "built": "",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Köveskál",
+      "county": "Veszprém vármegye",
+      "name": "sóstókáli templomrom",
+      "style": "román",
+      "built": "13. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Lajosmizse",
+      "county": "Bács-Kiskun megye",
+      "name": "Pusztatemplom",
+      "style": "gótikus",
+      "built": "1270 / 14-15. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Lakitelek",
+      "county": "Bács-Kiskun megye",
+      "name": "Lakitelki templomrom",
+      "style": "román",
+      "built": "11. század",
+      "destroyed": "elpusztult"
+    },
+    {
+      "settlement": "Martonyi",
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "name": "martonyi pálos kolostor- és templomrom",
+      "style": "gótikus",
+      "built": "14. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Mecseknádasd",
+      "county": "Baranya vármegye",
+      "name": "nádasdi templomrom, Schlossberg",
+      "style": "román",
+      "built": "",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Mezőnyárád",
+      "county": "Borsod-Abaúj-Zemplén megye",
+      "name": "nyárádi templomrom",
+      "style": "román",
+      "built": "13. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Mindszentkálla",
+      "county": "Veszprém vármegye",
+      "name": "kisfaludi templomrom",
+      "style": "román",
+      "built": "13. század",
+      "destroyed": "1548-ban a törökök felégették"
+    },
+    {
+      "settlement": "Mindszentkálla",
+      "county": "Veszprém vármegye",
+      "name": "kerekikáli templomrom",
+      "style": "román",
+      "built": "",
+      "destroyed": "1548-ban a törökök felégették"
+    },
+    {
+      "settlement": "Miskolc",
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "name": "Bükkszentléleki pálos kolostor romja",
+      "style": "gótikus",
+      "built": "14. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Miskolc",
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "name": "Diósgyőri pálos kolostor romjai",
+      "style": "gótikus (újjáépítés után barokk)",
+      "built": "1304 előtt",
+      "destroyed": "1549-ben Balassa Zsigmond felégeti, 1742-ben visszaépítik, a 20. században nagy részét lebontják"
+    },
+    {
+      "settlement": "Miskolc",
+      "county": "Borsod-Abaúj-Zemplén vármegye",
+      "name": "Tapolcai bencés kolostor romjai",
+      "style": "",
+      "built": "11. vagy 12. század",
+      "destroyed": "az 1530-as években a Habsburg-Szapolyai harcok során elpusztul"
+    },
+    {
+      "settlement": "Mogyoród",
+      "county": "Pest vármegye",
+      "name": "Bencés apátság és kolostor, a visszatemetett romok nem láthatók",
+      "style": "",
+      "built": "12. század",
+      "destroyed": "16.század"
+    },
+    {
+      "settlement": "Mőcsény - Zsibrik",
+      "county": "Tolna vármegye",
+      "name": "evangélikus templom",
+      "style": "barokk",
+      "built": "1820",
+      "destroyed": "2015-ben lebontották"
+    },
+    {
+      "settlement": "Nádasd",
+      "county": "Vas vármegye",
+      "name": "Szent Márton-plébániatemplom",
+      "style": "",
+      "built": "1376 előtt",
+      "destroyed": "1532-ben törökök felégették"
+    },
+    {
+      "settlement": "Nádasd",
+      "county": "Vas vármegye",
+      "name": "Szent Kereszt Feltalálása templom",
+      "style": "",
+      "built": "11. század",
+      "destroyed": "1600 előtt"
+    },
+    {
+      "settlement": "Nagygéc",
+      "county": "Szabolcs-Szatmár-Bereg megye",
+      "name": "református templomrom",
+      "style": "román",
+      "built": "13. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Nagyvázsony - Nemesleányfalu",
+      "county": "Veszprém vármegye",
+      "name": "nemesleányfalui (Szent Jakab)-templomrom",
+      "style": "román",
+      "built": "13. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Nagyvázsony",
+      "county": "Veszprém vármegye",
+      "name": "csepelyi templomrom",
+      "style": "",
+      "built": "",
+      "destroyed": "török hódoltság"
+    },
+    {
+      "settlement": "Nagyvázsony",
+      "county": "Veszprém vármegye",
+      "name": "pálos kolostor (Nagyvázsony)",
+      "style": "",
+      "built": "",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Nyárlőrinc",
+      "county": "Bács-Kiskun megye",
+      "name": "Szent Lőrinc-templomrom",
+      "style": "gótikus",
+      "built": "14-15. század",
+      "destroyed": "1680-as évektől"
+    },
+    {
+      "settlement": "Nyergesújfalu",
+      "county": "Komárom-Esztergom vármegye",
+      "name": "Szentháromság kápolna, Sánc-hegy",
+      "style": "",
+      "built": "",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Nyíradony",
+      "county": "Hajdú-Bihar megye",
+      "name": "gúti templomrom",
+      "style": "román",
+      "built": "13. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Örvényes",
+      "county": "Veszprém vármegye",
+      "name": "romjaiból újjáépített templom",
+      "style": "román",
+      "built": "13. század",
+      "destroyed": "török hódoltság"
+    },
+    {
+      "settlement": "Pécs",
+      "county": "Baranya vármegye",
+      "name": "Szent Benedek-templomrom",
+      "style": "",
+      "built": "",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Pásztó",
+      "county": "Nógrád vármegye",
+      "name": "Ciszterci kolostor (Pásztó)",
+      "style": "gótikus",
+      "built": "14. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Pécs",
+      "county": "Baranya vármegye",
+      "name": "ókeresztény bazilika",
+      "style": "római",
+      "built": "",
+      "destroyed": "340 körül leégett"
+    },
+    {
+      "settlement": "Pécsvárad",
+      "county": "Baranya vármegye",
+      "name": "Pécsváradi bencés kolostor",
+      "style": "",
+      "built": "",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Pilisszentkereszt",
+      "county": "Pest vármegye",
+      "name": "Pilisi ciszterci apátság",
+      "style": "",
+      "built": "13. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Pomáz",
+      "county": "Pest vármegye",
+      "name": "a református temető templomromja",
+      "style": "gótikus",
+      "built": "14-15. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Pomáz",
+      "county": "Pest vármegye",
+      "name": "Klissza-dombi templomrom",
+      "style": "gótikus",
+      "built": "14. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Pula",
+      "county": "Veszprém vármegye",
+      "name": "Szent Ilona templom romja",
+      "style": "gótikus",
+      "built": "",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Pula",
+      "county": "Veszprém vármegye",
+      "name": "Tálodi kolostorrom",
+      "style": "gótikus",
+      "built": "",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Pusztavacs",
+      "county": "Pest vármegye",
+      "name": "templomrom",
+      "style": "gótikus",
+      "built": "14. század / 1440 k.",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Rakacaszend",
+      "county": "Borsod-Abaúj-Zemplén megye",
+      "name": "templomrom",
+      "style": "román",
+      "built": "12. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Regöly",
+      "county": "Tolna vármegye",
+      "name": "somolyi templomrom",
+      "style": "",
+      "built": "14. század eleje / 15. század vége",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Révfülöp",
+      "county": "Veszprém vármegye",
+      "name": "ecséri templomrom",
+      "style": "román",
+      "built": "",
+      "destroyed": "török hódoltság"
+    },
+    {
+      "settlement": "Révfülöp",
+      "county": "Veszprém vármegye",
+      "name": "fülöpi (szigeti) templomrom",
+      "style": "román",
+      "built": "13. század",
+      "destroyed": "1548 körül"
+    },
+    {
+      "settlement": "Salföld",
+      "county": "Veszprém vármegye",
+      "name": "pálos kolostor",
+      "style": "",
+      "built": "",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Sárospatak",
+      "county": "Borsod-Abaúj-Zemplén megye",
+      "name": "templomrom",
+      "style": "",
+      "built": "",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Sáska",
+      "county": "Veszprém vármegye",
+      "name": "dabospusztai templomrom",
+      "style": "román-gótikus",
+      "built": "",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Sáska",
+      "county": "Veszprém vármegye",
+      "name": "Szent Jakab kolostor romja az erdőben",
+      "style": "román-gótikus",
+      "built": "",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Soltszentimre",
+      "county": "Bács-Kiskun megye",
+      "name": "Csonka-torony",
+      "style": "",
+      "built": "13-14. század",
+      "destroyed": "1529 körül"
+    },
+    {
+      "settlement": "Somodor",
+      "county": "Somogy vármegye",
+      "name": "templomrom",
+      "style": "",
+      "built": "",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Somogyszentpál",
+      "county": "Somogy vármegye",
+      "name": "templomrom",
+      "style": "román",
+      "built": "13. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Somogysárd",
+      "county": "Somogy vármegye",
+      "name": "sörnyepusztai templomrom",
+      "style": "",
+      "built": "",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Somogyvámos",
+      "county": "Somogy vármegye",
+      "name": "somogyvámosi pusztatemplom",
+      "style": "román",
+      "built": "1200 körül",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Somogyvár",
+      "county": "Somogy vármegye",
+      "name": "Szent Egyed bencés kolostor",
+      "style": "",
+      "built": "",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Sümeg",
+      "county": "Veszprém vármegye",
+      "name": "Templomsűrű, sarvalyi templomromok",
+      "style": "",
+      "built": "",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Sümeg",
+      "county": "Veszprém vármegye",
+      "name": "ereki templomrom",
+      "style": "román",
+      "built": "12. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Szécsény - Benczúrfalva",
+      "county": "Nógrád vármegye",
+      "name": "dolányi templomrom",
+      "style": "",
+      "built": "",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Szeged",
+      "county": "Csongrád-Csanád megye",
+      "name": "Dömötör-torony",
+      "style": "román (a lebontott templom gótikus és barokk)",
+      "built": "11. század",
+      "destroyed": "1913-1925"
+    },
+    {
+      "settlement": "Szeged- Szőreg",
+      "county": "Csongrád-Csanád vármegye",
+      "name": "templomrom",
+      "style": "",
+      "built": "13-14. század",
+      "destroyed": "1552"
+    },
+    {
+      "settlement": "Szekszárd",
+      "county": "Tolna vármegye",
+      "name": "bencés apátság romja a vármegyeház udvarán",
+      "style": "",
+      "built": "12. század",
+      "destroyed": "a 18. században lebontották"
+    },
+    {
+      "settlement": "Székesfehérvár",
+      "county": "Fejér vármegye",
+      "name": "Nagyboldogasszony-főbazilika",
+      "style": "román és; gótikus",
+      "built": "1018–16. század",
+      "destroyed": "16–19. század"
+    },
+    {
+      "settlement": "Székesfehérvár",
+      "county": "Fejér vármegye",
+      "name": "Szent Kereszt-templom",
+      "style": "román",
+      "built": "11. század",
+      "destroyed": "18. század"
+    },
+    {
+      "settlement": "Székesfehérvár",
+      "county": "Fejér vármegye",
+      "name": "négykaréjos templom",
+      "style": "bizánci",
+      "built": "972 körül",
+      "destroyed": "1230 körül"
+    },
+    {
+      "settlement": "Szentantalfa",
+      "county": "Veszprém vármegye",
+      "name": "Szent Balázs-templom",
+      "style": "román",
+      "built": "13. század",
+      "destroyed": "16. század közepe"
+    },
+    {
+      "settlement": "Szentbékkálla",
+      "county": "Veszprém vármegye",
+      "name": "töttöskáli templomrom",
+      "style": "román",
+      "built": "12-13. század",
+      "destroyed": "török hódoltság"
+    },
+    {
+      "settlement": "Szentjakabfa",
+      "county": "Veszprém vármegye",
+      "name": "Herendi templomrom (villanypásztorral körülkerített magánterületen található)",
+      "style": "román",
+      "built": "13. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Szentes",
+      "county": "Csongrád-Csanád vármegye",
+      "name": "ecséri templomrom",
+      "style": "román és; gótikus",
+      "built": "13. század második fele / 15. század",
+      "destroyed": "1566-ban tatárok"
+    },
+    {
+      "settlement": "Szigliget",
+      "county": "Veszprém vármegye",
+      "name": "avasi templomrom",
+      "style": "román",
+      "built": "12. század/1245",
+      "destroyed": "török hódoltság"
+    },
+    {
+      "settlement": "Szőc",
+      "county": "Veszprém vármegye",
+      "name": "dabosi templomrom",
+      "style": "román",
+      "built": "12. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Tác",
+      "county": "Fejér vármegye",
+      "name": "fövenyi templomrom",
+      "style": "román",
+      "built": "11. század",
+      "destroyed": "török hódoltság"
+    },
+    {
+      "settlement": "Tác",
+      "county": "Fejér vármegye",
+      "name": "gorsiumi ókeresztény bazilika I.",
+      "style": "római",
+      "built": "4. század eleje",
+      "destroyed": "5. század közepe"
+    },
+    {
+      "settlement": "Tác",
+      "county": "Fejér vármegye",
+      "name": "gorsiumi ókeresztény bazilika II.",
+      "style": "római",
+      "built": "4. század",
+      "destroyed": "6. század közepe"
+    },
+    {
+      "settlement": "Taliándörögd",
+      "county": "Veszprém vármegye",
+      "name": "Szent Helenae pálos kolostor romjai",
+      "style": "",
+      "built": "",
+      "destroyed": "ismeretlen"
+    },
+    {
+      "settlement": "Taliándörögd",
+      "county": "Veszprém vármegye",
+      "name": "Szent-András (felsődörögdi) templomrom",
+      "style": "gótikus",
+      "built": "14. század",
+      "destroyed": "a 19. században felrobbantották"
+    },
+    {
+      "settlement": "Tata",
+      "county": "Komárom-Esztergom vármegye",
+      "name": "Szent János-templom",
+      "style": "gótikus",
+      "built": "14. század",
+      "destroyed": "1755-ben lebontották, majd alapjaira építették a Kálvária dombi kápolnát"
+    },
+    {
+      "settlement": "Tata",
+      "county": "Komárom-Esztergom vármegye",
+      "name": "Műrom az Angolkertben",
+      "style": "gótikus",
+      "built": "1803",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Tatabánya",
+      "county": "Komárom-Esztergom vármegye",
+      "name": "csákányospusztai templomrom",
+      "style": "román",
+      "built": "",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Tevel - Kovácsi",
+      "county": "Tolna vármegye",
+      "name": "kovácsi templomrom",
+      "style": "",
+      "built": "1802",
+      "destroyed": "2017-ben lebontva"
+    },
+    {
+      "settlement": "Tihany",
+      "county": "Veszprém vármegye",
+      "name": "újlaki templomrom",
+      "style": "román",
+      "built": "13. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Tihany",
+      "county": "Veszprém vármegye",
+      "name": "apáti templom, romjaiból újjáépítve",
+      "style": "román",
+      "built": "13. század",
+      "destroyed": "török hódoltság"
+    },
+    {
+      "settlement": "Tiszaderzs",
+      "county": "Jász-Nagykun-Szolnok vármegye",
+      "name": "Tiszaderzsi templomrom",
+      "style": "román",
+      "built": "11-13. század",
+      "destroyed": "1706-ban Jean Rabutin felégettette"
+    },
+    {
+      "settlement": "Tök",
+      "county": "Pest vármegye",
+      "name": "domonkos templomrom",
+      "style": "",
+      "built": "13. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Vál",
+      "county": "Fejér vármegye",
+      "name": "templomrom",
+      "style": "gótikus",
+      "built": "15. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Vác",
+      "county": "Pest vármegye",
+      "name": "Szent Mihály-templomrom",
+      "style": "gótikus",
+      "built": "14. század",
+      "destroyed": "1760 körül lebontották"
+    },
+    {
+      "settlement": "Vácrátót",
+      "county": "Pest vármegye",
+      "name": "Műrom a botanikus kertben",
+      "style": "gótikus",
+      "built": "1904",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Vászoly",
+      "county": "Veszprém vármegye",
+      "name": "Szent Kereszt templom romja",
+      "style": "román",
+      "built": "13. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Verőce",
+      "county": "Pest vármegye",
+      "name": "templomrom",
+      "style": "román",
+      "built": "13. század",
+      "destroyed": "ismeretlen, feltehetően az ott található kis kápolnába kerültek beépítésre a kövei"
+    },
+    {
+      "settlement": "Vértesszentkereszt",
+      "county": "Fejér vármegye",
+      "name": "Apátsági templom romjai",
+      "style": "",
+      "built": "13. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Veszprém",
+      "county": "Veszprém vármegye",
+      "name": "Szent Katalin Domonkos apácakolostor",
+      "style": "",
+      "built": "",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Veszprém",
+      "county": "Veszprém vármegye",
+      "name": "Veszprémvölgyi apácakolostor romja",
+      "style": "román-gótikus",
+      "built": "13. század",
+      "destroyed": "1552-ben törökök elpusztították"
+    },
+    {
+      "settlement": "Veszprémfajsz",
+      "county": "Veszprém vármegye",
+      "name": "fajszi templomrom",
+      "style": "",
+      "built": "",
+      "destroyed": "török hódoltság"
+    },
+    {
+      "settlement": "Visegrád",
+      "county": "Pest vármegye",
+      "name": "főesperesi templom romjai",
+      "style": "",
+      "built": "11. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Visegrád",
+      "county": "Pest vármegye",
+      "name": "kápolna a királyi palotában",
+      "style": "",
+      "built": "15. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Visegrád",
+      "county": "Pest vármegye",
+      "name": "Ferences kolostor és Szűz Mária templom a palota mellett",
+      "style": "",
+      "built": "15. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Zalahaláp",
+      "county": "Veszprém vármegye",
+      "name": "ódörögdi templomrom",
+      "style": "",
+      "built": "ismeretlen, 1238-ban okirat említi",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Zalaszentgrót -Kisszentgrót",
+      "county": "Zala vármegye",
+      "name": "kisszentgróti templomrom",
+      "style": "román-gótikus",
+      "built": "14. század",
+      "destroyed": "török hódoltság"
+    },
+    {
+      "settlement": "Zalavár",
+      "county": "Zala vármegye",
+      "name": "salzburgi székesegyház (Mária-templom)",
+      "style": "",
+      "built": "850",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Zalavár",
+      "county": "Zala vármegye",
+      "name": "Szent Adorján-bazilika",
+      "style": "",
+      "built": "9. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Zalavár",
+      "county": "Zala vármegye",
+      "name": "récéskúti (Keresztelő Szent János) bazilika",
+      "style": "",
+      "built": "9. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Zámoly",
+      "county": "Fejér vármegye",
+      "name": "templomrom",
+      "style": "",
+      "built": "12. század vége",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Zámoly",
+      "county": "Fejér vármegye",
+      "name": "kerekszenttamási templomrom",
+      "style": "",
+      "built": "12. század",
+      "destroyed": ""
+    },
+    {
+      "settlement": "Zánka",
+      "county": "Veszprém vármegye",
+      "name": "ságdörgicsei templomrom",
+      "style": "román",
+      "built": "9. század, római templom átépítésével",
+      "destroyed": "16. század közepe"
+    },
+    {
+      "settlement": "Zirc",
+      "county": "Veszprém vármegye",
+      "name": "plébániatemplom romjai",
+      "style": "",
+      "built": "",
+      "destroyed": "török hódoltság"
+    },
+    {
+      "settlement": "Zsámbék",
+      "county": "Pest vármegye",
+      "name": "premontrei kolostor (Zsámbék)",
+      "style": "",
+      "built": "",
+      "destroyed": ""
+    }
+  ],
+  "meta": {
+    "title": "Magyarország templomromjai és kolostorromjai - Free Download",
+    "description": "Magyarországi templom- és kolostorromok település, vármegye, név, stílus, építés és pusztulás szerint. Contains 187 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Magyarország templomromjai és kolostorromjai | ListBase",
+    "seo_description": "Download Magyarország templomromjai és kolostorromjai — 187 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 187 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Magyarország_templomromjai,_kolostorromjai"
+    ]
+  }
+}
