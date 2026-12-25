@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-25T02:31:07.896Z",
-  "total_datasets": 643,
-  "total_records": 286471,
+  "generated": "2026-12-25T02:31:15.853Z",
+  "total_datasets": 644,
+  "total_records": 286477,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "sports",
@@ -17149,6 +17149,28 @@
         "xlsx": {
           "name": "hu-nepmozgalom-1918-2025_HU.xlsx",
           "size": 12888
+        }
+      }
+    },
+    {
+      "id": "hu-szakszervezeti-konfederaciok",
+      "name": "Magyarországi szakszervezeti konföderációk",
+      "category": "society",
+      "record_count": 6,
+      "columns": [
+        "confederation"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Magyarországi_szakszervezeti_konföderációk_listája",
+      "updated": "2026-12",
+      "size": 1912,
+      "files": {
+        "csv": {
+          "name": "hu-szakszervezeti-konfederaciok_HU.csv",
+          "size": 342
+        },
+        "xlsx": {
+          "name": "hu-szakszervezeti-konfederaciok_HU.xlsx",
+          "size": 6857
         }
       }
     },
