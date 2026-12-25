@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-24T02:20:35.414Z",
-  "total_datasets": 641,
-  "total_records": 286265,
+  "generated": "2026-12-25T02:30:58.423Z",
+  "total_datasets": 642,
+  "total_records": 286284,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "society",
@@ -16877,6 +16877,33 @@
         "xlsx": {
           "name": "hu-magyar-nobel-dijasok_HU.xlsx",
           "size": 8140
+        }
+      }
+    },
+    {
+      "id": "hu-magyar-vonatkozasu-kisbolygok",
+      "name": "Magyar vonatkozású kisbolygók",
+      "category": "science",
+      "record_count": 19,
+      "columns": [
+        "name",
+        "provisional_designation",
+        "discoverers",
+        "discovery_date",
+        "discovery_site",
+        "named_after"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Magyar_vonatkozású_kisbolygók_listája",
+      "updated": "2026-12",
+      "size": 7696,
+      "files": {
+        "csv": {
+          "name": "hu-magyar-vonatkozasu-kisbolygok_HU.csv",
+          "size": 3013
+        },
+        "xlsx": {
+          "name": "hu-magyar-vonatkozasu-kisbolygok_HU.xlsx",
+          "size": 8577
         }
       }
     },

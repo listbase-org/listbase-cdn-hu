@@ -1,0 +1,208 @@
+{
+  "id": "hu-magyar-vonatkozasu-kisbolygok",
+  "name": "Magyar vonatkozású kisbolygók",
+  "title": "Magyar vonatkozású kisbolygók",
+  "description": "Magyar vonatkozású kisbolygók: név, ideiglenes név, felfedezők, felfedezés dátuma és helye, névadó.",
+  "category": "science",
+  "source": "https://hu.wikipedia.org/wiki/Magyar_vonatkozású_kisbolygók_listája",
+  "source_url": "https://hu.wikipedia.org/wiki/Magyar_vonatkozású_kisbolygók_listája",
+  "updated": "2026-12",
+  "record_count": 19,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "provisional_designation",
+      "label": "Provisional Designation",
+      "type": "string"
+    },
+    {
+      "key": "discoverers",
+      "label": "Discoverers",
+      "type": "string"
+    },
+    {
+      "key": "discovery_date",
+      "label": "Discovery Date",
+      "type": "string"
+    },
+    {
+      "key": "discovery_site",
+      "label": "Discovery Site",
+      "type": "string"
+    },
+    {
+      "key": "named_after",
+      "label": "Named After",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "1436 Salonta",
+      "provisional_designation": "1936 YA",
+      "discoverers": "Kulin György",
+      "discovery_date": "1936. december 11.",
+      "discovery_site": "Svábhegy",
+      "named_after": "Nagyszalonta, a felfedező szülővárosa"
+    },
+    {
+      "name": "3103 Eger",
+      "provisional_designation": "1982 BB",
+      "discoverers": "Lovasi Miklós",
+      "discovery_date": "1982. január 20.",
+      "discovery_site": "Piszkéstető",
+      "named_after": "Eger"
+    },
+    {
+      "name": "31872 Terkán",
+      "provisional_designation": "2000 EL106",
+      "discoverers": "Sárneczky Krisztián, M. Szabó Gyula",
+      "discovery_date": "2000. március 13.",
+      "discovery_site": "Piszkéstető",
+      "named_after": "Terkán Lajos (1877–1940) csillagász"
+    },
+    {
+      "name": "53029 Wodetzky",
+      "provisional_designation": "1998 WY6",
+      "discoverers": "Sárneczky Krisztián, Kiss László",
+      "discovery_date": "1998. november 22.",
+      "discovery_site": "Piszkéstető",
+      "named_after": "Wodetzky József (1872–1956) csillagász"
+    },
+    {
+      "name": "68114 Deákferenc",
+      "provisional_designation": "2001 AC",
+      "discoverers": "Sárneczky Krisztián, Kiss László",
+      "discovery_date": "2001. január 1.",
+      "discovery_site": "Piszkéstető",
+      "named_after": "Deák Ferenc a \"haza bölcse\" emlékére a 21. század harmadik kisbolygója"
+    },
+    {
+      "name": "82071 Debrecen",
+      "provisional_designation": "2000 YA32",
+      "discoverers": "Sárneczky Krisztián, Kiss László",
+      "discovery_date": "2000. december 31.",
+      "discovery_site": "Piszkéstető",
+      "named_after": "Debrecen (itt található a Kossuth Lajos Tudományegyetem egyetemi csillagvizsgálója)"
+    },
+    {
+      "name": "82092 Kalocsa",
+      "provisional_designation": "2001 DV86",
+      "discoverers": "Sárneczky Krisztián, Derekas Aliz",
+      "discovery_date": "2001. február 27.",
+      "discovery_site": "Piszkéstető",
+      "named_after": "Kalocsa"
+    },
+    {
+      "name": "82656 Puskás",
+      "provisional_designation": "2001 PQ13",
+      "discoverers": "Sárneczky Krisztián, M. Szabó Gyula, Sziládi Katalin",
+      "discovery_date": "2001. augusztus 10.",
+      "discovery_site": "?",
+      "named_after": "Puskás Ferenc"
+    },
+    {
+      "name": "84919 Karinthy",
+      "provisional_designation": "2003 VL",
+      "discoverers": "Sárneczky Krisztián, Mészáros Szabolcs",
+      "discovery_date": "2003. november 3.",
+      "discovery_site": "Piszkéstető",
+      "named_after": "Karinthy Frigyes (1887–1938) író, költő, publicista, műfordító"
+    },
+    {
+      "name": "91024 Széchenyi",
+      "provisional_designation": "1998 DA33",
+      "discoverers": "Sárneczky Krisztián, Kiss László",
+      "discovery_date": "1998. február 28.",
+      "discovery_site": "Piszkéstető",
+      "named_after": "gróf Széchenyi Istvánról (1791-1860) a Magyar Tudományos Akadémia alapítója"
+    },
+    {
+      "name": "106869 Irinyi",
+      "provisional_designation": "2000 YY31",
+      "discoverers": "Sárneczky Krisztián, Kiss László",
+      "discovery_date": "2000. december 31.",
+      "discovery_site": "Piszkéstető",
+      "named_after": "Irinyi Jánosról (1817-1895) feltaláló"
+    },
+    {
+      "name": "107052 Aquincum",
+      "provisional_designation": "2001 AQ",
+      "discoverers": "Sárneczky Krisztián, Kiss László",
+      "discovery_date": "2001. január 1.",
+      "discovery_site": "Piszkéstető",
+      "named_after": "Aquincum (nevét az ideiglenes névben lévő AQ után kapta)"
+    },
+    {
+      "name": "111468 Alba Regia",
+      "provisional_designation": "2001 YD5",
+      "discoverers": "Sárneczky Krisztián, Fűrész Gábor",
+      "discovery_date": "2001. december 23.",
+      "discovery_site": "Piszkéstető",
+      "named_after": "nevét Székesfehérvár latin nevéről kapta"
+    },
+    {
+      "name": "111594 Ráktanya",
+      "provisional_designation": "2002 AX66",
+      "discoverers": "Sárneczky Krisztián, Heiner Zsuzsanna",
+      "discovery_date": "2010. január 11.",
+      "discovery_site": "Piszkéstető",
+      "named_after": "Ráktanya, észlelőhely a Bakonyban"
+    },
+    {
+      "name": "125071 Lugosi",
+      "provisional_designation": "2001 TX242",
+      "discoverers": "Sárneczky Krisztián",
+      "discovery_date": "2001. október 8.",
+      "discovery_site": "NEAT program",
+      "named_after": "Lugosi Béla (1883–1956) színész"
+    },
+    {
+      "name": "126245 Kandókálmán",
+      "provisional_designation": "2002 AY66",
+      "discoverers": "Sárneczky Krisztián, Heiner Zsuzsanna",
+      "discovery_date": "2002. január 13.",
+      "discovery_site": "Piszkéstető",
+      "named_after": "Kandó Kálmán (1869–1931) (születésének 133. évfordulóján fedezték fel)"
+    },
+    {
+      "name": "129259 Tapolca",
+      "provisional_designation": "2005 QD75",
+      "discoverers": "Sárneczky Krisztián, Szám Dorottya",
+      "discovery_date": "2005. augusztus 25.",
+      "discovery_site": "Piszkéstető",
+      "named_after": "Tapolca (nevét a második felfedező szülőhelyéről kapta)"
+    },
+    {
+      "name": "132718 Kemény",
+      "provisional_designation": "2002 ON27",
+      "discoverers": "Sárneczky Krisztián",
+      "discovery_date": "2002. július 23.",
+      "discovery_site": "NEAT program",
+      "named_after": "Kemény János György (1926-1992) programozó matematikus"
+    },
+    {
+      "name": "171429 Hunstead",
+      "provisional_designation": "2007 RD5",
+      "discoverers": "Sárneczky Krisztián, Kiss László",
+      "discovery_date": "2007. szeptember 1.",
+      "discovery_site": "Siding Spring Observatory",
+      "named_after": "Richard W. Hunstead csillagász"
+    }
+  ],
+  "meta": {
+    "title": "Magyar vonatkozású kisbolygók - Free Download",
+    "description": "Magyar vonatkozású kisbolygók: név, ideiglenes név, felfedezők, felfedezés dátuma és helye, névadó. Contains 19 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Magyar vonatkozású kisbolygók | ListBase",
+    "seo_description": "Download Magyar vonatkozású kisbolygók — 19 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 19 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Magyar_vonatkozású_kisbolygók_listája"
+    ]
+  }
+}
