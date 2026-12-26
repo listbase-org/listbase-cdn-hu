@@ -1,0 +1,131 @@
+{
+  "id": "hu-magyar-nyelv-esetei",
+  "name": "A magyar nyelv esetei",
+  "title": "A magyar nyelv esetei",
+  "description": "A magyar nyelv esetei (nominativustól az essivus-modalisig) példákkal az „ember” szón és a jelentésükre vonatkozó megjegyzésekkel.",
+  "category": "language",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 18,
+  "columns": [
+    {
+      "key": "eset",
+      "label": "Eset",
+      "type": "string"
+    },
+    {
+      "key": "pelda",
+      "label": "Pelda",
+      "type": "string"
+    },
+    {
+      "key": "megjegyzes",
+      "label": "Megjegyzes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "eset": "nominativus (alanyeset)",
+      "pelda": "ember",
+      "megjegyzes": ""
+    },
+    {
+      "eset": "accusativus (tárgyeset)",
+      "pelda": "embert",
+      "megjegyzes": ""
+    },
+    {
+      "eset": "dativus (részes eset)",
+      "pelda": "embernek",
+      "megjegyzes": ""
+    },
+    {
+      "eset": "instrumentalis-comitativus",
+      "pelda": "emberrel (-vel)",
+      "megjegyzes": "(eszköz, társ)"
+    },
+    {
+      "eset": "causalis-finalis",
+      "pelda": "emberért",
+      "megjegyzes": "(milyen okból?, milyen célból?)"
+    },
+    {
+      "eset": "translativus(-factivus)",
+      "pelda": "emberré (-vé)",
+      "megjegyzes": "(változtató eset, eredmény)"
+    },
+    {
+      "eset": "inessivus",
+      "pelda": "emberben",
+      "megjegyzes": "(hely: hol? kérdésre) (quossivum, locativus)"
+    },
+    {
+      "eset": "superessivus",
+      "pelda": "emberen",
+      "megjegyzes": "(a felszínén)"
+    },
+    {
+      "eset": "adessivus",
+      "pelda": "embernél",
+      "megjegyzes": "(a közelében)"
+    },
+    {
+      "eset": "illativus",
+      "pelda": "emberbe",
+      "megjegyzes": "(irány: hová? kérdésre) (quorsivum, lativus)"
+    },
+    {
+      "eset": "sublativus",
+      "pelda": "emberre",
+      "megjegyzes": "(a felszínére)"
+    },
+    {
+      "eset": "allativus",
+      "pelda": "emberhez",
+      "megjegyzes": "(a közelébe)"
+    },
+    {
+      "eset": "elativus",
+      "pelda": "emberből",
+      "megjegyzes": "(irány: honnan? kérdésre) (undecessivum, ablativus)"
+    },
+    {
+      "eset": "delativus",
+      "pelda": "emberről",
+      "megjegyzes": "(a felszínéről)"
+    },
+    {
+      "eset": "ablativus",
+      "pelda": "embertől",
+      "megjegyzes": "(a közeléből)"
+    },
+    {
+      "eset": "terminativus",
+      "pelda": "emberig",
+      "megjegyzes": "(irány: hová? meddig? kérdésre)"
+    },
+    {
+      "eset": "essivus-formalis",
+      "pelda": "emberként",
+      "megjegyzes": "(állapot; milyen formában?)"
+    },
+    {
+      "eset": "essivus-modalis",
+      "pelda": "emberül",
+      "megjegyzes": "(állapot; milyen módon?)"
+    }
+  ],
+  "meta": {
+    "title": "A magyar nyelv esetei - Free Download",
+    "description": "A magyar nyelv esetei (nominativustól az essivus-modalisig) példákkal az „ember” szón és a jelentésükre vonatkozó megjegyzésekkel. Contains 18 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "A magyar nyelv esetei | ListBase",
+    "seo_description": "Download A magyar nyelv esetei — 18 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 18 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

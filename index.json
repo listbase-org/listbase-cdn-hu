@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-26T02:49:00.045Z",
-  "total_datasets": 645,
-  "total_records": 286710,
+  "generated": "2026-12-26T02:49:09.270Z",
+  "total_datasets": 646,
+  "total_records": 286728,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "law",
@@ -10962,6 +10962,30 @@
         "xlsx": {
           "name": "hu-magyar-lexikonok_HU.xlsx",
           "size": 60862
+        }
+      }
+    },
+    {
+      "id": "hu-magyar-nyelv-esetei",
+      "name": "A magyar nyelv esetei",
+      "category": "language",
+      "record_count": 18,
+      "columns": [
+        "eset",
+        "pelda",
+        "megjegyzes"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 3444,
+      "files": {
+        "csv": {
+          "name": "hu-magyar-nyelv-esetei_HU.csv",
+          "size": 1021
+        },
+        "xlsx": {
+          "name": "hu-magyar-nyelv-esetei_HU.xlsx",
+          "size": 7415
         }
       }
     },
