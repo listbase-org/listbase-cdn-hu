@@ -1,0 +1,532 @@
+{
+  "id": "hu-mozdonyok-es-motorkocsik-becenevei",
+  "name": "Magyarországi mozdonyok és motorkocsik becenevei",
+  "title": "Magyarországi mozdonyok és motorkocsik becenevei",
+  "description": "A magyarországi gőz-, dízel- és villanymozdonyok, motorkocsik és motorvonatok sorozatai és ismert becenevei, magyarázó megjegyzésekkel.",
+  "category": "transport",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 81,
+  "columns": [
+    {
+      "key": "csoport",
+      "label": "Csoport",
+      "type": "string"
+    },
+    {
+      "key": "sorozat_tipus",
+      "label": "Sorozat Tipus",
+      "type": "string"
+    },
+    {
+      "key": "becenevek",
+      "label": "Becenevek",
+      "type": "string"
+    },
+    {
+      "key": "megjegyzes",
+      "label": "Megjegyzes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "csoport": "Gőzmozdonyok",
+      "sorozat_tipus": "Cockeril mozdonyok",
+      "becenevek": "„Krokodil\"",
+      "megjegyzes": "Ők voltak az első gőzösök pl.: Heves, Pest, Buda stb."
+    },
+    {
+      "csoport": "Gőzmozdonyok",
+      "sorozat_tipus": "201.701",
+      "becenevek": "„Aranka\"",
+      "megjegyzes": "A párizsi kiállításon szerzett aranyéremre utal."
+    },
+    {
+      "csoport": "Gőzmozdonyok",
+      "sorozat_tipus": "203",
+      "becenevek": "„Góliát\"",
+      "megjegyzes": ""
+    },
+    {
+      "csoport": "Gőzmozdonyok",
+      "sorozat_tipus": "220",
+      "becenevek": "„Kávédaráló\"",
+      "megjegyzes": ""
+    },
+    {
+      "csoport": "Gőzmozdonyok",
+      "sorozat_tipus": "222",
+      "becenevek": "„Tandem\"",
+      "megjegyzes": "A két hajtott kerékpár a név eredete."
+    },
+    {
+      "csoport": "Gőzmozdonyok",
+      "sorozat_tipus": "236 , 332",
+      "becenevek": "„Pápaszem”",
+      "megjegyzes": "A mozdonysátron lévő ablakok miatt kapta a névét."
+    },
+    {
+      "csoport": "Gőzmozdonyok",
+      "sorozat_tipus": "242",
+      "becenevek": "„Koporsó”, „Búvár\"",
+      "megjegyzes": "A mozdony áramvonalas burkolatának formájára utal."
+    },
+    {
+      "csoport": "Gőzmozdonyok",
+      "sorozat_tipus": "275",
+      "becenevek": "„Nyalóka”",
+      "megjegyzes": ""
+    },
+    {
+      "csoport": "Gőzmozdonyok",
+      "sorozat_tipus": "301",
+      "becenevek": "„Pacifik”, „Paci”, „Király”",
+      "megjegyzes": "A mozdony tengelyelrendezésének (2'C1') amerikai neve: „Pacific”"
+    },
+    {
+      "csoport": "Gőzmozdonyok",
+      "sorozat_tipus": "302",
+      "becenevek": "„2 aranykoronás”",
+      "megjegyzes": "A két csillogó réz gőzdóm miatt nevezte el egy kisgyerek"
+    },
+    {
+      "csoport": "Gőzmozdonyok",
+      "sorozat_tipus": "325",
+      "becenevek": "„Kappan”",
+      "megjegyzes": "A jellegzetes hangja miatt kapta ezt az elnevezést"
+    },
+    {
+      "csoport": "Gőzmozdonyok",
+      "sorozat_tipus": "326",
+      "becenevek": "„Kacsa”",
+      "megjegyzes": "A 326.2525 Egyedi neve is született ő a :Lukács Béla"
+    },
+    {
+      "csoport": "Gőzmozdonyok",
+      "sorozat_tipus": "327",
+      "becenevek": "„Királykisasszony”",
+      "megjegyzes": "A mozdony sok nyűgje miatt kapta ezt a nevet"
+    },
+    {
+      "csoport": "Gőzmozdonyok",
+      "sorozat_tipus": "328",
+      "becenevek": "„Gólya”",
+      "megjegyzes": ""
+    },
+    {
+      "csoport": "Gőzmozdonyok",
+      "sorozat_tipus": "335",
+      "becenevek": "„Szemüveg”",
+      "megjegyzes": "A mozdonysátron lévő ablakok miatt kapta a névét"
+    },
+    {
+      "csoport": "Gőzmozdonyok",
+      "sorozat_tipus": "342",
+      "becenevek": "„Pulyka”",
+      "megjegyzes": ""
+    },
+    {
+      "csoport": "Gőzmozdonyok",
+      "sorozat_tipus": "370",
+      "becenevek": "„Gábor”",
+      "megjegyzes": ""
+    },
+    {
+      "csoport": "Gőzmozdonyok",
+      "sorozat_tipus": "375",
+      "becenevek": "„Kati”",
+      "megjegyzes": ""
+    },
+    {
+      "csoport": "Gőzmozdonyok",
+      "sorozat_tipus": "376",
+      "becenevek": "„Hektor”",
+      "megjegyzes": ""
+    },
+    {
+      "csoport": "Gőzmozdonyok",
+      "sorozat_tipus": "377",
+      "becenevek": "„Kacsa”",
+      "megjegyzes": ""
+    },
+    {
+      "csoport": "Gőzmozdonyok",
+      "sorozat_tipus": "411",
+      "becenevek": "„Truman”",
+      "megjegyzes": "A második világháború után Harry S. Truman amerikai elnök elnöksége idején hozzánk került amerikai gyártmányú mozdonyok."
+    },
+    {
+      "csoport": "Gőzmozdonyok",
+      "sorozat_tipus": "422",
+      "becenevek": "„Jónás”",
+      "megjegyzes": ""
+    },
+    {
+      "csoport": "Gőzmozdonyok",
+      "sorozat_tipus": "424",
+      "becenevek": "„Bivaly”, „Nurmi”",
+      "megjegyzes": "A mozdony a „Bivaly” nevet ereje miatt, míg a „Nurmi” nevet Paavo Nurmi finn futóról és olimpikonról kapta, akit repülő finn ként is emlegetnek."
+    },
+    {
+      "csoport": "Gőzmozdonyok",
+      "sorozat_tipus": "442",
+      "becenevek": "„Kanpulyka”, „Nagypulyka\"",
+      "megjegyzes": "A 342 sorozatnál egy hajtott kerékpárnyival \"nagyobb\" mozdony."
+    },
+    {
+      "csoport": "Gőzmozdonyok",
+      "sorozat_tipus": "520",
+      "becenevek": "„Hruscsov Diesel”, „Bumbardó”",
+      "megjegyzes": "Német hadimozdonyok, amelyek szovjet hadizsákmánnyá lettek, majd Hruscsov elnöksége idején onnan kerültek hozzánk – rossz nyelvek szerint alkalmas dízelmozdonyok helyett."
+    },
+    {
+      "csoport": "Gőzmozdonyok",
+      "sorozat_tipus": "601",
+      "becenevek": "„Gigant”,",
+      "megjegyzes": "Európa egykor legnagyobb, legerősebb mozdonya volt a maga korában."
+    },
+    {
+      "csoport": "Dízelmozdonyok és motorkocsik",
+      "sorozat_tipus": "M28",
+      "becenevek": "„Mazsola”, „Muki”, „Prüntyőke”, „Babetta”",
+      "megjegyzes": "Területileg eltérő beceneveit apró mérete miatt kapta."
+    },
+    {
+      "csoport": "Dízelmozdonyok és motorkocsik",
+      "sorozat_tipus": "M31",
+      "becenevek": "„Zetor”",
+      "megjegyzes": "Nevét az azonos nevű csehszlovák traktorról kapta."
+    },
+    {
+      "csoport": "Dízelmozdonyok és motorkocsik",
+      "sorozat_tipus": "M32",
+      "becenevek": "„Gokart”",
+      "megjegyzes": "Gokartos hangzása miatt kaphatta."
+    },
+    {
+      "csoport": "Dízelmozdonyok és motorkocsik",
+      "sorozat_tipus": "M38",
+      "becenevek": "„Vakond”",
+      "megjegyzes": "Mert metróépítésben is használják."
+    },
+    {
+      "csoport": "Dízelmozdonyok és motorkocsik",
+      "sorozat_tipus": "M40",
+      "becenevek": "„Púpos”",
+      "megjegyzes": "A mozdony becenevét a kiálló vezetőállásáról kapta, amely szinte púpként áll a mozdony két orr-része között."
+    },
+    {
+      "csoport": "Dízelmozdonyok és motorkocsik",
+      "sorozat_tipus": "M41",
+      "becenevek": "„Csörgő”, „Csöri”, „Hörgő”, „Pilsztik”,",
+      "megjegyzes": "A leggyakrabban használt „Csörgő” (becézve: „Csöri”) nevet a mozdony motorjának csörgő hangja után kapták (M41 2100-as sorozat). A motorcserén átesett (avagy remotorizált , gyakori rövidítéssel: „remot”) mozdonyok hangja csendesebb és jellegtelenebb, így ezeket gyakran „Hörgő” névvel illetik (M 41 2300-as sorozat). Az M41 2001–2002 kísérleti-prototípus mozdonyok a „Belfegor” nevet kapták az akkor bemutatott Belfagor a pokolból című film után. A Pilsztik név a licencelő francia gyár neve után lett a ragadványneve Debrecenben és környékén."
+    },
+    {
+      "csoport": "Dízelmozdonyok és motorkocsik",
+      "sorozat_tipus": "M42",
+      "becenevek": "„Szörnyella”",
+      "megjegyzes": "Prototípus. A „ Szörnyella ” nevet a GYSEV-nél kapta, mivel eleinte nagyon sok volt a gépnek a gyerekbetegsége, ezért szinte mindig szolgálatképtelen volt."
+    },
+    {
+      "csoport": "Dízelmozdonyok és motorkocsik",
+      "sorozat_tipus": "M43",
+      "becenevek": "„Dácsia”, „Kisdácsia”, „Dacia”",
+      "megjegyzes": "Nevét román származása miatt, valamint a hasonló nevű („ Dacia ”) személygépkocsik legendásan csapnivaló összeszerelési minőségére is utalva kapta. „Kisdácsia” nevét azért kapta, mert az M43 és az M47 közül ebben van a kisebb motor."
+    },
+    {
+      "csoport": "Dízelmozdonyok és motorkocsik",
+      "sorozat_tipus": "M44",
+      "becenevek": "„Bobó”, \"Bogrács\", \"Boborján\"",
+      "megjegyzes": "Nevét Bo'Bo' tengelyelrendezése miatt kapta."
+    },
+    {
+      "csoport": "Dízelmozdonyok és motorkocsik",
+      "sorozat_tipus": "M46",
+      "becenevek": "„Kispúpos”",
+      "megjegyzes": "Az M40-es rövidebb változata."
+    },
+    {
+      "csoport": "Dízelmozdonyok és motorkocsik",
+      "sorozat_tipus": "M47",
+      "becenevek": "„Nagydácsia”, „Dacia”",
+      "megjegyzes": "lásd: M43"
+    },
+    {
+      "csoport": "Dízelmozdonyok és motorkocsik",
+      "sorozat_tipus": "M61",
+      "becenevek": "„Nohab”, \"Turcsiorrú\"",
+      "megjegyzes": "A népszerű mozdony neve a gyártó (Nydqist och Holm Aktiebolag = NoHAB) rövidítésével megegyezik."
+    },
+    {
+      "csoport": "Dízelmozdonyok és motorkocsik",
+      "sorozat_tipus": "M62",
+      "becenevek": "„Szergej”",
+      "megjegyzes": "Orosz (szovjet) származása miatt ezt az orosz férfi keresztnevet kapta."
+    },
+    {
+      "csoport": "Dízelmozdonyok és motorkocsik",
+      "sorozat_tipus": "M63",
+      "becenevek": "„Gyík”, „Buldog”, „Dízel Gigant”, „Olajkirály\"",
+      "megjegyzes": "„Dízel Gigant” nevét pedig a nagy teljesítménye miatt kapta (Magyarország legerősebb dízelmozdonya). Az olajkirály becenevet brutális fogyasztásával érdemelte ki."
+    },
+    {
+      "csoport": "Dízelmozdonyok és motorkocsik",
+      "sorozat_tipus": "648",
+      "becenevek": "„Ludmilla”",
+      "megjegyzes": "Orosz (szovjet) származása miatt ezt az orosz női keresztnevet kapta."
+    },
+    {
+      "csoport": "Dízelmozdonyok és motorkocsik",
+      "sorozat_tipus": "1500",
+      "becenevek": "\"Viking\", \"Henschel mozdony\"",
+      "megjegyzes": "A bérelt mozdonyok a nevüket a dán vasúttársaság és a gyártójuk után kapták."
+    },
+    {
+      "csoport": "Dízelmozdonyok és motorkocsik",
+      "sorozat_tipus": "BCmot",
+      "becenevek": "„Frigyláda”",
+      "megjegyzes": "A tetőn elhelyezett hűtőkről kapta a becenevét."
+    },
+    {
+      "csoport": "Dízelmozdonyok és motorkocsik",
+      "sorozat_tipus": "ABbmot , Bbmot",
+      "becenevek": "„Böbe”",
+      "megjegyzes": "A sorozatjelzés („Bb”) kiejtve, becézve."
+    },
+    {
+      "csoport": "Dízelmozdonyok és motorkocsik",
+      "sorozat_tipus": "Aamot",
+      "becenevek": "„Árpád”",
+      "megjegyzes": "A legendás motorkocsi Árpád vezér nevét viseli."
+    },
+    {
+      "csoport": "Dízelmozdonyok és motorkocsik",
+      "sorozat_tipus": "Cbmot",
+      "becenevek": "„Hargita”",
+      "megjegyzes": "A motorvonat forgalomba állításakor a híres Hargita hegyei felé közlekedett."
+    },
+    {
+      "csoport": "Dízelmozdonyok és motorkocsik",
+      "sorozat_tipus": "Bamot",
+      "becenevek": "„Rába-Balaton”, „Balcsi-Mot”",
+      "megjegyzes": ""
+    },
+    {
+      "csoport": "Dízelmozdonyok és motorkocsik",
+      "sorozat_tipus": "MDmot",
+      "becenevek": "„Piroska”, „MD”",
+      "megjegyzes": "A Piroska nevet piros festéséről kapta."
+    },
+    {
+      "csoport": "Dízelmozdonyok és motorkocsik",
+      "sorozat_tipus": "Bzmot",
+      "becenevek": "„Bézé”, „Bizmot” „Buzenyka”, „Studenka” „Bűzmot”, „Piroska”, „Almásláda”, ,,Zsuzsivonat\" „Sinbusz\"",
+      "megjegyzes": "A Studenka nevet a cseh gyártó Vagónka Studénka neve alapján kapta. A \"Tégla\" főleg a Balaton északi partján elterjedt név, vélhetően színére és formájára utal. A becenevek nem túl gyakoriak, sokszor csak „Bézé”-ként hivatkoznak rájuk. A motorkocsi rácsos poggyászszállító BDzx mellékkocsijainak beceneve a „börtönbézé”."
+    },
+    {
+      "csoport": "Dízelmozdonyok és motorkocsik",
+      "sorozat_tipus": "136",
+      "becenevek": "„Beziro\", \"Iker-Bz\",",
+      "megjegyzes": "2005-ben a MÁV Szombathelyen felújíttatott és kétrészes motorkocsivá egyesített egy Bzmot motorkocsit és egy BDzx mellékkocsit (Bzmot 211+83-28 097-7). A Beziró nevet a Siemens Desiro motorvonatokéval megegyező típusú üléseiről kapta."
+    },
+    {
+      "csoport": "Dízelmozdonyok és motorkocsik",
+      "sorozat_tipus": "416",
+      "becenevek": "„Uzsgyi”, „Pusztametró” „Tégla\", \"Putyin bosszúja\", „MizseJet\"",
+      "megjegyzes": "A „Pusztametró” és nevet az orosz gyártó Metrovagonmas cég miatt kapta, aminek a fő tevékenysége metrókocsik gyártása (lásd a budapesti metró 3-as vonalán futó kocsijait), továbbá a kocsiszekrények és forgóvázak szerkezete egy metrókocsiból lett átvéve, valamint ezek a motorkocsik főleg alföldi vonalakon közlekednek. Ritkább elnevezései még: „ Putyin (bosszúja)”, „Tégla”"
+    },
+    {
+      "csoport": "Dízelmozdonyok és motorkocsik",
+      "sorozat_tipus": "426",
+      "becenevek": "„Desiro” (ejtsd: deziró), „Dezső”, „Dezirosz”, „Pufó\"",
+      "megjegyzes": "A „Desiro” fantázianevet a Siemens Mobility adta a csuklós motorkocsi-sorozatnak. Ebből alakult ki a magyarosított „Dezső” név. Az ógörög hangzású „Dezirosz” a Görögországból érkezett járművek beceneve. Ritkább „Tampon” név kúpos és hosszúkás forma miatt ragadt a gépekre. A „ Katica ” becenév a festés színeire utal, valamint ilyen fantázianévvel közlekedtet a MÁV-Start Desiro vonatokat a Balaton északi partján."
+    },
+    {
+      "csoport": "Dízelmozdonyok és motorkocsik",
+      "sorozat_tipus": "GYSEV 5047",
+      "becenevek": "\"Jenci\", \"Berényi\" ,,Repce Jenci\"",
+      "megjegyzes": "Nevét a motorkocsi sorozatot készítő osztrák Jenbacher gyárról kapta, illetve a GYSEV volt vezérigazgatójáról, Berényi Jánosról kapta."
+    },
+    {
+      "csoport": "Villanymozdonyok és motorvonatok",
+      "sorozat_tipus": "V40",
+      "becenevek": "„Kandó”",
+      "megjegyzes": "A mozdonyokat Kandó Kálmán tervezte."
+    },
+    {
+      "csoport": "Villanymozdonyok és motorvonatok",
+      "sorozat_tipus": "V41 és V42",
+      "becenevek": "„Leó”",
+      "megjegyzes": "A mozdonyok Ward Leonard-rendszerűek ."
+    },
+    {
+      "csoport": "Villanymozdonyok és motorvonatok",
+      "sorozat_tipus": "V43",
+      "becenevek": "„Szili”, „Papagáj”, „Patkány”, „Cirmos”, „Zebra”, „Fecske”",
+      "megjegyzes": "A mozdonyba a tervezésekor új megoldásként szilícium egyenirányítót szereltek, innen kapta nevét. A felújított V43 2000-es sorozat mozdonyait tarkább festésük miatt „ Papagáj \"-nak, vagy „Papagájszili”-nek hívják. A szürke színűre átfestett V43 1299-et „Patkány”-nak becézték. Később ezt a mozdonyt is V43 2000-essé alakították. A V43 3000-es sorozat a típus festése (a sárga felület oldalra futó része szaggatottá válik) alapján „Cirmos” vagy „Zebra”."
+    },
+    {
+      "csoport": "Villanymozdonyok és motorvonatok",
+      "sorozat_tipus": "V44",
+      "becenevek": "(„Ratkó”), „Radony”",
+      "megjegyzes": "Kísérleti mozdony. A mozdonynak később a „Ganz-Ratkovszky-rendszerű” hajtása miatt a „Ratkó” nevet adták. A „Radony” név a „ Ra tkovszky-moz dony ” név „rövidülése”"
+    },
+    {
+      "csoport": "Villanymozdonyok és motorvonatok",
+      "sorozat_tipus": "V46",
+      "becenevek": "„Szöcske”, „Csöpi”, „HiFi torony”",
+      "megjegyzes": "A „HiFi torony” becenevet a középen található vezetőfülke, valamint az attól mindkét irányba nagyjából hasonló hosszúsággal elhelyezkedő géptér hangfalszerű elhelyezkedése miatt kapta.A „Szöcske” nevet pedig fürge tolatási mozgásai, valamint kiálló alkatrészei, áramszedője miatt kapta."
+    },
+    {
+      "csoport": "Villanymozdonyok és motorvonatok",
+      "sorozat_tipus": "V55",
+      "becenevek": "„Bocó”",
+      "megjegyzes": "A mozdony tengelyelrendezése Bo'Co'."
+    },
+    {
+      "csoport": "Villanymozdonyok és motorvonatok",
+      "sorozat_tipus": "V60",
+      "becenevek": "„Malaclábú”",
+      "megjegyzes": "A sok kis átmérőjű hajtott kerék miatt, utalva a malac rövid lábaira"
+    },
+    {
+      "csoport": "Villanymozdonyok és motorvonatok",
+      "sorozat_tipus": "V63",
+      "becenevek": "„Gigant” \"Gigi\"",
+      "megjegyzes": "Magyarországon 1972 -től a Taurus-ok érkezéséig a legerősebb mozdony volt, ám robusztus formája is hozzájárult a „Gigant” becenévhez. Szentes környékén elterjedt beceneve a „Kacsacsőrű”, melyet orra állásának szögéről kaphatott."
+    },
+    {
+      "csoport": "Villanymozdonyok és motorvonatok",
+      "sorozat_tipus": "470",
+      "becenevek": "„Taurus”, „Tau”, „Bika”, „Teknő”, „Milkabika”, „Repcebika”, „matricás Tau” / „matricás Taurus”, „dórémi”",
+      "megjegyzes": "A „Taurus” nevet a mozdony megrendelője – az ÖBB – adta a mozdonynak. A Bika név a mozdony erejére utal. A GYSEV zöld-sárga gépeire a „Repcebika” név is ráragadt annak színe miatt. A GYSEV bérelt mozdonyai pedig a „matricás Tau” / „matricás Taurus” neveket is megkapták, mivel a mozdonyon csak matricát cseréltek (az eredeti ÖBB-matricát levették, helyébe GYSEV-matrica került), színe viszont megmaradt „ÖBB Verkehrsrot”-nak („közlekedési vörösnek”). A dórémi nevet induláskor kiadott hangja után kapta."
+    },
+    {
+      "csoport": "Villanymozdonyok és motorvonatok",
+      "sorozat_tipus": "471",
+      "becenevek": "\"Vectron\"",
+      "megjegyzes": "A Siemens Mobility EuroSprinter típuscsaládjából továbbfejlesztett mozdonysorozat nevét a gyártótól kapta. Magyarországon a GYSEV-en kívül magánvasutak üzemeltették egészen 2025-ig, amikor megérkezett az első bérelt MÁV-os gép is."
+    },
+    {
+      "csoport": "Villanymozdonyok és motorvonatok",
+      "sorozat_tipus": "480",
+      "becenevek": "\"TRAXX\"",
+      "megjegyzes": "A \" TRAXX \" a Bombardier által a típus neveként kitalált mozaikszó: Transnational Railway Applications with eXtreme fleXibility"
+    },
+    {
+      "csoport": "Villanymozdonyok és motorvonatok",
+      "sorozat_tipus": "490",
+      "becenevek": "\"Astride\"",
+      "megjegyzes": "A bérelt mozdonyok neve az Asynchronous Tricurrent Drive Engine rövidítése."
+    },
+    {
+      "csoport": "Villanymozdonyok és motorvonatok",
+      "sorozat_tipus": "815",
+      "becenevek": "\"KISS\", (ejtsd: kissz) ,,Emeletes petpalack\", \"Panelház\" \"Bálna\"",
+      "megjegyzes": "A \"KISS\" a gyártó Stadler mozaikszava, ami a Komfortabler Innovativer Spurtstarker S-Bahn-Zug -ból ered"
+    },
+    {
+      "csoport": "Villanymozdonyok és motorvonatok",
+      "sorozat_tipus": "415",
+      "becenevek": "„FLIRT”, „Stadi” „Flört”, „Delfin” \"Petpalack\" \"Szutymák\"",
+      "megjegyzes": "A motorvonatnak a gyártó által adott „FLIRT” fantázianév egy rövidítés: Flinker leichter innovativer regional Triebzug (magyarul: Fürge, könnyű, innovatív, regionális motorvonat). A „Flört” név a gyári „Flirt” névnek a „flört” (németül, angolul: „Flirt”) szóval történt asszociációjából származik. A „Delfin” becenevet pedig az orr-rész delfinszerű ábrázatáról kapta. A Stadi név a gyártó ( Stadler Rail ) ered. A ,,petpalack\" elnevezés a motorvonatok formájából ered. A GySEV zöld-sárga festésű motorvonatait „Sportszelet”-nek is szokták becézni, az ismert csokoládé csomagolásának zöld-sárga színvilága után."
+    },
+    {
+      "csoport": "Villanymozdonyok és motorvonatok",
+      "sorozat_tipus": "5342",
+      "becenevek": "„Talent”, „Okoska”, „Angolna”",
+      "megjegyzes": "A motorvonat „Talent” beceneve egy mozaikszó, melyet eredeti fejlesztője, a Talbot cég adott. Később a gyár a Bombardier -ba olvadt. A Bombardier viszont meghagyta a motorvonatnak a Talbot Leichter Nahverkehrstriebwagen (magyarul: Talbot könnyű elővárosi motorvonat) nevet. A „Talent” magyarul „tehetség”-et is jelent, ebből alakult ki a „magyarosított” „Okoska” becenév (a Hupikék törpikék című rajzfilm-sorozat egyik szereplője után is). Az „Angolna” becenevet pedig hosszúkás formája miatt kapta."
+    },
+    {
+      "csoport": "Villanymozdonyok és motorvonatok",
+      "sorozat_tipus": "BDVmot",
+      "becenevek": "„Hernyó”, „Selyemhernyó”",
+      "megjegyzes": "A „Hernyó” két Bmx típusú betétkocsiból, egy vezérlőkocsiból és egy BDVmot motorkocsiból álló motorvonat neve. A „ Selyemhernyó ” elnevezés a motorvonat-sorozat utolsó négy tagjára vonatkozik, ahol az egyik Bmx betétkocsi helyett első osztályú Amx kocsi van besorozva."
+    },
+    {
+      "csoport": "Villanymozdonyok és motorvonatok",
+      "sorozat_tipus": "BVmot",
+      "becenevek": "„Samu”",
+      "megjegyzes": "A BVmot 001 pályaszámú járművet Varga Lászlóról , a MÁV egykori, a Rákosi-korszakban mártírhalált halt vezérigazgatójáról nevezték el. Ugyanakkor az egyik mozdonyvezetőnek szintén Varga László a neve – az ő becenevéről (Samu) kapta a típus a becenevét. Az elnevezés az egész motorvonatra értendő, melynek összeállítása 90-76 BVmot (001-003) + 10-76 Amxz + 21-76 Bmxz + 80-76 Bmxtz (001-003)"
+    },
+    {
+      "csoport": "Villanymozdonyok és motorvonatok",
+      "sorozat_tipus": "BVhmot",
+      "becenevek": "„Kis Samu”",
+      "megjegyzes": "Az elnevezés az egész motorvonatra értendő, melynek összeállítása 68-05 BVhmot (200-201) + 21-05 Bmx + 21-05 Bmx + 80-05 Bmxtz (200-201)"
+    },
+    {
+      "csoport": "Villanymozdonyok és motorvonatok",
+      "sorozat_tipus": "MÁV 406 (Stadler CityLink)",
+      "becenevek": "„Vasvilla”",
+      "megjegyzes": "Az elnevezés a vasútvillamos (Tram-Train) rövidítése"
+    },
+    {
+      "csoport": "Villanymozdonyok és motorvonatok",
+      "sorozat_tipus": "Siemens Desiro ML",
+      "becenevek": "\"Desiro ML\" \"Ventus\"",
+      "megjegyzes": "A Siemens Mobility Desiro motorvonat típuscsaládjának továbbfejlesztett, elektromos hajtású változata. Magyar vonatkozásban a GYSEV üzemelteti, de jellemzően Ausztiában közlekedik. A \"Ventus\" fantázianevet a GYSEV adta a járműnek."
+    },
+    {
+      "csoport": "Egyéb előforduló járművek",
+      "sorozat_tipus": "ČSD T 448.0",
+      "becenevek": "„Kocúr”, „Kis Dongó”",
+      "megjegyzes": "A csehszlovák , itthon magánvasúti alkalmazású mozdonyokat csehül kocour -nak, vagyis macskának, illetve kandúrnak nevezték, mert állítólag annyi volt belőlük (620 db), mint a fűtőházi macskákból"
+    },
+    {
+      "csoport": "Egyéb előforduló járművek",
+      "sorozat_tipus": "ČSD T 478.3 és .4",
+      "becenevek": "„Búvár”",
+      "megjegyzes": "Ezek a csehszlovák mozdonyok a búvárszemüvegre hasonlító szélvédőjük miatt kapták ezt a nevet"
+    },
+    {
+      "csoport": "Egyéb előforduló járművek",
+      "sorozat_tipus": "BSZKRT 70-71",
+      "becenevek": "„Muki”, „Hómuki”",
+      "megjegyzes": "A fővárosi BSZKRT megrendelésére készült villamosüzemű m űszaki k arbantartó jármű, melyből hótakarító változat is készült"
+    },
+    {
+      "csoport": "Egyéb előforduló járművek",
+      "sorozat_tipus": "CAF Urbos",
+      "becenevek": "„Cafka”",
+      "megjegyzes": "A CAF név becézése"
+    },
+    {
+      "csoport": "Egyéb előforduló járművek",
+      "sorozat_tipus": "Metrovagonmas EvA",
+      "becenevek": "„Barbi\"",
+      "megjegyzes": "Felújítás során babaházra emlékeztető színeket kapott a belső tér"
+    },
+    {
+      "csoport": "Egyéb előforduló járművek",
+      "sorozat_tipus": "Metrovagonmas 81–717.2/714.2",
+      "becenevek": "„Feketefejű\"",
+      "megjegyzes": "Legszembetűnőbb megkülönböztető jegye az Ev3 -tól a vezérkocsik fekete eleje."
+    },
+    {
+      "csoport": "Egyéb előforduló járművek",
+      "sorozat_tipus": "Metrovagonmas 81–717.2M/714.2M",
+      "becenevek": "„Vízipók\"",
+      "megjegyzes": "Különleges fényszóróelrendezése a Vízipókot idézi"
+    },
+    {
+      "csoport": "Egyéb előforduló járművek",
+      "sorozat_tipus": "Metrovagonmas 81–717.2K/714.2K",
+      "becenevek": "„Panda\"",
+      "megjegyzes": "Fekete-fehér festése miatt kaphatta a nevet"
+    }
+  ],
+  "meta": {
+    "title": "Magyarországi mozdonyok és motorkocsik becenevei - Free Download",
+    "description": "A magyarországi gőz-, dízel- és villanymozdonyok, motorkocsik és motorvonatok sorozatai és ismert becenevei, magyarázó megjegyzésekkel. Contains 81 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Magyarországi mozdonyok és motorkocsik becenevei | ListBase",
+    "seo_description": "Download Magyarországi mozdonyok és motorkocsik becenevei — 81 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 81 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

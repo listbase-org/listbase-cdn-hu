@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-26T02:49:09.270Z",
-  "total_datasets": 646,
-  "total_records": 286728,
+  "generated": "2026-12-26T02:49:18.552Z",
+  "total_datasets": 647,
+  "total_records": 286809,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 28
+      "dataset_count": 29
     },
     {
       "id": "units",
@@ -19012,6 +19012,31 @@
         "xlsx": {
           "name": "hu-leghosszabb-hidak_HU.xlsx",
           "size": 18334
+        }
+      }
+    },
+    {
+      "id": "hu-mozdonyok-es-motorkocsik-becenevei",
+      "name": "Magyarországi mozdonyok és motorkocsik becenevei",
+      "category": "transport",
+      "record_count": 81,
+      "columns": [
+        "csoport",
+        "sorozat_tipus",
+        "becenevek",
+        "megjegyzes"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 25852,
+      "files": {
+        "csv": {
+          "name": "hu-mozdonyok-es-motorkocsik-becenevei_HU.csv",
+          "size": 16634
+        },
+        "xlsx": {
+          "name": "hu-mozdonyok-es-motorkocsik-becenevei_HU.xlsx",
+          "size": 14617
         }
       }
     },
