@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-25T02:31:15.853Z",
-  "total_datasets": 644,
-  "total_records": 286477,
+  "generated": "2026-12-26T02:49:00.045Z",
+  "total_datasets": 645,
+  "total_records": 286710,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "society",
@@ -16827,6 +16827,30 @@
         "xlsx": {
           "name": "hu-madarfajok_HU.xlsx",
           "size": 26711
+        }
+      }
+    },
+    {
+      "id": "hu-magyar-fizikusok",
+      "name": "Magyar fizikusok listája",
+      "category": "science",
+      "record_count": 233,
+      "columns": [
+        "nev",
+        "elete",
+        "foglalkozasa_dijazasa"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 27059,
+      "files": {
+        "csv": {
+          "name": "hu-magyar-fizikusok_HU.csv",
+          "size": 8392
+        },
+        "xlsx": {
+          "name": "hu-magyar-fizikusok_HU.xlsx",
+          "size": 13453
         }
       }
     },
