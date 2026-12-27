@@ -1,0 +1,161 @@
+{
+  "id": "hu-helyi-unnepek-es-emleknapok",
+  "name": "Helyi ünnepek és emléknapok Magyarországon",
+  "title": "Helyi ünnepek és emléknapok Magyarországon",
+  "description": "Magyarországi településekhez és tájakhoz kötődő helyi ünnepek és emléknapok dátummal és megjegyzéssel.",
+  "category": "time",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 24,
+  "columns": [
+    {
+      "key": "datum",
+      "label": "Datum",
+      "type": "string"
+    },
+    {
+      "key": "nev",
+      "label": "Nev",
+      "type": "string"
+    },
+    {
+      "key": "megjegyzes",
+      "label": "Megjegyzes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "datum": "január 23.",
+      "nev": "Kaposvár napja",
+      "megjegyzes": "1873-ban e napon nyilvánították rendezett tanácsú várossá."
+    },
+    {
+      "datum": "január 29.",
+      "nev": "Balassagyarmat, „a legbátrabb város” napja",
+      "megjegyzes": "1919-ben e napon szorította vissza önkéntesek serege a megszálló cseh hadsereget az Ipoly túlpartjára"
+    },
+    {
+      "datum": "február 13.",
+      "nev": "Budapest ostroma végének emléknapja",
+      "megjegyzes": "„Budapest felszabadulása” néven is ismert. A várost a német megszállás alól felszabadító szovjet csapatok szállják meg."
+    },
+    {
+      "datum": "március 5.",
+      "nev": "A budapesti Néprajzi Múzeum napja",
+      "megjegyzes": "1872-ben ezen a napon nevezték ki igazgatóvá Xántus Jánost"
+    },
+    {
+      "datum": "március 21.",
+      "nev": "Budapest, Pilisszántó, Dobogókő: tavaszi nap-éj-egyenlőségi ünnep.",
+      "megjegyzes": ""
+    },
+    {
+      "datum": "április 11.",
+      "nev": "Debrecen napja",
+      "megjegyzes": "1693-ban ezen a napon kapott Debrecen szabad királyi város rangot"
+    },
+    {
+      "datum": "április 24.",
+      "nev": "Tótkomlós napja",
+      "megjegyzes": "A török időkben elnéptelenedett város újratelepítésének emléknapja."
+    },
+    {
+      "datum": "április vége",
+      "nev": "Nagykanizsa napja",
+      "megjegyzes": "április utolsó előtti vagy utolsó hétvégéje"
+    },
+    {
+      "datum": "május 6.",
+      "nev": "Jászok napja",
+      "megjegyzes": "A jász településeken, 1991-től Jászjákóhalma önkormányzata kezdeményezésére ünneplik – az 1745-ös Redemptios oklevél aláírásának emlékére."
+    },
+    {
+      "datum": "május 11.",
+      "nev": "Miskolc város ünnepe",
+      "megjegyzes": "I. Ferenc József 1909-ben ezen a napon kapott címeres kiváltságlevelet Miskolcnak. A város 1992 óta ünnepli ezt az eseményt."
+    },
+    {
+      "datum": "május 21.",
+      "nev": "Szeged napja",
+      "megjegyzes": "Szeged ezen a napon lett szabad királyi város 1719-ben."
+    },
+    {
+      "datum": "június 16.",
+      "nev": "Pápa város napja",
+      "megjegyzes": "Az 1848-as első szabad helyhatósági választások évfordulója, a helyi önkormányzat megalakulásának napja."
+    },
+    {
+      "datum": "június 21.",
+      "nev": "Budapest, Pomáz, Dobogókő, Pilisszántó, Kaposjakab-fellegvár: nyári napforduló ünnep, tűzön (parázson) járás.",
+      "megjegyzes": ""
+    },
+    {
+      "datum": "szeptember 1.",
+      "nev": "Pécs napja",
+      "megjegyzes": "1367-ben ezen a napon alapította Nagy Lajos király a pécsi egyetemet"
+    },
+    {
+      "datum": "szeptember 1.",
+      "nev": "Szolnok napja",
+      "megjegyzes": "1847-ben ezen a napon indult meg Szolnok és Budapest között a vasúti közlekedés"
+    },
+    {
+      "datum": "szeptember első szombatja",
+      "nev": "lecsófőző fesztivál Szentesen",
+      "megjegyzes": ""
+    },
+    {
+      "datum": "szeptember 21.",
+      "nev": "Budapest, Dobogókő, Pilisszántó: őszi nap-éjegyenlőség ünnep",
+      "megjegyzes": ""
+    },
+    {
+      "datum": "október 13.",
+      "nev": "Mikszáth-nap (Horpács)",
+      "megjegyzes": ""
+    },
+    {
+      "datum": "október 15.",
+      "nev": "Szögi Lajos emléknapja",
+      "megjegyzes": "Olaszliszka"
+    },
+    {
+      "datum": "október 26.",
+      "nev": "Mezőkeresztes város napja",
+      "megjegyzes": "1596. október 26-án ért véget a mezőkeresztesi csata."
+    },
+    {
+      "datum": "november 17.",
+      "nev": "Budapest napja",
+      "megjegyzes": "Pest, Buda és Óbuda egyesítésének évfordulója (1873)"
+    },
+    {
+      "datum": "december 11.",
+      "nev": "A fehérvári huszárok emléknapja",
+      "megjegyzes": "Az egykor Székesfehérváron állomásozó huszárezred emlékére."
+    },
+    {
+      "datum": "december 14.",
+      "nev": "Sopron, a hűség városa – a Hűség Napja",
+      "megjegyzes": "1921. december 14–16-án, Sopronban és környékén megtartott népszavazáson a lakosság többsége a Magyarországhoz való tartozás mellett döntött."
+    },
+    {
+      "datum": "december 21.",
+      "nev": "Budapest, Pomáz, Dobogókő, Pilisszántó: téli napforduló ünnepe, sólyomröptetés",
+      "megjegyzes": ""
+    }
+  ],
+  "meta": {
+    "title": "Helyi ünnepek és emléknapok Magyarországon - Free Download",
+    "description": "Magyarországi településekhez és tájakhoz kötődő helyi ünnepek és emléknapok dátummal és megjegyzéssel. Contains 24 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Helyi ünnepek és emléknapok Magyarországon | ListBase",
+    "seo_description": "Download Helyi ünnepek és emléknapok Magyarországon — 24 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 24 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

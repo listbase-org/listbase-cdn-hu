@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-27T02:26:48.829Z",
-  "total_datasets": 648,
-  "total_records": 286820,
+  "generated": "2026-12-27T02:26:57.460Z",
+  "total_datasets": 649,
+  "total_records": 286844,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tourism",
@@ -17973,6 +17973,30 @@
         "xlsx": {
           "name": "hu-emleknapok_HU.xlsx",
           "size": 12484
+        }
+      }
+    },
+    {
+      "id": "hu-helyi-unnepek-es-emleknapok",
+      "name": "Helyi ünnepek és emléknapok Magyarországon",
+      "category": "time",
+      "record_count": 24,
+      "columns": [
+        "datum",
+        "nev",
+        "megjegyzes"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 5767,
+      "files": {
+        "csv": {
+          "name": "hu-helyi-unnepek-es-emleknapok_HU.csv",
+          "size": 2910
+        },
+        "xlsx": {
+          "name": "hu-helyi-unnepek-es-emleknapok_HU.xlsx",
+          "size": 8500
         }
       }
     },
