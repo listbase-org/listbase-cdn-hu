@@ -1,0 +1,3346 @@
+{
+  "id": "hu-hungaroton-konnyuzenei-albumok-1967-tol",
+  "name": "A Hungaroton könnyűzenei albumainak listája 1967-től",
+  "title": "A Hungaroton könnyűzenei albumainak listája 1967-től",
+  "description": "A Qualiton és a Hungaroton által kiadott magyar könnyűzenei albumok (LP és EP) katalógusszámmal, előadóval, címmel és megjelenési évvel.",
+  "category": "music",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 328,
+  "columns": [
+    {
+      "key": "formatum",
+      "label": "Formatum",
+      "type": "string"
+    },
+    {
+      "key": "katalogusszam",
+      "label": "Katalogusszam",
+      "type": "number"
+    },
+    {
+      "key": "eloado",
+      "label": "Eloado",
+      "type": "string"
+    },
+    {
+      "key": "cim",
+      "label": "Cim",
+      "type": "string"
+    },
+    {
+      "key": "ev",
+      "label": "Ev",
+      "type": "number"
+    },
+    {
+      "key": "kozremukodo",
+      "label": "Kozremukodo",
+      "type": "string"
+    },
+    {
+      "key": "kiado",
+      "label": "Kiado",
+      "type": "string"
+    },
+    {
+      "key": "megjegyzes",
+      "label": "Megjegyzes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "formatum": "EP",
+      "katalogusszam": "7365",
+      "eloado": "Syrius",
+      "cim": "Dead End Street",
+      "ev": "1968",
+      "kozremukodo": "",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "EP",
+      "katalogusszam": "7368",
+      "eloado": "Dogs",
+      "cim": "I Am a Believer",
+      "ev": "1968",
+      "kozremukodo": "",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "LPX",
+      "katalogusszam": "7370",
+      "eloado": "Illés",
+      "cim": "Ezek a fiatalok",
+      "ev": "1967",
+      "kozremukodo": "Illés, Metro, Omega, Koncz Zsuzsa, Zalatnay Sarolta",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "EP",
+      "katalogusszam": "7371",
+      "eloado": "Voith Ági és Bodrogi Gyula",
+      "cim": "Részletek a „Lulu” c. zenés játékból",
+      "ev": "1967",
+      "kozremukodo": "",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "LPX",
+      "katalogusszam": "7372",
+      "eloado": "v e g y e s",
+      "cim": "Modern Jazz Anthology VI.",
+      "ev": "1967",
+      "kozremukodo": "",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "EP",
+      "katalogusszam": "7373",
+      "eloado": "Herczeg Jenő, Komlós Vilmos",
+      "cim": "Jót nevettünk...",
+      "ev": "",
+      "kozremukodo": "",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "EP",
+      "katalogusszam": "7374",
+      "eloado": "Gerilla / Dinnyés József",
+      "cim": "Csak fiataloknak 8.: Pol-Beat 1967.",
+      "ev": "1967",
+      "kozremukodo": "",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "EP",
+      "katalogusszam": "7375",
+      "eloado": "v e g y e s",
+      "cim": "Csak fiataloknak 9.: Pol-Beat 1967.",
+      "ev": "1967",
+      "kozremukodo": "Máté Péter, Syrius, Atlantis, Mikes Éva",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "EP",
+      "katalogusszam": "7376",
+      "eloado": "Metro",
+      "cim": "Bell a részeges kutya",
+      "ev": "1968",
+      "kozremukodo": "",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "EP",
+      "katalogusszam": "7377",
+      "eloado": "Rátonyi Róbert",
+      "cim": "Jót nevettünk...",
+      "ev": "",
+      "kozremukodo": "",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "EP",
+      "katalogusszam": "7378",
+      "eloado": "Atlantis",
+      "cim": "Holnap délután ötkor",
+      "ev": "1968",
+      "kozremukodo": "",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "LPX",
+      "katalogusszam": "7379",
+      "eloado": "v e g y e s",
+      "cim": "Táncdalfesztivál '67",
+      "ev": "1967",
+      "kozremukodo": "",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "EP",
+      "katalogusszam": "7380",
+      "eloado": "Hacki Tamás",
+      "cim": "Török induló",
+      "ev": "1967",
+      "kozremukodo": "",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "LPX",
+      "katalogusszam": "7381",
+      "eloado": "v e g y e s",
+      "cim": "Slágerstaféta",
+      "ev": "1968",
+      "kozremukodo": "",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "LPX",
+      "katalogusszam": "7382",
+      "eloado": "v e g y e s",
+      "cim": "Made in Hungary ’68",
+      "ev": "1968",
+      "kozremukodo": "",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "EP",
+      "katalogusszam": "7383",
+      "eloado": "v e g y e s",
+      "cim": "„Autós táncdal” pályázat",
+      "ev": "1968",
+      "kozremukodo": "Dobos Attila és Mary Zsuzsi, Aradszky László, Németh József, Kovács Kati, Omega",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "LPX",
+      "katalogusszam": "7384",
+      "eloado": "v e g y e s",
+      "cim": "International Beat",
+      "ev": "1968",
+      "kozremukodo": "",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "LPX",
+      "katalogusszam": "7388",
+      "eloado": "v e g y e s",
+      "cim": "Dobos Attila dalai",
+      "ev": "1968",
+      "kozremukodo": "",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "EP",
+      "katalogusszam": "7389",
+      "eloado": "v e g y e s",
+      "cim": "Mona Marie mosolya: Részletek",
+      "ev": "1968",
+      "kozremukodo": "Voith Ági, Bodrogi Gyula, Pálos Zsuzsa, Horváth Gyula",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "LPX",
+      "katalogusszam": "7389",
+      "eloado": "Aradszky László",
+      "cim": "Aradszky László",
+      "ev": "1968",
+      "kozremukodo": "",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "LPX",
+      "katalogusszam": "7390",
+      "eloado": "Omega",
+      "cim": "Trombitás Frédi",
+      "ev": "1968",
+      "kozremukodo": "",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "LPX",
+      "katalogusszam": "7391",
+      "eloado": "Illés",
+      "cim": "Nehéz az út",
+      "ev": "1969",
+      "kozremukodo": "",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "LPX",
+      "katalogusszam": "7392",
+      "eloado": "v e g y e s",
+      "cim": "Modern Jazz Anthology VII.",
+      "ev": "1968",
+      "kozremukodo": "",
+      "kiado": "Hungaroton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "LPX",
+      "katalogusszam": "7393",
+      "eloado": "Koncz Zsuzsa",
+      "cim": "Volt egyszer egy lány",
+      "ev": "1969",
+      "kozremukodo": "Illés, Metro, Tolcsvay-trió, Echo",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "LPX",
+      "katalogusszam": "7394",
+      "eloado": "v e g y e s",
+      "cim": "Made in Hungary '69",
+      "ev": "1969",
+      "kozremukodo": "",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "LPX",
+      "katalogusszam": "7395",
+      "eloado": "v e g y e s",
+      "cim": "Táncdalfesztivál '68",
+      "ev": "1968",
+      "kozremukodo": "",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "EP",
+      "katalogusszam": "7396",
+      "eloado": "Szécsi Pál / Fenyvesi Gabi",
+      "cim": "Éjféli randevú",
+      "ev": "1969",
+      "kozremukodo": "",
+      "kiado": "Qualiton",
+      "megjegyzes": "Stúdió 11"
+    },
+    {
+      "formatum": "LPX",
+      "katalogusszam": "7397",
+      "eloado": "Metro",
+      "cim": "I.",
+      "ev": "1969",
+      "kozremukodo": "",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "LPX",
+      "katalogusszam": "7398",
+      "eloado": "Illés",
+      "cim": "Illések és pofonok",
+      "ev": "1969",
+      "kozremukodo": "",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "LPX",
+      "katalogusszam": "7399",
+      "eloado": "Stúdió 11",
+      "cim": "Let's Dance Tango",
+      "ev": "1969",
+      "kozremukodo": "",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "LPX",
+      "katalogusszam": "7400",
+      "eloado": "Omega",
+      "cim": "10000 lépés",
+      "ev": "1969",
+      "kozremukodo": "Tolcsvay László",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "LPX",
+      "katalogusszam": "7401",
+      "eloado": "Harangozó Teri",
+      "cim": "Bim-bam",
+      "ev": "1969",
+      "kozremukodo": "",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "LPX",
+      "katalogusszam": "7402",
+      "eloado": "Turán László együttese",
+      "cim": "Tánctanfolyam",
+      "ev": "1969",
+      "kozremukodo": "",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "LPX",
+      "katalogusszam": "7403",
+      "eloado": "Stúdió 11",
+      "cim": "Táncoljunk",
+      "ev": "1969",
+      "kozremukodo": "",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "LPX",
+      "katalogusszam": "7404",
+      "eloado": "Zalatnay Sarolta",
+      "cim": "Ha én fiú lehetnék",
+      "ev": "1970",
+      "kozremukodo": "Metro",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "LPX",
+      "katalogusszam": "7405",
+      "eloado": "v e g y e s",
+      "cim": "Táncdalfesztivál '69",
+      "ev": "1969",
+      "kozremukodo": "",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "LPX",
+      "katalogusszam": "7406",
+      "eloado": "v e g y e s",
+      "cim": "Modern Jazz Anthology VIII.",
+      "ev": "1969",
+      "kozremukodo": "",
+      "kiado": "Hungaroton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "LPX",
+      "katalogusszam": "7407",
+      "eloado": "Koncz Zsuzsa",
+      "cim": "Szerelem",
+      "ev": "1970",
+      "kozremukodo": "Illés",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "LPX",
+      "katalogusszam": "7408",
+      "eloado": "Hungária",
+      "cim": "Koncert a Marson",
+      "ev": "1970",
+      "kozremukodo": "",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "LPX",
+      "katalogusszam": "7409",
+      "eloado": "v e g y e s",
+      "cim": "Lovas Róbert dalai",
+      "ev": "1970",
+      "kozremukodo": "",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "LPX",
+      "katalogusszam": "7410",
+      "eloado": "Illés",
+      "cim": "Human Rights",
+      "ev": "1971",
+      "kozremukodo": "Mensáros László",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "LPX",
+      "katalogusszam": "7411",
+      "eloado": "Kovács Kati",
+      "cim": "Suttogva és kiabálva",
+      "ev": "1970",
+      "kozremukodo": "Expressz, Bergendy",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "LPX",
+      "katalogusszam": "7413",
+      "eloado": "Korda György",
+      "cim": "Vágyom egy nő után",
+      "ev": "1970",
+      "kozremukodo": "Bergendy",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "LPX",
+      "katalogusszam": "7414",
+      "eloado": "Omega",
+      "cim": "Éjszakai országút",
+      "ev": "1970",
+      "kozremukodo": "Csuka Mónika, Dionesio Arzamendia",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "LPX",
+      "katalogusszam": "7415",
+      "eloado": "Koós János",
+      "cim": "Gulliver és a hat törpe",
+      "ev": "1970",
+      "kozremukodo": "Expressz",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "LPX",
+      "katalogusszam": "7416",
+      "eloado": "v e g y e s",
+      "cim": "Táncdal, táncdal, táncdal",
+      "ev": "1970",
+      "kozremukodo": "",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "LPX",
+      "katalogusszam": "7417",
+      "eloado": "Metro",
+      "cim": "Egy este a Metro-klubban",
+      "ev": "1970",
+      "kozremukodo": "",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7418",
+      "eloado": "Pege Aladár",
+      "cim": "Montreux Inventions",
+      "ev": "1970",
+      "kozremukodo": "",
+      "kiado": "Hungaroton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7419",
+      "eloado": "Omega",
+      "cim": "Omega Ensemble Budapest",
+      "ev": "1970",
+      "kozremukodo": "",
+      "kiado": "Qualiton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7420",
+      "eloado": "Hofi Géza",
+      "cim": "Első menet",
+      "ev": "1970",
+      "kozremukodo": "Expressz, Malek Miklós",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7421",
+      "eloado": "v e g y e s",
+      "cim": "Modern Jazz Anthology IX.",
+      "ev": "1971",
+      "kozremukodo": "",
+      "kiado": "Hungaroton",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7422",
+      "eloado": "Neoton Família",
+      "cim": "Bolond város",
+      "ev": "1971",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "EP",
+      "katalogusszam": "7423",
+      "eloado": "Hacki Tamás",
+      "cim": "Régi magyar táncok",
+      "ev": "1971",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7424",
+      "eloado": "Hungária",
+      "cim": "Tűzveszélyes",
+      "ev": "1971",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7425",
+      "eloado": "v e g y e s",
+      "cim": "Gyere, ülj, kedves, mellém",
+      "ev": "1971",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7426",
+      "eloado": "Zalatnay Sarolta",
+      "cim": "II.",
+      "ev": "1971",
+      "kozremukodo": "Brunner Győző, Fogarasi János, Frenreisz Károly Laux József, Móricz Mihály, Presser Gábor, Sztevanovity Dusán, Sztevanovity Zorán, Tolcsvay Béla, Tolcsvay László",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7427",
+      "eloado": "v e g y e s",
+      "cim": "20 éves az MHV",
+      "ev": "1971",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7428",
+      "eloado": "Szécsi Pál",
+      "cim": "Hagyjuk, szívem",
+      "ev": "1971",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7429",
+      "eloado": "Koncz Zsuzsa",
+      "cim": "Kis virág",
+      "ev": "1971",
+      "kozremukodo": "Illés",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7430",
+      "eloado": "v e g y e s",
+      "cim": "A magyar jazz története I.",
+      "ev": "1973",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7431",
+      "eloado": "v e g y e s",
+      "cim": "A magyar jazz története II.",
+      "ev": "1973",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7432",
+      "eloado": "Bergendy",
+      "cim": "Beat ablak",
+      "ev": "1971",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7433",
+      "eloado": "v e g y e s",
+      "cim": "Charlie nénje",
+      "ev": "1971",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7434",
+      "eloado": "Bergendy",
+      "cim": "II.",
+      "ev": "1972",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7435",
+      "eloado": "Locomotiv GT",
+      "cim": "I.",
+      "ev": "1971",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7436",
+      "eloado": "Korda György",
+      "cim": "Napfény kell a virágnak",
+      "ev": "1972",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7437",
+      "eloado": "Illés",
+      "cim": "Add a kezed",
+      "ev": "1972",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7438",
+      "eloado": "Hofi Géza",
+      "cim": "Második menet",
+      "ev": "1972",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7439",
+      "eloado": "Syrius",
+      "cim": "Az ördög álarcosbálja",
+      "ev": "1972",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7440",
+      "eloado": "Benkó Dixieland Band",
+      "cim": "Benkó Dixieland Band",
+      "ev": "1972",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7441",
+      "eloado": "v e g y e s",
+      "cim": "Modern Jazz Anthology X.",
+      "ev": "1972",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7442",
+      "eloado": "Tolcsvayék és a Trió",
+      "cim": "Ez mind eladó",
+      "ev": "1972",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7443",
+      "eloado": "Koós János",
+      "cim": "Az én utam",
+      "ev": "1973",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7444",
+      "eloado": "Szécsi Pál",
+      "cim": "Egy szál harangvirág",
+      "ev": "1973",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7445",
+      "eloado": "Kovács Kati",
+      "cim": "Autogram helyett",
+      "ev": "1972",
+      "kozremukodo": "Tolcsvayék és a Trió",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7447",
+      "eloado": "Omega",
+      "cim": "Élő Omega",
+      "ev": "1972",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "EP",
+      "katalogusszam": "7448",
+      "eloado": "v e g y e s",
+      "cim": "Pepsi Cola reklámlemez",
+      "ev": "1972",
+      "kozremukodo": "Non-Stop, Juventus, Johnny Carr, Bergendy",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7449",
+      "eloado": "Locomotiv GT",
+      "cim": "Ringasd el magad",
+      "ev": "1972",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7450",
+      "eloado": "Zalatnay Sarolta",
+      "cim": "Álmodj velem",
+      "ev": "1972",
+      "kozremukodo": "Locomotiv GT",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7452",
+      "eloado": "Koncz Zsuzsa",
+      "cim": "Élünk és meghalunk",
+      "ev": "1972",
+      "kozremukodo": "Illés",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7453-54",
+      "eloado": "Bergendy",
+      "cim": "Hétfő",
+      "ev": "1973",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7455",
+      "eloado": "Illés",
+      "cim": "Ne sírjatok, lányok",
+      "ev": "1973",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7456",
+      "eloado": "Generál",
+      "cim": "Staféta",
+      "ev": "1973",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7457",
+      "eloado": "Omega",
+      "cim": "V.",
+      "ev": "1973",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7458",
+      "eloado": "Corvina",
+      "cim": "I.",
+      "ev": "1974",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7459",
+      "eloado": "Szörényi Levente",
+      "cim": "Utazás",
+      "ev": "1974",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7460",
+      "eloado": "v e g y e s",
+      "cim": "A kenguru",
+      "ev": "1976",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": "filmzene"
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7462",
+      "eloado": "Koncz Zsuzsa",
+      "cim": "Jelbeszéd",
+      "ev": "1973",
+      "kozremukodo": "Illés",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7463",
+      "eloado": "Rhoda Scott",
+      "cim": "1.",
+      "ev": "1974",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7464",
+      "eloado": "Rhoda Scott",
+      "cim": "2.",
+      "ev": "1974",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7465",
+      "eloado": "Korda György",
+      "cim": "Mondd, hogy szép volt az este",
+      "ev": "1974",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7466",
+      "eloado": "Zalatnay Sarolta",
+      "cim": "Hadd mondjam el",
+      "ev": "1973",
+      "kozremukodo": "Skorpió",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7467",
+      "eloado": "Locomotiv GT",
+      "cim": "Bummm!",
+      "ev": "1973",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7468",
+      "eloado": "Hofi Géza",
+      "cim": "Hofisszeusz",
+      "ev": "1974",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7469",
+      "eloado": "v e g y e s",
+      "cim": "Szikrázó lányok",
+      "ev": "1974",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7470",
+      "eloado": "Skorpió",
+      "cim": "",
+      "ev": "1974",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7471",
+      "eloado": "Fonográf",
+      "cim": "",
+      "ev": "1974",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7472",
+      "eloado": "Kovács Kati",
+      "cim": "Kovács Kati és a Locomotiv GT",
+      "ev": "1974",
+      "kozremukodo": "Locomotiv GT",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7473",
+      "eloado": "Koncz Zsuzsa",
+      "cim": "Gyerekjátékok",
+      "ev": "1974",
+      "kozremukodo": "Fonográf",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7474",
+      "eloado": "Szécsi Pál",
+      "cim": "Violák",
+      "ev": "1976",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7475",
+      "eloado": "Szabados György",
+      "cim": "Az esküvő",
+      "ev": "",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7476",
+      "eloado": "Breitner János (szerző)",
+      "cim": "Szalmaláng",
+      "ev": "1974",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7477",
+      "eloado": "Bergendy",
+      "cim": "Ötödik sebesség",
+      "ev": "1974",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7478",
+      "eloado": "Zalatnay Sarolta",
+      "cim": "Szeretettel",
+      "ev": "1975",
+      "kozremukodo": "Generál",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7479",
+      "eloado": "Benkó Dixieland Band",
+      "cim": "II.",
+      "ev": "1975",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7480",
+      "eloado": "Generál",
+      "cim": "II.",
+      "ev": "1975",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7482",
+      "eloado": "Sebő",
+      "cim": "",
+      "ev": "1975",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7483",
+      "eloado": "Omega",
+      "cim": "Nem tudom a neved",
+      "ev": "1975",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7484",
+      "eloado": "Gonda János",
+      "cim": "",
+      "ev": "1975",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7485",
+      "eloado": "Corvina",
+      "cim": "Utak előtt, utak után",
+      "ev": "1975",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7486",
+      "eloado": "Koncz Zsuzsa",
+      "cim": "Kertész leszek",
+      "ev": "1975",
+      "kozremukodo": "Fonográf",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7487",
+      "eloado": "Rhoda Scott",
+      "cim": "Budapesten",
+      "ev": "1975",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7488",
+      "eloado": "Zsoldos Imre",
+      "cim": "Van-e szerelmesebb vallomás?",
+      "ev": "1976",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7489",
+      "eloado": "Fonográf",
+      "cim": "Na, mi újság, Wágner úr?",
+      "ev": "1975",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7490",
+      "eloado": "Locomotiv GT",
+      "cim": "Mindig magasabbra",
+      "ev": "1975",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7491",
+      "eloado": "Syrius",
+      "cim": "Széttört álmok",
+      "ev": "1976",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7492",
+      "eloado": "Koncz Zsuzsa",
+      "cim": "Ne vágj ki minden fát",
+      "ev": "1975",
+      "kozremukodo": "Fonográf",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SEP",
+      "katalogusszam": "7493",
+      "eloado": "Illés",
+      "cim": "Egy fiú és a tündér",
+      "ev": "1975",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7494",
+      "eloado": "Vígszínház művészei",
+      "cim": "30 éves vagyok",
+      "ev": "1975",
+      "kozremukodo": "Apostol, Locomotiv GT",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7495",
+      "eloado": "Kovács Kati",
+      "cim": "Intarzia",
+      "ev": "1975",
+      "kozremukodo": "Gemini",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7496",
+      "eloado": "Kovács Kati",
+      "cim": "Közel a Naphoz",
+      "ev": "1976",
+      "kozremukodo": "Locomotiv GT",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7497",
+      "eloado": "Máté Péter",
+      "cim": "Éjszakák és nappalok",
+      "ev": "1976",
+      "kozremukodo": "Stúdió 11, Főnix",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7498",
+      "eloado": "Skorpió",
+      "cim": "Ünnepnap",
+      "ev": "1976",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7499",
+      "eloado": "Korda György",
+      "cim": "Boldog idők",
+      "ev": "1976",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7500",
+      "eloado": "Harangozó Teri",
+      "cim": "Lánynak születtem",
+      "ev": "1976",
+      "kozremukodo": "Bergendy",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7501",
+      "eloado": "Kaláka",
+      "cim": "I.",
+      "ev": "1975",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7502",
+      "eloado": "Bergendy",
+      "cim": "Fagypont fölött miénk a világ",
+      "ev": "1976",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7503",
+      "eloado": "Zalatnay Sarolta",
+      "cim": "Színes trikó, kopott farmer",
+      "ev": "1976",
+      "kozremukodo": "Generál",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7504",
+      "eloado": "Deseő Csaba",
+      "cim": "",
+      "ev": "1976",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7505",
+      "eloado": "v e g y e s",
+      "cim": "Made in Hungary '76",
+      "ev": "1976",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7506",
+      "eloado": "Csík Gusztáv",
+      "cim": "",
+      "ev": "1977",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7507",
+      "eloado": "v e g y e s",
+      "cim": "Csak a szépre emlékezem",
+      "ev": "1976",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7508",
+      "eloado": "Gemini",
+      "cim": "I.",
+      "ev": "1976",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7509",
+      "eloado": "Fonográf",
+      "cim": "FG-4",
+      "ev": "1976",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7510",
+      "eloado": "Neoton",
+      "cim": "Menedékház",
+      "ev": "1976",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7511",
+      "eloado": "Koncz Zsuzsa",
+      "cim": "Elmondom hát mindenkinek",
+      "ev": "1976",
+      "kozremukodo": "Fonográf",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7512",
+      "eloado": "Skorpió",
+      "cim": "Kelj fel",
+      "ev": "1977",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7514",
+      "eloado": "Bergendy",
+      "cim": "Jazz",
+      "ev": "1976",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7515",
+      "eloado": "Locomotiv GT",
+      "cim": "Aranytallérok",
+      "ev": "1976",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7516",
+      "eloado": "Locomotiv GT",
+      "cim": "Aranytallérok",
+      "ev": "1976",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7517",
+      "eloado": "Korda György",
+      "cim": "Én megálmodtalak",
+      "ev": "1977",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7518",
+      "eloado": "Záray Márta, Vámosi János",
+      "cim": "I.",
+      "ev": "1977",
+      "kozremukodo": "Stúdió 11",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7519",
+      "eloado": "Hofi Géza",
+      "cim": "Akácos út",
+      "ev": "1977",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7520",
+      "eloado": "Molnár Dixieland Band",
+      "cim": "",
+      "ev": "1977",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7521",
+      "eloado": "Katona Klári",
+      "cim": "Savanyú a csokoládé",
+      "ev": "1977",
+      "kozremukodo": "Bergendy",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7522",
+      "eloado": "Benkó Dixieland Band",
+      "cim": "",
+      "ev": "1977",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7523",
+      "eloado": "Omega",
+      "cim": "Időrabló",
+      "ev": "1977",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7524",
+      "eloado": "Cseh Tamás",
+      "cim": "Levél nővéremnek",
+      "ev": "1977",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7526",
+      "eloado": "Kovács Kati",
+      "cim": "Csendszóró",
+      "ev": "1977",
+      "kozremukodo": "Universal, V’73",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7527",
+      "eloado": "Koncz Zsuzsa",
+      "cim": "X.",
+      "ev": "1977",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7528",
+      "eloado": "Piramis",
+      "cim": "I.",
+      "ev": "1977",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7529",
+      "eloado": "Apostol",
+      "cim": "Apostol a létrán",
+      "ev": "1977",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7530",
+      "eloado": "Corvina",
+      "cim": "C. C. C.",
+      "ev": "1977",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7531",
+      "eloado": "Sztevanovity Zorán",
+      "cim": "I.",
+      "ev": "1977",
+      "kozremukodo": "Locomotiv GT",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7532",
+      "eloado": "Hollós Ilona, Putnoki Gábor",
+      "cim": "Gyere, ülj, kedves, mellém",
+      "ev": "1978",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7533",
+      "eloado": "v e g y e s",
+      "cim": "Tessék választani!",
+      "ev": "1977",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7534",
+      "eloado": "Generál",
+      "cim": "Zenegép",
+      "ev": "1977",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7535",
+      "eloado": "Demjén Ferenc",
+      "cim": "Fújom a dalt",
+      "ev": "1977",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7536",
+      "eloado": "Fényes Szabolcs (szerző)",
+      "cim": "Mindenkinek van egy álma",
+      "ev": "1977",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7537",
+      "eloado": "Neoton",
+      "cim": "Csak a zene",
+      "ev": "1977",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7538",
+      "eloado": "Fonográf",
+      "cim": "Edison Fonográf Album",
+      "ev": "1977",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7539",
+      "eloado": "Locomotiv GT",
+      "cim": "Zene - Mindenki másképp csinálja",
+      "ev": "1977",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7541",
+      "eloado": "Sprint",
+      "cim": "I.",
+      "ev": "1977",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7542",
+      "eloado": "Express",
+      "cim": "Jöjj hozzám",
+      "ev": "1977",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7543",
+      "eloado": "Mini",
+      "cim": "Vissza a városba",
+      "ev": "1978",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7544",
+      "eloado": "Zalatnay Sarolta",
+      "cim": "Minden szó egy dal",
+      "ev": "1978",
+      "kozremukodo": "Locomotiv GT",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7545",
+      "eloado": "Benkó Dixieland Band",
+      "cim": "Jubileum",
+      "ev": "1978",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7546",
+      "eloado": "Máté Péter",
+      "cim": "Magány és együttlét",
+      "ev": "1978",
+      "kozremukodo": "Neoton, Stúdió 11",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7547",
+      "eloado": "Halász Judit",
+      "cim": "Amikor én még kislány voltam",
+      "ev": "1978",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7548",
+      "eloado": "Cseh Tamás",
+      "cim": "Antoine és Desiré",
+      "ev": "1978",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7549",
+      "eloado": "Tomsits Jazz",
+      "cim": "Álom és valóság",
+      "ev": "1978",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7550",
+      "eloado": "v e g y e s",
+      "cim": "Debreceni Jazz Napok",
+      "ev": "1978",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7551",
+      "eloado": "Locomotiv GT",
+      "cim": "Aranyalbum",
+      "ev": "1978",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7552",
+      "eloado": "Locomotiv GT",
+      "cim": "Aranyalbum",
+      "ev": "1978",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7553",
+      "eloado": "Kovács Kati",
+      "cim": "Kovács Kati/Szörényi Levente/Adamis Anna",
+      "ev": "1978",
+      "kozremukodo": "Fonográf",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7554",
+      "eloado": "Szűcs Judit",
+      "cim": "Táncolj még",
+      "ev": "1978",
+      "kozremukodo": "Color",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7555",
+      "eloado": "Piramis",
+      "cim": "II.",
+      "ev": "1978",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7556",
+      "eloado": "Korda György",
+      "cim": "Maradj még",
+      "ev": "1978",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7557",
+      "eloado": "v e g y e s",
+      "cim": "Láss, ne csak nézz",
+      "ev": "1978",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7558",
+      "eloado": "Katona Klári",
+      "cim": "Láthatod: boldog vagyok",
+      "ev": "1978",
+      "kozremukodo": "V'Moto-Rock",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7559",
+      "eloado": "Illés",
+      "cim": "Boldog város",
+      "ev": "1978",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7560",
+      "eloado": "Bódy Magdi",
+      "cim": "SLPX 17560",
+      "ev": "1978",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7561",
+      "eloado": "Záray - Vámosi",
+      "cim": "Nekünk találkozni kellett",
+      "ev": "1978",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7562",
+      "eloado": "V’Moto-Rock",
+      "cim": "I.",
+      "ev": "1978",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7563",
+      "eloado": "Fonográf",
+      "cim": "Útközben",
+      "ev": "1978",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7564",
+      "eloado": "Locomotiv GT",
+      "cim": "Mindenki",
+      "ev": "1978",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7565",
+      "eloado": "Sztevanovity Zorán",
+      "cim": "II.",
+      "ev": "1978",
+      "kozremukodo": "Locomotiv GT",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7566",
+      "eloado": "Saturnus",
+      "cim": "Éjszaka a stúdióban",
+      "ev": "1978",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7567",
+      "eloado": "Color",
+      "cim": "I.",
+      "ev": "1978",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7568",
+      "eloado": "Neoton",
+      "cim": "Disco",
+      "ev": "1978",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7569",
+      "eloado": "Koncz Zsuzsa",
+      "cim": "Valahol",
+      "ev": "1979",
+      "kozremukodo": "Fonográf",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7570",
+      "eloado": "Omega",
+      "cim": "Csillagok útján",
+      "ev": "1978",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7571",
+      "eloado": "Cserháti Zsuzsa",
+      "cim": "I.",
+      "ev": "1978",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7572",
+      "eloado": "Hofi Géza",
+      "cim": "Szabhatjuk",
+      "ev": "1978",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7573",
+      "eloado": "Gábor S. Pál (szerző)",
+      "cim": "Találkozás egy régi szerelemmel",
+      "ev": "1979",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7574",
+      "eloado": "Koncz Zsuzsa",
+      "cim": "Aranyalbum",
+      "ev": "1978",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7575",
+      "eloado": "Skorpió",
+      "cim": "Gyere velem",
+      "ev": "1979",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7576",
+      "eloado": "Hacki Tamás",
+      "cim": "Füttykoncert",
+      "ev": "1979",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7579",
+      "eloado": "Omega",
+      "cim": "Gammapolis",
+      "ev": "1979",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7581",
+      "eloado": "Kovács Kati",
+      "cim": "Szívemben zengő dal",
+      "ev": "1979",
+      "kozremukodo": "V'Moto-Rock",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7582",
+      "eloado": "Omega",
+      "cim": "Aranyalbum",
+      "ev": "1979",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7583",
+      "eloado": "Sárosi Katalin",
+      "cim": "I.",
+      "ev": "1979",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7584",
+      "eloado": "v e g y e s",
+      "cim": "Rózsák a sötétben - Nagy olasz slágerek",
+      "ev": "1979",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7585",
+      "eloado": "v e g y e s",
+      "cim": "Tessék választani!",
+      "ev": "1979",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7586",
+      "eloado": "v e g y e s",
+      "cim": "Tessék választani!",
+      "ev": "1979",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7587",
+      "eloado": "Generál",
+      "cim": "Piros bicikli",
+      "ev": "1979",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7588",
+      "eloado": "Express",
+      "cim": "Ezüst Express",
+      "ev": "1979",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7589",
+      "eloado": "Piramis",
+      "cim": "III.",
+      "ev": "1979",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7590",
+      "eloado": "Karda Beáta",
+      "cim": "Figyelem, itt vagyok",
+      "ev": "1981",
+      "kozremukodo": "Piramis",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7591",
+      "eloado": "Sztevanovity Zorán",
+      "cim": "III.",
+      "ev": "1979",
+      "kozremukodo": "Locomotiv GT",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7592",
+      "eloado": "Fonográf",
+      "cim": "Country & Eastern",
+      "ev": "1979",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7593",
+      "eloado": "Szűcs Judit",
+      "cim": "Judith",
+      "ev": "1979",
+      "kozremukodo": "Dinamit",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7594",
+      "eloado": "Neoton",
+      "cim": "Napraforgó",
+      "ev": "1979",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7595",
+      "eloado": "Cseh Tamás",
+      "cim": "Fehér babák takarodója",
+      "ev": "1979",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7596",
+      "eloado": "Pege Aladár",
+      "cim": "Pege",
+      "ev": "1980",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7597",
+      "eloado": "Gonda János",
+      "cim": "",
+      "ev": "1980",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "EP",
+      "katalogusszam": "7598",
+      "eloado": "Kern András",
+      "cim": "Taxi",
+      "ev": "",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": "Rádiókabaré"
+    },
+    {
+      "formatum": "EP",
+      "katalogusszam": "7599",
+      "eloado": "Bárdy György",
+      "cim": "Amíg a készlet tart",
+      "ev": "",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": "Rádiókabaré"
+    },
+    {
+      "formatum": "EP",
+      "katalogusszam": "7600",
+      "eloado": "Major Tamás",
+      "cim": "Mi, 1001-esek",
+      "ev": "",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": "Rádiókabaré"
+    },
+    {
+      "formatum": "SLPXL",
+      "katalogusszam": "7601",
+      "eloado": "ABBA",
+      "cim": "Voulez-Vous",
+      "ev": "1979",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7602",
+      "eloado": "Saturnus",
+      "cim": "Saturnus",
+      "ev": "1979",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7603",
+      "eloado": "Korda György",
+      "cim": "Lady \"N\"",
+      "ev": "1980",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7604",
+      "eloado": "Delhusa Gjon",
+      "cim": "I.",
+      "ev": "1979",
+      "kozremukodo": "Neoton",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7605",
+      "eloado": "Kati és a Kerek Perec",
+      "cim": "I.",
+      "ev": "1979",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7606",
+      "eloado": "Karády Katalin",
+      "cim": "I.",
+      "ev": "1979",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7607",
+      "eloado": "v e g y e s",
+      "cim": "Pepita Favorit",
+      "ev": "1979",
+      "kozremukodo": "Generál, Kati és a Kerek Perec, Kovács Kati, LGT, Neoton, Omega, Piramis, Szűcs Judit",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7608",
+      "eloado": "Bergendy",
+      "cim": "Aranyalbum",
+      "ev": "1981",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7610",
+      "eloado": "v e g y e s",
+      "cim": "Mezítláb a fűben",
+      "ev": "1980",
+      "kozremukodo": "Cserháti Zsuzsa",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7611",
+      "eloado": "Máté Péter",
+      "cim": "Szívhangok",
+      "ev": "1980",
+      "kozremukodo": "Karthago",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7612",
+      "eloado": "Zalatnay Sarolta",
+      "cim": "Tükörkép",
+      "ev": "1980",
+      "kozremukodo": "Karthago",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7613",
+      "eloado": "Bontovics Kati",
+      "cim": "Ártatlan bűn",
+      "ev": "1979",
+      "kozremukodo": "Nautilus",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7615",
+      "eloado": "Koós János",
+      "cim": "III.",
+      "ev": "1979",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7616",
+      "eloado": "Mini",
+      "cim": "",
+      "ev": "1979",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7617",
+      "eloado": "Acker Bilk",
+      "cim": "",
+      "ev": "1979",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7619",
+      "eloado": "Omega",
+      "cim": "Élő Omega",
+      "ev": "1979",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7620",
+      "eloado": "Omega",
+      "cim": "Élő Omega",
+      "ev": "1979",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7621",
+      "eloado": "Piramis",
+      "cim": "A nagy buli",
+      "ev": "1979",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7622",
+      "eloado": "Bergendy",
+      "cim": "A rendíthetetlen ólomkatona",
+      "ev": "1980",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7623",
+      "eloado": "v e g y e s",
+      "cim": "Disco Party",
+      "ev": "1979",
+      "kozremukodo": "Kovács Kati, Neoton, Kati és a Kerek Perec",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7626",
+      "eloado": "Záray Márta, Vámosi János",
+      "cim": "Ének az esőben",
+      "ev": "1980",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7627",
+      "eloado": "V’Moto-Rock",
+      "cim": "II.",
+      "ev": "1980",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7628",
+      "eloado": "Dinamit",
+      "cim": "Dinamit",
+      "ev": "1980",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7629",
+      "eloado": "Új Skorpió",
+      "cim": "",
+      "ev": "1980",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7630",
+      "eloado": "Kovács Kati",
+      "cim": "Tíz",
+      "ev": "1980",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7631",
+      "eloado": "Edda",
+      "cim": "Edda Művek",
+      "ev": "1980",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7633",
+      "eloado": "Korál",
+      "cim": "Korál",
+      "ev": "1980",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7636",
+      "eloado": "Szűcs Judit",
+      "cim": "Meleg az éjszaka",
+      "ev": "1980",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7637",
+      "eloado": "Neoton Família",
+      "cim": "Marathon",
+      "ev": "1980",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7638",
+      "eloado": "Apostol",
+      "cim": "Apostol 2",
+      "ev": "1980",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7639",
+      "eloado": "Benkó Dixieland Band",
+      "cim": "Basin Street Blues",
+      "ev": "1980",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7641",
+      "eloado": "Szörényi Levente",
+      "cim": "Hazatérés",
+      "ev": "1980",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7642",
+      "eloado": "Bródy János",
+      "cim": "Hungarian Blues",
+      "ev": "1980",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7644",
+      "eloado": "v e g y e s",
+      "cim": "Ciao! Nagy olasz slágerek 2.",
+      "ev": "1981",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7645",
+      "eloado": "Hungária",
+      "cim": "Rock and Roll Party",
+      "ev": "1980",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7646",
+      "eloado": "Universal",
+      "cim": "Volt-e más bolond?",
+      "ev": "1981",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7647",
+      "eloado": "Mini",
+      "cim": "Koncert",
+      "ev": "1980",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7648",
+      "eloado": "Hobo Blues Band",
+      "cim": "Közép-európai Hobo Blues",
+      "ev": "1980",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7649",
+      "eloado": "Ruttkai Éva",
+      "cim": "Ruttkai",
+      "ev": "1982",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7650",
+      "eloado": "Fényes Szabolcs (szerző)",
+      "cim": "Csak egy kis emlék",
+      "ev": "1981",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7651",
+      "eloado": "Dimenzió",
+      "cim": "Dimenzió",
+      "ev": "1980",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7652",
+      "eloado": "Locomotiv GT",
+      "cim": "Loksi",
+      "ev": "1980",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7653",
+      "eloado": "Locomotiv GT",
+      "cim": "Loksi",
+      "ev": "1980",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7654",
+      "eloado": "Boney M.",
+      "cim": "Oceans of Fantasy",
+      "ev": "1981",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7655",
+      "eloado": "Beatrice, Locomotiv GT, Omega",
+      "cim": "Kisstadion '80",
+      "ev": "1980",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7656",
+      "eloado": "Cseh Tamás",
+      "cim": "Műcsarnok",
+      "ev": "1981",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7657",
+      "eloado": "Karthago",
+      "cim": "Karthago",
+      "ev": "1981",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7658",
+      "eloado": "Beatles",
+      "cim": "Hard Day's Night",
+      "ev": "1981",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7659",
+      "eloado": "Cserháti Zsuzsa",
+      "cim": "Többé nincs megállás",
+      "ev": "1981",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7660",
+      "eloado": "Bojtorján",
+      "cim": "Csavargódal",
+      "ev": "1981",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7661",
+      "eloado": "Hofi Géza",
+      "cim": "Te, figyelj, haver!",
+      "ev": "1981",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7662",
+      "eloado": "Panta Rhei",
+      "cim": "Panta Rhei",
+      "ev": "1981",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7663",
+      "eloado": "Piramis",
+      "cim": "Erotika",
+      "ev": "1981",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7664",
+      "eloado": "Edda Művek",
+      "cim": "II.",
+      "ev": "1981",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7665",
+      "eloado": "Eszményi Viktória",
+      "cim": "eszményi",
+      "ev": "1981",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7666",
+      "eloado": "Skorpió",
+      "cim": "Zene 10 húrra és 1 dobra",
+      "ev": "1981",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7667",
+      "eloado": "v e g y e s",
+      "cim": "Disco Party 2.",
+      "ev": "1981",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7668",
+      "eloado": "Korda György",
+      "cim": "Szeptember volt",
+      "ev": "1981",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7669",
+      "eloado": "Kati és a Kerek Perec",
+      "cim": "Szerpentin",
+      "ev": "1981",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7670",
+      "eloado": "Express",
+      "cim": "Időgép",
+      "ev": "1981",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7671",
+      "eloado": "Katona Klári",
+      "cim": "Titkaim",
+      "ev": "1981",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7672",
+      "eloado": "Koncz Zsuzsa",
+      "cim": "Menetrend",
+      "ev": "1981",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7673",
+      "eloado": "Abba",
+      "cim": "Super Trouper",
+      "ev": "1981",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7674",
+      "eloado": "Color",
+      "cim": "Új színek",
+      "ev": "1982",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7675",
+      "eloado": "Komár László",
+      "cim": "I.",
+      "ev": "1981",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7676",
+      "eloado": "Muzsikás",
+      "cim": "Nem úgy van most, mint volt régen",
+      "ev": "1981",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7677",
+      "eloado": "v e g y e s",
+      "cim": "Top 12",
+      "ev": "1981",
+      "kozremukodo": "Kovács Kati, Szűcs Judit, Szánti Judit, Neoton",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7678",
+      "eloado": "Neoton Família",
+      "cim": "A família",
+      "ev": "1981",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7679",
+      "eloado": "East",
+      "cim": "Játékok",
+      "ev": "1981",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7680",
+      "eloado": "P. Mobil",
+      "cim": "Mobilizmo",
+      "ev": "1981",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7681",
+      "eloado": "v e g y e s",
+      "cim": "Azok a húszas évek",
+      "ev": "1981",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7682",
+      "eloado": "Szűcs Judit",
+      "cim": "Ilyen ma egy lány",
+      "ev": "1981",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7683",
+      "eloado": "Korál",
+      "cim": "A túlsó part",
+      "ev": "1981",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7684",
+      "eloado": "Hungária",
+      "cim": "Hotel Menthol",
+      "ev": "1981",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7685",
+      "eloado": "Dinamit",
+      "cim": "A híd",
+      "ev": "1981",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7686",
+      "eloado": "Illés",
+      "cim": "A koncert",
+      "ev": "1981",
+      "kozremukodo": "Koncz Zsuzsa, Fonográf, Tolcsvayék és a Trió",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7687",
+      "eloado": "Illés",
+      "cim": "A koncert",
+      "ev": "1981",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7688",
+      "eloado": "P. Box",
+      "cim": "I.",
+      "ev": "1982",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7689",
+      "eloado": "Ákos Stefi",
+      "cim": "I.",
+      "ev": "1982",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7690",
+      "eloado": "Omega",
+      "cim": "Az arc",
+      "ev": "1982",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7691",
+      "eloado": "Super Trió",
+      "cim": "Together Alone",
+      "ev": "1982",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7692",
+      "eloado": "Kis Rákfogó, Füsti Balogh-együttes",
+      "cim": "Kis Rákfogó, Füsti Balogh-együttes",
+      "ev": "1982",
+      "kozremukodo": "",
+      "kiado": "Krém",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7693",
+      "eloado": "Saturnus",
+      "cim": "Csigaházak",
+      "ev": "1982",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7694",
+      "eloado": "Hobo Blues Band",
+      "cim": "Oly sokáig voltunk lenn",
+      "ev": "1982",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7695",
+      "eloado": "100 Folk Celsius",
+      "cim": "I.",
+      "ev": "1982",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7696",
+      "eloado": "V’Moto-Rock",
+      "cim": "Gyertyák",
+      "ev": "1982",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7697",
+      "eloado": "KFT",
+      "cim": "Macska az úton",
+      "ev": "1982",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7698",
+      "eloado": "v e g y e s",
+      "cim": "Greatest Hits",
+      "ev": "1982",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7699",
+      "eloado": "v e g y e s",
+      "cim": "Tessék választani!",
+      "ev": "1982",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7700",
+      "eloado": "Ottawan",
+      "cim": "I.",
+      "ev": "1982",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7701",
+      "eloado": "Fábián Éva",
+      "cim": "Éjszakai repülés",
+      "ev": "1982",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7702",
+      "eloado": "Rockszínház",
+      "cim": "Sztárcsinálók",
+      "ev": "1982",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7703",
+      "eloado": "n. a.",
+      "cim": "",
+      "ev": "1982",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7704",
+      "eloado": "Piramis",
+      "cim": "Plusz",
+      "ev": "1982",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7705",
+      "eloado": "Soltész Rezső",
+      "cim": "Szóljon hangosan az ének",
+      "ev": "1982",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7706",
+      "eloado": "v e g y e s",
+      "cim": "Debreceni Jazz Napok",
+      "ev": "1982",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7707",
+      "eloado": "Verkli",
+      "cim": "Sztárok 33-on",
+      "ev": "1982",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7708",
+      "eloado": "Supergroup",
+      "cim": "Live",
+      "ev": "1982",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7709",
+      "eloado": "Pesti Színház",
+      "cim": "Kőműves Kelemen",
+      "ev": "1982",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7710",
+      "eloado": "Hacki Tamás",
+      "cim": "Különkiadás",
+      "ev": "1982",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7711",
+      "eloado": "v e g y e s",
+      "cim": "1…2…3…Start I.",
+      "ev": "1982",
+      "kozremukodo": "",
+      "kiado": "Start",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7712",
+      "eloado": "Karthago",
+      "cim": "Ezredforduló",
+      "ev": "1982",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7713",
+      "eloado": "Benkő László",
+      "cim": "Lexikon",
+      "ev": "1982",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7714",
+      "eloado": "Darvas Iván",
+      "cim": "Összegyűrt szavak",
+      "ev": "1983",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7715",
+      "eloado": "Hofi Géza",
+      "cim": "Hofi",
+      "ev": "1982",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7716",
+      "eloado": "Presser Gábor",
+      "cim": "Electromantic",
+      "ev": "1982",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7717",
+      "eloado": "v e g y e s",
+      "cim": "Popmajális",
+      "ev": "1982",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7718",
+      "eloado": "Hernádi Judit",
+      "cim": "I.",
+      "ev": "1982",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    },
+    {
+      "formatum": "SLPX",
+      "katalogusszam": "7719",
+      "eloado": "Neoton Família",
+      "cim": "Szerencsejáték",
+      "ev": "1982",
+      "kozremukodo": "",
+      "kiado": "Pepita",
+      "megjegyzes": ""
+    }
+  ],
+  "meta": {
+    "title": "A Hungaroton könnyűzenei albumainak listája 1967-től - Free Download",
+    "description": "A Qualiton és a Hungaroton által kiadott magyar könnyűzenei albumok (LP és EP) katalógusszámmal, előadóval, címmel és megjelenési évvel. Contains 328 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "A Hungaroton könnyűzenei albumainak listája 1967-től | ListBase",
+    "seo_description": "Download A Hungaroton könnyűzenei albumainak listája 1967-től — 328 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 328 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

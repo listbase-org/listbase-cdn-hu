@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-27T02:26:57.460Z",
-  "total_datasets": 649,
-  "total_records": 286844,
+  "generated": "2026-12-27T02:27:05.598Z",
+  "total_datasets": 650,
+  "total_records": 287172,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "politics",
@@ -11444,6 +11444,35 @@
         "xlsx": {
           "name": "hu-fonogram-dij-nyertesei_HU.xlsx",
           "size": 15372
+        }
+      }
+    },
+    {
+      "id": "hu-hungaroton-konnyuzenei-albumok-1967-tol",
+      "name": "A Hungaroton könnyűzenei albumainak listája 1967-től",
+      "category": "music",
+      "record_count": 328,
+      "columns": [
+        "formatum",
+        "katalogusszam",
+        "eloado",
+        "cim",
+        "ev",
+        "kozremukodo",
+        "kiado",
+        "megjegyzes"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 77243,
+      "files": {
+        "csv": {
+          "name": "hu-hungaroton-konnyuzenei-albumok-1967-tol_HU.csv",
+          "size": 23556
+        },
+        "xlsx": {
+          "name": "hu-hungaroton-konnyuzenei-albumok-1967-tol_HU.xlsx",
+          "size": 22669
         }
       }
     },
