@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-26T02:49:18.552Z",
-  "total_datasets": 647,
-  "total_records": 286809,
+  "generated": "2026-12-27T02:26:48.829Z",
+  "total_datasets": 648,
+  "total_records": 286820,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "geography",
@@ -2351,6 +2351,28 @@
         "xlsx": {
           "name": "hu-hustermeles-allatfajonkent_HU.xlsx",
           "size": 7542
+        }
+      }
+    },
+    {
+      "id": "hu-magyar-levesek",
+      "name": "Magyar levesek",
+      "category": "food",
+      "record_count": 11,
+      "columns": [
+        "leves"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 1439,
+      "files": {
+        "csv": {
+          "name": "hu-magyar-levesek_HU.csv",
+          "size": 166
+        },
+        "xlsx": {
+          "name": "hu-magyar-levesek_HU.xlsx",
+          "size": 6824
         }
       }
     },
