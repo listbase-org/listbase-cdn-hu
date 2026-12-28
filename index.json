@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-28T02:21:46.777Z",
-  "total_datasets": 652,
-  "total_records": 287232,
+  "generated": "2026-12-28T02:21:55.325Z",
+  "total_datasets": 653,
+  "total_records": 287258,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "entertainment",
@@ -1235,6 +1235,33 @@
         "xlsx": {
           "name": "hu-megszunt-felsooktatasi-intezmenyek_HU.xlsx",
           "size": 7906
+        }
+      }
+    },
+    {
+      "id": "hu-nemzetkozi-iskolak",
+      "name": "Magyarországi nemzetközi iskolák",
+      "category": "education",
+      "record_count": 26,
+      "columns": [
+        "name",
+        "abbreviation",
+        "address",
+        "curriculum",
+        "founded",
+        "annual_tuition_huf"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 9209,
+      "files": {
+        "csv": {
+          "name": "hu-nemzetkozi-iskolak_HU.csv",
+          "size": 4126
+        },
+        "xlsx": {
+          "name": "hu-nemzetkozi-iskolak_HU.xlsx",
+          "size": 9092
         }
       }
     },

@@ -1,0 +1,264 @@
+{
+  "id": "hu-nemzetkozi-iskolak",
+  "name": "Magyarországi nemzetközi iskolák",
+  "title": "Magyarországi nemzetközi iskolák",
+  "description": "Magyarországi nemzetközi iskolák listája rövidítéssel, címmel, tantervvel, alapítási évvel és éves tandíjjal.",
+  "category": "education",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 26,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "abbreviation",
+      "label": "Abbreviation",
+      "type": "string"
+    },
+    {
+      "key": "address",
+      "label": "Address",
+      "type": "string"
+    },
+    {
+      "key": "curriculum",
+      "label": "Curriculum",
+      "type": "string"
+    },
+    {
+      "key": "founded",
+      "label": "Founded",
+      "type": "number"
+    },
+    {
+      "key": "annual_tuition_huf",
+      "label": "Annual Tuition Huf",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "American International School of Budapest",
+      "abbreviation": "AISB",
+      "address": "2094 Nagykovácsi , Nagykovácsi utca 12.",
+      "curriculum": "amerikai",
+      "founded": "1973",
+      "annual_tuition_huf": "5,2–10 millió"
+    },
+    {
+      "name": "Audi Hungaria Deutsche Schule Győr (Audi Hungaria Iskolaközpont Győr)",
+      "abbreviation": "",
+      "address": "9026 Győr , Bácsai út 55.",
+      "curriculum": "német",
+      "founded": "2010",
+      "annual_tuition_huf": "nincs"
+    },
+    {
+      "name": "Avalon International School",
+      "abbreviation": "AIS",
+      "address": "3516 Miskolc , Forrás utca 1.",
+      "curriculum": "brit",
+      "founded": "2019",
+      "annual_tuition_huf": "2,3–3,0 millió*"
+    },
+    {
+      "name": "Avicenna International College (Avicenna International College Magyar-Angol Két Tanítási Nyelvű Gimnázium)",
+      "abbreviation": "AIC",
+      "address": "1089 Budapest, Orczy út 3–5.",
+      "curriculum": "brit",
+      "founded": "1995",
+      "annual_tuition_huf": "2,8 millió"
+    },
+    {
+      "name": "BME International Secondary School (BME Két Tanítási Nyelvű Gimnázium)",
+      "abbreviation": "BME",
+      "address": "1111 Budapest, Egry József utca 3-11.",
+      "curriculum": "brit",
+      "founded": "1993",
+      "annual_tuition_huf": "2,3 millió"
+    },
+    {
+      "name": "Brit-Magyar Bilingual Elementary and Middle School (Brit-Magyar Kéttannyelvű Általános Iskola)",
+      "abbreviation": "",
+      "address": "1021 Budapest, Tárogató út 2-4.",
+      "curriculum": "brit magyar",
+      "founded": "2020",
+      "annual_tuition_huf": "2,8–2,9 millió"
+    },
+    {
+      "name": "Britannica International School Budapest",
+      "abbreviation": "BIS",
+      "address": "1121 Budapest, Kakukk út 1–3.",
+      "curriculum": "brit",
+      "founded": "1996",
+      "annual_tuition_huf": "6,9–9,8 millió"
+    },
+    {
+      "name": "British International School Budapest",
+      "abbreviation": "BISB",
+      "address": "1037 Budapest, Kiscelli köz 17.",
+      "curriculum": "brit",
+      "founded": "1992",
+      "annual_tuition_huf": "5,2–11,3 millió"
+    },
+    {
+      "name": "Budapest British International Academy",
+      "abbreviation": "BBIA",
+      "address": "1036 Budapest, Árpád fejedelem útja 79.",
+      "curriculum": "brit",
+      "founded": "2008",
+      "annual_tuition_huf": "nem nyilvános"
+    },
+    {
+      "name": "Budapest British International School",
+      "abbreviation": "BBIS",
+      "address": "1125 Budapest, Zsolna utca 4/Istenhegyi út 55/B.",
+      "curriculum": "brit",
+      "founded": "2015",
+      "annual_tuition_huf": "4,5–9,5 millió"
+    },
+    {
+      "name": "Budapest Japanese School (Budapesti Japán Iskola)",
+      "abbreviation": "BJS",
+      "address": "1125 Budapest, Virányos út 48.",
+      "curriculum": "japán",
+      "founded": "2015",
+      "annual_tuition_huf": "1,4 millió"
+    },
+    {
+      "name": "Deutsche Schule Budapest (Budapesti Német Iskola – Thomas Mann Gimnázium)",
+      "abbreviation": "DSB",
+      "address": "1121 Budapest, Cinege út 8/C.",
+      "curriculum": "német",
+      "founded": "1990",
+      "annual_tuition_huf": "2,26 millió"
+    },
+    {
+      "name": "Great Grace International School",
+      "abbreviation": "GGIS",
+      "address": "1125 Budapest, Szilágyi Erzsébet fasor 22/B.",
+      "curriculum": "amerikai keresztény",
+      "founded": "1991",
+      "annual_tuition_huf": "5,0–7,6 millió"
+    },
+    {
+      "name": "International Christian School of Budapest",
+      "abbreviation": "ICSB",
+      "address": "2049 Diósd , Ifjúság utca 11.",
+      "curriculum": "amerikai",
+      "founded": "1994",
+      "annual_tuition_huf": "3,6–6,3 millió"
+    },
+    {
+      "name": "International School of Budapest (International School of Budapest és Magyar-Angol Két Tanítási Nyelvű Általános Iskola és Gimnázium)",
+      "abbreviation": "ISB",
+      "address": "1117 Budapest, Budafoki út 97–103.",
+      "curriculum": "brit",
+      "founded": "1996",
+      "annual_tuition_huf": "4,3–7,4 millió"
+    },
+    {
+      "name": "International School of Debrecen (Debreceni Nemzetközi Iskola)",
+      "abbreviation": "ISD",
+      "address": "4002 Debrecen , Heltai Gáspár utca 1.",
+      "curriculum": "amerikai",
+      "founded": "2019",
+      "annual_tuition_huf": "2,3–8,1 millió"
+    },
+    {
+      "name": "Lycée Français Gustave Eiffel de Budapest (Gustave Eiffel Francia Óvoda, Általános Iskola és Gimnázium)",
+      "abbreviation": "LFGEB",
+      "address": "1029 Budapest, Máriaremetei út 193–199.",
+      "curriculum": "francia",
+      "founded": "1962",
+      "annual_tuition_huf": "2,2–2,8 millió"
+    },
+    {
+      "name": "Orchidea International School Budapest (Orchidea Magyar-Angol Két Tanítási Nyelvű Iskolák)",
+      "abbreviation": "OHEBS",
+      "address": "1139 Budapest, Hajdú utca 18–24. 1105 Budapest, Cserkesz utca 10–14. 1135 Budapest, Szent László út 59–61.",
+      "curriculum": "magyar brit",
+      "founded": "ismeretlen",
+      "annual_tuition_huf": "1,3–3 millió"
+    },
+    {
+      "name": "Österreichisch-Ungarische Europaschule Budapest (Osztrák–Magyar Európaiskola)",
+      "abbreviation": "",
+      "address": "1126 Budapest, Istenhegyi út 32.",
+      "curriculum": "osztrák",
+      "founded": "1995",
+      "annual_tuition_huf": "nem nyilvános"
+    },
+    {
+      "name": "Österreichische Schule Budapest (Budapesti Osztrák Iskola)",
+      "abbreviation": "ÖSB",
+      "address": "1126 Budapest, Orbánhegyi út 39–45.",
+      "curriculum": "osztrák",
+      "founded": "1990",
+      "annual_tuition_huf": "1,13 millió"
+    },
+    {
+      "name": "QSI International School of Pápa",
+      "abbreviation": "QSI–ISP",
+      "address": "8500 Pápa , Komáromi út 12.",
+      "curriculum": "amerikai",
+      "founded": "2012",
+      "annual_tuition_huf": "nem nyilvános"
+    },
+    {
+      "name": "REAL School Budapest",
+      "abbreviation": "",
+      "address": "1031 Budapest, Záhony utca 7.",
+      "curriculum": "brit",
+      "founded": "2019",
+      "annual_tuition_huf": "5,7–7,5 millió"
+    },
+    {
+      "name": "SEK Budapest International School (SEK Budapest Nemzetközi Óvoda, Általános Iskola és Gimnázium)",
+      "abbreviation": "SEK–BIS",
+      "address": "1021 Budapest, Hűvösvölgyi út 131.",
+      "curriculum": "magyar spanyol",
+      "founded": "1997",
+      "annual_tuition_huf": "2,5–4,8 millió"
+    },
+    {
+      "name": "Szeged International Primary School (Szegedi Nemzetközi Általános Iskola)",
+      "abbreviation": "Sz–IPS",
+      "address": "6727 Szeged , Lidicei tér 1.",
+      "curriculum": "nemzetközi",
+      "founded": "2017",
+      "annual_tuition_huf": "1,6–2,4 millió"
+    },
+    {
+      "name": "Skola pri Poszolsztve Rosszij v Vengrij (Oroszországi Föderáció Magyarországi Nagykövetség Mellett Működő Általános Iskola és Gimnázium)",
+      "abbreviation": "",
+      "address": "1135 Budapest, Vágány utca 12-14.",
+      "curriculum": "orosz",
+      "founded": "ismeretlen",
+      "annual_tuition_huf": "nem nyilvános"
+    },
+    {
+      "name": "Ungarndeutsches Bildungszentrum Baja (Magyarországi Németek Általános Művelődési Központja)",
+      "abbreviation": "UBZ",
+      "address": "6500 Baja , Duna utca 33.",
+      "curriculum": "német",
+      "founded": "1956",
+      "annual_tuition_huf": "nem nyilvános"
+    }
+  ],
+  "meta": {
+    "title": "Magyarországi nemzetközi iskolák - Free Download",
+    "description": "Magyarországi nemzetközi iskolák listája rövidítéssel, címmel, tantervvel, alapítási évvel és éves tandíjjal. Contains 26 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Magyarországi nemzetközi iskolák | ListBase",
+    "seo_description": "Download Magyarországi nemzetközi iskolák — 26 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 26 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
