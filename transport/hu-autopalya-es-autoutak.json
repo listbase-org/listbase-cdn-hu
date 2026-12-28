@@ -1,0 +1,406 @@
+{
+  "id": "hu-autopalya-es-autoutak",
+  "name": "Magyarország autópályái és autóútjai",
+  "title": "Magyarország autópályái és autóútjai",
+  "description": "Magyarország autópályáinak és autóútjainak listája az európai útszámmal, az érintett településekkel, valamint a teljes, elkészült, épülő és tervezett hosszal.",
+  "category": "transport",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 34,
+  "columns": [
+    {
+      "key": "road",
+      "label": "Road",
+      "type": "string"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "european_route",
+      "label": "European Route",
+      "type": "string"
+    },
+    {
+      "key": "route",
+      "label": "Route",
+      "type": "string"
+    },
+    {
+      "key": "length_total",
+      "label": "Length Total",
+      "type": "string"
+    },
+    {
+      "key": "length_completed",
+      "label": "Length Completed",
+      "type": "string"
+    },
+    {
+      "key": "length_under_construction",
+      "label": "Length Under Construction",
+      "type": "string"
+    },
+    {
+      "key": "length_planned",
+      "label": "Length Planned",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "road": "M0",
+      "name": "M0-s autóút (Magyarország)",
+      "european_route": "E60, E71, E75, E77",
+      "route": "Biatorbágy (M1) – Törökbálint (M7) – Budafok-Tétény (M6) – Dunaharaszti (M51) – Gyál (M5) – Vecsés (M4) – Nagytarcsa (M31) – Újpalota (M3) – Dunakeszi (M2) – Üröm – Budaörs",
+      "length_total": "105 km",
+      "length_completed": "78 km",
+      "length_under_construction": "0 km",
+      "length_planned": "26 km"
+    },
+    {
+      "road": "M1",
+      "name": "M1-es autópálya (Magyarország)",
+      "european_route": "E60, E65, E75",
+      "route": "Budapest – Kisigmánd (M81) – Győr (M19 / M83 / M85) – Levél (M15 / M86) – Hegyeshalom / Ausztria",
+      "length_total": "165 km",
+      "length_completed": "165 km",
+      "length_under_construction": "",
+      "length_planned": ""
+    },
+    {
+      "road": "M2",
+      "name": "M2-es autóút (Magyarország)",
+      "european_route": "E77",
+      "route": "Dunakeszi (M0) – Vác – Rétság – Hont–Parassapuszta / Szlovákia",
+      "length_total": "67 km",
+      "length_completed": "36 km",
+      "length_under_construction": "0 km",
+      "length_planned": "31 km"
+    },
+    {
+      "road": "M3",
+      "name": "M3-as autópálya (Magyarország)",
+      "european_route": "E71, E79, E573, E579",
+      "route": "Budapest – Gödöllő (M31) – Kál (M25 / M32) – Emőd (M30) – Görbeháza (M35) – Nyíregyháza – Őr (M49) – Vásárosnamény (M34) – Beregdaróc / Ukrajna",
+      "length_total": "293 km",
+      "length_completed": "270 km",
+      "length_under_construction": "0 km",
+      "length_planned": "23 km"
+    },
+    {
+      "road": "M4",
+      "name": "M4-es autóút (Magyarország)",
+      "european_route": "E60, E79",
+      "route": "Budapest – Vecsés (M0) – Abony (M8 / M32) – Berettyóújfalu (M35) – Nagykereki / Románia",
+      "length_total": "228 km",
+      "length_completed": "167 km",
+      "length_under_construction": "0 km",
+      "length_planned": "61 km"
+    },
+    {
+      "road": "M5",
+      "name": "M5-ös autópálya (Magyarország)",
+      "european_route": "E66, E75",
+      "route": "Budapest – Gyál (M0) – Kecskemét (M8) – Szeged (M43) – Röszke / Szerbia",
+      "length_total": "162 km",
+      "length_completed": "162 km",
+      "length_under_construction": "",
+      "length_planned": ""
+    },
+    {
+      "road": "M6",
+      "name": "M6-os autópálya (Magyarország)",
+      "european_route": "E66, E73",
+      "route": "Budafok-Tétény (M0) – Dunaújváros (M8) – Szekszárd (M9) – Bóly (M60 / M90) – Ivándárda / Horvátország",
+      "length_total": "196 km",
+      "length_completed": "196 km",
+      "length_under_construction": "",
+      "length_planned": ""
+    },
+    {
+      "road": "M7",
+      "name": "M7-es autópálya (Magyarország)",
+      "european_route": "E65, E66, E71",
+      "route": "Budapest – Törökbálint (M0) – Székesfehérvár (M81) – Balatonfőkajár (M8) – Siófok – Hollád (M76) – Nagykanizsa – Letenye (M70) – Letenye / Horvátország",
+      "length_total": "230 km",
+      "length_completed": "223 km (+7km M1)",
+      "length_under_construction": "",
+      "length_planned": ""
+    },
+    {
+      "road": "M8",
+      "name": "M8-as autópálya (Magyarország)",
+      "european_route": "E66",
+      "route": "Balatonfőkajár (M7) – Sárbogárd (M81) – Dunaújváros (M6) – Kecskemét (M5) – Nagykőrös (M44) – Abony (M4 / M32)",
+      "length_total": "84 km",
+      "length_completed": "7 km",
+      "length_under_construction": "0 km",
+      "length_planned": "77 km"
+    },
+    {
+      "road": "M9",
+      "name": "M9-es autóút (Magyarország)",
+      "european_route": "",
+      "route": "Szekszárd (M6) – Nemesnádudvar",
+      "length_total": "80 km",
+      "length_completed": "21 km",
+      "length_under_construction": "0 km",
+      "length_planned": "59 km"
+    },
+    {
+      "road": "M10",
+      "name": "M10-es autópálya (Magyarország)",
+      "european_route": "",
+      "route": "Budakalász (M0) – Kesztölc (M100)",
+      "length_total": "23 km",
+      "length_completed": "0 km",
+      "length_under_construction": "0 km",
+      "length_planned": "23 km"
+    },
+    {
+      "road": "M15",
+      "name": "M15-ös autópálya (Magyarország)",
+      "european_route": "E65, E75",
+      "route": "Levél (M1 / M86) – Rajka / Szlovákia",
+      "length_total": "15 km",
+      "length_completed": "14 km",
+      "length_under_construction": "",
+      "length_planned": ""
+    },
+    {
+      "road": "M19",
+      "name": "M19-es autóút (Magyarország)",
+      "european_route": "",
+      "route": "Győr -kelet (M1) – Győr -észak",
+      "length_total": "12 km",
+      "length_completed": "12 km",
+      "length_under_construction": "",
+      "length_planned": ""
+    },
+    {
+      "road": "M25",
+      "name": "M25-ös autóút (Magyarország)",
+      "european_route": "",
+      "route": "Kál (M3) – Eger",
+      "length_total": "19 km",
+      "length_completed": "19 km",
+      "length_under_construction": "",
+      "length_planned": ""
+    },
+    {
+      "road": "M30",
+      "name": "M30-as autópálya (Magyarország)",
+      "european_route": "E71, E79",
+      "route": "Emőd (M3) – Miskolc – Tornyosnémeti / Szlovákia",
+      "length_total": "89 km",
+      "length_completed": "89 km",
+      "length_under_construction": "",
+      "length_planned": ""
+    },
+    {
+      "road": "M31",
+      "name": "M31-es autópálya (Magyarország)",
+      "european_route": "E71",
+      "route": "Nagytarcsa (M0) – Gödöllő (M3)",
+      "length_total": "12 km",
+      "length_completed": "12 km",
+      "length_under_construction": "",
+      "length_planned": ""
+    },
+    {
+      "road": "M32",
+      "name": "M32-es autóút (Magyarország)",
+      "european_route": "",
+      "route": "Abony (M4 / M8) – Kál (M3 / M25)",
+      "length_total": "63 km",
+      "length_completed": "0 km",
+      "length_under_construction": "0 km",
+      "length_planned": "63 km"
+    },
+    {
+      "road": "M34",
+      "name": "M34-es autóút (Magyarország)",
+      "european_route": "E573",
+      "route": "Vásárosnamény (M3) – Záhony / Ukrajna",
+      "length_total": "36 km",
+      "length_completed": "0 km",
+      "length_under_construction": "0 km",
+      "length_planned": "36 km"
+    },
+    {
+      "road": "M35",
+      "name": "M35-ös autópálya (Magyarország)",
+      "european_route": "E79, E573",
+      "route": "Görbeháza (M3) – Debrecen – Berettyóújfalu (M4)",
+      "length_total": "59 km",
+      "length_completed": "59 km",
+      "length_under_construction": "",
+      "length_planned": ""
+    },
+    {
+      "road": "M43",
+      "name": "M43-as autópálya (Magyarország)",
+      "european_route": "E68",
+      "route": "Szeged (M5) – Makó – Csanádpalota / Románia",
+      "length_total": "66 km",
+      "length_completed": "66 km",
+      "length_under_construction": "",
+      "length_planned": ""
+    },
+    {
+      "road": "M44",
+      "name": "M44-es autóút (Magyarország)",
+      "european_route": "",
+      "route": "Kecskemét (M8) – Szarvas – Békéscsaba – Méhkerék / Románia",
+      "length_total": "171 km",
+      "length_completed": "128 km",
+      "length_under_construction": "0 km",
+      "length_planned": "43 km"
+    },
+    {
+      "road": "M49",
+      "name": "M49-es autóút (Magyarország)",
+      "european_route": "",
+      "route": "Őr (M3) – Mátészalka – Csenger / Románia",
+      "length_total": "46 km",
+      "length_completed": "28 km",
+      "length_under_construction": "18 km",
+      "length_planned": ""
+    },
+    {
+      "road": "M51",
+      "name": "M51-es autóút (Magyarország)",
+      "european_route": "",
+      "route": "Budapest (M5) – Dunaharaszti (M0)",
+      "length_total": "6 km",
+      "length_completed": "6 km",
+      "length_under_construction": "",
+      "length_planned": ""
+    },
+    {
+      "road": "M60",
+      "name": "M60-as autópálya (Magyarország)",
+      "european_route": "",
+      "route": "Bóly (M6) – Pécs – Szigetvár (M90) – Barcs / Horvátország",
+      "length_total": "99 km",
+      "length_completed": "31 km",
+      "length_under_construction": "0 km",
+      "length_planned": "68 km"
+    },
+    {
+      "road": "M70",
+      "name": "M70-es autópálya (Magyarország)",
+      "european_route": "E653",
+      "route": "Letenye (M7) – Tornyiszentmiklós / Szlovénia",
+      "length_total": "20 km",
+      "length_completed": "20 km",
+      "length_under_construction": "",
+      "length_planned": ""
+    },
+    {
+      "road": "M76",
+      "name": "M76-os autóút (Magyarország)",
+      "european_route": "",
+      "route": "Hollád (M7) – Keszthely – Zalaegerszeg – Körmend (M80 / M86)",
+      "length_total": "85 km",
+      "length_completed": "7 km",
+      "length_under_construction": "0 km",
+      "length_planned": "78 km"
+    },
+    {
+      "road": "M80",
+      "name": "M80-as autóút (Magyarország)",
+      "european_route": "E66",
+      "route": "Körmend (M76 / M86) – Rábafüzes / Ausztria",
+      "length_total": "29 km",
+      "length_completed": "29 km",
+      "length_under_construction": "",
+      "length_planned": ""
+    },
+    {
+      "road": "M81",
+      "name": "M81-es autóút (Magyarország)",
+      "european_route": "",
+      "route": "Szlovákia / Komárom – Kisigmánd (M1)",
+      "length_total": "12 km",
+      "length_completed": "0 km",
+      "length_under_construction": "0 km",
+      "length_planned": "12 km"
+    },
+    {
+      "road": "M85",
+      "name": "M85-ös autóút (Magyarország)",
+      "european_route": "",
+      "route": "Győr (M1) – Csorna (M86) – Sopron / Ausztria",
+      "length_total": "94 km",
+      "length_completed": "94 km",
+      "length_under_construction": "",
+      "length_planned": ""
+    },
+    {
+      "road": "M86",
+      "name": "M86-os autóút (Magyarország)",
+      "european_route": "E65",
+      "route": "Körmend (M76 / M80) – Szombathely (M87) – Csorna (M85) – Levél (M1 / M15)",
+      "length_total": "126 km",
+      "length_completed": "64 km (+4km M85)",
+      "length_under_construction": "0 km",
+      "length_planned": "58 km"
+    },
+    {
+      "road": "M87",
+      "name": "M87-es autóút (Magyarország)",
+      "european_route": "",
+      "route": "Szombathely (M86) – Kőszeg / Ausztria",
+      "length_total": "17 km",
+      "length_completed": "0 km",
+      "length_under_construction": "0 km",
+      "length_planned": "17 km"
+    },
+    {
+      "road": "M90",
+      "name": "M90-es autóút (Magyarország)",
+      "european_route": "E661",
+      "route": "Hollád (M7 / M76) – Kaposvár – Szigetvár (M60), majd Bóly (M6 / M60) – Tompa – Szeged (M5 / M43)",
+      "length_total": "221 km",
+      "length_completed": "0 km",
+      "length_under_construction": "0 km",
+      "length_planned": "221 km"
+    },
+    {
+      "road": "M100",
+      "name": "M100-as autóút (Magyarország)",
+      "european_route": "",
+      "route": "Szlovákia / Esztergom – Martonvásár (M7) – Ercsi (M6) – Újhartyán (M5) – Albertirsa (M4)",
+      "length_total": "126 km",
+      "length_completed": "0 km",
+      "length_under_construction": "0 km",
+      "length_planned": "126 km"
+    },
+    {
+      "road": "M200",
+      "name": "M200-as autóút (Magyarország)",
+      "european_route": "",
+      "route": "Kisigmánd (M1) – Székesfehérvár (M7) – Sárbogárd (M8)",
+      "length_total": "102 km",
+      "length_completed": "0 km",
+      "length_under_construction": "0 km",
+      "length_planned": "102 km"
+    }
+  ],
+  "meta": {
+    "title": "Magyarország autópályái és autóútjai - Free Download",
+    "description": "Magyarország autópályáinak és autóútjainak listája az európai útszámmal, az érintett településekkel, valamint a teljes, elkészült, épülő és tervezett hosszal. Contains 34 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Magyarország autópályái és autóútjai | ListBase",
+    "seo_description": "Download Magyarország autópályái és autóútjai — 34 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 34 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

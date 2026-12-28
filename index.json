@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-28T02:21:37.357Z",
-  "total_datasets": 651,
-  "total_records": 287198,
+  "generated": "2026-12-28T02:21:46.777Z",
+  "total_datasets": 652,
+  "total_records": 287232,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 30
+      "dataset_count": 31
     },
     {
       "id": "units",
@@ -18559,6 +18559,35 @@
         "xlsx": {
           "name": "hu-vendegejszakak-regionkent_HU.xlsx",
           "size": 7656
+        }
+      }
+    },
+    {
+      "id": "hu-autopalya-es-autoutak",
+      "name": "Magyarország autópályái és autóútjai",
+      "category": "transport",
+      "record_count": 34,
+      "columns": [
+        "road",
+        "name",
+        "european_route",
+        "route",
+        "length_total",
+        "length_completed",
+        "length_under_construction",
+        "length_planned"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 13742,
+      "files": {
+        "csv": {
+          "name": "hu-autopalya-es-autoutak_HU.csv",
+          "size": 5272
+        },
+        "xlsx": {
+          "name": "hu-autopalya-es-autoutak_HU.xlsx",
+          "size": 9604
         }
       }
     },
