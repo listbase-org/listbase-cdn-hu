@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-27T02:27:05.598Z",
-  "total_datasets": 650,
-  "total_records": 287172,
+  "generated": "2026-12-28T02:21:37.357Z",
+  "total_datasets": 651,
+  "total_records": 287198,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 29
+      "dataset_count": 30
     },
     {
       "id": "units",
@@ -19087,6 +19087,35 @@
         "xlsx": {
           "name": "hu-leghosszabb-hidak_HU.xlsx",
           "size": 18334
+        }
+      }
+    },
+    {
+      "id": "hu-legitarsasagok",
+      "name": "Magyarországi légitársaságok",
+      "category": "transport",
+      "record_count": 26,
+      "columns": [
+        "airline",
+        "iata",
+        "icao",
+        "callsign",
+        "founded",
+        "ceased",
+        "note",
+        "status"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 8236,
+      "files": {
+        "csv": {
+          "name": "hu-legitarsasagok_HU.csv",
+          "size": 2562
+        },
+        "xlsx": {
+          "name": "hu-legitarsasagok_HU.xlsx",
+          "size": 8668
         }
       }
     },

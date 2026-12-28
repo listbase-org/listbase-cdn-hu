@@ -1,0 +1,326 @@
+{
+  "id": "hu-legitarsasagok",
+  "name": "Magyarországi légitársaságok",
+  "title": "Magyarországi légitársaságok",
+  "description": "Magyarországi légitársaságok listája: jelenlegi, Magyarországon bejegyzett de repülési tevékenységet nem végző, valamint megszűnt légitársaságok IATA- és ICAO-kóddal, hívójellel, alapítási és megszűnési évvel.",
+  "category": "transport",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 26,
+  "columns": [
+    {
+      "key": "airline",
+      "label": "Airline",
+      "type": "string"
+    },
+    {
+      "key": "iata",
+      "label": "Iata",
+      "type": "string"
+    },
+    {
+      "key": "icao",
+      "label": "Icao",
+      "type": "string"
+    },
+    {
+      "key": "callsign",
+      "label": "Callsign",
+      "type": "string"
+    },
+    {
+      "key": "founded",
+      "label": "Founded",
+      "type": "number"
+    },
+    {
+      "key": "ceased",
+      "label": "Ceased",
+      "type": "number"
+    },
+    {
+      "key": "note",
+      "label": "Note",
+      "type": "string"
+    },
+    {
+      "key": "status",
+      "label": "Status",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "airline": "Airmax Cargo Budapest",
+      "iata": "",
+      "icao": "",
+      "callsign": "",
+      "founded": "2000",
+      "ceased": "",
+      "note": "",
+      "status": "jelenlegi"
+    },
+    {
+      "airline": "Budapest Aircraft Services",
+      "iata": "",
+      "icao": "BPS",
+      "callsign": "BASE",
+      "founded": "1991",
+      "ceased": "",
+      "note": "",
+      "status": "jelenlegi"
+    },
+    {
+      "airline": "Fleet Air",
+      "iata": "",
+      "icao": "FRF",
+      "callsign": "FAIRFLEET",
+      "founded": "2007",
+      "ceased": "",
+      "note": "",
+      "status": "jelenlegi"
+    },
+    {
+      "airline": "Smartwings Hungary",
+      "iata": "7O",
+      "icao": "TVL",
+      "callsign": "TRAVEL SERVICE",
+      "founded": "2001",
+      "ceased": "",
+      "note": "A Smartwings magyarországi leányvállalata",
+      "status": "jelenlegi"
+    },
+    {
+      "airline": "Wizz Air",
+      "iata": "W6",
+      "icao": "WZZ",
+      "callsign": "WIZZ AIR",
+      "founded": "2003",
+      "ceased": "",
+      "note": "",
+      "status": "jelenlegi"
+    },
+    {
+      "airline": "Hungary Airlines",
+      "iata": "2G",
+      "icao": "HUA",
+      "callsign": "HUNGARY",
+      "founded": "2021",
+      "ceased": "",
+      "note": "",
+      "status": "jelenlegi"
+    },
+    {
+      "airline": "Aeroexpress Regional",
+      "iata": "",
+      "icao": "",
+      "callsign": "",
+      "founded": "2022",
+      "ceased": "",
+      "note": "",
+      "status": "jelenlegi"
+    },
+    {
+      "airline": "Ronan Air",
+      "iata": "",
+      "icao": "",
+      "callsign": "",
+      "founded": "2014",
+      "ceased": "",
+      "note": "Tulajdonosa egy srí lanka-i üzletember, a cég Vecsésre van bejegyezve. A repülés megkezdését 2017-re ígérték, de ez sosem valósult meg.",
+      "status": "bejegyzett, nem üzemelő"
+    },
+    {
+      "airline": "Sólyom Hungarian Airways",
+      "iata": "",
+      "icao": "HUN",
+      "callsign": "HUNGARIAN",
+      "founded": "2013",
+      "ceased": "",
+      "note": "A társaság két bérelt repülőgéppel rendelkezett, de fizetésképtelensége miatt utasokat sosem szállított.",
+      "status": "bejegyzett, nem üzemelő"
+    },
+    {
+      "airline": "ABC Air Hungary",
+      "iata": "",
+      "icao": "AHU",
+      "callsign": "ABC HUNGARY",
+      "founded": "1998",
+      "ceased": "2015",
+      "note": "",
+      "status": "megszűnt"
+    },
+    {
+      "airline": "Aeroexpress Rt.",
+      "iata": "",
+      "icao": "AXR",
+      "callsign": "",
+      "founded": "1922",
+      "ceased": "1926",
+      "note": "",
+      "status": "megszűnt"
+    },
+    {
+      "airline": "ASL Airlines Hungary",
+      "iata": "",
+      "icao": "FAH",
+      "callsign": "BLUE STRIP",
+      "founded": "1990",
+      "ceased": "2021",
+      "note": "A Farnair Europe magyarországi leányvállalata volt.",
+      "status": "megszűnt"
+    },
+    {
+      "airline": "Atlant-Hungary Airlines",
+      "iata": "",
+      "icao": "ATU",
+      "callsign": "",
+      "founded": "2000",
+      "ceased": "2007",
+      "note": "2003-tól Farkas Bertalan volt a cég elnöke",
+      "status": "megszűnt"
+    },
+    {
+      "airline": "Aviaexpress",
+      "iata": "RX",
+      "icao": "AEH",
+      "callsign": "",
+      "founded": "1988",
+      "ceased": "2003",
+      "note": "",
+      "status": "megszűnt"
+    },
+    {
+      "airline": "CityLine Hungary",
+      "iata": "ZM",
+      "icao": "CNB",
+      "callsign": "CITYHUN",
+      "founded": "2003",
+      "ceased": "2015",
+      "note": "",
+      "status": "megszűnt"
+    },
+    {
+      "airline": "Cívis Air",
+      "iata": "",
+      "icao": "",
+      "callsign": "",
+      "founded": "2006",
+      "ceased": "2006",
+      "note": "A német OLT Express Budapest-Debrecen belföldi járatára tervezett cég",
+      "status": "megszűnt"
+    },
+    {
+      "airline": "HUK Magyar-Ukrán Légitársaság",
+      "iata": "",
+      "icao": "HUK",
+      "callsign": "",
+      "founded": "1992",
+      "ceased": "2002",
+      "note": "",
+      "status": "megszűnt"
+    },
+    {
+      "airline": "Hungarian Charter Airlines",
+      "iata": "",
+      "icao": "",
+      "callsign": "",
+      "founded": "2013",
+      "ceased": "2014",
+      "note": "A szlovák Samair leányvállalata, ami a Samair csődjével megszűnt",
+      "status": "megszűnt"
+    },
+    {
+      "airline": "Hungarian World Airways",
+      "iata": "",
+      "icao": "",
+      "callsign": "",
+      "founded": "2012",
+      "ceased": "2014",
+      "note": "egyetlen repült óra nélkül szűnt meg, flottája sohasem volt",
+      "status": "megszűnt"
+    },
+    {
+      "airline": "Magyar Aeroforgalmi Rt.",
+      "iata": "",
+      "icao": "",
+      "callsign": "",
+      "founded": "1920",
+      "ceased": "1921",
+      "note": "röviden: Maefort",
+      "status": "megszűnt"
+    },
+    {
+      "airline": "Magyar Légiforgalmi Rt.",
+      "iata": "",
+      "icao": "MLR",
+      "callsign": "",
+      "founded": "1922",
+      "ceased": "1946",
+      "note": "röviden: Malert",
+      "status": "megszűnt"
+    },
+    {
+      "airline": "Malév",
+      "iata": "MA",
+      "icao": "MAH",
+      "callsign": "MALÉV",
+      "founded": "1954",
+      "ceased": "2012",
+      "note": "",
+      "status": "megszűnt"
+    },
+    {
+      "airline": "Malév Express",
+      "iata": "",
+      "icao": "MEH",
+      "callsign": "",
+      "founded": "2002",
+      "ceased": "2005",
+      "note": "A Malév regionális kísérlete - beolvadt a Malévba",
+      "status": "megszűnt"
+    },
+    {
+      "airline": "Maszovlet",
+      "iata": "",
+      "icao": "MSU",
+      "callsign": "",
+      "founded": "1946",
+      "ceased": "1954",
+      "note": "1954-ben 100%-os magyar tulajdonba került, új neve Malév lett",
+      "status": "megszűnt"
+    },
+    {
+      "airline": "Pannon Airlines",
+      "iata": "PU",
+      "icao": "PHU",
+      "callsign": "",
+      "founded": "1999",
+      "ceased": "2002",
+      "note": "",
+      "status": "megszűnt"
+    },
+    {
+      "airline": "SkyEurope Airlines Hungary",
+      "iata": "5P",
+      "icao": "HSK",
+      "callsign": "",
+      "founded": "2003",
+      "ceased": "2007",
+      "note": "A SkyEurope magyarországi leányvállalata",
+      "status": "megszűnt"
+    }
+  ],
+  "meta": {
+    "title": "Magyarországi légitársaságok - Free Download",
+    "description": "Magyarországi légitársaságok listája: jelenlegi, Magyarországon bejegyzett de repülési tevékenységet nem végző, valamint megszűnt légitársaságok IATA- és ICAO-kóddal, hívójellel, alapítási és megszűnési évvel. Contains 26 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Magyarországi légitársaságok | ListBase",
+    "seo_description": "Download Magyarországi légitársaságok — 26 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 26 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
