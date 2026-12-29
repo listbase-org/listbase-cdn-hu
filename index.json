@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-29T02:30:58.763Z",
-  "total_datasets": 655,
-  "total_records": 287378,
+  "generated": "2026-12-29T02:31:10.661Z",
+  "total_datasets": 656,
+  "total_records": 287385,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "language",
@@ -10748,6 +10748,32 @@
         "xlsx": {
           "name": "hu-nadorok_HU.xlsx",
           "size": 12957
+        }
+      }
+    },
+    {
+      "id": "hu-trianoni-beke-elcsatolt-teruletek",
+      "name": "A trianoni béke következtében elcsatolt területek",
+      "category": "history",
+      "record_count": 7,
+      "columns": [
+        "ceded_territory",
+        "recipient_state",
+        "area_km2",
+        "share_pct",
+        "notes"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Trianoni_b%C3%A9ke",
+      "updated": "2026-12",
+      "size": 3336,
+      "files": {
+        "csv": {
+          "name": "hu-trianoni-beke-elcsatolt-teruletek_HU.csv",
+          "size": 761
+        },
+        "xlsx": {
+          "name": "hu-trianoni-beke-elcsatolt-teruletek_HU.xlsx",
+          "size": 7300
         }
       }
     },

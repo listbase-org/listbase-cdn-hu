@@ -1,0 +1,100 @@
+{
+  "id": "hu-trianoni-beke-elcsatolt-teruletek",
+  "name": "A trianoni béke következtében elcsatolt területek",
+  "title": "A trianoni béke következtében elcsatolt területek",
+  "description": "A Magyar Királyságtól a trianoni béke után elcsatolt területek, a fogadó államok, valamint az egyes területek nagysága és aránya.",
+  "category": "history",
+  "source": "https://hu.wikipedia.org/wiki/Trianoni_b%C3%A9ke",
+  "source_url": "https://hu.wikipedia.org/wiki/Trianoni_b%C3%A9ke",
+  "updated": "2026-12",
+  "record_count": 7,
+  "columns": [
+    {
+      "key": "ceded_territory",
+      "label": "Ceded Territory",
+      "type": "string"
+    },
+    {
+      "key": "recipient_state",
+      "label": "Recipient State",
+      "type": "string"
+    },
+    {
+      "key": "area_km2",
+      "label": "Area Km2",
+      "type": "number"
+    },
+    {
+      "key": "share_pct",
+      "label": "Share Pct",
+      "type": "string"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "ceded_territory": "Erdély, Máramaros, Partium és a Kelet-Bánság",
+      "recipient_state": "Románia",
+      "area_km2": "102.813",
+      "share_pct": "31,78",
+      "notes": ""
+    },
+    {
+      "ceded_territory": "Felvidék, Kárpátalja és a Csallóköz",
+      "recipient_state": "Csehszlovákia",
+      "area_km2": "61.646",
+      "share_pct": "18,9",
+      "notes": "Ma Szlovákia és Ukrajna"
+    },
+    {
+      "ceded_territory": "Drávaköz, Bácska, Nyugat-Bánság, Vendvidék nagyobb része (ma a Muravidék) és a Muraköz",
+      "recipient_state": "Szerb–Horvát–Szlovén Királyság",
+      "area_km2": "20.829",
+      "share_pct": "6,04",
+      "notes": "Ma Szerbia, Horvátország és Szlovénia"
+    },
+    {
+      "ceded_territory": "Őrvidék",
+      "recipient_state": "Ausztria",
+      "area_km2": "4020",
+      "share_pct": "1,42",
+      "notes": "németül Burgenland"
+    },
+    {
+      "ceded_territory": "Szepes és Árva vármegye egyes települései",
+      "recipient_state": "Lengyelország",
+      "area_km2": "589",
+      "share_pct": "0,20",
+      "notes": ""
+    },
+    {
+      "ceded_territory": "Horvát-Szlavónország",
+      "recipient_state": "Szerb–Horvát–Szlovén Királyság",
+      "area_km2": "42 541",
+      "share_pct": "12,87",
+      "notes": ""
+    },
+    {
+      "ceded_territory": "Fiume",
+      "recipient_state": "független, majd Olaszország",
+      "area_km2": "21",
+      "share_pct": "0,0065",
+      "notes": "Ma Horvátország"
+    }
+  ],
+  "meta": {
+    "title": "A trianoni béke következtében elcsatolt területek - Free Download",
+    "description": "A Magyar Királyságtól a trianoni béke után elcsatolt területek, a fogadó államok, valamint az egyes területek nagysága és aránya. Contains 7 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "A trianoni béke következtében elcsatolt területek | ListBase",
+    "seo_description": "Download A trianoni béke következtében elcsatolt területek — 7 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 7 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Trianoni_b%C3%A9ke"
+    ]
+  }
+}
