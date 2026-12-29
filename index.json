@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-28T02:21:55.325Z",
-  "total_datasets": 653,
-  "total_records": 287258,
+  "generated": "2026-12-29T02:30:44.598Z",
+  "total_datasets": 654,
+  "total_records": 287290,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "time",
@@ -17905,6 +17905,32 @@
         "xlsx": {
           "name": "hu-magyar-feltalalok_HU.xlsx",
           "size": 10451
+        }
+      }
+    },
+    {
+      "id": "hu-mindig-tv-adoallomasok",
+      "name": "A Mindig TV digitális televíziós adóállomásai Magyarországon",
+      "category": "tech",
+      "record_count": 32,
+      "columns": [
+        "transmitter",
+        "mux_a_channel",
+        "mux_a_frequency",
+        "mux_b_channel",
+        "mux_b_frequency"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Mindig_TV",
+      "updated": "2026-12",
+      "size": 7840,
+      "files": {
+        "csv": {
+          "name": "hu-mindig-tv-adoallomasok_HU.csv",
+          "size": 1750
+        },
+        "xlsx": {
+          "name": "hu-mindig-tv-adoallomasok_HU.xlsx",
+          "size": 8068
         }
       }
     },

@@ -1,0 +1,275 @@
+{
+  "id": "hu-mindig-tv-adoallomasok",
+  "name": "A Mindig TV digitális televíziós adóállomásai Magyarországon",
+  "title": "A Mindig TV digitális televíziós adóállomásai Magyarországon",
+  "description": "A magyarországi földfelszíni digitális televíziós hálózat adóállomásai, a MUX A és MUX B multiplexek csatornáival és frekvenciáival.",
+  "category": "tech",
+  "source": "https://hu.wikipedia.org/wiki/Mindig_TV",
+  "source_url": "https://hu.wikipedia.org/wiki/Mindig_TV",
+  "updated": "2026-12",
+  "record_count": 32,
+  "columns": [
+    {
+      "key": "transmitter",
+      "label": "Transmitter",
+      "type": "string"
+    },
+    {
+      "key": "mux_a_channel",
+      "label": "Mux A Channel",
+      "type": "number"
+    },
+    {
+      "key": "mux_a_frequency",
+      "label": "Mux A Frequency",
+      "type": "string"
+    },
+    {
+      "key": "mux_b_channel",
+      "label": "Mux B Channel",
+      "type": "number"
+    },
+    {
+      "key": "mux_b_frequency",
+      "label": "Mux B Frequency",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "transmitter": "Aggtelek / Perkupa, Szár-hegy",
+      "mux_a_channel": "45",
+      "mux_a_frequency": "666 MHz",
+      "mux_b_channel": "35",
+      "mux_b_frequency": "586 MHz"
+    },
+    {
+      "transmitter": "Békéscsaba / Felsőnyomás",
+      "mux_a_channel": "37",
+      "mux_a_frequency": "602 MHz",
+      "mux_b_channel": "41",
+      "mux_b_frequency": "634 MHz"
+    },
+    {
+      "transmitter": "Budapest / Széchenyi-hegy",
+      "mux_a_channel": "24",
+      "mux_a_frequency": "498 MHz",
+      "mux_b_channel": "41",
+      "mux_b_frequency": "634 MHz"
+    },
+    {
+      "transmitter": "Budapest / Hármashatár-hegy",
+      "mux_a_channel": "24",
+      "mux_a_frequency": "498 MHz",
+      "mux_b_channel": "41",
+      "mux_b_frequency": "634 MHz"
+    },
+    {
+      "transmitter": "Budapest / Száva utca",
+      "mux_a_channel": "24",
+      "mux_a_frequency": "498 MHz",
+      "mux_b_channel": "41",
+      "mux_b_frequency": "634 MHz"
+    },
+    {
+      "transmitter": "Csávoly",
+      "mux_a_channel": "25",
+      "mux_a_frequency": "506 MHz",
+      "mux_b_channel": "28",
+      "mux_b_frequency": "530 MHz"
+    },
+    {
+      "transmitter": "Debrecen / Pallag",
+      "mux_a_channel": "40",
+      "mux_a_frequency": "626 MHz",
+      "mux_b_channel": "32",
+      "mux_b_frequency": "562 MHz"
+    },
+    {
+      "transmitter": "Fehérgyarmat / Penyige",
+      "mux_a_channel": "24",
+      "mux_a_frequency": "498 MHz",
+      "mux_b_channel": "41",
+      "mux_b_frequency": "634 MHz"
+    },
+    {
+      "transmitter": "Gerecse",
+      "mux_a_channel": "26",
+      "mux_a_frequency": "514 MHz",
+      "mux_b_channel": "41",
+      "mux_b_frequency": "634 MHz"
+    },
+    {
+      "transmitter": "Győr / Szabadhegy",
+      "mux_a_channel": "35",
+      "mux_a_frequency": "586 MHz",
+      "mux_b_channel": "46",
+      "mux_b_frequency": "674 MHz"
+    },
+    {
+      "transmitter": "Kab-hegy",
+      "mux_a_channel": "35",
+      "mux_a_frequency": "586 MHz",
+      "mux_b_channel": "46",
+      "mux_b_frequency": "674 MHz"
+    },
+    {
+      "transmitter": "Karancs",
+      "mux_a_channel": "24",
+      "mux_a_frequency": "498 MHz",
+      "mux_b_channel": "36",
+      "mux_b_frequency": "594 MHz"
+    },
+    {
+      "transmitter": "Karcag / ipari-park",
+      "mux_a_channel": "30",
+      "mux_a_frequency": "546 MHz",
+      "mux_b_channel": "36",
+      "mux_b_frequency": "594 MHz"
+    },
+    {
+      "transmitter": "Kecskemét / víztorony, Ipoly utca",
+      "mux_a_channel": "39",
+      "mux_a_frequency": "618 MHz",
+      "mux_b_channel": "36",
+      "mux_b_frequency": "594 MHz"
+    },
+    {
+      "transmitter": "Kékes",
+      "mux_a_channel": "39",
+      "mux_a_frequency": "618 MHz",
+      "mux_b_channel": "36",
+      "mux_b_frequency": "594 MHz"
+    },
+    {
+      "transmitter": "Kiskőrös / Csengőd",
+      "mux_a_channel": "25",
+      "mux_a_frequency": "506 MHz",
+      "mux_b_channel": "28",
+      "mux_b_frequency": "530 MHz"
+    },
+    {
+      "transmitter": "Komádi",
+      "mux_a_channel": "40",
+      "mux_a_frequency": "626 MHz",
+      "mux_b_channel": "32",
+      "mux_b_frequency": "562 MHz"
+    },
+    {
+      "transmitter": "Miskolc / Avas",
+      "mux_a_channel": "45",
+      "mux_a_frequency": "666 MHz",
+      "mux_b_channel": "35",
+      "mux_b_frequency": "586 MHz"
+    },
+    {
+      "transmitter": "Mosonmagyaróvár",
+      "mux_a_channel": "35",
+      "mux_a_frequency": "586 MHz",
+      "mux_b_channel": "46",
+      "mux_b_frequency": "674 MHz"
+    },
+    {
+      "transmitter": "Nagy-Hideg-hegy",
+      "mux_a_channel": "24",
+      "mux_a_frequency": "498 MHz",
+      "mux_b_channel": "41",
+      "mux_b_frequency": "634 MHz"
+    },
+    {
+      "transmitter": "Nagykanizsa / Újudvar",
+      "mux_a_channel": "41",
+      "mux_a_frequency": "634 MHz",
+      "mux_b_channel": "24",
+      "mux_b_frequency": "498 MHz"
+    },
+    {
+      "transmitter": "Nyíregyháza / víztorony",
+      "mux_a_channel": "26",
+      "mux_a_frequency": "514 MHz",
+      "mux_b_channel": "35",
+      "mux_b_frequency": "586 MHz"
+    },
+    {
+      "transmitter": "Pécs / Misina-tető",
+      "mux_a_channel": "37",
+      "mux_a_frequency": "602 MHz",
+      "mux_b_channel": "47",
+      "mux_b_frequency": "682 MHz"
+    },
+    {
+      "transmitter": "Sopron / Dalos-hegy",
+      "mux_a_channel": "40",
+      "mux_a_frequency": "626 MHz",
+      "mux_b_channel": "33",
+      "mux_b_frequency": "570 MHz"
+    },
+    {
+      "transmitter": "Szeged / Újszeged",
+      "mux_a_channel": "26",
+      "mux_a_frequency": "514 MHz",
+      "mux_b_channel": "31",
+      "mux_b_frequency": "554 MHz"
+    },
+    {
+      "transmitter": "Székesfehérvár / Temesi utca",
+      "mux_a_channel": "43",
+      "mux_a_frequency": "650 MHz",
+      "mux_b_channel": "30",
+      "mux_b_frequency": "546 MHz"
+    },
+    {
+      "transmitter": "Szentes",
+      "mux_a_channel": "26",
+      "mux_a_frequency": "514 MHz",
+      "mux_b_channel": "31",
+      "mux_b_frequency": "554 MHz"
+    },
+    {
+      "transmitter": "Szolnok / Besenyszögi út",
+      "mux_a_channel": "30",
+      "mux_a_frequency": "546 MHz",
+      "mux_b_channel": "36",
+      "mux_b_frequency": "594 MHz"
+    },
+    {
+      "transmitter": "Szombathely / Torony",
+      "mux_a_channel": "41",
+      "mux_a_frequency": "634 MHz",
+      "mux_b_channel": "33",
+      "mux_b_frequency": "570 MHz"
+    },
+    {
+      "transmitter": "Tokaj / Nagy-Kopasz",
+      "mux_a_channel": "26",
+      "mux_a_frequency": "514 MHz",
+      "mux_b_channel": "35",
+      "mux_b_frequency": "586 MHz"
+    },
+    {
+      "transmitter": "Úzd / Sárszentlőrinc",
+      "mux_a_channel": "37",
+      "mux_a_frequency": "602 MHz",
+      "mux_b_channel": "47",
+      "mux_b_frequency": "682 MHz"
+    },
+    {
+      "transmitter": "Vasvár / Hegyhátsál",
+      "mux_a_channel": "41",
+      "mux_a_frequency": "634 MHz",
+      "mux_b_channel": "33",
+      "mux_b_frequency": "570 MHz"
+    }
+  ],
+  "meta": {
+    "title": "A Mindig TV digitális televíziós adóállomásai Magyarországon - Free Download",
+    "description": "A magyarországi földfelszíni digitális televíziós hálózat adóállomásai, a MUX A és MUX B multiplexek csatornáival és frekvenciáival. Contains 32 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "A Mindig TV digitális televíziós adóállomásai Magyarországon | ListBase",
+    "seo_description": "Download A Mindig TV digitális televíziós adóállomásai Magyarországon — 32 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 32 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Mindig_TV"
+    ]
+  }
+}
