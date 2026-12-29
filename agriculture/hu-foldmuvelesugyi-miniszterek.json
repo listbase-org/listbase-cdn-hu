@@ -1,0 +1,760 @@
+{
+  "id": "hu-foldmuvelesugyi-miniszterek",
+  "name": "Magyarország földművelésügyi miniszterei",
+  "title": "Magyarország földművelésügyi miniszterei",
+  "description": "A magyarországi földművelésügyi tárcát irányító politikusok 1848-tól, hivatali idejükkel és pártjukkal.",
+  "category": "agriculture",
+  "source": "https://hu.wikipedia.org/wiki/Magyarorsz%C3%A1g_f%C3%B6ldm%C5%B1vel%C3%A9s%C3%BCgyi_minisztereinek_list%C3%A1ja",
+  "source_url": "https://hu.wikipedia.org/wiki/Magyarorsz%C3%A1g_f%C3%B6ldm%C5%B1vel%C3%A9s%C3%BCgyi_minisztereinek_list%C3%A1ja",
+  "updated": "2026-12",
+  "record_count": 88,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "start",
+      "label": "Start",
+      "type": "string"
+    },
+    {
+      "key": "end",
+      "label": "End",
+      "type": "string"
+    },
+    {
+      "key": "party",
+      "label": "Party",
+      "type": "string"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    },
+    {
+      "key": "office",
+      "label": "Office",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Klauzál Gábor",
+      "start": "1848. március 23.",
+      "end": "1848. október 2.",
+      "party": "Ellenzéki Párt",
+      "notes": "",
+      "office": "Földmívelés-, ipar-, és kereskedelemügyi miniszter (1848/1849, 1867–1889)"
+    },
+    {
+      "name": "Országos Honvédelmi Bizottmány",
+      "start": "1848. október 2.",
+      "end": "1849. május 2.",
+      "party": "OHB",
+      "notes": "Egy Kossuth Lajos vezette, tárcákat el nem osztó testület irányította",
+      "office": "Földmívelés-, ipar-, és kereskedelemügyi miniszter (1848/1849, 1867–1889)"
+    },
+    {
+      "name": "Batthyány Kázmér",
+      "start": "1849. május 2.",
+      "end": "1849. augusztus 11.",
+      "party": "Ellenzéki Párt",
+      "notes": "külügyminiszterként, ideiglenesen",
+      "office": "Földmívelés-, ipar-, és kereskedelemügyi miniszter (1848/1849, 1867–1889)"
+    },
+    {
+      "name": "A bécsi kormány hatáskörében",
+      "start": "1849. augusztus 11.",
+      "end": "1867. február 20.",
+      "party": "—",
+      "notes": "",
+      "office": "Földmívelés-, ipar-, és kereskedelemügyi miniszter (1848/1849, 1867–1889)"
+    },
+    {
+      "name": "Gorove István",
+      "start": "1867. február 20.",
+      "end": "1870. május 23.",
+      "party": "Deák Párt",
+      "notes": "",
+      "office": "Földmívelés-, ipar-, és kereskedelemügyi miniszter (1848/1849, 1867–1889)"
+    },
+    {
+      "name": "Szlávy József",
+      "start": "1870. május 23.",
+      "end": "1872. december 5.",
+      "party": "Deák Párt",
+      "notes": "",
+      "office": "Földmívelés-, ipar-, és kereskedelemügyi miniszter (1848/1849, 1867–1889)"
+    },
+    {
+      "name": "Zichy József",
+      "start": "1872. december 5.",
+      "end": "1874. március 21.",
+      "party": "Deák Párt",
+      "notes": "részben egyidőben közmunka- és közlekedésügyi miniszter is",
+      "office": "Földmívelés-, ipar-, és kereskedelemügyi miniszter (1848/1849, 1867–1889)"
+    },
+    {
+      "name": "Bartal György",
+      "start": "1874. március 21.",
+      "end": "1875. március 1.",
+      "party": "Deák Párt",
+      "notes": "",
+      "office": "Földmívelés-, ipar-, és kereskedelemügyi miniszter (1848/1849, 1867–1889)"
+    },
+    {
+      "name": "Simonyi Lajos",
+      "start": "1875. március 2.",
+      "end": "1876. augusztus 21.",
+      "party": "Szabadelvű Párt",
+      "notes": "",
+      "office": "Földmívelés-, ipar-, és kereskedelemügyi miniszter (1848/1849, 1867–1889)"
+    },
+    {
+      "name": "Trefort Ágoston",
+      "start": "1876. augusztus 21.",
+      "end": "1878. december 4.",
+      "party": "Szabadelvű Párt",
+      "notes": "vallás- és közoktatásügyi miniszterként, ideiglenesen",
+      "office": "Földmívelés-, ipar-, és kereskedelemügyi miniszter (1848/1849, 1867–1889)"
+    },
+    {
+      "name": "Kemény Gábor",
+      "start": "1878. december 4.",
+      "end": "1882. október 12.",
+      "party": "Szabadelvű Párt",
+      "notes": "",
+      "office": "Földmívelés-, ipar-, és kereskedelemügyi miniszter (1848/1849, 1867–1889)"
+    },
+    {
+      "name": "Széchényi Pál",
+      "start": "1882. október 12.",
+      "end": "1889. április 8.",
+      "party": "Szabadelvű Párt",
+      "notes": "",
+      "office": "Földmívelés-, ipar-, és kereskedelemügyi miniszter (1848/1849, 1867–1889)"
+    },
+    {
+      "name": "Szapáry Gyula",
+      "start": "1889. április 8.",
+      "end": "1889. június 15.",
+      "party": "Szabadelvű Párt",
+      "notes": "",
+      "office": "Földmívelés-, ipar-, és kereskedelemügyi miniszter (1848/1849, 1867–1889)"
+    },
+    {
+      "name": "Szapáry Gyula",
+      "start": "1889. június 16.",
+      "end": "1890. március 15.",
+      "party": "Szabadelvű Párt",
+      "notes": "",
+      "office": "Földmívelésügyi miniszter (1889–1919)"
+    },
+    {
+      "name": "Bethlen András",
+      "start": "1890. március 15.",
+      "end": "1894. június 10.",
+      "party": "Szabadelvű Párt",
+      "notes": "",
+      "office": "Földmívelésügyi miniszter (1889–1919)"
+    },
+    {
+      "name": "Fejérváry Géza",
+      "start": "1894. június 10.",
+      "end": "1894. július 16.",
+      "party": "pártonkívüli",
+      "notes": "honvédelmi miniszterként, ideiglenesen",
+      "office": "Földmívelésügyi miniszter (1889–1919)"
+    },
+    {
+      "name": "Festetics Andor",
+      "start": "1894. július 16.",
+      "end": "1895. november 2.",
+      "party": "Szabadelvű Párt",
+      "notes": "",
+      "office": "Földmívelésügyi miniszter (1889–1919)"
+    },
+    {
+      "name": "Darányi Ignác",
+      "start": "1895. november 2.",
+      "end": "1903. november 3.",
+      "party": "Szabadelvű Párt",
+      "notes": "",
+      "office": "Földmívelésügyi miniszter (1889–1919)"
+    },
+    {
+      "name": "Tallián Béla",
+      "start": "1903. november 3.",
+      "end": "1905. június 18.",
+      "party": "Szabadelvű Párt",
+      "notes": "",
+      "office": "Földmívelésügyi miniszter (1889–1919)"
+    },
+    {
+      "name": "György Endre",
+      "start": "1905. június 18.",
+      "end": "1905. október 18.",
+      "party": "Szabadelvű Párt (?)",
+      "notes": "",
+      "office": "Földmívelésügyi miniszter (1889–1919)"
+    },
+    {
+      "name": "Feilitzsch Artúr",
+      "start": "1905. október 18.",
+      "end": "1906. április 8.",
+      "party": "Szabadelvű Párt (?)",
+      "notes": "",
+      "office": "Földmívelésügyi miniszter (1889–1919)"
+    },
+    {
+      "name": "Darányi Ignác",
+      "start": "1906. április 8.",
+      "end": "1910. január 17.",
+      "party": "Országos Alkotmánypárt",
+      "notes": "",
+      "office": "Földmívelésügyi miniszter (1889–1919)"
+    },
+    {
+      "name": "Serényi Béla",
+      "start": "1910. január 17.",
+      "end": "1913. június 10.",
+      "party": "Nemzeti Munkapárt",
+      "notes": "",
+      "office": "Földmívelésügyi miniszter (1889–1919)"
+    },
+    {
+      "name": "Ghillány Imre",
+      "start": "1913. június 10.",
+      "end": "1917. június 15.",
+      "party": "Nemzeti Munkapárt",
+      "notes": "",
+      "office": "Földmívelésügyi miniszter (1889–1919)"
+    },
+    {
+      "name": "Mezőssy Béla",
+      "start": "1917. június 15.",
+      "end": "1918. január 25.",
+      "party": "Függetlenségi és 48-as (Kossuth) Párt",
+      "notes": "",
+      "office": "Földmívelésügyi miniszter (1889–1919)"
+    },
+    {
+      "name": "Wekerle Sándor",
+      "start": "1918. január 25.",
+      "end": "1918. február 11.",
+      "party": "48-as Alkotmánypárt",
+      "notes": "miniszterelnökként, ideiglenesen",
+      "office": "Földmívelésügyi miniszter (1889–1919)"
+    },
+    {
+      "name": "Serényi Béla",
+      "start": "1918. február 11.",
+      "end": "1918. október 31.",
+      "party": "Nemzeti Munkapárt",
+      "notes": "",
+      "office": "Földmívelésügyi miniszter (1889–1919)"
+    },
+    {
+      "name": "Buza Barna",
+      "start": "1918. október 31.",
+      "end": "1919. március 21.",
+      "party": "Függetlenségi és 48-as (Károlyi) Párt",
+      "notes": "",
+      "office": "Földmívelésügyi miniszter (1889–1919)"
+    },
+    {
+      "name": "Csizmadia Sándor",
+      "start": "1919. március 21.",
+      "end": "1919. április 3.",
+      "party": "MSZDP",
+      "notes": "",
+      "office": "Földmívelésügyi népbiztosok (1919. március 21. – június 29.)"
+    },
+    {
+      "name": "Nyisztor György",
+      "start": "1919. március 21.",
+      "end": "1919. július 24.",
+      "party": "KMP",
+      "notes": "",
+      "office": "Földmívelésügyi népbiztosok (1919. március 21. – június 29.)"
+    },
+    {
+      "name": "Hamburger Jenő",
+      "start": "1919. március 21.",
+      "end": "1919. június 29.",
+      "party": "MSZDP",
+      "notes": "",
+      "office": "Földmívelésügyi népbiztosok (1919. március 21. – június 29.)"
+    },
+    {
+      "name": "Vántus Károly",
+      "start": "1919. március 21.",
+      "end": "1919. június 29.",
+      "party": "MSZDP",
+      "notes": "",
+      "office": "Földmívelésügyi népbiztosok (1919. március 21. – június 29.)"
+    },
+    {
+      "name": "Nyisztor György",
+      "start": "1919. június 29.",
+      "end": "1919. június 29.",
+      "party": "KMP",
+      "notes": "",
+      "office": "Népgazdasági Tanács, földmívelésügyi főosztály-vezető (1919. június 29. – augusztus 1.)"
+    },
+    {
+      "name": "Hamburger Jenő",
+      "start": "1919. június 29.",
+      "end": "1919. augusztus 1.",
+      "party": "MSZDP",
+      "notes": "",
+      "office": "Népgazdasági Tanács, földmívelésügyi főosztály-vezető (1919. június 29. – augusztus 1.)"
+    },
+    {
+      "name": "Vántus Károly",
+      "start": "1919. június 29.",
+      "end": "1919. augusztus 1.",
+      "party": "MSZDP",
+      "notes": "",
+      "office": "Népgazdasági Tanács, földmívelésügyi főosztály-vezető (1919. június 29. – augusztus 1.)"
+    },
+    {
+      "name": "Takács József",
+      "start": "1919. augusztus 1.",
+      "end": "1919. augusztus 6.",
+      "party": "MSZDP",
+      "notes": "a központi munkástanács által megbízva",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "Győry Loránd",
+      "start": "1919. augusztus 7.",
+      "end": "1919. augusztus 15.",
+      "party": "pártonkívüli (?)",
+      "notes": "helyettes államtitkár megbízva a minisztérium ideiglenes vezetésével",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "Nagyatádi Szabó István",
+      "start": "1919. augusztus 15.",
+      "end": "1919. augusztus 27.",
+      "party": "Országos Kisgazdapárt",
+      "notes": "",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "Rubinek Gyula",
+      "start": "1919. augusztus 27.",
+      "end": "1920. augusztus 15.",
+      "party": "Országos Kisgazdapárt",
+      "notes": "1920. július 19. és augusztus 15. között már csak ideiglenesen, kereskedelmi miniszterként",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "Nagyatádi Szabó István",
+      "start": "1920. augusztus 15.",
+      "end": "1921. december 3.",
+      "party": "Országos Kisgazdapárt",
+      "notes": "",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "Mayer János",
+      "start": "1921. december 3.",
+      "end": "1922. június 16.",
+      "party": "Országos Kisgazdapárt",
+      "notes": "",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "Nagyatádi Szabó István",
+      "start": "1922. június 16.",
+      "end": "1924. október 14.",
+      "party": "Egységes Párt",
+      "notes": "",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "Bethlen István",
+      "start": "1924. október 14.",
+      "end": "1924. november 15.",
+      "party": "Egységes Párt",
+      "notes": "",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "Schandl Károly",
+      "start": "1924. október 14.",
+      "end": "1924. november 15.",
+      "party": "Egységes Párt",
+      "notes": "államtitkárként megbízva az adminisztratív teendők miniszteri hatáskörben irányításával",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "Mayer János",
+      "start": "1924. november 15.",
+      "end": "1931. augusztus 24.",
+      "party": "Egységes Párt",
+      "notes": "",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "Ivády Béla",
+      "start": "1931. augusztus 24.",
+      "end": "1932. február 4.",
+      "party": "Egységes Párt",
+      "notes": "",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "Purgly Emil",
+      "start": "1932. február 4.",
+      "end": "1932. október 1.",
+      "party": "Egységes Párt",
+      "notes": "",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "Kállay Miklós",
+      "start": "1932. október 1.",
+      "end": "1935. január 9.",
+      "party": "Nemzeti Egység Pártja",
+      "notes": "",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "Darányi Kálmán",
+      "start": "1935. január 9.",
+      "end": "1938. március 9.",
+      "party": "NEP",
+      "notes": "1936. október 10-étől, miniszterelnök és földművelésügyi miniszter",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "Marschall Ferenc",
+      "start": "1938. március 9.",
+      "end": "1938. május 14.",
+      "party": "NEP",
+      "notes": "",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "Sztranyavszky Sándor",
+      "start": "1938. május 14.",
+      "end": "1938. november 15.",
+      "party": "NEP",
+      "notes": "",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "Teleki Mihály",
+      "start": "1938. november 15.",
+      "end": "1940. december 30.",
+      "party": "Nemzeti Egység Pártja",
+      "notes": "",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "Bánffy Dániel",
+      "start": "1940. december 30.",
+      "end": "1944. március 22.",
+      "party": "Erdélyi Párt",
+      "notes": "",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "Jurcsek Béla",
+      "start": "1944. március 22.",
+      "end": "1944. október 16.",
+      "party": "Nyilaskeresztes Párt",
+      "notes": "",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "Pálffy Fidél",
+      "start": "1944. október 16.",
+      "end": "1945. március 27.",
+      "party": "Nyilaskeresztes Párt",
+      "notes": "",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "Nagy Imre",
+      "start": "1944. december 21.",
+      "end": "1945. november 15.",
+      "party": "MKP",
+      "notes": "ténylegesen 1945. március 27-étől, lásd Ideiglenes Nemzeti Kormány",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "Kovács Béla",
+      "start": "1945. november 15.",
+      "end": "1946. február 23.",
+      "party": "FKGP",
+      "notes": "",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "Dobi István",
+      "start": "1946. február 23.",
+      "end": "1946. november 20.",
+      "party": "FKGP",
+      "notes": "",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "Bárányos Károly",
+      "start": "1946. november 20.",
+      "end": "1947. szeptember 24.",
+      "party": "FKGP",
+      "notes": "kétszer is rövid ideig ideiglenesen",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "Szabó Árpád",
+      "start": "1947. szeptember 24.",
+      "end": "1948. április 16.",
+      "party": "FKGP",
+      "notes": "",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "Dobi István",
+      "start": "1948. április 16.",
+      "end": "1948. december 10.",
+      "party": "FKGP",
+      "notes": "utolsó napján már csak ideiglenesen",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "Csala István",
+      "start": "1948. december 10.",
+      "end": "1949. június 11.",
+      "party": "FKGP",
+      "notes": "május 20-ától már csak ideiglenesen",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "Erdei Ferenc",
+      "start": "1949. június 11.",
+      "end": "1953. július 4.",
+      "party": "NPP / pártonkívüli",
+      "notes": "1952. január 5-én több olyan területet is leválasztottak a minisztériumról, amik ma ismét a részét képezik",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "Hegedüs András",
+      "start": "1953. július 4.",
+      "end": "1954. október 30.",
+      "party": "MDP",
+      "notes": "",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "Erdei Ferenc",
+      "start": "1954. október 30.",
+      "end": "1955. november 15.",
+      "party": "pártonkívüli (?)",
+      "notes": "",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "Matolcsi János",
+      "start": "1955. november 15.",
+      "end": "1956. október 24.",
+      "party": "MDP",
+      "notes": "",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "Kovács Béla",
+      "start": "1956. október 24.",
+      "end": "1956. október 31.",
+      "party": "FKGP",
+      "notes": "",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "betöltetlen",
+      "start": "1956. október 31.",
+      "end": "1956. november 4.",
+      "party": "—",
+      "notes": "",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "Dögei Imre",
+      "start": "1956. november 4.",
+      "end": "1960. január 15.",
+      "party": "MSZMP",
+      "notes": "1957. májusáig megbízott, majd tényleges miniszter",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "Losonczi Pál",
+      "start": "1960. január 15.",
+      "end": "1967. április 14.",
+      "party": "MSZMP",
+      "notes": "",
+      "office": "Földművelésügyi miniszter (1919–1967)"
+    },
+    {
+      "name": "Dimény Imre",
+      "start": "1967. április 14.",
+      "end": "1975. július 4.",
+      "party": "MSZMP",
+      "notes": "",
+      "office": "Mezőgazdasági és élelmezésügyi miniszter (1967–1990)"
+    },
+    {
+      "name": "Romány Pál",
+      "start": "1975. július 4.",
+      "end": "1980. június 27.",
+      "party": "MSZMP",
+      "notes": "",
+      "office": "Mezőgazdasági és élelmezésügyi miniszter (1967–1990)"
+    },
+    {
+      "name": "Váncsa Jenő",
+      "start": "1980. június 27.",
+      "end": "1989. május 10.",
+      "party": "MSZMP",
+      "notes": "",
+      "office": "Mezőgazdasági és élelmezésügyi miniszter (1967–1990)"
+    },
+    {
+      "name": "Hütter Csaba",
+      "start": "1989. május 10.",
+      "end": "1990. május 23.",
+      "party": "MSZMP",
+      "notes": "",
+      "office": "Mezőgazdasági és élelmezésügyi miniszter (1967–1990)"
+    },
+    {
+      "name": "Nagy Ferenc József",
+      "start": "1990. május 23.",
+      "end": "1991. január 16.",
+      "party": "FKGP",
+      "notes": "",
+      "office": "Földművelésügyi miniszter (1990–1998)"
+    },
+    {
+      "name": "Gergátz Elemér",
+      "start": "1991. január 16.",
+      "end": "1993. február 22.",
+      "party": "FKGP → EKGP",
+      "notes": "pártja időközben kilépett a kormányból, ő azonban maradni akart, ezért kizárták. A moratórium lejárta után átlépett az újonnan alakult Egyesült Kisgazdapártba",
+      "office": "Földművelésügyi miniszter (1990–1998)"
+    },
+    {
+      "name": "Szabó János",
+      "start": "1993. február 22.",
+      "end": "1994. július 15.",
+      "party": "EKGP",
+      "notes": "",
+      "office": "Földművelésügyi miniszter (1990–1998)"
+    },
+    {
+      "name": "Lakos László",
+      "start": "1994. július 15.",
+      "end": "1996. december 15.",
+      "party": "MSZP",
+      "notes": "",
+      "office": "Földművelésügyi miniszter (1990–1998)"
+    },
+    {
+      "name": "Nagy Frigyes",
+      "start": "1996. december 15.",
+      "end": "1998. július 8.",
+      "party": "MSZP",
+      "notes": "",
+      "office": "Földművelésügyi miniszter (1990–1998)"
+    },
+    {
+      "name": "Torgyán József",
+      "start": "1998. július 8.",
+      "end": "2001. február 15.",
+      "party": "FKGP",
+      "notes": "",
+      "office": "Földművelésügyi és vidékfejlesztési miniszter (1998–2010)"
+    },
+    {
+      "name": "Boros Imre",
+      "start": "2001. február 15.",
+      "end": "2001. március 25.",
+      "party": "MDF",
+      "notes": "ideiglenes megbízással",
+      "office": "Földművelésügyi és vidékfejlesztési miniszter (1998–2010)"
+    },
+    {
+      "name": "Vonza András",
+      "start": "2001. március 25.",
+      "end": "2002. május 27.",
+      "party": "pártonkívüli",
+      "notes": "2001. végén lépett ki az FKGP -ből",
+      "office": "Földművelésügyi és vidékfejlesztési miniszter (1998–2010)"
+    },
+    {
+      "name": "Németh Imre",
+      "start": "2002. május 27.",
+      "end": "2005. május 1.",
+      "party": "MSZP",
+      "notes": "",
+      "office": "Földművelésügyi és vidékfejlesztési miniszter (1998–2010)"
+    },
+    {
+      "name": "Gráf József",
+      "start": "2005. május 2.",
+      "end": "2010. május 29.",
+      "party": "MSZP",
+      "notes": "",
+      "office": "Földművelésügyi és vidékfejlesztési miniszter (1998–2010)"
+    },
+    {
+      "name": "Fazekas Sándor",
+      "start": "2010. május 29.",
+      "end": "2014. június 6.",
+      "party": "Fidesz",
+      "notes": "",
+      "office": "Vidékfejlesztési miniszter (2010–2014)"
+    },
+    {
+      "name": "Fazekas Sándor",
+      "start": "2014. június 6.",
+      "end": "2018. május 18.",
+      "party": "Fidesz",
+      "notes": "",
+      "office": "Földművelésügyi miniszter (2014–2018)"
+    },
+    {
+      "name": "Nagy István",
+      "start": "2018. május 18.",
+      "end": "2026. május 12.",
+      "party": "Fidesz",
+      "notes": "",
+      "office": "Agrárminiszter (2018–2026)"
+    },
+    {
+      "name": "Bóna Szabolcs",
+      "start": "2026. május 13.",
+      "end": "hivatalban",
+      "party": "TISZA",
+      "notes": "",
+      "office": "Agrár- és élelmiszergazdaságért felelős miniszter (2026 óta)"
+    }
+  ],
+  "meta": {
+    "title": "Magyarország földművelésügyi miniszterei - Free Download",
+    "description": "A magyarországi földművelésügyi tárcát irányító politikusok 1848-tól, hivatali idejükkel és pártjukkal. Contains 88 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Magyarország földművelésügyi miniszterei | ListBase",
+    "seo_description": "Download Magyarország földművelésügyi miniszterei — 88 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 88 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Magyarorsz%C3%A1g_f%C3%B6ldm%C5%B1vel%C3%A9s%C3%BCgyi_minisztereinek_list%C3%A1ja"
+    ]
+  }
+}

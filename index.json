@@ -1,12 +1,12 @@
 {
   "lang": "hu",
-  "generated": "2026-12-29T02:30:44.598Z",
-  "total_datasets": 654,
-  "total_records": 287290,
+  "generated": "2026-12-29T02:30:58.763Z",
+  "total_datasets": 655,
+  "total_records": 287378,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "culture",
@@ -205,6 +205,33 @@
         "xlsx": {
           "name": "hu-cukorgyarak_HU.xlsx",
           "size": 11516
+        }
+      }
+    },
+    {
+      "id": "hu-foldmuvelesugyi-miniszterek",
+      "name": "Magyarország földművelésügyi miniszterei",
+      "category": "agriculture",
+      "record_count": 88,
+      "columns": [
+        "name",
+        "start",
+        "end",
+        "party",
+        "notes",
+        "office"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Magyarorsz%C3%A1g_f%C3%B6ldm%C5%B1vel%C3%A9s%C3%BCgyi_minisztereinek_list%C3%A1ja",
+      "updated": "2026-12",
+      "size": 24267,
+      "files": {
+        "csv": {
+          "name": "hu-foldmuvelesugyi-miniszterek_HU.csv",
+          "size": 13049
+        },
+        "xlsx": {
+          "name": "hu-foldmuvelesugyi-miniszterek_HU.xlsx",
+          "size": 11479
         }
       }
     },
