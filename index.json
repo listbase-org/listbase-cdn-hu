@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-30T02:30:01.997Z",
-  "total_datasets": 658,
-  "total_records": 287435,
+  "generated": "2026-12-30T02:30:05.461Z",
+  "total_datasets": 659,
+  "total_records": 287499,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "finance",
@@ -1754,6 +1754,29 @@
         "xlsx": {
           "name": "hu-felszinboritottsag-regionkent_HU.xlsx",
           "size": 8868
+        }
+      }
+    },
+    {
+      "id": "hu-fokozottan-vedett-fajok",
+      "name": "Magyarország fokozottan védett növényfajai",
+      "category": "environment",
+      "record_count": 64,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Kategória:Magyarországon_fokozottan_védett_növények",
+      "updated": "2026-12",
+      "size": 14813,
+      "files": {
+        "csv": {
+          "name": "hu-fokozottan-vedett-fajok_HU.csv",
+          "size": 10222
+        },
+        "xlsx": {
+          "name": "hu-fokozottan-vedett-fajok_HU.xlsx",
+          "size": 10689
         }
       }
     },
