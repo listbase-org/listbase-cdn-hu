@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-29T02:31:10.661Z",
-  "total_datasets": 656,
-  "total_records": 287385,
+  "generated": "2026-12-30T02:29:55.664Z",
+  "total_datasets": 657,
+  "total_records": 287400,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tourism",
@@ -18189,6 +18189,29 @@
         "xlsx": {
           "name": "hu-iskolai-szunetek_HU.xlsx",
           "size": 10919
+        }
+      }
+    },
+    {
+      "id": "hu-magyar-nepszokasok",
+      "name": "Magyar népszokások",
+      "category": "time",
+      "record_count": 15,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Kategória:Magyar_népszokások",
+      "updated": "2026-12",
+      "size": 4559,
+      "files": {
+        "csv": {
+          "name": "hu-magyar-nepszokasok_HU.csv",
+          "size": 2504
+        },
+        "xlsx": {
+          "name": "hu-magyar-nepszokasok_HU.xlsx",
+          "size": 8135
         }
       }
     },
