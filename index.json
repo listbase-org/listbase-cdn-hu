@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-30T02:29:55.664Z",
-  "total_datasets": 657,
-  "total_records": 287400,
+  "generated": "2026-12-30T02:30:01.997Z",
+  "total_datasets": 658,
+  "total_records": 287435,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "food",
@@ -2250,6 +2250,29 @@
         "xlsx": {
           "name": "hu-pengo-penzjegyei_HU.xlsx",
           "size": 10696
+        }
+      }
+    },
+    {
+      "id": "hu-penzugyi-szolgaltatok",
+      "name": "Magyarországi pénzügyi szolgáltatók",
+      "category": "finance",
+      "record_count": 35,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Kategória:Magyarországi_pénzügyi_szolgáltatók",
+      "updated": "2026-12",
+      "size": 8562,
+      "files": {
+        "csv": {
+          "name": "hu-penzugyi-szolgaltatok_HU.csv",
+          "size": 5371
+        },
+        "xlsx": {
+          "name": "hu-penzugyi-szolgaltatok_HU.xlsx",
+          "size": 9258
         }
       }
     },
