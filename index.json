@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-31T02:22:07.068Z",
-  "total_datasets": 661,
-  "total_records": 287553,
+  "generated": "2026-12-31T02:22:18.861Z",
+  "total_datasets": 662,
+  "total_records": 287591,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "music",
@@ -11437,6 +11437,29 @@
         "xlsx": {
           "name": "hu-legfobb-ugyeszek_HU.xlsx",
           "size": 7571
+        }
+      }
+    },
+    {
+      "id": "hu-magyar-jogszabalyok",
+      "name": "Magyar jogszabályok",
+      "category": "law",
+      "record_count": 38,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Kategória:Magyar_jogszabályok",
+      "updated": "2026-12",
+      "size": 12346,
+      "files": {
+        "csv": {
+          "name": "hu-magyar-jogszabalyok_HU.csv",
+          "size": 9198
+        },
+        "xlsx": {
+          "name": "hu-magyar-jogszabalyok_HU.xlsx",
+          "size": 10686
         }
       }
     },
