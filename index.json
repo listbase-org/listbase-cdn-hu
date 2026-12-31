@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-31T02:21:55.331Z",
-  "total_datasets": 660,
-  "total_records": 287534,
+  "generated": "2026-12-31T02:22:07.068Z",
+  "total_datasets": 661,
+  "total_records": 287553,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "history",
@@ -10377,6 +10377,29 @@
         "xlsx": {
           "name": "hu-egeszsegugyi-miniszterek_HU.xlsx",
           "size": 8293
+        }
+      }
+    },
+    {
+      "id": "hu-egeszsegugyi-szervezetek",
+      "name": "Magyarországi egészségügyi szervezetek",
+      "category": "health",
+      "record_count": 19,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Kategória:Magyarországi_egészségügyi_szervezetek",
+      "updated": "2026-12",
+      "size": 7360,
+      "files": {
+        "csv": {
+          "name": "hu-egeszsegugyi-szervezetek_HU.csv",
+          "size": 4971
+        },
+        "xlsx": {
+          "name": "hu-egeszsegugyi-szervezetek_HU.xlsx",
+          "size": 8774
         }
       }
     },
