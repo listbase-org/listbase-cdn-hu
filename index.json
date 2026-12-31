@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-30T02:30:36.917Z",
-  "total_datasets": 659,
-  "total_records": 287499,
+  "generated": "2026-12-31T02:21:55.331Z",
+  "total_datasets": 660,
+  "total_records": 287534,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "time",
@@ -18004,6 +18004,29 @@
         "xlsx": {
           "name": "hu-magyar-feltalalok_HU.xlsx",
           "size": 10451
+        }
+      }
+    },
+    {
+      "id": "hu-magyar-szoftverek",
+      "name": "Magyar szoftverek",
+      "category": "tech",
+      "record_count": 35,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Kategória:Magyar_szoftverek",
+      "updated": "2026-12",
+      "size": 8251,
+      "files": {
+        "csv": {
+          "name": "hu-magyar-szoftverek_HU.csv",
+          "size": 5277
+        },
+        "xlsx": {
+          "name": "hu-magyar-szoftverek_HU.xlsx",
+          "size": 9480
         }
       }
     },

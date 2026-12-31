@@ -1,0 +1,176 @@
+{
+  "id": "hu-magyar-szoftverek",
+  "name": "Magyar szoftverek",
+  "title": "Magyar szoftverek",
+  "description": "Magyarországon vagy magyar fejlesztők által készített szoftverek válogatása rövid leírásokkal.",
+  "category": "tech",
+  "source": "https://hu.wikipedia.org/wiki/Kategória:Magyar_szoftverek",
+  "source_url": "https://hu.wikipedia.org/wiki/Kategória:Magyar_szoftverek",
+  "updated": "2026-12",
+  "record_count": 35,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Alrite",
+      "description": "Az Alrite egy innovatív beszédfelismerő szoftver, amelyet egy magyar tech vállalat, a Régens Zrt. fejlesztett ki."
+    },
+    {
+      "name": "ArchiCAD",
+      "description": "Az ARCHICAD egy magyar fejlesztésű építészeti CAD szoftver, ami Mac OS X-en és a Windows operációs rendszer alatt fut."
+    },
+    {
+      "name": "ArchiFM",
+      "description": "Az ArchiFM termékcsalád egy magyar fejlesztésű, üzemeltetést és karbantartást támogató szoftver (CAFM/CMMS), ami Oracle és SQL adatbázison fut."
+    },
+    {
+      "name": "ARCHLine",
+      "description": "Az ARCHLine.XP magyar fejlesztésű építészeti CAD szoftver, mely Windows operációs rendszer alatt fut."
+    },
+    {
+      "name": "BaBér",
+      "description": "A BaBér egy modulárisan felépített bér ügyviteli szoftver, melyet a magyar tulajdonú bérszámfejtési alkalmazásfejlesztők piacára a Soft Consulting Hungary Zrt. fejleszt és forgalmaz."
+    },
+    {
+      "name": "BlackPanther OS",
+      "description": "A blackPanther OS magyarok által fejlesztett, RPM-alapú Linux disztribúció, aminek a fejlesztése 2002-ben indult el."
+    },
+    {
+      "name": "CooSpace",
+      "description": "A CooSpace egy zárt forráskódú, .NET MVC környezetben fejlesztett e-learning keretrendszer."
+    },
+    {
+      "name": "Corvina (integrált könyvtári rendszer)",
+      "description": "A Corvina integrált könyvtári rendszer eredetileg a 2003-ban alakult e-Corvina Kft. által fejlesztett szoftver, amely ma Magyarországon az egyik legnépszerűbb könyvtári munkafolyamatokat gépesítő eszköz."
+    },
+    {
+      "name": "DrótPostaGalamb",
+      "description": "A DrótPostaGalamb, röviden DPG 1997 és 2011 között működő ingyenes magyar levelezőszolgáltatás, Magyarországon az első ilyen programok egyike."
+    },
+    {
+      "name": "Egységes Tanulmányi Rendszer",
+      "description": "Az Egységes Tanulmányi Rendszer (ETR) a Magyarországon használatos felsőoktatási szoftverek egyike volt, melynek köszönhetően a diákok interneten keresztül intézhették az oktatási intézménnyel kapcsolatos teendőik egy részét."
+    },
+    {
+      "name": "EHÁZ",
+      "description": "Az eHÁZ egy magyarországi felhő-alapú társasházkezelő rendszer, amely 2013 márciusában állt kereskedelmi forgalomba."
+    },
+    {
+      "name": "Elektronikus Tanulmányi Nyilvántartás",
+      "description": "Az Elektronikus Tanulmányi Nyilvántartás (ETN) Magyarországon a harmadik legelterjedtebb felsőoktatási tanulmányi rendszer."
+    },
+    {
+      "name": "Enterprise Multi Medikai Alkalmazás",
+      "description": "Az Enterprise Multi Medikai Alkalmazást (EMMA) a hazai egészségügyi rendszer sajátosságait figyelembe véve fejlesztették ki a szakemberek."
+    },
+    {
+      "name": "Hunspell",
+      "description": "A Hunspell helyesírás-ellenőrző, alaktani elemző és generátor program, amit a morfológiailag gazdag, bonyolult összetett szavakat vagy karakterkódolást tartalmazó nyelvekhez fejlesztettek ki – alapvetően a magyar nyelvhez, fejlesztését Németh László kezdte el 1998-ban."
+    },
+    {
+      "name": "IGO",
+      "description": "A magyarországi NNG LLC (korábban Nav N Go) által kifejlesztett iGO Navigation Engine egy GPS-navigációs szoftvercsomag."
+    },
+    {
+      "name": "Learn 2017",
+      "description": "A Learn 2017 egy sokszínű matematika gyakorló program alsósok számára."
+    },
+    {
+      "name": "Lensa",
+      "description": "A Lensa egy amerikai online állásportál és karrieroldal, melyet 2015-ben alapított Vári Gergő."
+    },
+    {
+      "name": "Leonar3Do",
+      "description": "A Leonar3Do egy integrált szoftver és hardver platform, amely virtuális valóság (VR: en:Virtual reality) környezetet képes teremteni."
+    },
+    {
+      "name": "Little Susie feat. KDE3",
+      "description": "A Little Susie feat. KDE3 (röviden Susie) egy magyar nyelvű Linux-disztribúció."
+    },
+    {
+      "name": "LiveDosGames",
+      "description": "A LiveDosGames egy ingyenes Linux LiveCD-n."
+    },
+    {
+      "name": "Matinno",
+      "description": "A Matinno egy sokszínű matematikagyakorló alkalmazás, amely olyan feladatsorokat tartalmaz, melyek tökéletesen illeszkednek a magyar oktatási rendszer követelményeihez."
+    },
+    {
+      "name": "MiniCRM",
+      "description": "A MiniCRM egy magyar fejlesztésű, felhőalapú ügyfélkapcsolat-kezelő (CRM) rendszer, amit a MiniCRM Zrt. fejleszt."
+    },
+    {
+      "name": "MPlayer",
+      "description": "Az MPlayer egy multimédia-lejátszó program, amit a magyar Gereöffy Árpád kezdett el fejleszteni."
+    },
+    {
+      "name": "Neptun.NET",
+      "description": "A Neptun.NET Egységes Tanulmányi Rendszer szoftver a magyar felsőoktatási intézmények (egyetemek, főiskolák) tanulmányi és pénzügyi adminisztrációját, oktatási, oktatás-szervezési feladatainak regisztrálását és információs rendszerét látja el."
+    },
+    {
+      "name": "NNG",
+      "description": "Az NNG (2010 előtt Nav N Go) budapesti alapítású navigációsszoftver-gyártó cég, a globális autóipar jelentős beszállítója."
+    },
+    {
+      "name": "OrthoGraph",
+      "description": "Az OrthoGraph I egy magyar fejlesztésű, nemzetközileg díjazott innovatív épületfelmérő és alaprajz készítő szoftver iOS és Android platformokra."
+    },
+    {
+      "name": "Prezi",
+      "description": "A Prezi (vagy Prezi.com) egy magyar alapítású internetes prezentációkészítő szoftver."
+    },
+    {
+      "name": "Rentgine",
+      "description": "A Rentgine egy magyar fejlesztésű, felhőalapú szoftvermegoldás, amely a járműkölcsönzők napi működését segíti."
+    },
+    {
+      "name": "TextLib",
+      "description": "A TextLib az InfoKer Szövetkezet által készített integrált könyvtári rendszer, amely a könyvtári munkafolyamatok elektronikus támogatását szolgálja."
+    },
+    {
+      "name": "VFR Planner",
+      "description": "A VFR Planner egy magyar fejlesztésű ingyenes repülési terv szerkesztő és kalkulátor kisgépes pilóták számára."
+    },
+    {
+      "name": "WebMathematics Interactive",
+      "description": "A WebMathematics Interactive (WMI) egy szabad forrású matematikai program."
+    },
+    {
+      "name": "Webra",
+      "description": "A Webra magyar fejlesztésű, PHP-ben írt tartalomkezelő rendszer."
+    },
+    {
+      "name": "WinDirect",
+      "description": "A WinDirect egy magyar fejlesztésű vállalatirányítási rendszer, a Commit Kft. terméke."
+    },
+    {
+      "name": "Yamm",
+      "description": "A Yamm! egy magyar Twitter kliens és platform."
+    },
+    {
+      "name": "Yudit",
+      "description": "A Yudit egy Unicode kódolást használó szövegszerkesztő, X Window System-hez."
+    }
+  ],
+  "meta": {
+    "title": "Magyar szoftverek - Free Download",
+    "description": "Magyarországon vagy magyar fejlesztők által készített szoftverek válogatása rövid leírásokkal. Contains 35 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Magyar szoftverek | ListBase",
+    "seo_description": "Download Magyar szoftverek — 35 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 35 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Kategória:Magyar_szoftverek"
+    ]
+  }
+}
