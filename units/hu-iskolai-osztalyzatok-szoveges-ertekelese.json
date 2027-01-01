@@ -1,0 +1,106 @@
+{
+  "id": "hu-iskolai-osztalyzatok-szoveges-ertekelese",
+  "name": "Magyar iskolai osztályzatok és szöveges értékelésük",
+  "title": "Magyar iskolai osztályzatok és szöveges értékelésük",
+  "description": "A magyar iskolákban használt osztályzatok és a hozzájuk tartozó szöveges értékelések a tanulmányi eredmény, a magatartás és a szorgalom szerint.",
+  "category": "units",
+  "source": "https://hu.wikipedia.org/wiki/Oszt%C3%A1lyzat",
+  "source_url": "https://hu.wikipedia.org/wiki/Oszt%C3%A1lyzat",
+  "updated": "2027-01",
+  "record_count": 13,
+  "columns": [
+    {
+      "key": "grade",
+      "label": "Grade",
+      "type": "number"
+    },
+    {
+      "key": "assessment_type",
+      "label": "Assessment Type",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "grade": "5",
+      "assessment_type": "Tanulmányi eredmény",
+      "description": "jeles"
+    },
+    {
+      "grade": "4",
+      "assessment_type": "Tanulmányi eredmény",
+      "description": "jó"
+    },
+    {
+      "grade": "3",
+      "assessment_type": "Tanulmányi eredmény",
+      "description": "közepes"
+    },
+    {
+      "grade": "2",
+      "assessment_type": "Tanulmányi eredmény",
+      "description": "elégséges"
+    },
+    {
+      "grade": "1",
+      "assessment_type": "Tanulmányi eredmény",
+      "description": "elégtelen"
+    },
+    {
+      "grade": "5",
+      "assessment_type": "Magatartás",
+      "description": "példás"
+    },
+    {
+      "grade": "5",
+      "assessment_type": "Szorgalom",
+      "description": "példás"
+    },
+    {
+      "grade": "4",
+      "assessment_type": "Magatartás",
+      "description": "jó"
+    },
+    {
+      "grade": "4",
+      "assessment_type": "Szorgalom",
+      "description": "jó"
+    },
+    {
+      "grade": "3",
+      "assessment_type": "Magatartás",
+      "description": "változó"
+    },
+    {
+      "grade": "3",
+      "assessment_type": "Szorgalom",
+      "description": "változó"
+    },
+    {
+      "grade": "2",
+      "assessment_type": "Magatartás",
+      "description": "rossz"
+    },
+    {
+      "grade": "2",
+      "assessment_type": "Szorgalom",
+      "description": "hanyag"
+    }
+  ],
+  "meta": {
+    "title": "Magyar iskolai osztályzatok és szöveges értékelésük - Free Download",
+    "description": "A magyar iskolákban használt osztályzatok és a hozzájuk tartozó szöveges értékelések a tanulmányi eredmény, a magatartás és a szorgalom szerint. Contains 13 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Magyar iskolai osztályzatok és szöveges értékelésük | ListBase",
+    "seo_description": "Download Magyar iskolai osztályzatok és szöveges értékelésük — 13 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 13 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Oszt%C3%A1lyzat"
+    ]
+  }
+}

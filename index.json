@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2026-12-31T02:22:18.861Z",
-  "total_datasets": 662,
-  "total_records": 287591,
+  "generated": "2027-01-01T02:23:09.126Z",
+  "total_datasets": 663,
+  "total_records": 287604,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 10
+      "dataset_count": 11
     }
   ],
   "datasets": [
@@ -19935,6 +19935,30 @@
         "xlsx": {
           "name": "hu-hagyomanyos-hordomertekek_HU.xlsx",
           "size": 7372
+        }
+      }
+    },
+    {
+      "id": "hu-iskolai-osztalyzatok-szoveges-ertekelese",
+      "name": "Magyar iskolai osztályzatok és szöveges értékelésük",
+      "category": "units",
+      "record_count": 13,
+      "columns": [
+        "grade",
+        "assessment_type",
+        "description"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Oszt%C3%A1lyzat",
+      "updated": "2027-01",
+      "size": 3075,
+      "files": {
+        "csv": {
+          "name": "hu-iskolai-osztalyzatok-szoveges-ertekelese_HU.csv",
+          "size": 445
+        },
+        "xlsx": {
+          "name": "hu-iskolai-osztalyzatok-szoveges-ertekelese_HU.xlsx",
+          "size": 7007
         }
       }
     },
