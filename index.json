@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2027-01-01T02:23:18.874Z",
-  "total_datasets": 664,
-  "total_records": 287834,
+  "generated": "2027-01-01T02:23:27.491Z",
+  "total_datasets": 665,
+  "total_records": 287843,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "transport",
@@ -18796,6 +18796,29 @@
         "xlsx": {
           "name": "hu-turistainformacios-pontok_HU.xlsx",
           "size": 312369
+        }
+      }
+    },
+    {
+      "id": "hu-turisztikai-regiok",
+      "name": "Magyarország turisztikai régiói",
+      "category": "tourism",
+      "record_count": 9,
+      "columns": [
+        "tourism_region",
+        "largest_city"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Magyarorsz%C3%A1g_turizmusa",
+      "updated": "2027-01",
+      "size": 2151,
+      "files": {
+        "csv": {
+          "name": "hu-turisztikai-regiok_HU.csv",
+          "size": 299
+        },
+        "xlsx": {
+          "name": "hu-turisztikai-regiok_HU.xlsx",
+          "size": 6960
         }
       }
     },

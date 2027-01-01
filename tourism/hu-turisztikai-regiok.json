@@ -1,0 +1,72 @@
+{
+  "id": "hu-turisztikai-regiok",
+  "name": "Magyarország turisztikai régiói",
+  "title": "Magyarország turisztikai régiói",
+  "description": "Magyarország kilenc turisztikai régiója és az egyes régiók legnagyobb városa.",
+  "category": "tourism",
+  "source": "https://hu.wikipedia.org/wiki/Magyarorsz%C3%A1g_turizmusa",
+  "source_url": "https://hu.wikipedia.org/wiki/Magyarorsz%C3%A1g_turizmusa",
+  "updated": "2027-01",
+  "record_count": 9,
+  "columns": [
+    {
+      "key": "tourism_region",
+      "label": "Tourism Region",
+      "type": "string"
+    },
+    {
+      "key": "largest_city",
+      "label": "Largest City",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "tourism_region": "Budapest–Közép-Duna-vidék",
+      "largest_city": "Budapest"
+    },
+    {
+      "tourism_region": "Közép-Dunántúl",
+      "largest_city": "Székesfehérvár"
+    },
+    {
+      "tourism_region": "Nyugat-Dunántúl",
+      "largest_city": "Győr"
+    },
+    {
+      "tourism_region": "Balaton",
+      "largest_city": "Siófok"
+    },
+    {
+      "tourism_region": "Dél-Dunántúl",
+      "largest_city": "Pécs"
+    },
+    {
+      "tourism_region": "Észak-Magyarország",
+      "largest_city": "Miskolc"
+    },
+    {
+      "tourism_region": "Észak-Alföld",
+      "largest_city": "Debrecen"
+    },
+    {
+      "tourism_region": "Dél-Alföld",
+      "largest_city": "Szeged"
+    },
+    {
+      "tourism_region": "Tisza-tó",
+      "largest_city": "Karcag"
+    }
+  ],
+  "meta": {
+    "title": "Magyarország turisztikai régiói - Free Download",
+    "description": "Magyarország kilenc turisztikai régiója és az egyes régiók legnagyobb városa. Contains 9 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Magyarország turisztikai régiói | ListBase",
+    "seo_description": "Download Magyarország turisztikai régiói — 9 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 9 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Magyarorsz%C3%A1g_turizmusa"
+    ]
+  }
+}
