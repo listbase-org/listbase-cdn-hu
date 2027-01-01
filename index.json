@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2027-01-01T02:23:09.126Z",
-  "total_datasets": 663,
-  "total_records": 287604,
+  "generated": "2027-01-01T02:23:18.874Z",
+  "total_datasets": 664,
+  "total_records": 287834,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "environment",
@@ -1625,6 +1625,31 @@
         "xlsx": {
           "name": "hu-oscar-nevezett-magyar-filmek_HU.xlsx",
           "size": 9433
+        }
+      }
+    },
+    {
+      "id": "hu-prima-primissima-dijasok",
+      "name": "Prima Primissima és Prima díjasok (2003–2026)",
+      "category": "entertainment",
+      "record_count": 230,
+      "columns": [
+        "year",
+        "category",
+        "prima_primissima_award",
+        "prima_award"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Prima_Primissima_d%C3%ADj",
+      "updated": "2027-01",
+      "size": 61261,
+      "files": {
+        "csv": {
+          "name": "hu-prima-primissima-dijasok_HU.csv",
+          "size": 36911
+        },
+        "xlsx": {
+          "name": "hu-prima-primissima-dijasok_HU.xlsx",
+          "size": 21373
         }
       }
     },
