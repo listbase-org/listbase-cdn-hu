@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2027-01-02T02:18:29.175Z",
-  "total_datasets": 667,
-  "total_records": 287907,
+  "generated": "2027-01-02T02:18:40.400Z",
+  "total_datasets": 668,
+  "total_records": 287922,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "law",
@@ -11134,6 +11134,32 @@
         "xlsx": {
           "name": "hu-kiveszett-hangok_HU.xlsx",
           "size": 8166
+        }
+      }
+    },
+    {
+      "id": "hu-magyar-irasok-idovonal",
+      "name": "A magyar írások időrendi táblázata",
+      "category": "language",
+      "record_count": 15,
+      "columns": [
+        "century",
+        "language_period",
+        "latin_script",
+        "carpathian_basin_runic_script",
+        "szekely_hungarian_runic_script"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Magyar_írások",
+      "updated": "2027-01",
+      "size": 7814,
+      "files": {
+        "csv": {
+          "name": "hu-magyar-irasok-idovonal_HU.csv",
+          "size": 3678
+        },
+        "xlsx": {
+          "name": "hu-magyar-irasok-idovonal_HU.xlsx",
+          "size": 8455
         }
       }
     },
