@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2027-01-01T02:23:27.491Z",
-  "total_datasets": 665,
-  "total_records": 287843,
+  "generated": "2027-01-02T02:18:17.372Z",
+  "total_datasets": 666,
+  "total_records": 287886,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "education",
@@ -734,6 +734,33 @@
         "xlsx": {
           "name": "hu-vilagorokseg-unesco_HU.xlsx",
           "size": 9214
+        }
+      }
+    },
+    {
+      "id": "hu-budapesti-bevasarlokozpontok",
+      "name": "Budapesti bevásárlóközpontok",
+      "category": "economy",
+      "record_count": 43,
+      "columns": [
+        "name",
+        "district",
+        "opened",
+        "area",
+        "number_of_shops",
+        "parking_spaces"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Budapest_bevásárlóközpontjainak_listája",
+      "updated": "2027-01",
+      "size": 10408,
+      "files": {
+        "csv": {
+          "name": "hu-budapesti-bevasarlokozpontok_HU.csv",
+          "size": 3077
+        },
+        "xlsx": {
+          "name": "hu-budapesti-bevasarlokozpontok_HU.xlsx",
+          "size": 9218
         }
       }
     },

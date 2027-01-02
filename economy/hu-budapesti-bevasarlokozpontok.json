@@ -1,0 +1,400 @@
+{
+  "id": "hu-budapesti-bevasarlokozpontok",
+  "name": "Budapesti bevásárlóközpontok",
+  "title": "Budapesti bevásárlóközpontok",
+  "description": "Budapest bevásárlóközpontjainak listája a kerülettel, a megnyitás évével, a területtel, az üzletek és a parkolóhelyek számával.",
+  "category": "economy",
+  "source": "https://hu.wikipedia.org/wiki/Budapest_bevásárlóközpontjainak_listája",
+  "source_url": "https://hu.wikipedia.org/wiki/Budapest_bevásárlóközpontjainak_listája",
+  "updated": "2027-01",
+  "record_count": 43,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "district",
+      "label": "District",
+      "type": "string"
+    },
+    {
+      "key": "opened",
+      "label": "Opened",
+      "type": "number"
+    },
+    {
+      "key": "area",
+      "label": "Area",
+      "type": "string"
+    },
+    {
+      "key": "number_of_shops",
+      "label": "Number Of Shops",
+      "type": "number"
+    },
+    {
+      "key": "parking_spaces",
+      "label": "Parking Spaces",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Allee Bevásárlóközpont",
+      "district": "XI",
+      "opened": "2009",
+      "area": "46 700 m² GLA; 6 800 m² irodák",
+      "number_of_shops": "150",
+      "parking_spaces": "1100"
+    },
+    {
+      "name": "Arena Mall (korábbi nevén Arena Plaza)",
+      "district": "VIII",
+      "opened": "2007",
+      "area": "66 000 m² GLA, teljes területe 180 ezer m²",
+      "number_of_shops": "200 ≤",
+      "parking_spaces": "2800"
+    },
+    {
+      "name": "Árkád Budapest",
+      "district": "X.",
+      "opened": "2002",
+      "area": "68 000 m² GLA",
+      "number_of_shops": "218",
+      "parking_spaces": "1600"
+    },
+    {
+      "name": "Árpád Üzletház",
+      "district": "IV",
+      "opened": "1988",
+      "area": "10 718 m²",
+      "number_of_shops": "15",
+      "parking_spaces": "190"
+    },
+    {
+      "name": "Budagyöngye",
+      "district": "II.",
+      "opened": "1994",
+      "area": "10 000 m²",
+      "number_of_shops": "120",
+      "parking_spaces": "99"
+    },
+    {
+      "name": "Campona",
+      "district": "XXII.",
+      "opened": "1999",
+      "area": "41 000 m² GLA",
+      "number_of_shops": "160",
+      "parking_spaces": "2000"
+    },
+    {
+      "name": "CityMarket Soroksár (korábbi nevén Buy-Way Soroksár)",
+      "district": "XXIII.",
+      "opened": "2005",
+      "area": "12 000 m²",
+      "number_of_shops": "33",
+      "parking_spaces": "450"
+    },
+    {
+      "name": "Corvin Plaza",
+      "district": "VIII.",
+      "opened": "2010",
+      "area": "34 600 m² GLA",
+      "number_of_shops": "95",
+      "parking_spaces": "840"
+    },
+    {
+      "name": "Csepel Plaza",
+      "district": "XXI.",
+      "opened": "1997",
+      "area": "13 594 m² GLA",
+      "number_of_shops": "44",
+      "parking_spaces": "350"
+    },
+    {
+      "name": "Csillag Center (korábbi nevén Csillagvár Bevásárlóközpont, Süba)",
+      "district": "III.",
+      "opened": "1996",
+      "area": "10 476 m²",
+      "number_of_shops": "52",
+      "parking_spaces": "250"
+    },
+    {
+      "name": "Duna Plaza",
+      "district": "XIII.",
+      "opened": "1996",
+      "area": "36 904 m² GLA, 11 000 m² irodák",
+      "number_of_shops": "150",
+      "parking_spaces": "1255"
+    },
+    {
+      "name": "Eleven Center",
+      "district": "XI.",
+      "opened": "1998",
+      "area": "5.000 m , 10000 m² az épület",
+      "number_of_shops": "42",
+      "parking_spaces": "340"
+    },
+    {
+      "name": "Etele Plaza",
+      "district": "XI.",
+      "opened": "2021",
+      "area": "55 000 m² GLA",
+      "number_of_shops": "180",
+      "parking_spaces": "1300"
+    },
+    {
+      "name": "Europeum",
+      "district": "VIII.",
+      "opened": "2011",
+      "area": "6 500 m²",
+      "number_of_shops": "",
+      "parking_spaces": ""
+    },
+    {
+      "name": "Family Center Kőbánya",
+      "district": "X .",
+      "opened": "2005",
+      "area": "n.a.",
+      "number_of_shops": "",
+      "parking_spaces": ""
+    },
+    {
+      "name": "Flórián Üzletközpont",
+      "district": "III .",
+      "opened": "1976",
+      "area": "19.000 m²",
+      "number_of_shops": "52",
+      "parking_spaces": "60"
+    },
+    {
+      "name": "Garay Center",
+      "district": "VII.",
+      "opened": "2008",
+      "area": "10000 m²",
+      "number_of_shops": "n.a.",
+      "parking_spaces": "600"
+    },
+    {
+      "name": "GoBuda Mall (korábbi nevén Eurocenter)",
+      "district": "III .",
+      "opened": "2000",
+      "area": "25 000 m² GLA, 1 002 m² irodák",
+      "number_of_shops": "100",
+      "parking_spaces": "813"
+    },
+    {
+      "name": "Hegyvidék Bevásárlóközpont",
+      "district": "XII.",
+      "opened": "2012",
+      "area": "6 200 m² GLA",
+      "number_of_shops": "29",
+      "parking_spaces": "164"
+    },
+    {
+      "name": "HomeCenter",
+      "district": "XVII.",
+      "opened": "2002",
+      "area": "13 000 m²",
+      "number_of_shops": "100",
+      "parking_spaces": "200"
+    },
+    {
+      "name": "Illa Center",
+      "district": "IX.",
+      "opened": "2020 ??",
+      "area": "5.400 m²",
+      "number_of_shops": "n.a.",
+      "parking_spaces": ""
+    },
+    {
+      "name": "KÖKI Bevásárlóközpont",
+      "district": "XIX.",
+      "opened": "2011",
+      "area": "58 000 m² GLA, 7 000 m² irodák",
+      "number_of_shops": "115",
+      "parking_spaces": "1388 (+334 P+R)"
+    },
+    {
+      "name": "Lőrinc Center",
+      "district": "XVIII .",
+      "opened": "1996",
+      "area": "6000",
+      "number_of_shops": "30",
+      "parking_spaces": "250"
+    },
+    {
+      "name": "Lurdy Ház",
+      "district": "IX .",
+      "opened": "1998",
+      "area": "29 000 m² GLA, 21 000 m² GLA irodák",
+      "number_of_shops": "120",
+      "parking_spaces": "2000"
+    },
+    {
+      "name": "Mammut",
+      "district": "II.",
+      "opened": "1998 (1), 2001 (2)",
+      "area": "57 254 m² GLA",
+      "number_of_shops": "300",
+      "parking_spaces": "850"
+    },
+    {
+      "name": "MOM Park",
+      "district": "XII .",
+      "opened": "2001",
+      "area": "31 000 m² GLA",
+      "number_of_shops": "102",
+      "parking_spaces": "1230"
+    },
+    {
+      "name": "Pólus Center",
+      "district": "XV.",
+      "opened": "1996",
+      "area": "44 000 m² GLA",
+      "number_of_shops": "280",
+      "parking_spaces": "2500"
+    },
+    {
+      "name": "Récsei Center",
+      "district": "XIV.",
+      "opened": "2004",
+      "area": "15.000 m²",
+      "number_of_shops": "31",
+      "parking_spaces": "50"
+    },
+    {
+      "name": "Rózsadomb Center",
+      "district": "II.",
+      "opened": "2000",
+      "area": "15 147 m²",
+      "number_of_shops": "29",
+      "parking_spaces": "200"
+    },
+    {
+      "name": "Rózsakert",
+      "district": "II.",
+      "opened": "1998",
+      "area": "17 500 m²",
+      "number_of_shops": "60 -67",
+      "parking_spaces": "250"
+    },
+    {
+      "name": "Savoya Park",
+      "district": "XI.",
+      "opened": "2004",
+      "area": "35.000 m² szabadidő- és bevásárlóközpont, 15.000 m²-es Auchan hipermarkettel",
+      "number_of_shops": "75",
+      "parking_spaces": "2000"
+    },
+    {
+      "name": "Shopmark (korábbi nevén Europark)",
+      "district": "XIX.",
+      "opened": "1997",
+      "area": "23 748 m² GLA",
+      "number_of_shops": "73",
+      "parking_spaces": "1000"
+    },
+    {
+      "name": "Skála Metró",
+      "district": "VI.",
+      "opened": "1984",
+      "area": "25000 m² épület",
+      "number_of_shops": "10",
+      "parking_spaces": "-"
+    },
+    {
+      "name": "Stop Shop Hűvösvölgy",
+      "district": "II.",
+      "opened": "2002",
+      "area": "6 833 m² GLA",
+      "number_of_shops": "30",
+      "parking_spaces": "215"
+    },
+    {
+      "name": "Stop Shop Óbuda",
+      "district": "III .",
+      "opened": "2003",
+      "area": "14 266 m² GLA",
+      "number_of_shops": "20",
+      "parking_spaces": "405"
+    },
+    {
+      "name": "Stop Shop Újpest",
+      "district": "IV .",
+      "opened": "2004",
+      "area": "8 211 m² GLA",
+      "number_of_shops": "25",
+      "parking_spaces": "288"
+    },
+    {
+      "name": "Sugár Üzletközpont",
+      "district": "XIV ",
+      "opened": "1980",
+      "area": "31 456 m²",
+      "number_of_shops": "80",
+      "parking_spaces": "200"
+    },
+    {
+      "name": "Buda Entertainment & Gastro (korábbi nevén Új Udvar)",
+      "district": "III .",
+      "opened": "1998",
+      "area": "17 500 m²",
+      "number_of_shops": "39",
+      "parking_spaces": "300"
+    },
+    {
+      "name": "Újbuda Center",
+      "district": "XI .",
+      "opened": "2006",
+      "area": "25.000 m²",
+      "number_of_shops": "40",
+      "parking_spaces": "765"
+    },
+    {
+      "name": "Westend (korábbi nevén WestEnd City Center)",
+      "district": "VI .",
+      "opened": "1999",
+      "area": "51 400 m² GLA",
+      "number_of_shops": "400",
+      "parking_spaces": "2230"
+    },
+    {
+      "name": "World Mall (korábbi nevén Asia Center)",
+      "district": "XV.",
+      "opened": "2003",
+      "area": "33.000 m² GLA",
+      "number_of_shops": "300",
+      "parking_spaces": "2200"
+    },
+    {
+      "name": "Sárkány Center",
+      "district": "XVIII.",
+      "opened": "2005",
+      "area": "n.a.",
+      "number_of_shops": "300",
+      "parking_spaces": "500"
+    },
+    {
+      "name": "Zenit Corso",
+      "district": "XIV.",
+      "opened": "2025",
+      "area": "11 000 m²",
+      "number_of_shops": "",
+      "parking_spaces": "534"
+    }
+  ],
+  "meta": {
+    "title": "Budapesti bevásárlóközpontok - Free Download",
+    "description": "Budapest bevásárlóközpontjainak listája a kerülettel, a megnyitás évével, a területtel, az üzletek és a parkolóhelyek számával. Contains 43 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Budapesti bevásárlóközpontok | ListBase",
+    "seo_description": "Download Budapesti bevásárlóközpontok — 43 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 43 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Budapest_bevásárlóközpontjainak_listája"
+    ]
+  }
+}
