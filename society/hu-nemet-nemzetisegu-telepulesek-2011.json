@@ -1,0 +1,146 @@
+{
+  "id": "hu-nemet-nemzetisegu-telepulesek-2011",
+  "name": "Nagy német arányú magyarországi települések (2011)",
+  "title": "Nagy német arányú magyarországi települések (2011)",
+  "description": "Azok a magyarországi települések, ahol a 2011-es népszámlálás szerint a német származású lakosok aránya meghaladta a 40%-ot.",
+  "category": "society",
+  "source": "https://hu.wikipedia.org/wiki/Magyarországi_németek",
+  "source_url": "https://hu.wikipedia.org/wiki/Magyarországi_németek",
+  "updated": "2027-01",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "settlement",
+      "label": "Settlement",
+      "type": "string"
+    },
+    {
+      "key": "county",
+      "label": "County",
+      "type": "string"
+    },
+    {
+      "key": "german_share",
+      "label": "German Share",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "settlement": "Ohwala ( Ófalu )",
+      "county": "Baranya",
+      "german_share": "83,5 %"
+    },
+    {
+      "settlement": "Ganna",
+      "county": "Veszprém",
+      "german_share": "62,9 %"
+    },
+    {
+      "settlement": "Großdorf ( Vaskeresztes )",
+      "county": "Vas",
+      "german_share": "59,5 %"
+    },
+    {
+      "settlement": "Ketsching ( Görcsönydoboka )",
+      "county": "Baranya",
+      "german_share": "56,0 %"
+    },
+    {
+      "settlement": "Trautsondorf ( Hercegkút )",
+      "county": "Borsod-Abaúj-Zemplén",
+      "german_share": "55,6 %"
+    },
+    {
+      "settlement": "Roggendorf ( Kiszsidány )",
+      "county": "Vas",
+      "german_share": "52,9 %"
+    },
+    {
+      "settlement": "Nimmersch ( Himesháza )",
+      "county": "Baranya",
+      "german_share": "50,5 %"
+    },
+    {
+      "settlement": "Nadasch ( Mecseknádasd )",
+      "county": "Baranya",
+      "german_share": "50,2 %"
+    },
+    {
+      "settlement": "Altglashütte ( Óbánya )",
+      "county": "Baranya",
+      "german_share": "49,6 %"
+    },
+    {
+      "settlement": "Sagetal ( Szakadát )",
+      "county": "Tolna",
+      "german_share": "49,4 %"
+    },
+    {
+      "settlement": "Deutschhütten ( Németbánya )",
+      "county": "Veszprém",
+      "german_share": "47,1 %"
+    },
+    {
+      "settlement": "Kischnaard ( Kisnyárád )",
+      "county": "Baranya",
+      "german_share": "46,4 %"
+    },
+    {
+      "settlement": "Pernau ( Pornóapáti )",
+      "county": "Vas",
+      "german_share": "45,6 %"
+    },
+    {
+      "settlement": "Jerking ( Györköny )",
+      "county": "Tolna",
+      "german_share": "44,0 %"
+    },
+    {
+      "settlement": "Tschasartet ( Császártöltés )",
+      "county": "Bács-Kiskun",
+      "german_share": "42,6 %"
+    },
+    {
+      "settlement": "Großnaard ( Nagynyárád )",
+      "county": "Baranya",
+      "german_share": "41,8 %"
+    },
+    {
+      "settlement": "Nadwar ( Nemesnádudvar )",
+      "county": "Bács-Kiskun",
+      "german_share": "41,5 %"
+    },
+    {
+      "settlement": "Tscholnok ( Csolnok )",
+      "county": "Komárom-Esztergom",
+      "german_share": "40,7 %"
+    },
+    {
+      "settlement": "Gowisch ( Villánykövesd )",
+      "county": "Baranya",
+      "german_share": "40,9 %"
+    },
+    {
+      "settlement": "Schomberg ( Somberek )",
+      "county": "Baranya",
+      "german_share": "40,5 %"
+    },
+    {
+      "settlement": "Gereschlak ( Geresdlak )",
+      "county": "Baranya",
+      "german_share": "40,1 %"
+    }
+  ],
+  "meta": {
+    "title": "Nagy német arányú magyarországi települések (2011) - Free Download",
+    "description": "Azok a magyarországi települések, ahol a 2011-es népszámlálás szerint a német származású lakosok aránya meghaladta a 40%-ot. Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Nagy német arányú magyarországi települések (2011) | ListBase",
+    "seo_description": "Download Nagy német arányú magyarországi települések (2011) — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hu.wikipedia.org/wiki/Magyarországi_németek"
+    ]
+  }
+}

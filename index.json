@@ -1,8 +1,8 @@
 {
   "lang": "hu",
-  "generated": "2027-01-02T02:18:17.372Z",
-  "total_datasets": 666,
-  "total_records": 287886,
+  "generated": "2027-01-02T02:18:29.175Z",
+  "total_datasets": 667,
+  "total_records": 287907,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "sports",
@@ -17380,6 +17380,30 @@
         "xlsx": {
           "name": "hu-leggyakoribb-foglalkozasok_HU.xlsx",
           "size": 10020
+        }
+      }
+    },
+    {
+      "id": "hu-nemet-nemzetisegu-telepulesek-2011",
+      "name": "Nagy német arányú magyarországi települések (2011)",
+      "category": "society",
+      "record_count": 21,
+      "columns": [
+        "settlement",
+        "county",
+        "german_share"
+      ],
+      "source": "https://hu.wikipedia.org/wiki/Magyarországi_németek",
+      "updated": "2027-01",
+      "size": 4171,
+      "files": {
+        "csv": {
+          "name": "hu-nemet-nemzetisegu-telepulesek-2011_HU.csv",
+          "size": 1033
+        },
+        "xlsx": {
+          "name": "hu-nemet-nemzetisegu-telepulesek-2011_HU.xlsx",
+          "size": 7556
         }
       }
     },
